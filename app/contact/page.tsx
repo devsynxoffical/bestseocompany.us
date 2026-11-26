@@ -9,7 +9,7 @@ import { ContactForm } from "@/components/pages/ContactForm";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Contact Us | Best SEO Company",
+  title: "Contact an SEO Strategist | Best SEO Company",
   description: "Talk to a Best SEO Company strategist about local, technical or AI search SEO. Send a message or request a free 40-point SEO audit of your website.",
   path: "/contact",
 });

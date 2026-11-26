@@ -6,7 +6,7 @@ export const industriesA: IndustryPage[] = [
     slug: "car-accident-lawyer-seo",
     name: "Car Accident Lawyer",
     audience: "car accident and MVA law firms",
-    title: "Car Accident Lawyer SEO | Best SEO Company",
+    title: "Car Accident Lawyer SEO: Sign More Cases | Best SEO Company",
     metaDescription:
       "SEO for car accident and MVA law firms. Rank in the map pack for injury searches in your city and sign more injury cases without paying per lead.",
     primaryKeyword: "car accident lawyer seo",

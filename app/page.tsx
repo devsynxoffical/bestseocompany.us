@@ -23,7 +23,7 @@ import { UsAgency } from "@/components/sections/UsAgency";
 import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Best SEO Company in the USA | First Results in 90 Days",
+  title: "Best SEO Company for Small Businesses in the USA",
   description: "US SEO agency for local, technical and AI search. Free 40-point audit in 48 hours, plans from $1,500/mo, month to month after 90 days. Get your audit.",
   path: "/",
   keywords: ["best seo company", "best seo company in the usa", "top seo company", "seo agency in usa", "seo company", "us seo agency"],

@@ -7,8 +7,8 @@ import { LeadBand } from "@/components/pages/LeadBand";
 import { GscResults } from "@/components/sections/GscResults";
 
 export const metadata: Metadata = buildMetadata({
-  title: "SEO Results: Real Google Search Console Reports",
-  description: "Ten real Google Search Console reports from client SEO projects: clicks, impressions, CTR and average position, shown exactly as Google reports them.",
+  title: "SEO Case Studies: Real Search Console Results",
+  description: "SEO case studies from 10 real Google Search Console reports: clicks, impressions, CTR and average position, shown exactly as Google reports them.",
   path: "/results",
   keywords: ["seo results", "seo case studies", "google search console results"],
 });

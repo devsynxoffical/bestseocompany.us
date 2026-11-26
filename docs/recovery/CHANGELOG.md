@@ -542,3 +542,52 @@ The CTA band at the top of the footer, all links, the newsletter form handler an
 - **Company dropdown:** Results moved back into the Locations slot (Locations now has its own menu). The Case studies column is unchanged.
 - **7 menu items on smaller desktops:** labels never wrap, and spacing tightens from 1060px to 1279px. Checked at 1060, 1180 and 1366px: one line, no overlap with the logo or the Free audit button, no horizontal scroll, and the dropdown stays on screen.
 - **Mobile menu:** gets the Locations section automatically.
+
+## Batch 22 · 2026-11-26 · Two-day SEO, AEO and GEO sprint
+
+**7-day rule:** pages edited on or after 19 Nov only got title, meta and FAQ changes. Full content work went only to pages last edited on or before 18 Nov: About, Contact, Free SEO audit, the tool pages, guides and blog hubs, and the structured data component.
+
+### Metadata and slugs (all 122 URLs audited with the new `scripts/seo-audit.mjs`)
+| Page | Before | After |
+|---|---|---|
+| / | Best SEO Company in the USA \| First Results in 90 Days | Best SEO Company for Small Businesses in the USA (plan's "best seo company" + small business target, brand not repeated) |
+| /guides | 64 characters | SEO Guides: Straight Answers \| Best SEO Company (47) |
+| /blog | 64 characters | SEO Blog: Practical Tactics \| Best SEO Company (46) |
+| /about | About Best SEO Company \| Best SEO Company (brand twice) | About Us: A US-Based SEO Agency \| Best SEO Company |
+| /contact | Contact Us \| Best SEO Company (29) | Contact an SEO Strategist \| Best SEO Company |
+| /results | SEO Results: Real Google Search Console Reports | SEO Case Studies: Real Search Console Results, with a new description |
+| /site-map | Sitemap \| Best SEO Company | HTML Sitemap: Every Page \| Best SEO Company, with a new description and BreadcrumbList schema |
+| /services/small-business-seo | "\| Bestseocompany.us" | "\| Best SEO Company" (consistent brand) |
+| /services: technical-seo, link-building, google-business-profile-seo | no brand or no "Services" | brand or "Services" added |
+| 16 industry pages (gym, saas, carpet cleaning, fence, pool, yoga, plastic surgeon, car dealer, yacht, private jet, med spa, locksmith, hair salon, pest control, real estate, car accident lawyer) | generic ("Gym SEO Services") | keyword + benefit ("Gym SEO: Get More Members From Google") |
+
+Slugs: all lowercase and hyphenated, no trailing slashes or double hyphens, none over 60 characters. No changes needed.
+
+### Technical
+- **Sitemap lastmod:** each URL's date now comes from the git history of its own source files (`lib/lastmod.ts`). Before, every page carried 18 Nov.
+- **Organization + WebSite schema:** now in the root layout, so it is on every page (before, homepage only).
+  - The Organization schema adds `alternateName`, the brand description and a `hasOfferCatalog` of all 15 services.
+  - The homepage keeps its FAQPage.
+- **HTML sitemap:** added the Locations and Case studies sections, which were missing, plus breadcrumb schema.
+- **Article links:** text now supports external source links (open in a new tab, `noopener`).
+- **New audit script:** `scripts/seo-audit.mjs` checks title and description length, duplicates, H1, canonical, og:url, OG and Twitter tags, JSON-LD, img alt, noindex, slug format, em dashes and broken internal links.
+
+### AEO and GEO content
+- **/about:** answer block "Who is Best SEO Company?" (entity definition using the brand sentence).
+  - Key facts: + pricing, + published results.
+  - 5 company FAQs with FAQPage schema.
+- **/free-seo-audit:** answer block "What is a free SEO audit?", plus 3 FAQs (what is an SEO audit, how often, audit vs tool); 7 in total.
+- **5 tool pages:** an answer block under each tool and 1 FAQ each. Claims checked against the audit tool's real checks.
+- **New article: /blog/how-to-rank-in-google-map-pack.**
+  - 1,036 words.
+  - Built on Google's documented local ranking factors (relevance, distance, prominence), with a source link.
+  - Links to local SEO, Google Business Profile, plumbers, electricians, dentists and three related posts.
+- **New article: /blog/dental-seo-checklist.**
+  - 779 words, 18 checks.
+  - Patient-privacy note on review replies.
+  - Links to dental SEO, local SEO, the map pack post and the audit tool.
+
+### Validation
+- Build OK. Audit of 122 URLs: 0 issues, 0 broken internal links.
+- Keyword map: 0 duplicate primaries, 0 overlaps.
+- Throttled mobile (4× CPU, slow 4G): LCP 0.29 to 1.67 s and CLS 0 on all changed templates. FAQ schema matches the visible text.

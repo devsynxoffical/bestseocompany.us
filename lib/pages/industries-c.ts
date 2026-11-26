@@ -301,7 +301,7 @@ export const industriesC: IndustryPage[] = [
     slug: "plastic-surgeon-seo",
     name: "Plastic Surgeons",
     audience: "plastic surgeons",
-    title: "Plastic Surgeon SEO | Best SEO Company",
+    title: "Plastic Surgeon SEO for Cosmetic Practices",
     metaDescription:
       "Plastic surgeon SEO that attracts qualified consults. Procedure pages, before-and-after galleries and reputation work built for aesthetic practices.",
     primaryKeyword: "plastic surgeon seo",
@@ -576,7 +576,7 @@ export const industriesC: IndustryPage[] = [
     slug: "car-dealer-seo",
     name: "Car Dealer",
     audience: "car dealerships",
-    title: "SEO for Car Dealers | Best SEO Company",
+    title: "SEO for Car Dealers: Sell More Online | Best SEO Company",
     metaDescription:
       "Car dealership SEO for new and used inventory. Indexable VDPs, model research pages and local rankings that bring in shoppers ready to test drive.",
     primaryKeyword: "seo for car dealers",
@@ -941,7 +941,7 @@ export const industriesC: IndustryPage[] = [
     slug: "yacht-charter-seo",
     name: "Yacht Charter",
     audience: "yacht charter companies",
-    title: "Yacht Charter SEO | Best SEO Company",
+    title: "Yacht Charter SEO: More Direct Bookings | Best SEO Company",
     metaDescription:
       "Yacht charter SEO for charter companies and fleet owners. Rank for destination, boat and event searches and book more direct charters without marketplaces.",
     primaryKeyword: "yacht charter seo",

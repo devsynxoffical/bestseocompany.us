@@ -5,6 +5,7 @@ import { ScrollProgress } from "@/components/layout/ScrollProgress";
 import { CustomCursor } from "@/components/layout/CustomCursor";
 import { Header } from "@/components/layout/Header";
 import { Footer, type FooterColumn } from "@/components/layout/Footer";
+import { OrgSchema } from "@/components/StructuredData";
 import { industryPages } from "@/lib/pages";
 import { buildMenu } from "@/lib/pages/menu";
 import { Analytics } from "@/components/Analytics";
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Hide hero layers before first paint so the "built by agents" intro can play.
             Falls back to the plain hero if the app hasn't hydrated within 8 seconds. */}
         <script dangerouslySetInnerHTML={{ __html: heroBuildScript }} />
+        <OrgSchema />
       </head>
       <body>
         <ScrollProgress />

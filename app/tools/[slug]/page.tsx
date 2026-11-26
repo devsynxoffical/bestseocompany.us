@@ -89,6 +89,17 @@ export default async function ToolPageView({ params }: Params) {
         </div>
       </section>
 
+      {p.answer && (
+        <section className="block" style={{ paddingTop: 40, paddingBottom: 0 }}>
+          <div className="wrap">
+            <Reveal className="loc-answer">
+              <h2>{p.answer.q}</h2>
+              <p>{p.answer.a}</p>
+            </Reveal>
+          </div>
+        </section>
+      )}
+
       <section className="block" style={{ paddingTop: 60 }}>
         <div className="wrap">
           <div className="sec-head">

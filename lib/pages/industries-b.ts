@@ -5,7 +5,7 @@ export const industriesB: IndustryPage[] = [
     slug: "gym-seo",
     name: "Gyms & Fitness Studios",
     audience: "gyms and fitness studios",
-    title: "Gym SEO Services | Best SEO Company",
+    title: "Gym SEO: Get More Members From Google | Best SEO Company",
     metaDescription:
       "SEO for gyms and fitness studios. Rank in Google Maps for \"gym near me,\" turn class pages into trial signups and stand out from big-box chains. Free audit.",
     primaryKeyword: "seo for gyms",
@@ -186,7 +186,7 @@ export const industriesB: IndustryPage[] = [
     slug: "saas-seo",
     name: "SaaS",
     audience: "SaaS companies",
-    title: "SaaS SEO Agency | Best SEO Company",
+    title: "SaaS SEO Agency for B2B Software | Best SEO Company",
     metaDescription:
       "SaaS SEO built around product-led content, comparison and alternative pages, integration pages and docs that rank. Grow signups from search. Free audit.",
     primaryKeyword: "saas seo",
@@ -404,7 +404,7 @@ export const industriesB: IndustryPage[] = [
     slug: "med-spa-seo",
     name: "Med Spas",
     audience: "med spas",
-    title: "Med Spa SEO Services | Best SEO Company",
+    title: "Med Spa SEO: Book More Treatments | Best SEO Company",
     metaDescription:
       "Med spa SEO for Botox, fillers, laser and skin treatments. Treatment pages, local Maps rankings and compliant before-and-after content. Free audit.",
     primaryKeyword: "med spa seo",
@@ -627,7 +627,7 @@ export const industriesB: IndustryPage[] = [
     slug: "carpet-cleaning-seo",
     name: "Carpet Cleaning",
     audience: "carpet cleaning companies",
-    title: "Carpet Cleaning SEO | Best SEO Company",
+    title: "Carpet Cleaning SEO: More Local Jobs | Best SEO Company",
     metaDescription:
       "Carpet cleaning SEO to rank in Google Maps for pet stain, upholstery and rug cleaning searches. Service pages, reviews and repeat bookings. Free audit.",
     primaryKeyword: "carpet cleaning seo",
@@ -717,7 +717,7 @@ export const industriesB: IndustryPage[] = [
     slug: "locksmith-seo",
     name: "Locksmiths",
     audience: "locksmiths",
-    title: "Locksmith SEO Services | Best SEO Company",
+    title: "Locksmith SEO: More Emergency Calls | Best SEO Company",
     metaDescription:
       "Locksmith SEO for real, licensed locksmiths. Rank in Google Maps above spam listings, pass verification and win lockout and rekey calls. Free audit.",
     primaryKeyword: "locksmith seo",
@@ -809,7 +809,7 @@ export const industriesB: IndustryPage[] = [
     slug: "fence-company-seo",
     name: "Fence Companies",
     audience: "fence contractors",
-    title: "Fence Company SEO | Best SEO Company",
+    title: "Fence Company SEO: More Quote Requests | Best SEO Company",
     metaDescription:
       "SEO for fence companies. Rank for wood, vinyl, aluminum and chain link fence searches in your area and turn estimates into signed installs. Free audit.",
     primaryKeyword: "fence company seo",
@@ -899,7 +899,7 @@ export const industriesB: IndustryPage[] = [
     slug: "pool-company-seo",
     name: "Pool Builders",
     audience: "pool builders and installers",
-    title: "Pool Company SEO | Best SEO Company",
+    title: "Pool Company SEO for Builders & Service | Best SEO Company",
     metaDescription:
       "SEO for pool builders and installers. Rank for inground, fiberglass and custom pool searches, show your builds and attract serious buyers. Free audit.",
     primaryKeyword: "pool company seo",
@@ -990,7 +990,7 @@ export const industriesB: IndustryPage[] = [
     slug: "pest-control-seo",
     name: "Pest Control",
     audience: "pest control companies",
-    title: "Pest Control SEO Services | Best SEO Company",
+    title: "Pest Control SEO: Win More Local Jobs | Best SEO Company",
     metaDescription:
       "Pest control SEO that ranks you for termite, bed bug, rodent and mosquito searches in your area. Pest pages, Maps rankings and recurring plans. Free audit.",
     primaryKeyword: "pest control seo",
@@ -1083,7 +1083,7 @@ export const industriesB: IndustryPage[] = [
     slug: "real-estate-seo",
     name: "Real Estate",
     audience: "real estate agents and brokerages",
-    title: "Real Estate SEO Services | Best SEO Company",
+    title: "Real Estate SEO for Agents & Brokers | Best SEO Company",
     metaDescription:
       "Real estate SEO for agents, teams and brokerages. Rank for neighborhood and home value searches, build your local brand and earn seller leads. Free audit.",
     primaryKeyword: "real estate seo",
@@ -1176,7 +1176,7 @@ export const industriesB: IndustryPage[] = [
     slug: "yoga-studio-seo",
     name: "Yoga Studios",
     audience: "yoga studios",
-    title: "Yoga Studio SEO | Best SEO Company",
+    title: "Yoga Studio SEO: Fill More Classes | Best SEO Company",
     metaDescription:
       "SEO for yoga studios. Rank for hot yoga, beginner and prenatal class searches near you, fill intro offers and keep classes full. Free 40-point SEO audit.",
     primaryKeyword: "yoga studio seo",
@@ -1266,7 +1266,7 @@ export const industriesB: IndustryPage[] = [
     slug: "hair-salon-seo",
     name: "Hair Salons",
     audience: "hair salons",
-    title: "Hair Salon SEO Services | Best SEO Company",
+    title: "Hair Salon SEO: Fill Your Chairs | Best SEO Company",
     metaDescription:
       "Hair salon SEO to rank in Google Maps for balayage, color, cuts and extensions near you. Service pages, stylist profiles and booked chairs. Free audit.",
     primaryKeyword: "hair salon seo",
@@ -1357,7 +1357,7 @@ export const industriesB: IndustryPage[] = [
     slug: "private-jet-charter-seo",
     name: "Private Jet Charter",
     audience: "private jet charter operators and brokers",
-    title: "Private Jet Charter SEO | Best SEO Company",
+    title: "Private Jet Charter SEO for Operators | Best SEO Company",
     metaDescription:
       "SEO for private jet charter operators and brokers. Rank for route, aircraft and empty leg searches and earn trust with high-value travelers. Free audit.",
     primaryKeyword: "private jet charter seo",

@@ -93,8 +93,10 @@ export const tools: ToolPage[] = [
         q: "Can these tools tell me why my rankings dropped?",
         a: "They can point to clues, like a noindex tag, lost links, or lower estimated traffic. Finding the real cause usually needs your Search Console data and a closer review.",
       },
+      { q: "Are these SEO tools really free?", a: "Yes. All four tools are free and need no sign-up. The audit tool runs instantly; the other three send a report to the email you enter." },
     ],
     related: ["seo-audit-tool", "backlink-checker", "services/technical-seo"],
+    answer: { q: "What free SEO tools does Best SEO Company offer?", a: "We offer four free SEO tools: an SEO audit tool that checks any page instantly in your browser, and a backlink checker, website traffic checker and keyword rank checker that send a report by email. None of them needs an account, and you can use them on your own site or a competitor's." },
   },
   {
     slug: "seo-audit-tool",
@@ -194,8 +196,10 @@ export const tools: ToolPage[] = [
         q: "Does a perfect score mean I'll rank?",
         a: "No. These checks cover basics that help Google read your page. Rankings also depend on content quality, links, competition, and many other factors.",
       },
+      { q: "Is the SEO audit tool the same as the free 40-point audit?", a: "No. The tool checks one page instantly. The free 40-point audit is a full review of your site, Google Business Profile, links and competitors by a strategist, sent within 48 hours." },
     ],
     related: ["backlink-checker", "seo-rank-checker", "services/technical-seo"],
+    answer: { q: "What does the free SEO audit tool check?", a: "The free SEO audit tool checks a single page in seconds: title tag, meta description, headings, canonical tag, indexing signals, structured data, image alt text, mobile settings and other on-page basics. Enter any URL to see what passes, what fails and what to fix first. It runs instantly, with no sign-up." },
   },
   {
     slug: "backlink-checker",
@@ -290,8 +294,10 @@ export const tools: ToolPage[] = [
         q: "How do I get more good backlinks?",
         a: "Create content others want to cite, share original data, and build real relationships in your industry and community. Our link building service uses these white-hat methods.",
       },
+      { q: "Why do backlinks matter for SEO?", a: "Links from trusted, relevant sites are one of the signals search engines use to judge authority. A few strong links usually do more than many weak ones, and spam links can hold a site back." },
     ],
     related: ["seo-audit-tool", "website-traffic-checker", "services/link-building"],
+    answer: { q: "What does the free backlink checker show?", a: "The free backlink checker sends a report on the sites linking to a domain: the main referring domains, the pages they link to and signs of low-quality or spam links. Use it on your own site to spot risks or on a competitor to find link opportunities. The report is sent by email." },
   },
   {
     slug: "website-traffic-checker",
@@ -385,8 +391,10 @@ export const tools: ToolPage[] = [
         q: "Why is my estimated traffic different from GA4?",
         a: "Estimates miss many long-tail and local searches and can't see other channels. GA4 measures actual visits, so trust GA4 for your own site.",
       },
+      { q: "Is website traffic data accurate for other sites?", a: "For sites you don't own, traffic tools give estimates based on keyword rankings and search volumes. They are useful for comparing competitors, but only Google Search Console and Analytics show a site's exact numbers." },
     ],
     related: ["seo-rank-checker", "backlink-checker", "services/google-seo"],
+    answer: { q: "How does the website traffic checker work?", a: "Enter any website and the traffic checker sends a report that estimates its organic search traffic, the keywords it ranks for and its top pages. Figures for sites you don't own are estimates from third-party data, so use them to compare competitors, and use Google Search Console for your own exact numbers." },
   },
   {
     slug: "seo-rank-checker",
@@ -480,7 +488,9 @@ export const tools: ToolPage[] = [
         q: "How is this different from Search Console's average position?",
         a: "Search Console averages your position across all the searches where you appeared. A rank checker shows the position for one keyword in one location at one point in time. Both are useful.",
       },
+      { q: "Why do my rankings look different when I search myself?", a: "Google personalizes results by location, device and search history. A rank checker uses a neutral, location-set search, so its positions are more consistent than checking by hand." },
     ],
     related: ["website-traffic-checker", "seo-audit-tool", "services/local-seo"],
+    answer: { q: "How do I check where my site ranks on Google?", a: "Enter your website and the keywords you care about, and the free rank checker sends a report on where your pages rank in Google for each one. For ongoing tracking of your own site, Google Search Console shows average position for every query you appear for." },
   },
 ];

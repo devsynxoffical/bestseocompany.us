@@ -85,6 +85,8 @@ export type ToolPage = {
   explainer: { heading: string; paragraphs: string[] }[]; // 2-3 educational blocks
   faqs: FAQ[];                // exactly 4
   related: string[];          // other tool slugs or service slugs prefixed "services/" e.g. "services/technical-seo"
+  /** Optional answer block shown under the tool (AEO): a question and a 40 to 70 word answer. */
+  answer?: { q: string; a: string };
 };
 
 export type GuideSection = {

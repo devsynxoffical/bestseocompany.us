@@ -24,6 +24,9 @@ const groups = [
 ];
 
 const faqs = [
+  { q: "What is an SEO audit?", a: "An SEO audit is a structured review of everything that affects how a website ranks: technical health, content and keywords, local presence and links. It ends with a prioritized list of fixes, so you know what to do first." },
+  { q: "How often should I get an SEO audit?", a: "Most businesses benefit from a full audit once or twice a year, and after any redesign, migration or big drop in traffic. Quick technical checks are worth running every month." },
+  { q: "What is the difference between this audit and the free audit tool?", a: "The free audit tool checks one page instantly. The 40-point audit is a full review of your whole site, Google Business Profile, links and competitors by a strategist, with a video walkthrough." },
   { q: "Is the audit really free?", a: "Yes. There's no cost and no obligation. We send the findings whether or not you become a client." },
   { q: "What do I receive?", a: "A short written summary and a video walkthrough covering all 40 points, with your top five fixes ranked by impact and effort." },
   { q: "How long does it take?", a: "We aim to send it within 48 hours. For instant results on a single page, use our free SEO audit tool." },
@@ -44,6 +47,14 @@ export default function FreeAuditPage() {
         wide
         actions={<><MagneticLink href="#audit" arrow>Request my audit</MagneticLink><Link href="/tools/seo-audit-tool" className="btn ghost">Try the instant tool</Link></>}
       />
+      <section className="block" style={{ paddingTop: 8 }}>
+        <div className="wrap">
+          <Reveal className="loc-answer">
+            <h2>What is a free SEO audit?</h2>
+            <p>A free SEO audit is a review of your website by an SEO strategist at no cost. Ours covers 40 points across technical health, content, local and AI search, and links, compared with the competitors you face in Google. You get a short written summary and a video walkthrough with your top five fixes, usually within 48 hours, with no obligation.</p>
+          </Reveal>
+        </div>
+      </section>
       <section className="block" style={{ paddingTop: 10 }}>
         <div className="wrap">
           <div className="sec-head"><SplitText parts={["What we check."]} /><Reveal as="p">Forty checks across four areas. Each one is something we've seen hold sites back.</Reveal></div>

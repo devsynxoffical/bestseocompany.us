@@ -9,7 +9,7 @@ import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = buildMetadata({
-  title: "SEO Guides: Straight Answers to SEO Questions | Best SEO Company",
+  title: "SEO Guides: Straight Answers | Best SEO Company",
   description: "Plain-English answers to the SEO questions business owners ask most: costs, strategy, tools, keyword research, link building, rankings and AI search.",
   path: "/guides",
 });

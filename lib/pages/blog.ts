@@ -2,6 +2,206 @@ import type { BlogPost } from "./types";
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "how-to-rank-in-google-map-pack",
+    title: "How to Rank in the Google Map Pack: 12 Steps for Local Businesses",
+    seoTitle: "How to Rank in the Google Map Pack: 12 Steps",
+    metaDescription:
+      "How to rank in the Google map pack: the three factors Google says it uses (relevance, distance, prominence) and 12 steps to move your business into the top 3.",
+    primaryKeyword: "how to rank in google map pack",
+    excerpt:
+      "The map pack decides most local calls. Here is how Google ranks it, in its own words, and the 12 steps that move a business into the top three.",
+    date: "2026-11-26",
+    tags: ["Local SEO", "Google Maps", "Google Business Profile"],
+    readMinutes: 8,
+    answer:
+      "To rank in the Google map pack, make your Google Business Profile as relevant, close and prominent as possible. Google says local results are based mainly on relevance, distance and prominence. In practice that means the right primary category, a complete profile, a real service area, steady reviews, consistent business details across the web and a website with a page for each service and town.",
+    keyTakeaways: [
+      "Google ranks local results mainly on relevance, distance and prominence.",
+      "Your primary category is the single most important profile setting for relevance.",
+      "You cannot change distance, so win on relevance and prominence instead.",
+      "Reviews, links and consistent citations all add to prominence.",
+    ],
+    sections: [
+      {
+        heading: "What the map pack is and why it matters",
+        paragraphs: [
+          "The map pack is the group of three business listings with a map that Google shows for many local searches, such as \"plumber near me\" or \"dentist in Mesa\". It sits above or near the top of the regular results, so for urgent local searches it is often the first thing people see and the place they call from.",
+          "Each listing in the map pack comes from a Google Business Profile. That is why most map pack work happens on your profile, backed up by your website and your reputation across the web. Our [local SEO service](/services/local-seo) is built around exactly these steps.",
+        ],
+      },
+      {
+        heading: "How Google ranks the map pack",
+        paragraphs: [
+          "Google explains in its own [Business Profile help guide](https://support.google.com/business/answer/7091) that local results are based mainly on three things: relevance, distance and prominence.",
+          "Relevance is how well your profile matches what someone searched for. Distance is how far your business is from the searcher or from the location in their search. Prominence is how well known your business is, which Google says draws on information from across the web, including links, articles and reviews.",
+        ],
+        bullets: [
+          "Relevance: categories, services, description and website content that match the search.",
+          "Distance: your address or service area compared with where the searcher is.",
+          "Prominence: reviews, ratings, links, mentions and how well known the business is.",
+        ],
+      },
+      {
+        heading: "Steps 1 to 5: make your profile relevant",
+        paragraphs: [
+          "Relevance is the factor you control most directly, so start here.",
+        ],
+        bullets: [
+          "Choose the primary category that describes your main service as precisely as possible.",
+          "Add secondary categories only for work you really do.",
+          "List every service you offer, with a short description for each.",
+          "Write a plain description of what you do and the areas you serve, without stuffing keywords.",
+          "Keep your hours, phone number and website link accurate, including holiday hours.",
+        ],
+      },
+      {
+        heading: "Steps 6 to 9: build prominence",
+        paragraphs: [
+          "Prominence is where competitors pull ahead over time, so it needs steady monthly work. The [Google Business Profile service](/services/google-business-profile-seo) covers it in detail.",
+        ],
+        bullets: [
+          "Ask every customer for a review with a direct link, and reply to every review. See [how to get more Google reviews](/blog/get-more-google-reviews).",
+          "Keep your business name, address and phone the same everywhere online. See our [local citations guide](/blog/local-citations-guide).",
+          "Earn links and mentions from local news, associations, suppliers and partners.",
+          "Add real photos of your team, location and work every month.",
+        ],
+      },
+      {
+        heading: "Steps 10 to 12: support it with your website",
+        paragraphs: [
+          "Your website tells Google what you do and where. A strong site makes your profile more relevant and more trusted.",
+        ],
+        bullets: [
+          "Build one page for each main service and each main town you serve, with real local detail.",
+          "Add LocalBusiness schema to your contact or home page with the same details as your profile. See our [local business schema guide](/blog/local-business-schema).",
+          "Make the site fast on mobile, with your phone number easy to tap at the top of every page.",
+        ],
+      },
+      {
+        heading: "What you cannot control, and what to do about it",
+        paragraphs: [
+          "You cannot move your business closer to every searcher, and Google does not allow fake addresses to get around distance. A business far from a town's center will find the map pack harder there. In those areas, strong service and town pages on your website can still win the regular results below the map.",
+          "Track your position on a grid across your service area rather than from one spot, so you can see where you are strong and where you need more work. Trades such as [plumbers](/industries/plumber-seo), [electricians](/industries/electrician-seo) and [dentists](/industries/dental-seo) all follow the same pattern.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does it take to rank in the Google map pack?",
+        a: "Profile, review and category fixes can improve map pack positions within a few weeks. Holding a top three spot in a competitive area usually takes three to six months of steady reviews, citations and links.",
+      },
+      {
+        q: "Do I need a physical address to rank in the map pack?",
+        a: "You need a real business address to verify a profile, but service-area businesses can hide it and show a service area instead. Never use a fake or virtual address; Google can suspend profiles that break its guidelines.",
+      },
+      {
+        q: "Do reviews help map pack rankings?",
+        a: "Yes. Google lists review count and score as part of prominence. A steady flow of recent, detailed reviews helps both rankings and the number of people who choose to call you.",
+      },
+      {
+        q: "Why does my ranking change when I search from a different place?",
+        a: "Because distance is one of the three ranking factors. Your position changes from one neighborhood to the next, which is why we measure it on a grid across your whole service area.",
+      },
+    ],
+    related: ["/services/local-seo", "/services/google-business-profile-seo", "/blog/get-more-google-reviews"],
+  },
+  {
+    slug: "dental-seo-checklist",
+    title: "Dental SEO Checklist: 18 Fixes That Bring More Patients",
+    seoTitle: "Dental SEO Checklist: 18 Fixes for More Patients",
+    metaDescription:
+      "A dental SEO checklist for practices: Google Business Profile, treatment pages, reviews handled within patient privacy rules, technical basics and tracking.",
+    primaryKeyword: "dental seo checklist",
+    excerpt:
+      "A practical checklist for dental practices: what to fix in your Google profile, on your website and in your reviews to win more new patients from search.",
+    date: "2026-11-26",
+    tags: ["Local SEO", "Dentists", "Checklist"],
+    readMinutes: 7,
+    answer:
+      "A dental SEO checklist covers five areas: a complete Google Business Profile with the right categories, a page for each treatment you want more of, a steady review process that respects patient privacy, technical basics such as speed and mobile layout, and tracking calls and online bookings so you know which work brings new patients.",
+    keyTakeaways: [
+      "Your Google Business Profile drives most \"dentist near me\" calls.",
+      "One page per high-value treatment beats one long services page.",
+      "Never confirm someone is a patient when you reply to a review.",
+      "Track calls and bookings so you can see which treatments SEO brings in.",
+    ],
+    sections: [
+      {
+        heading: "Google Business Profile: 5 checks",
+        paragraphs: [
+          "People searching for a dentist usually choose from the map pack. Your profile is the listing they see there, so it comes first. For the full picture, see [how to rank in the Google map pack](/blog/how-to-rank-in-google-map-pack).",
+        ],
+        bullets: [
+          "Primary category set to Dentist, or your specialty if that is what you mainly do, with secondary categories only for services you offer.",
+          "Each dentist listed correctly under Google's rules for practitioners and practices.",
+          "Services filled in for the treatments you offer, such as cleanings, implants, Invisalign and emergency care.",
+          "Opening hours that match reality, including emergency availability only if someone answers.",
+          "Real photos of the practice, the team and the treatment rooms, added every month.",
+        ],
+      },
+      {
+        heading: "Website pages: 5 checks",
+        paragraphs: [
+          "Google needs a page that matches each search. Someone searching for dental implants should land on a page about implants, not on your homepage. Our page on [SEO for dentists](/industries/dental-seo) explains how we plan these pages.",
+        ],
+        bullets: [
+          "One page for each treatment that brings real revenue: implants, Invisalign or braces, veneers, crowns, emergency dentistry.",
+          "Clear answers on each page to what patients ask first: what the treatment involves, how long it takes and how to book.",
+          "Insurance and payment information that is easy to find.",
+          "A visible phone number and booking button at the top of every page on mobile.",
+          "Dentist or LocalBusiness schema with the same name, address and phone as your profile.",
+        ],
+      },
+      {
+        heading: "Reviews: 4 checks",
+        paragraphs: [
+          "Reviews help you rank and help patients choose. In health care they also need extra care, because a reply can reveal that someone is a patient.",
+        ],
+        bullets: [
+          "Ask every patient for a review, not only the happy ones. Selective asking breaks Google's rules.",
+          "Send a direct review link by text or email after the appointment.",
+          "Reply to every review without confirming the person is a patient or mentioning any treatment.",
+          "Never offer discounts or gifts for reviews. See [how to get more Google reviews](/blog/get-more-google-reviews).",
+        ],
+      },
+      {
+        heading: "Technical basics: 2 checks",
+        paragraphs: [
+          "Most patients search on a phone. A slow or awkward mobile site loses the booking to the next practice.",
+        ],
+        bullets: [
+          "Pages load fast on mobile. Test them with our free [SEO audit tool](/tools/seo-audit-tool).",
+          "Every treatment page is indexed. Check them in Google Search Console with URL Inspection.",
+        ],
+      },
+      {
+        heading: "Tracking: 2 checks",
+        paragraphs: [
+          "Without tracking you cannot tell which treatments search brings in, or which pages to improve next.",
+        ],
+        bullets: [
+          "Call tracking on your website and profile, connected to your booking system.",
+          "A monthly look at calls, online bookings and new patients by treatment.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does dental SEO take to work?",
+        a: "Google Business Profile and review improvements can lift your map pack position within a few weeks. Treatment pages usually take three to six months to rank steadily, and busy cities take longer.",
+      },
+      {
+        q: "Which dental treatments should have their own page?",
+        a: "Start with the treatments that bring the most revenue and the ones patients search for most, such as implants, Invisalign, veneers, crowns and emergency dentistry.",
+      },
+      {
+        q: "How should a dental practice reply to reviews?",
+        a: "Thank the reviewer and invite them to contact the practice directly for anything specific. Never confirm that the person is a patient or mention any treatment, even in a positive reply.",
+      },
+    ],
+    related: ["/industries/dental-seo", "/services/local-seo", "/blog/how-to-rank-in-google-map-pack"],
+  },
+  {
     slug: "plumber-seo-checklist",
     title: "Plumber SEO Checklist: 21 Fixes That Bring More Calls",
     seoTitle: "Plumber SEO Checklist: 21 Fixes for More Calls",

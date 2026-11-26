@@ -425,7 +425,7 @@ export const services: ServicePage[] = [
   {
     slug: "google-business-profile-seo",
     name: "Google Business Profile SEO",
-    title: "Google Business Profile (GMB) Optimization",
+    title: "Google Business Profile (GMB) Optimization Services",
     metaDescription:
       "Google Business Profile optimization, formerly Google My Business. We fix categories, services, photos, posts, and reviews so you show up in the map pack.",
     primaryKeyword: "google business profile optimization",
@@ -731,7 +731,7 @@ export const services: ServicePage[] = [
   {
     slug: "technical-seo",
     name: "Technical SEO",
-    title: "Technical SEO Services & Audits",
+    title: "Technical SEO Services & Audits | Best SEO Company",
     metaDescription:
       "Technical SEO services covering crawling, indexing, Core Web Vitals, JavaScript rendering, site migrations, structured data, and server log file analysis.",
     primaryKeyword: "technical seo services",
@@ -1037,7 +1037,7 @@ export const services: ServicePage[] = [
   {
     slug: "small-business-seo",
     name: "Small Business SEO",
-    title: "SEO Services for Small Business | Bestseocompany.us",
+    title: "SEO Services for Small Business | Best SEO Company",
     metaDescription: "SEO services for small business budgets: local rankings, Google Business Profile, on-page fixes and content that brings calls. See what SEO costs.",
     primaryKeyword: "seo services for small business",
     secondaryKeywords: [
@@ -1256,7 +1256,7 @@ export const services: ServicePage[] = [
   {
     slug: "link-building",
     name: "Link Building",
-    title: "Link Building & Digital PR Services",
+    title: "Link Building & Digital PR Services | Best SEO Company",
     metaDescription:
       "White-hat link building and digital PR from a US SEO company. We earn relevant backlinks through content and outreach and never use PBNs or paid links.",
     primaryKeyword: "best seo company for backlinking",
