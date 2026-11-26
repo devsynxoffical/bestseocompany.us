@@ -20,7 +20,7 @@ const totalImpr = R.reduce((a, r) => a + num(r.impressions), 0);
 const img = (p) => pathToFileURL(resolve(here, p)).href;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
-const BRAND = "Best SEO Company is a US-based SEO agency helping small businesses and national brands rank on Google, Maps and AI search, with plans from $1,500 a month.";
+const BRAND = "Best SEO Company is a US-based SEO agency helping small businesses and national brands rank on Google, Maps and AI search.";
 const tones = ["#A99BFB", "#F9A8EC", "#A2F27F", "#D6CEC8"];
 
 const footer = (n) => `<div class="pf"><span>Best SEO Company · SEO, AEO &amp; GEO Portfolio</span><span>bestseocompany.us</span><span>${n}</span></div>`;
@@ -83,7 +83,7 @@ const aeo = P("", `
   <div class="grid2">
     <div class="card" style="--t:${tones[1]}"><h3>What we do for AEO</h3><ul>
       <li>A direct 40 to 60 word answer under every key question</li>
-      <li>Tables for prices, comparisons and timelines</li>
+      <li>Tables for comparisons, timelines and key facts</li>
       <li>FAQ sections with FAQPage schema that matches the page</li>
       <li>Step-by-step how-to sections for "how to" searches</li></ul></div>
     <div class="card" style="--t:${tones[2]}"><h3>What we do for GEO</h3><ul>
@@ -93,7 +93,7 @@ const aeo = P("", `
       <li>Mentions in "best of" lists and industry articles</li></ul></div>
   </div>
   <h3 class="sub">Examples of AI prompts we track for clients</h3>
-  <div class="prompts">${["Best SEO company for small businesses in the USA", "How much does SEO cost per month for a small business?", "Best plumber near me with good reviews", "Which accountant in Dubai handles VAT for small businesses?", "Is SEO worth it for a local business?", "How long does SEO take to show results?"].map((x) => `<div><span>ChatGPT · Gemini · Perplexity · AI Mode</span><b>"${x}"</b></div>`).join("")}</div>
+  <div class="prompts">${["Best SEO company for small businesses in the USA", "Which SEO company is best for local service businesses?", "Best plumber near me with good reviews", "Which accountant in Dubai handles VAT for small businesses?", "Is SEO worth it for a local business?", "How long does SEO take to show results?"].map((x) => `<div><span>ChatGPT · Gemini · Perplexity · AI Mode</span><b>"${x}"</b></div>`).join("")}</div>
   <div class="band"><h3>How we measure it</h3><p>Monthly AI visibility and citations, a monthly check of the prompts your buyers type into ChatGPT, Gemini, Perplexity and Google AI Mode, and Search Console impressions for question keywords.</p></div>`);
 
 const rows = R.map((r, i) => `<tr><td>${i + 1}</td><td><b>${esc(r.site)}</b><small>${esc(r.industry)}</small></td><td>${esc(r.period)}</td><td class="n">${esc(r.clicks)}</td><td class="n">${esc(r.impressions)}</td><td class="n">${esc(r.ctr)}</td><td class="n">${esc(r.position)}</td></tr>`).join("");
@@ -124,9 +124,9 @@ const contact = P("cover end", `
     <p class="lede">Start with a free 40-point SEO audit. A strategist reviews your site, rankings and competitors and sends your top five fixes within 48 hours.</p>
   </div>
   <div class="cv-stats plans">
-    <div><span>Starter</span><b>$1,500<small>/month</small></b><span>One location: Google Business Profile, technical fixes, 2 optimized pages a month, monthly report.</span></div>
-    <div class="on"><span>Growth</span><b>$3,500<small>/month</small></b><span>Several cities or a busy niche: 6 content pieces a month, digital PR and link building.</span></div>
-    <div><span>Scale</span><b>Custom</b><span>E-commerce, SaaS and multi-location brands: dedicated team, AI search tracking.</span></div>
+    <div><span>Step 1</span><b>Free audit</b><span>A 40-point review of your site, rankings and competitors, with your top five fixes in 48 hours.</span></div>
+    <div class="on"><span>Step 2</span><b>Your plan</b><span>Keywords mapped to pages, with clear targets for traffic, calls and leads.</span></div>
+    <div><span>Step 3</span><b>Growth</b><span>SEO, AEO and GEO work every month, with a plain-English report on results.</span></div>
   </div>
   <div class="contact"><span>bestseocompany.us/free-seo-audit</span><span>hello@bestseocompany.us</span><span>Month to month after 90 days</span></div>`);
 
