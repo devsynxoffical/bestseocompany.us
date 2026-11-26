@@ -1,0 +1,71 @@
+{
+  "_readme": "Portfolio results. Copy figures exactly as Google Search Console shows them. To add a result: put a cropped screenshot (performance panel + the 'Inspect any URL' bar, no other client names) in portfolio/images/, add an entry below, then run: npm run portfolio",
+  "websitesOptimized": "200+",
+  "results": [
+    {
+      "site": "Publisher network", "named": false, "industry": "Media and publishing", "period": "3 months, Jul to Oct 2022",
+      "clicks": "3.45M", "impressions": "421M", "ctr": "0.8%", "position": "14.4", "image": "../public/gsc/09-publisher-network.webp",
+      "highlights": ["About 37,500 clicks a day from Google across the quarter.", "421 million impressions: visibility across an enormous range of searches.", "A clear weekly traffic cycle, with impressions rising through August and September."]
+    },
+    {
+      "site": "progeniusstudents.com", "named": true, "industry": "Education", "period": "16 months, Jul 2025 to Nov 2026",
+      "clicks": "156K", "impressions": "1.11M", "ctr": "14.1%", "position": "11.5", "image": "images/progeniusstudents.webp",
+      "highlights": ["156K clicks from 1.11M impressions over 16 months, about 320 clicks a day on average.", "A 14.1% click-through rate: 1 in 7 people who saw the site in Google clicked.", "Peak of about 1.8K clicks in a single day in September 2025."]
+    },
+    {
+      "site": "Education website", "named": false, "industry": "Education", "period": "6 months, Apr to Oct 2026",
+      "clicks": "42.1K", "impressions": "240K", "ctr": "17.6%", "position": "7.5", "image": "../public/gsc/01-education-website-6-months.webp",
+      "highlights": ["About 230 clicks a day for six months.", "17.6% CTR: roughly 1 in 6 people who saw the site clicked.", "Average position 7.5, on page one of Google."]
+    },
+    {
+      "site": "Education website", "named": false, "industry": "Education", "period": "3 months, Jul to Oct 2026",
+      "clicks": "25.4K", "impressions": "130K", "ctr": "19.5%", "position": "7.5", "image": "../public/gsc/03-education-website-3-months.webp",
+      "highlights": ["About 276 clicks a day across the quarter.", "19.5% CTR: nearly 1 in 5 searchers clicked.", "Steady first-page visibility, average position 7.5."]
+    },
+    {
+      "site": "Digital agency, France", "named": false, "industry": "Agency", "period": "28 days, Aug 2025",
+      "clicks": "15.6K", "impressions": "5.52M", "ctr": "0.3%", "position": "16.6", "image": "../public/gsc/05-digital-agency-france.webp",
+      "highlights": ["About 557 clicks a day in a single month.", "5.52 million impressions in 28 days.", "Report shown in French, exactly as in the client's Search Console."]
+    },
+    {
+      "site": "SaaS analytics blog", "named": false, "industry": "SaaS", "period": "Mar to May 2022",
+      "clicks": "11.5K", "impressions": "314K", "ctr": "3.7%", "position": "23.2", "image": "../public/gsc/04-saas-analytics-blog.webp",
+      "highlights": ["11.5K clicks from blog content in about two months.", "3.7% CTR even with many rankings on page two or three.", "The period ends on its highest point, with clicks rising sharply."]
+    },
+    {
+      "site": "Student education platform", "named": false, "industry": "Education", "period": "28 days, Sep to Oct 2026",
+      "clicks": "9.04K", "impressions": "33.6K", "ctr": "26.9%", "position": "6.1", "image": "../public/gsc/02-education-platform-28-days.webp",
+      "highlights": ["26.9% CTR: more than 1 in 4 searchers clicked.", "Average position 6.1, firmly on page one.", "About 323 clicks a day."]
+    },
+    {
+      "site": "Home services company", "named": false, "industry": "Home services", "period": "3 months, Aug to Oct 2022",
+      "clicks": "5.85K", "impressions": "822K", "ctr": "0.7%", "position": "33.4", "image": "../public/gsc/07-home-services-company.webp",
+      "highlights": ["About 64 visitors a day for a local service business.", "822K impressions across home service searches.", "Consistent clicks through the whole quarter."]
+    },
+    {
+      "site": "SEO consultant site", "named": false, "industry": "Professional services", "period": "16 months",
+      "clicks": "5.21K", "impressions": "7.37M", "ctr": "0.1%", "position": "34.5", "image": "../public/gsc/08-seo-consultant-site.webp",
+      "highlights": ["7.37 million impressions in one of the most competitive niches: SEO itself.", "Steady daily clicks over 16 months."]
+    },
+    {
+      "site": "E-commerce store", "named": false, "industry": "E-commerce", "period": "24 hours, Dec 2024",
+      "clicks": "2.26K", "impressions": "129K", "ctr": "1.7%", "position": "30", "image": "../public/gsc/06-ecommerce-store.webp",
+      "highlights": ["2.26K clicks in a single day, about 94 shoppers an hour.", "Holiday season traffic that costs nothing per click.", "Morning peak at around 8 AM."]
+    },
+    {
+      "site": "B2B SaaS tool", "named": false, "industry": "SaaS", "period": "Last 3 months vs previous 3 months",
+      "clicks": "693", "impressions": "17.1K", "ctr": "4.1%", "position": "45.6", "image": "../public/gsc/10-b2b-saas-tool.webp",
+      "highlights": ["Clicks up 47% (469 to 693) on the previous 3 months.", "CTR more than doubled, from 2% to 4.1%.", "More clicks from fewer, better-matched impressions."]
+    },
+    {
+      "site": "rboaccounting.ae", "named": true, "industry": "Accounting (UAE)", "period": "Aug to Nov 2026",
+      "clicks": "143", "impressions": "24K", "ctr": "0.6%", "position": "42.8", "image": "images/rboaccounting.webp",
+      "highlights": ["Impressions grew from close to zero in August to about 1,500 a day by late November.", "143 clicks and 24K impressions in the first months of the program.", "A new local presence in a competitive accounting market."]
+    },
+    {
+      "site": "rankempire.us", "named": true, "industry": "Marketing agency (new site)", "period": "First 4 weeks, Oct to Nov 2026",
+      "clicks": "11", "impressions": "83.3K", "ctr": "0%", "position": "78.9", "image": "images/rankempire.webp",
+      "highlights": ["A brand-new site: impressions grew from zero to about 6K a day within four weeks.", "83.3K impressions in its first month in Google.", "Early stage: rankings are building toward page one."]
+    }
+  ]
+}

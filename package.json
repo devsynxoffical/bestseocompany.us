@@ -10,7 +10,8 @@
     "typecheck": "tsc --noEmit",
     "seo:export": "node --experimental-strip-types --no-warnings scripts/seo-export.mts",
     "build:hostinger": "bash scripts/build-hostinger.sh",
-    "seo:uniq": "node scripts/location-uniq.mjs"
+    "seo:uniq": "node scripts/location-uniq.mjs",
+    "portfolio": "node portfolio/build.mjs"
   },
   "dependencies": {
     "next": "16.4.5",
