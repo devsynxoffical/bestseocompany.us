@@ -3,7 +3,7 @@
  * Run: npm run portfolio
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
-import { dirname, resolve } from "node:path";
+import { basename, dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { createRequire } from "node:module";
 
@@ -17,7 +17,8 @@ const num = (s) => { const m = String(s).replace(/,/g, "").match(/([\d.]+)\s*([K
 const fmt = (n) => (n >= 1e6 ? `${(n / 1e6).toFixed(1)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n));
 const totalClicks = R.reduce((a, r) => a + num(r.clicks), 0);
 const totalImpr = R.reduce((a, r) => a + num(r.impressions), 0);
-const img = (p) => pathToFileURL(resolve(here, p)).href;
+// Always use the watermarked copy (portfolio/watermark.py) so results cannot be reused without the brand.
+const img = (p) => pathToFileURL(resolve(here, "images/wm", basename(p))).href;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 const BRAND = "Best SEO Company is a US-based SEO agency helping small businesses and national brands rank on Google, Maps and AI search.";

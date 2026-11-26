@@ -11,7 +11,8 @@
     "seo:export": "node --experimental-strip-types --no-warnings scripts/seo-export.mts",
     "build:hostinger": "bash scripts/build-hostinger.sh",
     "seo:uniq": "node scripts/location-uniq.mjs",
-    "portfolio": "node portfolio/build.mjs"
+    "portfolio": "python3 -I portfolio/watermark.py && node portfolio/build.mjs",
+    "watermark": "python3 -I portfolio/watermark.py"
   },
   "dependencies": {
     "next": "16.4.5",

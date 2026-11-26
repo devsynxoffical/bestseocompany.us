@@ -1,5 +1,5 @@
 {
-  "_readme": "Portfolio results. Copy figures exactly as Google Search Console shows them. To add a result: put a cropped screenshot (performance panel + the 'Inspect any URL' bar, no other client names) in portfolio/images/, add an entry below, then run: npm run portfolio",
+  "_readme": "Portfolio results. Copy figures exactly as Google Search Console shows them. To add a result: put a cropped screenshot (performance panel + the 'Inspect any URL' bar, no other client names) in portfolio/originals/new/, add an entry below (image: \"images/<file>.webp\"), then run: npm run portfolio. Every image is watermarked automatically.",
   "websitesOptimized": "200+",
   "results": [
     {
