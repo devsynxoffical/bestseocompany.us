@@ -12,7 +12,8 @@
     "build:hostinger": "bash scripts/build-hostinger.sh",
     "seo:uniq": "node scripts/location-uniq.mjs",
     "portfolio": "python3 -I portfolio/watermark.py && node portfolio/build.mjs",
-    "watermark": "python3 -I portfolio/watermark.py"
+    "watermark": "python3 -I portfolio/watermark.py",
+    "pages:pdf": "node scripts/pages-pdf.mjs"
   },
   "dependencies": {
     "next": "16.4.5",
