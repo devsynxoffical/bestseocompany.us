@@ -23,7 +23,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 const BRAND = "Best SEO Company is a US-based SEO agency helping small businesses and national brands rank on Google, Maps and AI search.";
 const tones = ["#A99BFB", "#F9A8EC", "#A2F27F", "#D6CEC8"];
 
-const footer = (n) => `<div class="pf"><span>Best SEO Company · SEO, AEO &amp; GEO Portfolio</span><span>bestseocompany.us</span><span>${n}</span></div>`;
+const footer = (n) => `<div class="pf"><span>Best SEO Company · SEO, AEO &amp; GEO Portfolio</span><a href="https://www.bestseocompany.us/">bestseocompany.us</a><span>${n}</span></div>`;
 let page = 0;
 const P = (cls, body) => { page++; return `<section class="page ${cls}">${body}${cls.includes("cover") ? "" : footer(page)}</section>`; };
 
@@ -41,7 +41,7 @@ const ICON = {
 };
 const ic = (k) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
 const cover = P("cover", `
-  <div class="cv-top"><div class="brand"><span class="mark">↗</span>bestseocompany<span class="tld">.us</span></div><span class="chip">SEO · AEO · GEO Portfolio</span></div>
+  <div class="cv-top"><a class="brand" href="https://www.bestseocompany.us/"><span class="mark">↗</span><span class="bn">bestseocompany<span class="tld">.us</span></span></a><span class="chip">SEO · AEO · GEO Portfolio</span></div>
   <div class="cv-main">
     <h1>Results that<br/><em>show up in Google.</em></h1>
     <p class="lede">Real Google Search Console reports from websites we have helped grow, shown exactly as Google reports them.</p>
@@ -111,13 +111,13 @@ const resultPages = R.map((r, i) => P("result", `
     <span class="period">${esc(r.period)}</span>
   </div>
   <div class="kpis"><div class="on"><span>Clicks</span><b>${esc(r.clicks)}</b></div><div><span>Impressions</span><b>${esc(r.impressions)}</b></div><div><span>CTR</span><b>${esc(r.ctr)}</b></div><div><span>Avg. position</span><b>${esc(r.position)}</b></div></div>
-  <figure class="shot"><img src="${img(r.image)}" alt="Google Search Console report for ${esc(r.site)}"/><figcaption>Google Search Console · Performance report · ${esc(r.period)}</figcaption></figure>
+  <figure class="shot"><img src="${img(r.image)}" alt="Google Search Console report for ${esc(r.site)}"/><figcaption>Google Search Console · Performance report · ${esc(r.period)}${r.caseStudy ? ` · <a href="https://www.bestseocompany.us/results/${r.caseStudy}">Read the full case study on bestseocompany.us ↗</a>` : ""}</figcaption></figure>
   <h3 class="sub">What the report shows</h3>
   <ul class="hl">${r.highlights.map((h) => `<li>${esc(h)}</li>`).join("")}</ul>
-  <div class="rs-cta"><div><b>Want results like these?</b><span>Get a free 40-point SEO audit with your top five fixes in 48 hours.</span></div><span class="go">bestseocompany.us/free-seo-audit ↗</span></div>`)).join("");
+  <div class="rs-cta"><div><b>Want results like these?</b><span>Get a free 40-point SEO audit with your top five fixes in 48 hours.</span></div><a class="go" href="https://www.bestseocompany.us/free-seo-audit">bestseocompany.us/free-seo-audit ↗</a></div>`)).join("");
 
 const contact = P("cover end", `
-  <div class="brand"><span class="mark">↗</span>bestseocompany<span class="tld">.us</span></div>
+  <a class="brand" href="https://www.bestseocompany.us/"><span class="mark">↗</span><span class="bn">bestseocompany<span class="tld">.us</span></span></a>
   <div class="cv-main">
     <span class="chip">Next step</span>
     <h1>Let's put your website<br/><em>on this list.</em></h1>
@@ -128,7 +128,7 @@ const contact = P("cover end", `
     <div class="on"><span>Step 2</span><b>Your plan</b><span>Keywords mapped to pages, with clear targets for traffic, calls and leads.</span></div>
     <div><span>Step 3</span><b>Growth</b><span>SEO, AEO and GEO work every month, with a plain-English report on results.</span></div>
   </div>
-  <div class="contact"><span>bestseocompany.us/free-seo-audit</span><span>hello@bestseocompany.us</span><span>Month to month after 90 days</span></div>`);
+  <div class="contact"><a href="https://www.bestseocompany.us/free-seo-audit">bestseocompany.us/free-seo-audit ↗</a><a href="mailto:hello@bestseocompany.us">hello@bestseocompany.us</a><span>Month to month after 90 days</span></div>`);
 
 const css = `
 @page{size:Letter;margin:0}
@@ -150,9 +150,15 @@ h3{font-size:17px}
 .cover::before{width:5in;height:5in;background:var(--lav);left:-1.6in;top:-1.4in}
 .cover::after{width:5in;height:5in;background:var(--pink);right:-1.8in;bottom:1.4in;opacity:.25}
 .cover>*{position:relative;z-index:1}
-.brand{font-family:"Inter Display";font-weight:800;font-size:20px;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
+a{color:inherit}
+.brand{text-decoration:none;color:inherit;font-family:"Inter Display";font-weight:800;font-size:20px;letter-spacing:-.03em;display:flex;align-items:center;gap:10px}
 .brand .mark{width:30px;height:30px;border-radius:8px;background:#1E1E1C;border:1px solid #333;color:var(--lime);display:grid;place-items:center;font-size:16px}
+.bn{white-space:nowrap}
 .tld{color:#A3A19A;font-weight:600}
+.pf a{color:inherit;text-decoration:none}
+.contact a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.rs-cta a.go{text-decoration:none}
+figcaption a{color:#1a56db;text-decoration:underline}
 .chip{display:inline-block;background:var(--lime);color:#111;border-radius:999px;padding:5px 12px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
 .cover h1{font-size:54px;line-height:.98;letter-spacing:-.05em;font-weight:800;margin-bottom:18px}
 .cover h1 em{font-style:normal;color:var(--lime)}

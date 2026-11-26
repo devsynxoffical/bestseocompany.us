@@ -16,7 +16,8 @@
         "About 37,500 clicks a day from Google across the quarter.",
         "421 million impressions: visibility across an enormous range of searches.",
         "A clear weekly traffic cycle, with impressions rising through the second half of the period."
-      ]
+      ],
+      "caseStudy": "publisher-network"
     },
     {
       "site": "progeniusstudents.com",
@@ -48,7 +49,8 @@
         "About 230 clicks a day for six months.",
         "17.6% CTR: roughly 1 in 6 people who saw the site clicked.",
         "Average position 7.5, on page one of Google."
-      ]
+      ],
+      "caseStudy": "education-website-6-months"
     },
     {
       "site": "Education website",
@@ -64,7 +66,8 @@
         "About 276 clicks a day across the quarter.",
         "19.5% CTR: nearly 1 in 5 searchers clicked.",
         "Steady first-page visibility, average position 7.5."
-      ]
+      ],
+      "caseStudy": "education-website-3-months"
     },
     {
       "site": "Digital agency, France",
@@ -80,7 +83,8 @@
         "About 557 clicks a day in a single month.",
         "5.52 million impressions in 28 days.",
         "Report shown in French, exactly as in the client's Search Console."
-      ]
+      ],
+      "caseStudy": "digital-agency-france"
     },
     {
       "site": "SaaS analytics blog",
@@ -96,7 +100,8 @@
         "11.5K clicks from blog content in about two months.",
         "3.7% CTR even with many rankings on page two or three.",
         "The period ends on its highest point, with clicks rising sharply."
-      ]
+      ],
+      "caseStudy": "saas-analytics-blog"
     },
     {
       "site": "Student education platform",
@@ -112,7 +117,8 @@
         "26.9% CTR: more than 1 in 4 searchers clicked.",
         "Average position 6.1, firmly on page one.",
         "About 323 clicks a day."
-      ]
+      ],
+      "caseStudy": "education-platform-28-days"
     },
     {
       "site": "Home services company",
@@ -128,7 +134,8 @@
         "About 64 visitors a day for a local service business.",
         "822K impressions across home service searches.",
         "Consistent clicks through the whole quarter."
-      ]
+      ],
+      "caseStudy": "home-services-company"
     },
     {
       "site": "SEO consultant site",
@@ -143,7 +150,8 @@
       "highlights": [
         "7.37 million impressions in one of the most competitive niches: SEO itself.",
         "Steady daily clicks over 16 months."
-      ]
+      ],
+      "caseStudy": "seo-consultant-site"
     },
     {
       "site": "E-commerce store",
@@ -159,7 +167,8 @@
         "2.26K clicks in a single day, about 94 shoppers an hour.",
         "Strong organic traffic during the holiday shopping season.",
         "Morning peak at around 8 AM."
-      ]
+      ],
+      "caseStudy": "ecommerce-store"
     },
     {
       "site": "B2B SaaS tool",
@@ -175,7 +184,8 @@
         "Clicks up 47% (469 to 693) on the previous 3 months.",
         "CTR more than doubled, from 2% to 4.1%.",
         "More clicks from fewer, better-matched impressions."
-      ]
+      ],
+      "caseStudy": "b2b-saas-tool"
     },
     {
       "site": "rboaccounting.ae",
