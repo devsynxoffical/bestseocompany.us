@@ -27,17 +27,33 @@ const footer = (n) => `<div class="pf"><span>Best SEO Company · SEO, AEO &amp; 
 let page = 0;
 const P = (cls, body) => { page++; return `<section class="page ${cls}">${body}${cls.includes("cover") ? "" : footer(page)}</section>`; };
 
+const pick = (site, clicks) => R.find((r) => r.site === site && (!clicks || r.clicks === clicks));
+const fan = [
+  { r: pick("progeniusstudents.com"), badge: `${pick("progeniusstudents.com").clicks} clicks`, sub: `${pick("progeniusstudents.com").ctr} CTR` },
+  { r: pick("Publisher network"), badge: `${pick("Publisher network").clicks} clicks`, sub: `${pick("Publisher network").impressions} impressions` },
+  { r: pick("Student education platform"), badge: `${pick("Student education platform").ctr} CTR`, sub: `Position ${pick("Student education platform").position}` },
+];
+const ICON = {
+  globe: '<path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0 18"/>',
+  cursor: '<path d="M5 3l14 7-6 2-2 6z M13 12l5 5"/>',
+  eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/>',
+  chart: '<path d="M4 20V10 M10 20V4 M16 20v-7 M3 20h18"/>',
+};
+const ic = (k) => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
 const cover = P("cover", `
-  <div class="brand"><span class="mark">↗</span>bestseocompany<span class="tld">.us</span></div>
+  <div class="cv-top"><div class="brand"><span class="mark">↗</span>bestseocompany<span class="tld">.us</span></div><span class="chip">SEO · AEO · GEO Portfolio</span></div>
   <div class="cv-main">
-    <span class="chip">Portfolio · November 2026</span>
-    <h1>SEO, AEO &amp; GEO<br/>results that<br/><em>show up in Google.</em></h1>
-    <p class="lede">Real Google Search Console reports from the websites we have helped grow, shown exactly as Google reports them.</p>
+    <h1>Results that<br/><em>show up in Google.</em></h1>
+    <p class="lede">Real Google Search Console reports from websites we have helped grow, shown exactly as Google reports them.</p>
   </div>
-  <div class="cv-stats">
-    <div class="on"><b>${esc(data.websitesOptimized)}</b><span>websites optimized</span></div>
-    <div><b>${fmt(totalClicks)}+</b><span>clicks from Google across the ${R.length} reports in this portfolio</span></div>
-    <div><b>${fmt(totalImpr)}+</b><span>search impressions across the same reports</span></div>
+  <div class="fan">
+    ${fan.map((f, i) => `<div class="fc f${i}"><img src="${img(f.r.image)}" alt=""/><div class="fb"><b>${esc(f.badge)}</b><span>${esc(f.sub)} · ${esc(f.r.site)}</span></div></div>`).join("")}
+  </div>
+  <div class="cv-stats four">
+    <div class="on"><i>${ic("globe")}</i><b>${esc(data.websitesOptimized)}</b><span>websites optimized</span></div>
+    <div><i>${ic("cursor")}</i><b>${fmt(totalClicks)}+</b><span>clicks from Google in this portfolio</span></div>
+    <div><i>${ic("eye")}</i><b>${fmt(totalImpr)}+</b><span>search impressions</span></div>
+    <div><i>${ic("chart")}</i><b>${R.length}</b><span>Search Console reports inside</span></div>
   </div>`);
 
 const about = P("", `
@@ -200,6 +216,25 @@ figcaption{font-size:9px;color:var(--ink2)}
 .rs-cta b{font-family:"Inter Display";font-size:17px}
 .rs-cta div span{font-size:11.5px;color:#C9C7C0}
 .rs-cta .go{background:var(--lime);color:#111;border-radius:999px;padding:8px 14px;font-size:11px;font-weight:600;white-space:nowrap}
+
+.cv-top{display:flex;justify-content:space-between;align-items:center}
+.cv-top .chip{margin:0}
+.cover .cv-main h1{font-size:50px;margin:0 0 12px}
+.fan{position:relative;height:3.55in;margin:4px 0 10px}
+.fc{position:absolute;width:4.6in;border-radius:14px;background:#fff;padding:7px;box-shadow:0 22px 50px rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15)}
+.fc img{display:block;width:100%;border-radius:9px}
+.fc.f0{left:0;top:.35in;transform:rotate(-5deg);z-index:1}
+.fc.f1{right:0;top:0;transform:rotate(4deg);z-index:2}
+.fc.f2{left:1.35in;top:1.35in;transform:rotate(-1deg);z-index:3;width:4.4in}
+.fb{position:absolute;right:-10px;bottom:-14px;background:var(--lime);color:#111;border:1.5px solid #111;border-radius:12px;padding:6px 10px;display:grid;gap:1px;box-shadow:4px 4px 0 #111}
+.fc.f1 .fb{background:var(--pink);top:-16px;bottom:auto;right:-8px}.fc.f0 .fb{background:var(--lav);left:-8px;right:auto}
+.fb b{font-family:"Inter Display";font-size:19px;letter-spacing:-.03em;line-height:1}
+.fb span{font-size:8.5px;font-family:"DejaVu Sans Mono"}
+.cv-stats.four{grid-template-columns:repeat(4,1fr);gap:10px}
+.cv-stats.four div{padding:14px}
+.cv-stats.four i{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#222220;color:var(--lime);font-style:normal}
+.cv-stats.four .on i{background:#111;color:var(--lime)}
+.cv-stats.four b{font-size:30px}
 `;
 
 writeFileSync(html, `<!doctype html><html lang="en"><head><meta charset="utf-8"/><title>Best SEO Company Portfolio</title><style>${css}</style></head><body>${cover}${about}${aeo}${overview}${resultPages}${contact}</body></html>`);
