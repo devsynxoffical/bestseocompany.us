@@ -308,6 +308,7 @@ export const services: ServicePage[] = [
       }
     ],
     related: ["google-business-profile-seo", "multi-location-seo", "small-business-seo"],
+    costNote: { heading: "How much does local SEO cost?", body: "Local SEO is usually a monthly service. For one location it commonly runs about $1,000 to $2,500 a month in the US, depending on competition, the number of towns you serve and how much content and citation work you need. Our local plans start at $1,500 a month, multi-city plans at $3,500, and both are month to month after a 90-day start. See every plan on our [pricing page](/pricing)." },
     explainNote: {
       heading: "Why local SEO matters for small businesses",
       body: "Most local searches lead to a call or visit within a day. If you are not in the top three map results, many customers will never see you. Local SEO puts you where buying decisions happen."
@@ -527,10 +528,10 @@ export const services: ServicePage[] = [
   {
     slug: "answer-engine-optimization",
     name: "Answer Engine Optimization",
-    title: "Answer Engine Optimization (AEO) Services",
+    title: "What Is Answer Engine Optimization (AEO)? A Guide",
     metaDescription:
-      "AEO services to help your content get cited in Google AI Overviews, ChatGPT, Perplexity, and voice assistants with clear answers, schema, and entity data.",
-    primaryKeyword: "answer engine optimization",
+      "A plain-English guide to answer engine optimization (AEO): how AI Overviews and assistants choose answers, and how to make your pages the answer.",
+    primaryKeyword: "what is answer engine optimization",
     secondaryKeywords: [
       "aeo services",
       "aeo seo",
@@ -538,7 +539,7 @@ export const services: ServicePage[] = [
       "voice search optimization",
       "chatgpt seo",
     ],
-    h1: "Answer Engine Optimization for AI Search",
+    h1: "What Is Answer Engine Optimization (AEO)?",
     intro:
       "More people now get answers from AI Overviews, chatbots, and voice assistants. AEO is the work of making your content easy for those systems to find, understand, and cite.",
     color: "pink",
@@ -629,10 +630,10 @@ export const services: ServicePage[] = [
   {
     slug: "generative-engine-optimization",
     name: "Generative Engine Optimization",
-    title: "Generative Engine Optimization (GEO) Services",
+    title: "What Is Generative Engine Optimization (GEO)? A Guide",
     metaDescription:
-      "GEO services to improve how ChatGPT, Gemini, Perplexity, and other AI tools describe your brand via mentions, citations, entity data, and original data.",
-    primaryKeyword: "generative engine optimization",
+      "A plain-English guide to generative engine optimization (GEO): how ChatGPT, Gemini and Perplexity pick brands to recommend, and what you can do about it.",
+    primaryKeyword: "what is generative engine optimization",
     secondaryKeywords: [
       "geo services",
       "geo seo",
@@ -640,7 +641,7 @@ export const services: ServicePage[] = [
       "ai search optimization",
       "llm visibility",
     ],
-    h1: "Generative Engine Optimization for AI Visibility",
+    h1: "What Is Generative Engine Optimization (GEO)?",
     intro:
       "Generative AI tools now recommend products, services, and vendors. GEO helps make sure they know your brand, describe it accurately, and have good reasons to mention it.",
     color: "taupe",

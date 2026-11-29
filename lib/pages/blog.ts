@@ -1,6 +1,453 @@
 import type { BlogPost } from "./types";
 
-export const blogPosts: BlogPost[] = [
+/** Every post, including scheduled ones (future `date`). */
+export const allBlogPosts: BlogPost[] = [
+  {
+    slug: "how-to-choose-an-seo-company",
+    title: "How to Choose an SEO Company: 10 Questions to Ask",
+    seoTitle: "How to Choose an SEO Company: 10 Questions to Ask",
+    metaDescription:
+      "How to choose an SEO company: 10 questions to ask before you sign, the answers that should worry you, and how to compare proposals fairly.",
+    primaryKeyword: "how to choose an seo company",
+    excerpt: "Ten questions that separate a good SEO company from an expensive mistake, and the answers to listen for.",
+    date: "2026-11-29",
+    tags: ["Hiring an agency", "SEO basics"],
+    readMinutes: 7,
+    answer:
+      "To choose an SEO company, ask to see real results, a written plan for the first 90 days, published prices, contract terms and who will do the work. Good companies explain how they build links, report on calls and leads rather than rankings alone, and never promise a number one ranking. Compare proposals by the monthly deliverables, not the price alone.",
+    keyTakeaways: [
+      "Ask for real proof, such as Search Console reports, not just logos.",
+      "A good proposal lists monthly deliverables and targets.",
+      "Short, clear contracts beat long lock-ins.",
+      "Walk away from guaranteed rankings or cheap link packages.",
+    ],
+    sections: [
+      {
+        heading: "Why the choice matters",
+        paragraphs: [
+          "SEO takes months to pay off, so a poor choice costs more than the fees. You lose time you cannot get back, and bad link building can leave your site worse off than before. A short checklist of questions protects you from most of those risks.",
+        ],
+      },
+      {
+        heading: "The 10 questions to ask",
+        paragraphs: ["Ask every company the same questions, in writing if you can, so you can compare the answers side by side."],
+        bullets: [
+          "Can you show real results, such as Google Search Console reports, from sites like mine?",
+          "What will you do in the first 90 days, step by step?",
+          "What does it cost each month, and what exactly is included?",
+          "How long is the contract, and how do I cancel?",
+          "Who will actually work on my account, and how experienced are they?",
+          "How do you build links, and can you show examples?",
+          "What will you report on each month, and how often will we talk?",
+          "How will you handle my Google Business Profile and reviews?",
+          "What do you need from me: access, content, approvals?",
+          "How will we know if it is working, and by when?",
+        ],
+      },
+      {
+        heading: "Answers that should worry you",
+        paragraphs: ["Some answers are reasons to keep looking, however good the sales call felt."],
+        bullets: [
+          "Guaranteed number one rankings. Nobody controls Google's results.",
+          "A fixed number of links for a fixed price, from sites they will not name.",
+          "Reports that only show rankings for terms nobody searches.",
+          "Long contracts with no way out if the work is not delivered.",
+          "No clear answer on who does the work.",
+        ],
+      },
+      {
+        heading: "How to compare proposals",
+        paragraphs: [
+          "Put the proposals in a simple table: monthly price, deliverables, contract length, reporting and proof. The cheapest option often includes the least work, and the most expensive is not always the best fit. Look for the plan that matches the size of your market and the number of locations you serve.",
+          "For context on typical costs, see our guide to [how much SEO costs](/guides/seo-cost). Our own plans are published on our [pricing page](/pricing), and our results are on our [case studies page](/results).",
+        ],
+      },
+      {
+        heading: "Start with an audit",
+        paragraphs: [
+          "A good first step with any company is an audit of your current site. It shows how they think, what they find and what they would fix first, before you commit. Ours is free: request a [40-point SEO audit](/free-seo-audit) and you will get your top five fixes within 48 hours.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How much should I pay an SEO company?", a: "Most US businesses pay a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month, and growing regional or online businesses about $2,500 to $5,000. Compare what each plan includes, not just the price." },
+      { q: "Should an SEO company guarantee rankings?", a: "No. Google controls its results, so a guarantee is a warning sign. A good company commits to clear work, targets and honest reporting instead." },
+      { q: "How long should an SEO contract be?", a: "A short starting term, such as 90 days, gives the work time to show results. After that, month-to-month terms keep the company accountable." },
+    ],
+    related: ["/guides/best-seo-agency-usa", "/pricing", "/results"],
+  },
+  {
+    slug: "hvac-seo-checklist",
+    title: "HVAC SEO Checklist: 15 Fixes for More Service Calls",
+    seoTitle: "HVAC SEO Checklist: 15 Fixes for More Service Calls",
+    metaDescription:
+      "An HVAC SEO checklist for heating and cooling companies: Google Business Profile, service pages for repair and installs, seasonal content, reviews and tracking.",
+    primaryKeyword: "hvac seo checklist",
+    excerpt: "A practical checklist for HVAC companies: what to fix so you show up when the AC dies in July or the furnace fails in January.",
+    date: "2026-11-30",
+    tags: ["Local SEO", "HVAC", "Checklist"],
+    readMinutes: 7,
+    answer:
+      "An HVAC SEO checklist covers five areas: a complete Google Business Profile with the right categories and service area, a page for each service such as AC repair, furnace repair and installs, seasonal content that matches what people search in summer and winter, a steady review process, and call tracking so you can see which work brings booked jobs.",
+    keyTakeaways: [
+      "Most emergency HVAC calls come from the map pack.",
+      "Separate pages for repair, replacement and maintenance rank better than one services page.",
+      "Plan content around the seasons: cooling in summer, heating in winter.",
+      "Track calls by service so you know what SEO brings in.",
+    ],
+    sections: [
+      {
+        heading: "Google Business Profile: 5 checks",
+        paragraphs: ["When an AC unit fails, people search on their phone and call one of the first businesses they see in Google Maps. Your profile is that listing. For how Google ranks it, read [how to rank in the Google map pack](/blog/how-to-rank-in-google-map-pack)."],
+        bullets: [
+          "Primary category that matches your main work, such as HVAC contractor, with accurate secondary categories.",
+          "Service area set to the towns you actually cover.",
+          "Every service listed: AC repair, furnace repair, heat pumps, installs, maintenance plans.",
+          "Hours that match reality, including emergency availability only if someone answers.",
+          "Photos of your vans, team and real installs, added every month.",
+        ],
+      },
+      {
+        heading: "Website pages: 5 checks",
+        paragraphs: ["Build a page for each service that brings real revenue. Our page on [HVAC SEO](/industries/hvac-seo) explains how we plan these for heating and cooling companies."],
+        bullets: [
+          "Separate pages for AC repair, furnace repair, installation and maintenance plans.",
+          "Town pages for your main service areas, with local details rather than a swapped name.",
+          "Clear answers on each page: what is included, how fast you can come out, how to book.",
+          "A tap-to-call number at the top of every page on mobile.",
+          "LocalBusiness schema with the same name, phone and service area as your profile.",
+        ],
+      },
+      {
+        heading: "Seasonal content: 2 checks",
+        paragraphs: ["HVAC demand follows the weather. Update key pages and posts before each season rather than during the rush."],
+        bullets: [
+          "Before summer: AC tune-ups, signs your AC is failing, and repair or replace guidance.",
+          "Before winter: furnace safety checks, heat pump questions and maintenance plan reminders.",
+        ],
+      },
+      {
+        heading: "Reviews and tracking: 3 checks",
+        paragraphs: ["Reviews move you up the map pack, and tracking shows you which calls turn into jobs. See [how to get more Google reviews](/blog/get-more-google-reviews) for a rule-safe process."],
+        bullets: [
+          "Ask every customer for a review by text right after the job.",
+          "Reply to every review, including the negative ones.",
+          "Track calls from your profile and website, and match them to booked jobs.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How long does HVAC SEO take?", a: "Profile and review improvements can lift map pack visibility within a few weeks. Service and town pages usually take three to six months to rank steadily, and busy metros take longer." },
+      { q: "Should HVAC companies write seasonal content?", a: "Yes. Search demand for cooling and heating changes with the weather, so publishing or updating pages before each season helps you rank when people start searching." },
+      { q: "Is SEO or Local Services Ads better for HVAC?", a: "They work well together. Ads bring calls right away at a cost per lead; SEO builds calls you do not pay for per click. Strong reviews help both." },
+    ],
+    related: ["/industries/hvac-seo", "/services/local-seo", "/blog/how-to-rank-in-google-map-pack"],
+  },
+  {
+    slug: "med-spa-seo-checklist",
+    title: "Med Spa SEO Checklist: 15 Ways to Book More Treatments",
+    seoTitle: "Med Spa SEO Checklist: 15 Ways to Book More Treatments",
+    metaDescription:
+      "A med spa SEO checklist: treatment pages, Google Business Profile, reviews, compliant before-and-after content, local pages and booking tracking.",
+    primaryKeyword: "med spa seo checklist",
+    excerpt: "What med spas should fix first to show up for treatment searches and turn that visibility into bookings.",
+    date: "2026-12-01",
+    tags: ["Local SEO", "Med spas", "Checklist"],
+    readMinutes: 7,
+    answer:
+      "A med spa SEO checklist covers a complete Google Business Profile, one page for each treatment you want more of, clear and compliant claims, reviews gathered without breaking platform rules, local pages for the areas you serve, and tracking of online bookings and calls by treatment. Treatment pages that answer price, downtime and results questions usually win the most bookings.",
+    keyTakeaways: [
+      "Treatment pages win more searches than one long services page.",
+      "Answer the questions clients ask: price range, downtime, sessions and results.",
+      "Keep medical claims accurate and follow your state's advertising rules.",
+      "Track bookings by treatment so you know what SEO brings in.",
+    ],
+    sections: [
+      {
+        heading: "Google Business Profile: 4 checks",
+        paragraphs: ["Many clients search \"med spa near me\" or a treatment plus their town and choose from the map pack."],
+        bullets: [
+          "Primary category that matches your business, with secondary categories for services you actually offer.",
+          "Treatments listed as services with short, accurate descriptions.",
+          "Real photos of your space and team, added regularly.",
+          "Booking link pointing to your online scheduler.",
+        ],
+      },
+      {
+        heading: "Treatment pages: 5 checks",
+        paragraphs: ["Each high-value treatment deserves its own page. Our page on [med spa SEO](/industries/med-spa-seo) shows how we plan them."],
+        bullets: [
+          "One page each for your main treatments, such as injectables, laser treatments, facials and body treatments.",
+          "Clear answers on what the treatment is, who it suits, typical downtime and how many sessions.",
+          "Pricing guidance or starting prices where you can share them.",
+          "Credentials of the providers who perform each treatment.",
+          "A booking button at the top and bottom of every page.",
+        ],
+      },
+      {
+        heading: "Compliance and trust: 3 checks",
+        paragraphs: ["Health and beauty claims are held to a higher standard by Google and by regulators."],
+        bullets: [
+          "Avoid promises of guaranteed results; describe typical outcomes honestly.",
+          "Only use before-and-after photos with written client consent.",
+          "Follow your state's rules on medical advertising and who can perform which treatments.",
+        ],
+      },
+      {
+        heading: "Reviews and tracking: 3 checks",
+        paragraphs: ["Reviews build trust before the first visit. Use a rule-safe process: see [how to get more Google reviews](/blog/get-more-google-reviews)."],
+        bullets: [
+          "Ask every client for a review after their appointment.",
+          "Reply without confirming any treatment or medical detail.",
+          "Track online bookings and calls by treatment each month.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How long does med spa SEO take?", a: "Profile and review work can improve map pack visibility within weeks. Treatment pages usually take three to six months to rank steadily, longer in busy cities." },
+      { q: "Should a med spa show prices online?", a: "Where you can, yes. Price ranges answer one of the first questions clients ask and help pages rank for cost searches. Where prices vary, explain what affects them." },
+      { q: "Can a med spa use before-and-after photos?", a: "Yes, with written client consent and honest captions. Check your state's advertising rules for medical treatments before publishing." },
+    ],
+    related: ["/industries/med-spa-seo", "/industries/plastic-surgeon-seo", "/blog/get-more-google-reviews"],
+  },
+  {
+    slug: "home-services-seo-tips",
+    title: "Home Services SEO: 12 Steps to More Booked Jobs",
+    seoTitle: "Home Services SEO: 12 Steps to More Booked Jobs",
+    metaDescription:
+      "Home services SEO in 12 steps: Google Business Profile, service and town pages, reviews, speed and tracking for plumbers, electricians, HVAC and contractors.",
+    primaryKeyword: "home services seo tips",
+    excerpt: "Twelve steps that work for almost every home service business, from plumbers to painters.",
+    date: "2026-12-02",
+    tags: ["Local SEO", "Home services"],
+    readMinutes: 7,
+    answer:
+      "Home services SEO works in 12 steps: complete your Google Business Profile, set a real service area, list every service, add photos, collect reviews, build a page per service, build pages for your main towns, make pages fast on mobile, add tap-to-call, add LocalBusiness schema, earn local links and track calls to booked jobs. The same steps work for plumbers, electricians, HVAC and contractors.",
+    keyTakeaways: [
+      "The map pack drives most urgent home service calls.",
+      "Service pages and town pages do different jobs; you need both.",
+      "Reviews and local links build the prominence Google looks for.",
+      "Track booked jobs, not just clicks.",
+    ],
+    sections: [
+      {
+        heading: "Steps 1 to 5: your Google Business Profile",
+        paragraphs: ["Your profile is the listing people call from. Read [how to rank in the Google map pack](/blog/how-to-rank-in-google-map-pack) for the ranking factors behind these steps."],
+        bullets: [
+          "Choose the most precise primary category for your main service.",
+          "Set your service area to the towns you actually cover.",
+          "List every service with a short description.",
+          "Add real photos of jobs, vans and the team every month.",
+          "Ask every customer for a review and reply to all of them.",
+        ],
+      },
+      {
+        heading: "Steps 6 to 10: your website",
+        paragraphs: ["Your site tells Google what you do and where. Our [home services SEO](/industries/home-services-seo) page explains how we build these pages."],
+        bullets: [
+          "One page for each service that brings real revenue.",
+          "One page for each main town, with local detail.",
+          "Fast pages on mobile, tested with our free [SEO audit tool](/tools/seo-audit-tool).",
+          "Tap-to-call at the top of every page.",
+          "LocalBusiness schema that matches your profile exactly.",
+        ],
+      },
+      {
+        heading: "Steps 11 and 12: authority and tracking",
+        paragraphs: ["Links and measurement are what separate steady growth from guesswork."],
+        bullets: [
+          "Earn local links from suppliers, trade associations, sponsorships and local news.",
+          "Track calls and forms back to the page or profile that brought them, and to booked jobs.",
+        ],
+      },
+      {
+        heading: "Trade-specific guides",
+        paragraphs: ["Each trade has its own searches and seasons. See our guides for [plumbers](/blog/plumber-seo-checklist) and [HVAC companies](/blog/hvac-seo-checklist), and our pages on [contractor SEO](/industries/contractor-seo) and [electrician SEO](/industries/electrician-seo)."],
+      },
+    ],
+    faqs: [
+      { q: "What is home services SEO?", a: "It is the work that helps home service businesses, such as plumbers, electricians, HVAC companies and contractors, rank on Google and in the map pack for the jobs they want in the towns they serve." },
+      { q: "How long does home services SEO take?", a: "Profile and review fixes can help within weeks. Service and town pages usually take three to six months to rank steadily." },
+      { q: "Do home service businesses need a page for every town?", a: "For the main towns you want more work in, yes, as long as each page has real local detail. Thin pages that only swap the town name can hurt more than help." },
+    ],
+    related: ["/industries/home-services-seo", "/industries/contractor-seo", "/blog/plumber-seo-checklist"],
+  },
+  {
+    slug: "law-firm-local-seo",
+    title: "Local SEO for Law Firms: How to Win the Map Pack",
+    seoTitle: "Local SEO for Law Firms: How to Win the Map Pack",
+    metaDescription:
+      "Local SEO for law firms: Google Business Profile for each office, practice area and city pages, reviews within bar rules, legal directories and tracking signed cases.",
+    primaryKeyword: "law firm local seo",
+    excerpt: "How law firms show up in Google Maps for the practice areas and cities they serve, while staying inside bar advertising rules.",
+    date: "2026-12-03",
+    tags: ["Local SEO", "Law firms"],
+    readMinutes: 7,
+    answer:
+      "Local SEO for law firms means a verified Google Business Profile for each real office, practice area pages and city pages with genuine local detail, reviews gathered within your state bar's rules, consistent listings on trusted legal directories and tracking of consultations and signed cases. Most people choose a lawyer near them, so the map pack is where many first calls start.",
+    keyTakeaways: [
+      "Each real office needs its own verified profile; never use virtual offices.",
+      "Practice area pages and city pages do different jobs.",
+      "Follow your state bar's rules on testimonials and claims.",
+      "Measure signed cases, not just form fills.",
+    ],
+    sections: [
+      {
+        heading: "Google Business Profile for every office",
+        paragraphs: ["Google ranks the map pack on relevance, distance and prominence, so a profile only helps where you have a real office. Read [how to rank in the Google map pack](/blog/how-to-rank-in-google-map-pack) for the details."],
+        bullets: [
+          "One verified profile per real office, with accurate hours and phone numbers.",
+          "Primary category that matches your main practice, such as personal injury attorney or family law attorney.",
+          "Attorney photos, office photos and a short description of your practice areas.",
+          "Never use virtual offices or fake addresses; Google can suspend the profile.",
+        ],
+      },
+      {
+        heading: "Practice area and city pages",
+        paragraphs: ["Our page on [SEO services for lawyers](/industries/law-firm-seo) explains how we plan these. Injury firms should also see [SEO for personal injury lawyers](/industries/personal-injury-seo)."],
+        bullets: [
+          "A detailed page for each practice area, answering the questions clients ask first.",
+          "City pages for the courts and areas you serve, with real local information.",
+          "Attorney bio pages with bar admissions and credentials.",
+          "A clear free consultation offer, easy to find on mobile.",
+        ],
+      },
+      {
+        heading: "Reviews, directories and compliance",
+        paragraphs: ["Trust signals matter more in legal search than in most industries."],
+        bullets: [
+          "Ask every satisfied client for a review, within your state bar's rules on testimonials.",
+          "Reply professionally without revealing any client or case details.",
+          "Keep listings consistent on trusted legal directories and your state bar's directory.",
+          "Avoid outcome promises and comparative claims your rules do not allow.",
+        ],
+      },
+      {
+        heading: "Measure what matters",
+        paragraphs: ["Track calls and forms from search by practice area, and follow them through to signed cases. That is the number that tells you whether local SEO is paying off."],
+      },
+    ],
+    faqs: [
+      { q: "Can a law firm rank in cities where it has no office?", a: "In the map pack, rarely, because distance is a ranking factor. In the regular results, yes, with strong city pages that genuinely serve clients in that area." },
+      { q: "Are legal directories worth it for local SEO?", a: "Trusted legal directories add citations, links and referrals. They work best alongside a strong website and Google Business Profile." },
+      { q: "How long does local SEO take for a law firm?", a: "Profile and review improvements can help within weeks. Competitive practice areas in large cities often take six to twelve months to rank strongly." },
+    ],
+    related: ["/industries/law-firm-seo", "/industries/personal-injury-seo", "/blog/how-to-rank-in-google-map-pack"],
+  },
+  {
+    slug: "restaurant-seo-checklist",
+    title: "Restaurant SEO Checklist: Get Found on Google Maps",
+    seoTitle: "Restaurant SEO Checklist: Get Found on Google Maps",
+    metaDescription:
+      "A restaurant SEO checklist: Google Business Profile, menu and photos, reviews, a fast mobile site, ordering and reservation links, and local mentions.",
+    primaryKeyword: "restaurant seo checklist",
+    excerpt: "What restaurants should fix so hungry people nearby find them first on Google and Maps.",
+    date: "2026-12-04",
+    tags: ["Local SEO", "Restaurants", "Checklist"],
+    readMinutes: 6,
+    answer:
+      "A restaurant SEO checklist starts with your Google Business Profile: the right category, accurate hours, a current menu, fresh photos and links to ordering and reservations. Add a steady stream of reviews with replies, a fast mobile site with your menu as text, and mentions from local food sites and news. Most diners decide from the map pack, so the profile comes first.",
+    keyTakeaways: [
+      "Most diners choose from Google Maps, so the profile is your front door.",
+      "Keep hours, especially holiday hours, accurate.",
+      "Put your menu on your site as text, not only as an image or PDF.",
+      "Fresh photos and replies to reviews keep the listing active.",
+    ],
+    sections: [
+      {
+        heading: "Google Business Profile: 6 checks",
+        paragraphs: ["Read [how to rank in the Google map pack](/blog/how-to-rank-in-google-map-pack) for how Google picks the top three."],
+        bullets: [
+          "Primary category that matches your cuisine or concept, such as Italian restaurant.",
+          "Accurate hours, including holiday and special hours.",
+          "Menu added to the profile and kept current.",
+          "Links to online ordering and reservations.",
+          "New photos of dishes, the dining room and the team every month.",
+          "Attributes filled in, such as outdoor seating or delivery, where they apply.",
+        ],
+      },
+      {
+        heading: "Website: 4 checks",
+        paragraphs: ["Our page on [restaurant SEO](/industries/restaurant-seo) covers how we plan restaurant sites."],
+        bullets: [
+          "Menu on the website as text, so Google can read it.",
+          "Fast loading on mobile, tested with our free [SEO audit tool](/tools/seo-audit-tool).",
+          "Address, hours and phone at the top of the page on mobile.",
+          "Restaurant schema with your menu link, hours and price range.",
+        ],
+      },
+      {
+        heading: "Reviews and local mentions: 4 checks",
+        paragraphs: ["Reviews and local buzz build the prominence that moves you up the map pack."],
+        bullets: [
+          "Invite every guest to leave a review, without incentives.",
+          "Reply to reviews, especially the critical ones, calmly and quickly.",
+          "Get listed on local food guides and neighborhood sites.",
+          "Pitch local news and food writers when you launch something new.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How do restaurants rank higher on Google Maps?", a: "Choose the right category, keep hours and menu current, add photos often, collect and reply to reviews and earn local mentions. Google ranks local results on relevance, distance and prominence." },
+      { q: "Should my menu be a PDF?", a: "Offer the PDF if you like, but also put the menu on your site as text. Text is easier for Google and for diners on phones." },
+      { q: "Do restaurants need a blog?", a: "Not usually. Accurate profile details, photos, reviews and a fast menu page matter far more for most restaurants." },
+    ],
+    related: ["/industries/restaurant-seo", "/industries/cafe-seo", "/blog/get-more-google-reviews"],
+  },
+  {
+    slug: "real-estate-seo-tips",
+    title: "Real Estate SEO: 12 Tips for Agents and Brokers",
+    seoTitle: "Real Estate SEO: 12 Tips for Agents and Brokers",
+    metaDescription:
+      "Real estate SEO tips for agents and brokers: neighborhood pages, Google Business Profile, reviews, schema, listing content and local links that bring leads.",
+    primaryKeyword: "real estate seo tips",
+    excerpt: "Twelve practical ways agents and brokers can win local searches that portals usually dominate.",
+    date: "2026-12-05",
+    tags: ["Local SEO", "Real estate"],
+    readMinutes: 7,
+    answer:
+      "Real estate SEO for agents and brokers works best on searches the big portals do not own: neighborhood guides, local market questions, your own reviews and your name. Build detailed neighborhood pages, keep a strong Google Business Profile, collect client reviews, add real estate schema, write about local questions buyers and sellers ask, and earn links from local organizations.",
+    keyTakeaways: [
+      "Compete on local knowledge, where portals are weakest.",
+      "Neighborhood pages with real detail are your best long-term asset.",
+      "Reviews and your Google Business Profile drive \"near me\" searches.",
+      "Schema helps search engines understand you and your listings.",
+    ],
+    sections: [
+      {
+        heading: "Why agents should not fight the portals head on",
+        paragraphs: ["Large listing portals rank for broad searches such as \"homes for sale in\" a big city. Agents win more often on specific, local and question-based searches, where real knowledge beats a database."],
+      },
+      {
+        heading: "12 tips",
+        paragraphs: ["Our page on [real estate SEO](/industries/real-estate-seo) explains how we plan this work for agents and brokers."],
+        bullets: [
+          "Build a detailed page for each neighborhood you know well: schools, commute, housing types and what buyers ask.",
+          "Answer local market questions in plain language, updated regularly.",
+          "Complete your Google Business Profile with real photos and your service areas.",
+          "Ask every client for a review after closing.",
+          "Add real estate and agent schema; see our [real estate schema guide](/guides/real-estate-schema).",
+          "Create a strong About page with your experience and credentials.",
+          "Write seller guides, such as preparing a home for sale in your area.",
+          "Write buyer guides, such as first steps for first-time buyers locally.",
+          "Keep your name, office address and phone consistent everywhere.",
+          "Earn links from local organizations, sponsorships and community events.",
+          "Make listing and neighborhood pages fast on mobile.",
+          "Track calls and form leads by page so you know which areas bring clients.",
+        ],
+      },
+      {
+        heading: "What to measure",
+        paragraphs: ["Watch impressions and clicks for neighborhood and question searches in Search Console, then follow leads through to appointments and closings. That shows which pages are worth expanding."],
+      },
+    ],
+    faqs: [
+      { q: "Can real estate agents outrank Zillow?", a: "Rarely on broad searches, but often on specific local and question-based searches, such as a neighborhood guide or a local market question, where an agent's knowledge is the better answer." },
+      { q: "What pages should a real estate website have for SEO?", a: "Neighborhood pages, buyer and seller guides, an About page with credentials, a contact page and clear listing pages. Each should answer what people in your area actually search for." },
+      { q: "Does schema help real estate SEO?", a: "It helps search engines understand your business, your agents and your listings. It is not a shortcut, but it supports richer results." },
+    ],
+    related: ["/industries/real-estate-seo", "/guides/real-estate-schema", "/services/local-seo"],
+  },
   {
     slug: "how-to-rank-in-google-map-pack",
     title: "How to Rank in the Google Map Pack: 12 Steps for Local Businesses",
@@ -1337,3 +1784,10 @@ export const blogPosts: BlogPost[] = [
     related: ["/services/technical-seo", "/guides/track-seo-rankings", "/tools/seo-audit-tool"],
   },
 ];
+
+/**
+ * Scheduled publishing: a post goes live on its `date` (US Eastern), at the first build on or
+ * after that day. The daily build + publish releases the next post automatically.
+ */
+const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+export const blogPosts: BlogPost[] = allBlogPosts.filter((p) => p.date <= today).sort((a, b) => b.date.localeCompare(a.date));

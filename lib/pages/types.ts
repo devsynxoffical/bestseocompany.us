@@ -34,6 +34,8 @@ export type IndustryPage = {
   challengesIntro?: string;   // "Why ... find SEO hard." section intro
   mapPackCopy?: string;       // "Win the map pack across your whole area." first paragraph
   includedCopy?: string;      // "What's included for ..." section intro
+  /** Optional callout near the top (e.g. a sister site that owns this topic). Supports links. */
+  partnerNote?: string;
   /** Optional: a REAL client result. Leave undefined until the owner supplies verified numbers. */
   caseResult?: { client: string; location: string; metric: string; period: string; summary: string };
 };

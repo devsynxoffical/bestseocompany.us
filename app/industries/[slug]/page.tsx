@@ -18,6 +18,8 @@ import { RankGrid } from "@/components/pages/RankGrid";
 import { InlineAudit } from "@/components/pages/InlineAudit";
 import { Timeline } from "@/components/pages/Timeline";
 import { TrustStrip } from "@/components/pages/TrustStrip";
+import { AnswerFacts } from "@/components/pages/AnswerFacts";
+import { statePages } from "@/data/locations";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -33,6 +35,15 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 const tones = ["var(--lav)", "var(--pink)", "var(--lime)", "var(--taupe)"];
+
+/** Industry pages with a matching step-by-step checklist article. */
+const CHECKLIST: Record<string, string> = {
+  "plumber-seo": "Want a step-by-step version? Work through our [Plumber SEO Checklist: 21 fixes](/blog/plumber-seo-checklist).",
+  "contractor-seo": "Want a step-by-step version? Most of our [21-fix trades SEO checklist](/blog/plumber-seo-checklist) applies to contractors too.",
+  "electrician-seo": "Want a step-by-step version? Most of our [21-fix trades SEO checklist](/blog/plumber-seo-checklist) applies to electricians too.",
+  "dental-seo": "Want a step-by-step version? Work through our [Dental SEO Checklist: 18 fixes](/blog/dental-seo-checklist).",
+  "home-services-seo": "Learn how local rankings work in [How to Rank in the Google Map Pack](/blog/how-to-rank-in-google-map-pack).",
+};
 
 export default async function IndustryPageView({ params }: Params) {
   const p = getIndustry((await params).slug);
@@ -69,6 +80,21 @@ export default async function IndustryPageView({ params }: Params) {
           </>
         }
         aside={<SerpVisual searches={p.searches} business={`Your ${p.name} business`} />}
+      />
+
+      {/* AEO answer + GEO key facts */}
+      <AnswerFacts
+        q={`What is SEO for ${p.audience}?`}
+        a={`SEO for ${p.audience} is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "${p.searches[0].query}". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links${p.compliance ? ", written to the advertising rules of your profession" : ""}. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.`}
+        extra={p.partnerNote ?? CHECKLIST[p.slug]}
+        facts={[
+          { k: "Who it's for", v: p.audience.charAt(0).toUpperCase() + p.audience.slice(1) },
+          { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
+          { k: "Timeline", v: "Weeks for profile fixes, 3 to 6 months for new pages" },
+          { k: "What's included", v: "Google Business Profile, service and city pages, reviews, technical SEO, links" },
+          { k: "Where we work", v: `All 50 states, including ${statePages().map((s) => s.name).join(" and ")}`, href: "/locations" },
+          { k: "Proof", v: "Real Search Console case studies", href: "/results" },
+        ]}
       />
 
       {/* Challenges */}

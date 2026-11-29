@@ -583,3 +583,17 @@ main{overflow-x:clip}
 /* 7 menu items: keep labels on one line and tighten spacing on smaller desktops */
 .nav-trigger{white-space:nowrap}
 @media(min-width:1060px) and (max-width:1279px){.nav-list{gap:0}.nav-trigger{padding:9px 8px;font-size:14px;gap:4px}.nav-right .nav-cta{padding-inline:16px}}
+
+/* ===== Answer block + key facts (industry, service, home) ===== */
+.af-grid{display:grid;gap:16px;align-items:start}
+@media(min-width:1000px){.af-grid{grid-template-columns:1.5fr 1fr}}
+.af-grid .loc-answer{max-width:none}
+.af-extra{font-size:15px!important;color:var(--ink-2)}
+.af-extra a,.loc-answer p a{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.af-facts{border:1.5px solid var(--ink);border-radius:26px;padding:22px 24px;background:var(--white);display:grid;gap:12px}
+.af-facts>b{font-family:var(--font-mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.af-facts dl{margin:0;display:grid;gap:10px}
+.af-facts dl div{display:grid;grid-template-columns:120px 1fr;gap:10px;border-top:1px solid var(--line);padding-top:10px}
+.af-facts dt{font-size:13px;color:var(--ink-2)}
+.af-facts dd{margin:0;font-size:14.5px;font-weight:500}
+.af-facts dd a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}

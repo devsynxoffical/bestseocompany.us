@@ -574,10 +574,10 @@ export const industriesA: IndustryPage[] = [
     slug: "roofing-seo",
     name: "Roofing",
     audience: "roofing contractors",
-    title: "SEO for Roofers: Roofing SEO Services | Best SEO Company",
+    title: "Roofing SEO Guide: How Roofers Rank on Google",
     metaDescription:
-      "Roofing SEO for contractors. Rank in the map pack for roof repair and replacement in your service area, cut lead-site costs and book more inspections.",
-    primaryKeyword: "seo for roofers",
+      "A practical roofing SEO guide: how roofers win the map pack, which pages to build and how reviews help after storms. Plus where to get roofing marketing help.",
+    primaryKeyword: "roofing seo guide",
     secondaryKeywords: [
       "roofing seo",
       "roofer seo",
@@ -585,7 +585,7 @@ export const industriesA: IndustryPage[] = [
       "local seo for roofing companies",
       "roofing company seo",
     ],
-    h1: "SEO for Roofers Who Want More Inspections",
+    h1: "Roofing SEO: A Guide for Roofers",
     intro:
       "Homeowners call roofers after a storm, a leak or a failed inspection, and most start with Google. SEO for roofers puts your company in the map pack and organic results across your service area. We focus on the jobs you want, from emergency repairs to full replacements.",
     color: "taupe",
@@ -662,6 +662,7 @@ export const industriesA: IndustryPage[] = [
       },
     ],
     related: ["home-services-seo", "solar-seo", "hvac-seo", "contractor-seo"],
+    partnerNote: "Want a team that only does roofing marketing? Our partner [Roofing Systems](https://www.roofingsystems.co/roofing-seo) specializes in SEO and lead generation for roofing companies.",
   },
 
   // 8. HVAC

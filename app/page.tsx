@@ -20,6 +20,7 @@ import { Pricing } from "@/components/sections/Pricing";
 import { Blog } from "@/components/sections/Blog";
 import { Faq } from "@/components/sections/Faq";
 import { UsAgency } from "@/components/sections/UsAgency";
+import { HomeAnswer } from "@/components/sections/HomeAnswer";
 import { Cta } from "@/components/sections/Cta";
 
 export const metadata: Metadata = buildMetadata({
@@ -36,6 +37,7 @@ export default function HomePage() {
       <main id="top">
         <Hero />
         <Marquees />
+        <HomeAnswer />
         <Statement />
         <WhoWeHelp />
         <FloatingSeo />

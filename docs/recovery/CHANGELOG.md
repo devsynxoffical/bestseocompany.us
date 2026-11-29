@@ -591,3 +591,28 @@ Slugs: all lowercase and hyphenated, no trailing slashes or double hyphens, none
 - Build OK. Audit of 122 URLs: 0 issues, 0 broken internal links.
 - Keyword map: 0 duplicate primaries, 0 overlaps.
 - Throttled mobile (4× CPU, slow 4G): LCP 0.29 to 1.67 s and CLS 0 on all changed templates. FAQ schema matches the visible text.
+
+## Batch 23: landing page answers, daily blog system, GEO kit (29 November 2026)
+
+The 7-day waiting rule is dropped at the owner's request; changes ship once checks pass.
+
+### Landing pages (AEO and GEO)
+- **New `AnswerFacts` block** (`components/pages/AnswerFacts.tsx`): a question H2, a direct 70 to 87 word answer, an "Updated" date and a Key facts panel (who it is for, price, timeline or deliverables, contract, where, proof).
+- **All 50 industry pages:** answer block "What is SEO for {audience}?" plus key facts and links to the matching checklist posts (plumber, dental, contractor, electrician, home services).
+- **All 15 service pages:** a hand-written answer for each service (71 to 86 words) that no longer repeats the "explained" copy, plus key facts. Local SEO gained a "How much does local SEO cost?" section.
+- **Homepage:** answer block "What is the best SEO company for small businesses?" and a "How we compare" table (Best SEO Company vs typical agency vs DIY).
+- **Pricing:** a Price row in the comparison table, an answer block "How much does SEO cost?", a cost-by-business-size table sourced from the SEO cost guide, and 8 FAQs.
+- **Retitles:** AEO and GEO service pages now target "what is answer/generative engine optimization"; roofing now targets "roofing seo guide" with a partner link to roofingsystems.co.
+- **Navigation:** roofing replaced with HVAC in the footer and Landscapers added to the Industries menu.
+
+### Daily blog system
+- `lib/pages/blog.ts` now holds `allBlogPosts`. Only posts dated today or earlier (US Eastern) are built, listed, put in the sitemap or linked. Future posts stay hidden until their date.
+- 7 posts written and scheduled, 29 Nov to 5 Dec: how to choose an SEO company, HVAC checklist, med spa checklist, home services tips, law firm local SEO, restaurant checklist, real estate tips. Each has an answer block, takeaways, 3 FAQs and 3 or more internal links.
+- `docs/recovery/07-DAILY-BLOG-PLAN.md`: the daily publish and indexing routine (build, IndexNow, GSC Request indexing for 10 URLs a day), the post template and a 30-day calendar to 28 Dec.
+- `docs/recovery/08-GEO-KIT.md`: brand copy (one sentence plus short and long descriptions), a profile checklist (Bing Webmaster Tools, GBP, LinkedIn, Clutch, GoodFirms, UpCity, DesignRush, Sortlist, Crunchbase, Trustpilot, BBB) and a weekly 10-prompt AI visibility tracker. Baseline: 0 of 10.
+
+### Validation
+- Build OK. Audit of 123 URLs: 0 issues.
+- Keyword map (including scheduled posts): 0 duplicate primaries, 0 overlaps.
+- Scheduled gating checked: today's post returns 200 and tomorrow's returns 404.
+- Mobile (390 px) and desktop: no horizontal overflow on the home, service or pricing answer blocks.

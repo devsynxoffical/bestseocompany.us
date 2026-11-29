@@ -10,6 +10,7 @@ import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { rich } from "@/components/ui/Rich";
+import { AnswerFacts } from "@/components/pages/AnswerFacts";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import { MagneticLink } from "@/components/ui/MagneticLink";
@@ -34,6 +35,40 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 }
 
 const tones = ["var(--lav)", "var(--pink)", "var(--lime)", "var(--taupe)"];
+
+const SERVICE_Q: Record<string, string> = {
+  "seo-packages": "What is included in an SEO package?",
+  "seo-consultant": "What does an SEO consultant do?",
+  "white-label-seo": "What is white label SEO?",
+  "link-building": "What is link building in SEO?",
+  "google-seo": "How do you rank higher on Google?",
+  "answer-engine-optimization": "What is answer engine optimization (AEO)?",
+  "generative-engine-optimization": "What is generative engine optimization (GEO)?",
+};
+/** Direct 50 to 75 word answers (AEO). Written separately so they do not repeat the "explained" copy below. */
+const SERVICE_A: Record<string, string> = {
+  "local-seo": "Local SEO is the work that gets a business into Google's map pack and local results for searches like \"near me\" or a service plus a town. It covers your Google Business Profile, reviews, citations, location and service pages, and local links. Google ranks local results on relevance, distance and prominence, so the work improves the first and third.",
+  "technical-seo": "Technical SEO makes sure search engines can crawl, render and index your site, and that pages load fast on phones. It covers site structure, internal links, redirects, canonical tags, sitemaps, Core Web Vitals, JavaScript rendering and structured data. When it is broken, good content does not rank; when it is fixed, every other SEO task works better.",
+  "google-seo": "You rank higher on Google by matching what searchers want better than the pages above you. That means one clear page per topic with a direct answer, fast and crawlable pages, links from relevant sites, and for local searches a complete Google Business Profile with steady reviews. Most sites gain the most from fixing technical issues and thin pages first.",
+  "link-building": "Link building is earning links from other websites to yours. Google treats relevant links from trusted sites as votes of confidence, so they help pages rank. Safe link building means links from real sites in your industry or area, through digital PR, useful content, partnerships and local sponsorships, never bought link packages from sites that exist only to sell links.",
+  "google-business-profile-seo": "Google Business Profile SEO is optimizing your free Google listing so it shows in the map pack and Google Maps. It covers the right primary and secondary categories, service areas, services, hours, photos, posts, questions and reviews. For most local businesses the profile brings more calls than the website, so it is usually the first thing we fix.",
+  "small-business-seo": "Small business SEO is search optimization sized for smaller budgets and teams. It focuses on the few searches most likely to bring customers: your main services, your town and your brand. The work is usually a Google Business Profile, a page per core service, technical fixes, reviews and local links, with one plain report a month on calls and leads.",
+  "multi-location-seo": "Multi-location SEO helps every branch of a business rank in its own area. Each location needs a verified Google Business Profile, a unique location page with real local detail, consistent name, address and phone data everywhere, and its own reviews. Done well, each location competes in its own map pack instead of the brand competing with itself.",
+  "ecommerce-seo": "E-commerce SEO gets category and product pages ranking for the searches shoppers use before they buy. It covers site structure and faceted navigation, category copy, product titles and descriptions, product schema, duplicate content from variants, page speed and links. Category pages usually win the biggest searches, so they come first, then products and buying guides.",
+  "shopify-seo": "Shopify SEO fixes the parts of Shopify that hold stores back in Google: duplicate collection and product URLs, thin collection pages, slow apps and themes, missing structured data and weak internal linking. It then builds collection copy, product content and links. Shopify handles the basics well, so the gains come from structure, content and speed.",
+  "enterprise-seo": "Enterprise SEO is search optimization for large sites with thousands of pages, many teams and complex technology. It focuses on templates rather than single pages, crawl budget, international and multi-brand setups, governance so releases do not break SEO, and reporting tied to revenue. The work is as much process and stakeholder management as it is optimization.",
+  "answer-engine-optimization": "Answer engine optimization (AEO) is shaping your content so Google AI Overviews, featured snippets, voice assistants and AI chat tools use it as the answer. It means question-based headings, a direct 40 to 80 word answer at the top, clear facts, FAQ and Organization schema, and pages that are easy to crawl. It builds on SEO rather than replacing it.",
+  "generative-engine-optimization": "Generative engine optimization (GEO) is the work that gets your brand mentioned and cited in answers from ChatGPT, Gemini, Perplexity and Copilot. AI tools favor brands they can confirm across many sources, so GEO combines quotable content on your site with consistent profiles, reviews, directory listings and mentions elsewhere. Bing indexing matters because ChatGPT search relies on it.",
+  "seo-packages": "An SEO package is a monthly plan with set deliverables. A good one lists exactly what you get: an audit and keyword plan, technical fixes, a number of new or improved pages, link building, Google Business Profile work for local businesses, and a monthly report on rankings, calls and leads. Compare packages on deliverables and contract terms, not the price alone.",
+  "seo-consultant": "An SEO consultant reviews your site and search performance, finds what is holding you back and tells your team what to fix and in what order. Consultants run audits, keyword and competitor research, technical reviews and content plans, and they train in-house teams. Unlike a full agency retainer, your team or developers usually do the hands-on work.",
+  "white-label-seo": "White label SEO is SEO work done by one company and sold by an agency under its own brand. The agency keeps the client relationship and pricing; the white label partner does the audits, content, technical fixes, links and reports, branded as the agency's. It lets marketing and web agencies offer SEO without hiring a full in-house team.",
+};
+const SERVICE_EXTRA: Record<string, string> = {
+  "local-seo": "See the step-by-step version in [How to Rank in the Google Map Pack](/blog/how-to-rank-in-google-map-pack), or find your state on our [locations page](/locations).",
+  "small-business-seo": "Not sure it is worth it? Read [how long SEO takes for a small business](/blog/how-long-does-seo-take).",
+  "answer-engine-optimization": "Looking for an agency that specializes in AEO and GEO? Our partner [RankEmpire](https://www.rankempire.us/) focuses on AI search visibility.",
+  "generative-engine-optimization": "Looking for an agency that specializes in GEO and AEO? Our partner [RankEmpire](https://www.rankempire.us/) focuses on AI search visibility.",
+};
 
 export default async function ServicePageView({ params }: Params) {
   const p = getService((await params).slug);
@@ -76,6 +111,20 @@ export default async function ServicePageView({ params }: Params) {
             </div>
           </div>
         }
+      />
+
+      <AnswerFacts
+        q={SERVICE_Q[p.slug] ?? `What is ${p.name.toLowerCase().includes("seo") ? p.name : `${p.name} for SEO`}?`}
+        a={`${SERVICE_A[p.slug] ?? p.whatItIs[0].replace(/\[([^\]]+)\]\([^)]+\)/g, "$1").split(". ").slice(0, 2).join(". ").replace(/\.?$/, ".")} Best SEO Company ${p.slug === "seo-packages" ? "plans are $1,500 a month (Starter) and $3,500 a month (Growth), with custom Scale plans" : "plans start at $1,500 a month"}, month to month after a 90-day start.`}
+        extra={SERVICE_EXTRA[p.slug]}
+        facts={[
+          { k: "Who it's for", v: p.whoFor[0] },
+          { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
+          { k: "Deliverables", v: p.deliverables.slice(0, 3).map((d) => d.title).join(", ") },
+          { k: "We report on", v: p.metrics.slice(0, 3).join(", ") },
+          { k: "Contract", v: "90-day start, then month to month" },
+          { k: "Proof", v: "Real Search Console case studies", href: "/results" },
+        ]}
       />
 
       <section className="block" style={{ paddingTop: 40 }}>

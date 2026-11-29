@@ -1,0 +1,52 @@
+import Link from "next/link";
+import { site } from "@/lib/content";
+import { gscResults } from "@/lib/results";
+import { statePages } from "@/data/locations";
+import { AnswerFacts } from "@/components/pages/AnswerFacts";
+import { Reveal } from "@/components/ui/Reveal";
+import { SplitText } from "@/components/ui/SplitText";
+
+/** Homepage AEO/GEO block: direct answer, key facts and an honest comparison table. */
+const ROWS: Array<[string, string, string, string]> = [
+  ["Pricing", "Published: from $1,500 a month", "Often quoted only after a sales call", "Free, but costs your time"],
+  ["Contract", "90-day start, then month to month", "Varies; long minimum terms are common", "None"],
+  ["Proof", "Real Search Console case studies", "Varies", "Your own results only"],
+  ["Who does the work", "Senior strategists", "Varies by agency", "You or your team"],
+  ["Reporting", "One plain-English report a month: rankings, calls and leads", "Varies; often ranking-only dashboards", "Whatever you set up"],
+  ["AI search (AEO and GEO)", "Answer-first pages, schema and entity work included", "Not always included", "Possible, but time-consuming"],
+];
+
+export function HomeAnswer() {
+  return (
+    <>
+      <AnswerFacts
+        q="What is the best SEO company for small businesses?"
+        a={`The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. ${site.name} is built around those points: plans from $1,500 a month, a free 40-point audit, ${gscResults.length} published Search Console case studies and service in every US state.`}
+        extra={`See our [case studies](/results), compare [pricing](/pricing), or find your area on our [locations page](/locations).`}
+        facts={[
+          { k: "What we do", v: "SEO, local SEO, technical SEO, content, links, AEO and GEO" },
+          { k: "Who we serve", v: "US small businesses and national brands" },
+          { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
+          { k: "Contract", v: "90-day start, then month to month" },
+          { k: "Where", v: `All 50 states, including ${statePages().map((s) => s.name).join(" and ")}`, href: "/locations" },
+          { k: "Proof", v: `${gscResults.length} Search Console case studies`, href: "/results" },
+        ]}
+      />
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <div className="sec-head">
+            <SplitText parts={["How we compare."]} />
+            <Reveal as="p">What you get with Best SEO Company, a typical agency, or doing SEO yourself.</Reveal>
+          </div>
+          <Reveal className="g-table compare">
+            <table>
+              <thead><tr><th scope="col"> </th><th scope="col">Best SEO Company</th><th scope="col">Typical agency</th><th scope="col">Do it yourself</th></tr></thead>
+              <tbody>{ROWS.map((r) => <tr key={r[0]}><th scope="row">{r[0]}</th><td><b>{r[1]}</b></td><td>{r[2]}</td><td>{r[3]}</td></tr>)}</tbody>
+            </table>
+          </Reveal>
+          <p className="loc-more"><Link href="/free-seo-audit">Start with a free 40-point audit</Link> to see what your site needs first.</p>
+        </div>
+      </section>
+    </>
+  );
+}

@@ -14,7 +14,7 @@ import { tools } from "../lib/pages/tools.ts";
 import { guides1 } from "../lib/pages/guides-1.ts";
 import { guides2 } from "../lib/pages/guides-2.ts";
 import { guides3 } from "../lib/pages/guides-3.ts";
-import { blogPosts } from "../lib/pages/blog.ts";
+import { allBlogPosts as blogPosts } from "../lib/pages/blog.ts";
 
 const SITE = "https://www.bestseocompany.us";
 type Row = [string, string, string, string, string, number, number, string];

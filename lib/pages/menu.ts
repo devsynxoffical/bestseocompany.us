@@ -48,7 +48,7 @@ const svc = (slug: string): MenuLink => {
 
 /** Industry links, grouped into four balanced columns of five. */
 const IND_GROUPS: { title: string; tone: string; items: [string, string, MenuIconName][] }[] = [
-  { title: "Home services", tone: "var(--lime)", items: [["contractor-seo", "Contractors", "hammer"], ["plumber-seo", "Plumbers", "drop"], ["roofing-seo", "Roofers", "roof"], ["hvac-seo", "HVAC", "snow"], ["electrician-seo", "Electricians", "bolt"]] },
+  { title: "Home services", tone: "var(--lime)", items: [["contractor-seo", "Contractors", "hammer"], ["plumber-seo", "Plumbers", "drop"], ["hvac-seo", "HVAC", "snow"], ["electrician-seo", "Electricians", "bolt"], ["landscaping-seo", "Landscapers", "leaf"]] },
   { title: "Health", tone: "var(--pink)", items: [["dental-seo", "Dentists", "tooth"], ["medical-seo", "Doctors and clinics", "cross"], ["chiropractor-seo", "Chiropractors", "spine"], ["med-spa-seo", "Med spas", "leaf"], ["veterinary-seo", "Veterinarians", "paw"]] },
   { title: "Legal and finance", tone: "var(--lav)", items: [["law-firm-seo", "Law firms", "scale"], ["personal-injury-seo", "Personal injury", "shield"], ["car-accident-lawyer-seo", "Car accident lawyers", "car"], ["accountant-seo", "Accountants", "calc"], ["insurance-agency-seo", "Insurance agencies", "umbrella"]] },
   { title: "Local business", tone: "var(--taupe)", items: [["restaurant-seo", "Restaurants", "fork"], ["real-estate-seo", "Real estate", "house"], ["auto-repair-seo", "Auto repair", "wrench"], ["hotel-seo", "Hotels", "bed"], ["saas-seo", "SaaS", "cloud"]] },
