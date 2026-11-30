@@ -11,6 +11,10 @@ import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { AuditTool } from "@/components/pages/AuditTool";
 import { ReportForm } from "@/components/pages/ReportForm";
+import { RoiCalculator } from "@/components/pages/RoiCalculator";
+import { SnippetPreview } from "@/components/pages/SnippetPreview";
+import { MagneticLink } from "@/components/ui/MagneticLink";
+import { rich } from "@/components/ui/Rich";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import type { LeadType } from "@/lib/lead";
@@ -52,13 +56,15 @@ export default async function ToolPageView({ params }: Params) {
     <div className="tool-hub">
       {others.map((t, i) => (
         <Link key={t.slug} href={`/tools/${t.slug}`} className="tool-tile" style={{ ["--tc" as string]: tones[i % 4] }} data-cursor="Open">
-          <span className="tool-mode">{t.mode === "live" ? "● Live tool" : "✉ Free report"}</span>
+          <span className="tool-mode">{t.mode === "report" ? "✉ Free report" : "● Live tool"}</span>
           <b>{t.name}</b>
           <span>{t.intro.split(". ")[0]}.</span>
           <i aria-hidden="true">↗</i>
         </Link>
       ))}
     </div>
+  ) : p.mode === "calc" ? (
+    p.widget === "roi" ? <RoiCalculator /> : <SnippetPreview />
   ) : p.mode === "live" ? (
     <AuditTool />
   ) : report ? (
@@ -79,13 +85,15 @@ export default async function ToolPageView({ params }: Params) {
             description: p.metaDescription,
             ...(isHub ? {} : { applicationCategory: "BusinessApplication", operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
             publisher: { "@id": ORG_ID },
+            ...(p.updated ? { dateModified: p.updated } : {}),
           },
         ]}
       />
-      <PageHero crumbs={crumbs} eyebrow={isHub ? "Free SEO tools" : p.mode === "live" ? "Free tool · runs instantly" : "Free tool · report by email"} h1={p.h1} intro={p.intro} color={p.color} wide />
+      <PageHero crumbs={crumbs} eyebrow={isHub ? "Free SEO tools" : p.mode === "report" ? "Free tool · report by email" : "Free tool · runs instantly"} h1={p.h1} intro={p.intro} color={p.color} wide actions={p.mode === "calc" ? <MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink> : undefined} />
       <section className="tool-stage">
         <div className="wrap">
           <Reveal className="tool-box" style={{ ["--pc" as string]: `var(--${p.color})` }}>{toolUi}</Reveal>
+          {p.updated && <span className="tool-updated">Updated <time dateTime={p.updated}>{new Date(`${p.updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time></span>}
         </div>
       </section>
 
@@ -138,13 +146,21 @@ export default async function ToolPageView({ params }: Params) {
           {p.explainer.map((b) => (
             <Reveal key={b.heading} className="prose-block">
               <h2>{b.heading}</h2>
-              {b.paragraphs.map((t) => <p key={t.slice(0, 24)}>{t}</p>)}
+              {b.paragraphs.map((t) => <p key={t.slice(0, 24)}>{rich(t)}</p>)}
             </Reveal>
           ))}
         </div>
       </section>
 
       <FaqAccordion faqs={p.faqs} heading={`${p.name} questions.`} />
+      {p.mode === "calc" && (
+        <section className="block" style={{ paddingTop: 24 }}>
+          <div className="wrap" style={{ display: "flex", flexWrap: "wrap", gap: 16, alignItems: "center" }}>
+            <MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink>
+            <Link href="/pricing" className="btn ghost">See SEO pricing</Link>
+          </div>
+        </section>
+      )}
       <RelatedLinks heading="Keep going" items={related} />
     </main>
   );

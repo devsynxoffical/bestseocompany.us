@@ -193,23 +193,18 @@ export function AboutBento() {
 
             <div className="tile t-ship">
               <div>
-                <h3>Pages ranked</h3>
-                <p>On page one of Google for our clients.</p>
+                <h3>Websites optimized</h3>
+                <p>Across local, ecommerce, SaaS and publishing.</p>
               </div>
-              <div className="num"><CountUp to={4800} separator /><em>+</em></div>
+              <div className="num"><CountUp to={200} /><em>+</em></div>
             </div>
 
             <div className="tile t-lang">
-              <span className="label">Where client leads come from</span>
-              <div className="lbars" ref={bars}>
-                {leadSources.map((s) => (
-                  <div key={s.label}>
-                    <small>{s.label} <b>{s.value}%</b></small>
-                    <div className="tr"><i style={{ ["--v" as string]: `${s.value}%` }} /></div>
-                  </div>
-                ))}
-              </div>
-              <p style={{ fontSize: 13, marginTop: 14 }}>Example split across client accounts.</p>
+              <span className="label">Where we help you show up</span>
+              <ul className="lchan">
+                {leadSources.map((s) => <li key={s.label}>{s.label}</li>)}
+              </ul>
+              <p style={{ fontSize: 13, marginTop: 14 }}>Every plan covers Google, Maps, Bing and AI search.</p>
             </div>
 
             <div className="tile t-proc">

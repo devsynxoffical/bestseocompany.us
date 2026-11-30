@@ -1,4 +1,4 @@
-/* Proof Loop section: standalone styles (from www.rankempire.us). No framework needed. */
+/* Proof Loop section: standalone styles. No framework needed. */
 .pmq{--pmq-bg:#0b0b0e;--pmq-accent:#ff8a7a;--pmq-muted:#a3a3a8;--pmq-max:1240px;--pmq-gut:clamp(16px,4vw,40px);
   position:relative;background:var(--pmq-bg);color:#fff;padding:clamp(70px,8vw,110px) 0 clamp(60px,7vw,90px);overflow:hidden;border-top:1px solid rgba(255,255,255,.06);
   font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}

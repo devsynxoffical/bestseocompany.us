@@ -81,7 +81,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "HVAC SEO Checklist: 15 Fixes for More Service Calls",
     seoTitle: "HVAC SEO Checklist: 15 Fixes for More Service Calls",
     metaDescription:
-      "An HVAC SEO checklist for heating and cooling companies: Google Business Profile, service pages for repair and installs, seasonal content, reviews and tracking.",
+      "An HVAC SEO checklist for heating and cooling companies: Google Business Profile, repair and install pages, seasonal content, reviews and tracking.",
     primaryKeyword: "hvac seo checklist",
     excerpt: "A practical checklist for HVAC companies: what to fix so you show up when the AC dies in July or the furnace fails in January.",
     date: "2026-11-30",
@@ -202,6 +202,10 @@ export const allBlogPosts: BlogPost[] = [
           "Track online bookings and calls by treatment each month.",
         ],
       },
+      {
+        heading: "Related health practices",
+        paragraphs: ["The same treatment-page approach works for other health and wellness practices. See our pages on [SEO for therapists](/industries/therapist-seo) and [chiropractor SEO](/industries/chiropractor-seo)."],
+      },
     ],
     faqs: [
       { q: "How long does med spa SEO take?", a: "Profile and review work can improve map pack visibility within weeks. Treatment pages usually take three to six months to rank steadily, longer in busy cities." },
@@ -215,7 +219,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "Home Services SEO: 12 Steps to More Booked Jobs",
     seoTitle: "Home Services SEO: 12 Steps to More Booked Jobs",
     metaDescription:
-      "Home services SEO in 12 steps: Google Business Profile, service and town pages, reviews, speed and tracking for plumbers, electricians, HVAC and contractors.",
+      "Home services SEO in 12 steps: Google Business Profile, service and town pages, reviews, speed and tracking for plumbers, electricians and HVAC.",
     primaryKeyword: "home services seo tips",
     excerpt: "Twelve steps that work for almost every home service business, from plumbers to painters.",
     date: "2026-12-02",
@@ -262,7 +266,7 @@ export const allBlogPosts: BlogPost[] = [
       },
       {
         heading: "Trade-specific guides",
-        paragraphs: ["Each trade has its own searches and seasons. See our guides for [plumbers](/blog/plumber-seo-checklist) and [HVAC companies](/blog/hvac-seo-checklist), and our pages on [contractor SEO](/industries/contractor-seo) and [electrician SEO](/industries/electrician-seo)."],
+        paragraphs: ["Each trade has its own searches and seasons. See our guides for [plumbers](/blog/plumber-seo-checklist) and [HVAC companies](/blog/hvac-seo-checklist), and our pages on [contractor SEO](/industries/contractor-seo), [electrician SEO](/industries/electrician-seo) and [moving company SEO](/industries/moving-company-seo)."],
       },
     ],
     faqs: [
@@ -277,7 +281,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "Local SEO for Law Firms: How to Win the Map Pack",
     seoTitle: "Local SEO for Law Firms: How to Win the Map Pack",
     metaDescription:
-      "Local SEO for law firms: Google Business Profile for each office, practice area and city pages, reviews within bar rules, legal directories and tracking signed cases.",
+      "Local SEO for law firms: a Google Business Profile per office, practice area and city pages, reviews within bar rules and tracking signed cases.",
     primaryKeyword: "law firm local seo",
     excerpt: "How law firms show up in Google Maps for the practice areas and cities they serve, while staying inside bar advertising rules.",
     date: "2026-12-03",
@@ -399,7 +403,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "Real Estate SEO: 12 Tips for Agents and Brokers",
     seoTitle: "Real Estate SEO: 12 Tips for Agents and Brokers",
     metaDescription:
-      "Real estate SEO tips for agents and brokers: neighborhood pages, Google Business Profile, reviews, schema, listing content and local links that bring leads.",
+      "Real estate SEO tips for agents and brokers: neighborhood pages, Google Business Profile, reviews, schema and local links that bring leads.",
     primaryKeyword: "real estate seo tips",
     excerpt: "Twelve practical ways agents and brokers can win local searches that portals usually dominate.",
     date: "2026-12-05",
@@ -453,7 +457,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "How to Rank in the Google Map Pack: 12 Steps for Local Businesses",
     seoTitle: "How to Rank in the Google Map Pack: 12 Steps",
     metaDescription:
-      "How to rank in the Google map pack: the three factors Google says it uses (relevance, distance, prominence) and 12 steps to move your business into the top 3.",
+      "How to rank in the Google map pack: the three factors Google uses (relevance, distance, prominence) and 12 steps to move into the top 3.",
     primaryKeyword: "how to rank in google map pack",
     excerpt:
       "The map pack decides most local calls. Here is how Google ranks it, in its own words, and the 12 steps that move a business into the top three.",
@@ -557,7 +561,7 @@ export const allBlogPosts: BlogPost[] = [
     title: "Dental SEO Checklist: 18 Fixes That Bring More Patients",
     seoTitle: "Dental SEO Checklist: 18 Fixes for More Patients",
     metaDescription:
-      "A dental SEO checklist for practices: Google Business Profile, treatment pages, reviews handled within patient privacy rules, technical basics and tracking.",
+      "A dental SEO checklist: Google Business Profile, treatment pages, reviews handled within patient privacy rules, technical basics and tracking.",
     primaryKeyword: "dental seo checklist",
     excerpt:
       "A practical checklist for dental practices: what to fix in your Google profile, on your website and in your reviews to win more new patients from search.",

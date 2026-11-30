@@ -1,5 +1,6 @@
 import { site } from "@/lib/content";
 import type { FAQ } from "./types";
+import { plain } from "@/components/ui/Rich";
 
 export const ORG_ID = `${site.url}/#organization`;
 
@@ -12,7 +13,7 @@ export const breadcrumbSchema = (items: Array<{ name: string; path: string }>) =
 export const faqSchema = (faqs: FAQ[]) => ({
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  mainEntity: faqs.map((f) => ({ "@type": "Question", name: plain(f.q), acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
 });
 
 export const serviceSchema = (opts: { name: string; description: string; path: string; serviceType: string; audience?: string }) => ({

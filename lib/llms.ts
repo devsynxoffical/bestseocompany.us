@@ -9,6 +9,8 @@ import { caseStudies } from "@/lib/case-studies";
 
 const u = (p: string) => `${site.url}${p}`;
 const first = (s: string) => s.split(". ")[0].replace(/\.$/, "") + ".";
+/** Turns [label](/path) markup into "label (absolute URL)" so the text reads cleanly. */
+const clean = (s: string) => s.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (_, l, p) => `${l} (${u(p)})`).replace(/\[([^\]]+)\]\((https:\/\/[^)\s]+)\)/g, "$1 ($2)");
 
 /** llms.txt: a concise, link-first map of the site for AI assistants (llmstxt.org format). */
 export function buildLlmsTxt() {
@@ -34,6 +36,10 @@ export function buildLlmsTxt() {
     `- How much does local SEO cost? See ${u("/services/local-seo")}`,
     `- SEO for plumbers: ${u("/industries/plumber-seo")} and the 21-fix checklist ${u("/blog/plumber-seo-checklist")}`,
     `- SEO for contractors: ${u("/industries/contractor-seo")}`,
+    `- SEO vs PPC, which is better? See ${u("/guides/seo-vs-ppc")}`,
+    `- Should I hire in-house SEO or an agency? See ${u("/guides/in-house-seo-vs-agency")}`,
+    `- Is SEO worth it for my business? Calculate it with ${u("/tools/seo-roi-calculator")}`,
+    `- How to choose an SEO company? See ${u("/blog/how-to-choose-an-seo-company")}`,
     "",
   );
   lines.push("## Services", ...servicePages.map((p) => `- [${p.name}](${u(`/services/${p.slug}`)}): ${first(p.intro)}`), "");
@@ -49,28 +55,32 @@ export function buildLlmsTxt() {
   lines.push("", "## Free tools", ...toolPages.map((p) => `- [${p.name}](${u(`/tools/${p.slug}`)}): ${first(p.intro)}`), "");
   lines.push("## Guides", ...guidePages.map((p) => `- [${p.question}](${u(`/guides/${p.slug}`)}): ${p.answer}`), "");
   lines.push("## Blog", ...blogPosts.map((p) => `- [${p.title}](${u(`/blog/${p.slug}`)}): ${p.excerpt}`), "");
-  lines.push("## Optional", `- [Full content for LLMs](${u("/llms-full.txt")}): every guide, blog post, service and industry page as plain text`, `- [XML sitemap](${u("/sitemap.xml")})`, "");
+  lines.push("## Optional", `- [Full content for LLMs](${u("/llms-full.txt")}): every guide, blog post, free tool, service and industry page as plain text`, `- [XML sitemap](${u("/sitemap.xml")})`, "");
   return lines.join("\n");
 }
 
 const sec = (s: GuideSection) =>
-  [`### ${s.heading}`, ...s.paragraphs, ...(s.bullets ?? []).map((b) => `- ${b}`),
+  [`### ${s.heading}`, ...s.paragraphs.map(clean), ...(s.bullets ?? []).map((b) => `- ${clean(b)}`),
     ...(s.table ? [`| ${s.table.head.join(" | ")} |`, `| ${s.table.head.map(() => "---").join(" | ")} |`, ...s.table.rows.map((r) => `| ${r.join(" | ")} |`)] : [])].join("\n\n");
 
 /** llms-full.txt: the full text of the site's main content in Markdown. */
 export function buildLlmsFullTxt() {
   const out: string[] = [buildLlmsTxt(), "---", ""];
   for (const g of guidePages) {
-    out.push(`## ${g.question}`, `URL: ${u(`/guides/${g.slug}`)}`, "", `**Short answer:** ${g.answer}`, "", ...g.keyTakeaways.map((t) => `- ${t}`), "", ...g.sections.map(sec), "", ...g.faqs.map((f) => `**${f.q}** ${f.a}`), "", "---", "");
+    out.push(`## ${g.question}`, `URL: ${u(`/guides/${g.slug}`)} (updated ${g.updated ?? g.published ?? "2026-11-18"})`, "", `**Short answer:** ${g.answer}`, "", ...g.keyTakeaways.map((t) => `- ${t}`), "", ...g.sections.map(sec), "", ...g.faqs.map((f) => `**${f.q}** ${clean(f.a)}`), "", "---", "");
   }
   for (const b of blogPosts) {
-    out.push(`## ${b.title}`, `URL: ${u(`/blog/${b.slug}`)} (published ${b.date})`, "", `**In short:** ${b.answer}`, "", ...b.sections.map(sec), "", ...b.faqs.map((f) => `**${f.q}** ${f.a}`), "", "---", "");
+    out.push(`## ${b.title}`, `URL: ${u(`/blog/${b.slug}`)} (published ${b.date})`, "", `**In short:** ${b.answer}`, "", ...b.sections.map(sec), "", ...b.faqs.map((f) => `**${f.q}** ${clean(f.a)}`), "", "---", "");
+  }
+  for (const p of toolPages) {
+    out.push(`## ${p.name}`, `URL: ${u(`/tools/${p.slug}`)}`, "", p.intro, "", ...(p.answer ? [`**${p.answer.q}** ${p.answer.a}`, ""] : []), ...p.explainer.flatMap((b) => [`### ${b.heading}`, ...b.paragraphs.map(clean)]), "", ...p.faqs.map((f) => `**${f.q}** ${clean(f.a)}`), "", "---", "");
   }
   for (const s of servicePages) {
     out.push(`## ${s.name}`, `URL: ${u(`/services/${s.slug}`)}`, "", s.intro, "", ...s.whatItIs, "", "Deliverables:", ...s.deliverables.map((d) => `- ${d.title}: ${d.body}`), "", ...s.faqs.map((f) => `**${f.q}** ${f.a}`), "", "---", "");
   }
   for (const p of industryPages) {
-    out.push(`## ${p.name} SEO`, `URL: ${u(`/industries/${p.slug}`)}`, "", p.intro, "", "Challenges:", ...p.challenges.map((c) => `- ${c.title}: ${c.body}`), "", "Approach:", ...p.playbook.map((c, i) => `${i + 1}. ${c.title}: ${c.body}`), "", ...(p.compliance ? [`Compliance note: ${p.compliance}`, ""] : []), ...p.faqs.map((f) => `**${f.q}** ${f.a}`), "", "---", "");
+    out.push(`## ${p.name} SEO`, `URL: ${u(`/industries/${p.slug}`)}`, "", p.intro, "", ...(p.answer ? [`**${p.h1}:** ${p.answer}`, ""] : []), ...(p.extraSections ?? []).flatMap((s) => [`### ${s.heading.replace(/\.$/, "")}`, clean(s.body), ...(s.steps ?? []).map((x, i) => `${i + 1}. ${clean(x)}`), ""]), "Challenges:", ...p.challenges.map((c) => `- ${c.title}: ${c.body}`), "", "Approach:", ...p.playbook.map((c, i) => `${i + 1}. ${c.title}: ${c.body}`), "", ...(p.compliance ? [`Compliance note: ${p.compliance}`, ""] : []), ...p.faqs.map((f) => `**${f.q}** ${f.a}`), "", "---", "");
   }
-  return out.join("\n");
+  // Any remaining relative [label](/path) markup becomes "label (absolute URL)".
+  return out.join("\n").replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, (_, l, p) => `${l} (${u(p)})`);
 }

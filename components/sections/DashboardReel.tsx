@@ -13,7 +13,6 @@ export function DashboardReel() {
   const reduced = useReducedMotion();
   const section = useRef<HTMLElement>(null);
   const box = useRef<HTMLDivElement>(null);
-  const bars = useReveal<HTMLDivElement>({ threshold: 0.2, rootMargin: "0px" });
 
   useRafLoop(() => {
     const s = section.current, b = box.current;
@@ -28,7 +27,7 @@ export function DashboardReel() {
         <div className="reel-box" ref={box}>
           <div className="reel-top">
             <h2>Your growth, <em>reported</em> every month.</h2>
-            <span className="label" style={{ color: "#9C9A93" }}>Example client dashboard</span>
+            <span className="label" style={{ color: "#9C9A93" }}>Real client report: <a href="/results/education-website-6-months" style={{ color: "inherit" }}>education website</a></span>
           </div>
           <div className="kpis">
             {dashboard.kpis.map((k) => (
@@ -38,14 +37,6 @@ export function DashboardReel() {
                 <small>{k.delta}</small>
               </div>
             ))}
-          </div>
-          <div>
-            <div className="bars bars-grow" ref={bars} aria-hidden="true">
-              {dashboard.bars.map((h, k) => (
-                <i key={k} style={{ ["--h" as string]: `${h}%`, ["--k" as string]: k }} />
-              ))}
-            </div>
-            <div className="bars-x" aria-hidden="true"><span>JAN</span><span>APR</span><span>JUL</span><span>OCT</span><span>DEC</span></div>
           </div>
         </div>
       </div>

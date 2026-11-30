@@ -66,8 +66,8 @@ const SERVICE_A: Record<string, string> = {
 const SERVICE_EXTRA: Record<string, string> = {
   "local-seo": "See the step-by-step version in [How to Rank in the Google Map Pack](/blog/how-to-rank-in-google-map-pack), or find your state on our [locations page](/locations).",
   "small-business-seo": "Not sure it is worth it? Read [how long SEO takes for a small business](/blog/how-long-does-seo-take).",
-  "answer-engine-optimization": "Looking for an agency that specializes in AEO and GEO? Our partner [RankEmpire](https://www.rankempire.us/) focuses on AI search visibility.",
-  "generative-engine-optimization": "Looking for an agency that specializes in GEO and AEO? Our partner [RankEmpire](https://www.rankempire.us/) focuses on AI search visibility.",
+  "answer-engine-optimization": "Compare tools in [SEO tools to improve AEO](/guides/seo-tools-for-aeo), or read [how to choose an SEO agency for AEO](/guides/choose-seo-agency-for-aeo).",
+  "generative-engine-optimization": "See what to look for in [AI SEO services](/guides/ai-seo-services), or how AI answers treat local firms in [AI Overviews for local businesses](/blog/ai-overviews-local-businesses).",
 };
 
 export default async function ServicePageView({ params }: Params) {

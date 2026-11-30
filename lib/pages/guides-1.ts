@@ -284,6 +284,7 @@ export const guides1: GuidePage[] = [
       "/guides/choose-seo-agency-for-aeo",
       "/services/seo-packages",
       "/services/local-seo",
+      "/guides/in-house-seo-vs-agency",
     ],
   },
 

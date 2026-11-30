@@ -15,7 +15,7 @@ import { SplitText } from "@/components/ui/SplitText";
 
 export const metadata: Metadata = buildMetadata({
   title: "About Us: A US-Based SEO Agency | Best SEO Company",
-  description: "Best SEO Company is a US-based SEO agency helping businesses rank on Google and get cited in AI search, with plain-English reporting and no long-term contracts.",
+  description: "Best SEO Company is a US-based SEO agency helping businesses rank on Google and in AI search, with plain-English reports and no long-term contracts.",
   path: "/about",
 });
 

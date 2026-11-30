@@ -803,7 +803,7 @@ export const industriesB: IndustryPage[] = [
         a: "Yes. Automotive key and fob work is a distinct search market with good margins. People often search by vehicle make, so a page listing the makes you handle helps.",
       },
     ],
-    related: ["home-services-seo", "plumber-seo", "auto-repair-seo"],
+    related: ["home-services-seo", "plumber-seo", "auto-repair-seo", "moving-company-seo"],
   },
   {
     slug: "fence-company-seo",
@@ -1170,7 +1170,7 @@ export const industriesB: IndustryPage[] = [
         a: "Describe facts about the area like housing types, parks, commute times and amenities. Link to school district sites instead of characterizing schools yourself. Avoid describing who the area is good for.",
       },
     ],
-    related: ["insurance-agency-seo", "financial-services-seo", "home-services-seo"],
+    related: ["insurance-agency-seo", "financial-services-seo", "home-services-seo", "moving-company-seo"],
   },
   {
     slug: "yoga-studio-seo",
@@ -1260,7 +1260,7 @@ export const industriesB: IndustryPage[] = [
         a: "The app is fine for booking. The problem is when all your class information lives only there. Keep descriptions and schedules on your own site too.",
       },
     ],
-    related: ["gym-seo", "med-spa-seo", "chiropractor-seo"],
+    related: ["gym-seo", "med-spa-seo", "chiropractor-seo", "therapist-seo"],
   },
   {
     slug: "hair-salon-seo",

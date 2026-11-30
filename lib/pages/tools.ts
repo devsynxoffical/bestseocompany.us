@@ -17,7 +17,7 @@ export const tools: ToolPage[] = [
     ],
     h1: "Free SEO Tools for US Businesses",
     intro:
-      "Four free tools to check how your site is doing in search. The SEO Audit Tool runs right in your browser and checks one page in seconds. The Backlink Checker, Website Traffic Checker, and SEO Rank Checker are free reports our team runs and emails to you.",
+      "Six free tools to check how your site is doing in search. The SEO Audit Tool, SEO ROI Calculator and SERP Snippet Preview Tool run right in your browser. The Backlink Checker, Website Traffic Checker and free SEO ranking tool are reports our team runs and emails to you.",
     color: "lav",
     mode: "live",
     howItWorks: [
@@ -64,7 +64,7 @@ export const tools: ToolPage[] = [
       {
         heading: "Which tool should you start with?",
         paragraphs: [
-          "Start with the SEO Audit Tool if you want a quick look at a page's health. It catches common problems like missing titles, noindex tags, and missing structured data.",
+          "Start with the SEO Audit Tool if you want a quick look at a page's health. It catches common problems like missing titles, noindex tags, and missing structured data. To see where you rank for a keyword, use our [free SEO ranking tool](/tools/seo-rank-checker). To check whether SEO would pay for itself, try the [SEO ROI calculator](/tools/seo-roi-calculator), and to test titles and descriptions before publishing, use the [SERP snippet preview tool](/tools/serp-snippet-preview).",
           "Use the backlink, traffic, and rank reports when you want a wider view. They show who links to you, how much search traffic you may get, and where your keywords rank on Google.",
         ],
       },
@@ -492,5 +492,135 @@ export const tools: ToolPage[] = [
     ],
     related: ["website-traffic-checker", "seo-audit-tool", "services/local-seo"],
     answer: { q: "How do I check where my site ranks on Google?", a: "Enter your website and the keywords you care about, and the free rank checker sends a report on where your pages rank in Google for each one. For ongoing tracking of your own site, Google Search Console shows average position for every query you appear for." },
+  },
+  {
+    slug: "seo-roi-calculator",
+    name: "SEO ROI Calculator",
+    title: "SEO ROI Calculator: Is SEO Worth It for You?",
+    metaDescription:
+      "Free SEO ROI calculator. Enter your traffic, conversion rate, close rate and customer value to see leads, revenue, ROI and your break-even point.",
+    primaryKeyword: "seo roi calculator",
+    secondaryKeywords: ["seo return on investment calculator", "calculate seo roi", "is seo worth it"],
+    h1: "SEO ROI Calculator",
+    intro:
+      "Work out whether SEO pays for itself with your own numbers. Enter your monthly organic visits, conversion rate, close rate, customer value, margin and SEO cost. The calculator shows leads, customers, revenue, ROI and how many customers you need to break even.",
+    color: "lime",
+    mode: "calc",
+    widget: "roi",
+    updated: "2026-11-30",
+    answer: {
+      q: "How do you calculate SEO ROI?",
+      a: "SEO ROI is gross profit from organic customers, minus what you spend on SEO, divided by what you spend on SEO. Multiply monthly organic visits by your conversion rate and close rate to get customers, multiply by average revenue and margin to get gross profit, then compare that with your monthly SEO cost.",
+    },
+    howItWorks: [
+      { title: "Enter your traffic and rates", body: "Use monthly organic visits from Google Analytics, your visit to lead conversion rate and the share of leads you turn into customers." },
+      { title: "Add your customer value and cost", body: "Enter average revenue per customer, your gross margin and what you pay for SEO each month." },
+      { title: "Read your ROI", body: "The calculator updates as you type: leads, customers, revenue, gross profit, ROI and the number of customers needed to cover the SEO cost." },
+    ],
+    whatYouGet: [
+      { title: "Leads per month", body: "Organic visits multiplied by your conversion rate. This is the number of calls, forms or bookings SEO brings in." },
+      { title: "New customers", body: "Leads multiplied by your close rate, so you see paying customers rather than inquiries." },
+      { title: "Monthly revenue", body: "New customers multiplied by average revenue per customer." },
+      { title: "Gross profit", body: "Revenue after your cost of delivering the work, using your gross margin." },
+      { title: "ROI percentage", body: "Gross profit minus SEO cost, divided by SEO cost. Above 0% means SEO more than pays for itself that month." },
+      { title: "Break-even customers", body: "How many new customers a month cover the SEO cost. Often the most useful number for a small business owner." },
+    ],
+    explainer: [
+      {
+        heading: "The SEO ROI formula",
+        paragraphs: [
+          "Customers = monthly organic visits x conversion rate x close rate. Gross profit = customers x average revenue per customer x gross margin. ROI = (gross profit - SEO cost) / SEO cost x 100.",
+          "Use gross profit, not revenue. A $1,000 job with a 50% margin earns $500 toward the cost of SEO, not $1,000.",
+        ],
+      },
+      {
+        heading: "A worked example",
+        paragraphs: [
+          "These are example inputs, not a forecast. A business gets 1,000 organic visits a month, converts 3% into leads (30 leads) and closes 25% of them (7.5 customers). At $1,000 average revenue that is $7,500 in revenue, and at a 50% margin, $3,750 in gross profit.",
+          "With SEO at $1,500 a month, profit after the SEO cost is $2,250 and ROI is 150%. The break-even point is 3 customers a month. Our own plans start at $1,500 a month, which is why that is the default cost. See [our pricing](/pricing).",
+        ],
+      },
+      {
+        heading: "How to improve your SEO ROI",
+        paragraphs: [
+          "Raise traffic by ranking more service and location pages for searches with buyer intent. Raise conversion with a clear call to action, a phone number at the top on mobile and fast pages. Raise close rate by answering price, timeline and trust questions on the page before the call.",
+          "SEO takes time, so judge ROI over 6 to 12 months, not the first month. Track calls and forms by landing page in Google Analytics so the inputs come from real data. Our [small business SEO service](/services/small-business-seo) is built around those numbers, and you can check your current pages with the [free SEO audit tool](/tools/seo-audit-tool).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is a good ROI for SEO?", a: "Any ROI above 0% means SEO more than pays for itself that month. What counts as good depends on your margin and how long a customer stays with you. A business with repeat customers can accept a lower first-month ROI, because each customer keeps buying after the first job." },
+      { q: "How long does it take to see a return from SEO?", a: "Google Business Profile and technical fixes can bring calls within weeks. New pages usually take three to six months to rank steadily, longer in busy markets. That is why it makes sense to measure SEO ROI over 6 to 12 months rather than judge it on the first month of work." },
+      { q: "Where do I find my conversion rate and organic visits?", a: "Google Analytics shows organic visits under traffic acquisition, filtered to organic search. Your conversion rate is the number of calls, forms and bookings from organic visitors divided by organic visits. If you do not track calls yet, set up call tracking first so the calculator uses real numbers." },
+      { q: "Should I use revenue or profit to calculate SEO ROI?", a: "Use gross profit. Revenue overstates the return because part of every sale pays for materials, labor or stock. This calculator multiplies revenue by your gross margin before comparing it with your SEO cost, so the ROI it shows is closer to what actually reaches your business." },
+      { q: "Does the calculator include customer lifetime value?", a: "It uses average revenue per customer, so you can enter the value of one job or the value of a customer over their lifetime. If customers come back every year, enter their total expected spend. Be consistent, and use the same figure when you compare SEO with paid ads." },
+      { q: "Is SEO cheaper than paid ads over time?", a: "Often, because you do not pay for each click. Ads stop the day you stop paying, while pages that rank keep bringing visits. Many businesses use both: ads for leads right away and SEO for lower cost leads over time. Read our guide to [SEO vs PPC](/guides/seo-vs-ppc) for a full comparison." },
+    ],
+    related: ["seo-audit-tool", "seo-rank-checker", "services/small-business-seo", "services/seo-packages"],
+  },
+  {
+    slug: "serp-snippet-preview",
+    name: "SERP Snippet Preview Tool",
+    title: "SERP Snippet Preview Tool: Title and Meta Checker",
+    metaDescription:
+      "Free SERP snippet preview tool. See how your title tag and meta description look in Google, with character and pixel counts that show what gets cut off.",
+    primaryKeyword: "serp snippet preview tool",
+    secondaryKeywords: ["title tag length checker", "meta description length checker", "google snippet preview"],
+    h1: "SERP Snippet Preview Tool",
+    intro:
+      "See how a page will look in Google before you publish it. Type your title tag and meta description and the preview updates as you go, with character counts and estimated pixel widths that show when Google will cut the text off.",
+    color: "pink",
+    mode: "calc",
+    widget: "snippet",
+    updated: "2026-11-30",
+    answer: {
+      q: "How long should a title tag and meta description be?",
+      a: "Keep title tags to about 60 characters and meta descriptions to about 155. Google actually cuts titles at around 600 pixels and descriptions at around 920 pixels on desktop, so wide letters run out sooner. Put the main keyword first and make the description promise a concrete benefit.",
+    },
+    howItWorks: [
+      { title: "Paste your URL", body: "The preview shows the site and folder path the way Google prints it above the title." },
+      { title: "Write your title and description", body: "Type or paste the title tag and meta description you plan to use." },
+      { title: "Fix what gets cut off", body: "The tool flags text likely to be truncated so you can move the important words to the front." },
+    ],
+    whatYouGet: [
+      { title: "Live desktop preview", body: "Your snippet in Google's fonts and colors, updated on every keystroke." },
+      { title: "Character counts", body: "Title and description length against the 60 and 155 character guides we use on every page." },
+      { title: "Pixel width estimate", body: "Measured in the browser with the same font sizes Google uses, because Google cuts by width, not characters." },
+      { title: "Truncation warning", body: "A clear flag when the text is likely to end in an ellipsis." },
+      { title: "URL breadcrumb", body: "The domain and path shown the way searchers see it." },
+      { title: "No sign-up", body: "Runs entirely in your browser. Nothing you type is sent to us." },
+    ],
+    explainer: [
+      {
+        heading: "Why snippet length matters",
+        paragraphs: [
+          "The title and description are your ad in the search results. A title cut off before the keyword or the brand loses clicks, and a description that ends mid-sentence looks careless. Writing to fit means searchers see the full promise.",
+          "Google rewrites some titles and descriptions when it thinks they do not match the page. Writing a title that matches the H1 and a description that summarizes the page lowers the chance of a rewrite.",
+        ],
+      },
+      {
+        heading: "How to write a title tag that gets clicks",
+        paragraphs: [
+          "Start with the exact phrase people search, then add what makes your page the better click: a location, a price signal, a free offer or the year for time-sensitive topics. Keep the brand short and at the end, or drop it on long titles.",
+          "Write one unique title per page. Duplicate titles make Google guess which page to show. Our [free SEO audit tool](/tools/seo-audit-tool) flags duplicate and missing titles across a page, and our [technical SEO service](/services/technical-seo) fixes them site-wide.",
+        ],
+      },
+      {
+        heading: "How to write a meta description",
+        paragraphs: [
+          "Summarize the page in one or two short sentences, include the main keyword once and end with a reason to click, such as same-day service or a free quote. Google bolds words that match the search, which helps the snippet stand out.",
+          "For local service pages, mention the town and the service. For guides, promise the answer. For more on what makes pages rank, read [how to improve SEO](/guides/how-to-improve-seo).",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is the ideal title tag length?", a: "About 50 to 60 characters fits on most desktop results. Google cuts titles at roughly 600 pixels, so a title full of wide letters such as W and M runs out sooner than one with narrow letters. Use the preview to check the actual width rather than counting characters alone." },
+      { q: "What is the ideal meta description length?", a: "About 120 to 155 characters. Google cuts descriptions at roughly 920 pixels on desktop and shows less on some mobile results. Put the most important point in the first 100 characters so it survives on every device, and treat anything after that as a bonus." },
+      { q: "Why does Google show a different title from mine?", a: "Google rewrites titles it considers too long, stuffed with keywords or not a good match for the page. It often uses the H1 or anchor text from links instead. Writing a concise title that matches the page heading is the best way to keep the title you wrote." },
+      { q: "Does the meta description affect rankings?", a: "Not directly. Google has said the meta description is not a ranking factor. It does affect how many people click your result, and clicks are the reason to rank in the first place. A clear description that matches the search can win clicks from results above yours." },
+      { q: "Is this tool accurate for mobile results?", a: "The preview shows desktop sizes, which are the most common limit to write for. Mobile results wrap text over more lines and can show a little more or less depending on the device. If a title and description fit the desktop preview, they will usually read well on mobile too." },
+      { q: "Is my text sent anywhere?", a: "No. The SERP snippet preview tool runs entirely in your browser. Nothing you type is stored or sent to our servers, so you can safely test titles and descriptions for pages that are not published yet, including pages for clients or new products." },
+    ],
+    related: ["seo-audit-tool", "seo-rank-checker", "services/technical-seo"],
   },
 ];

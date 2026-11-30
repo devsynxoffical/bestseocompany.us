@@ -521,4 +521,180 @@ export const industriesD: IndustryPage[] = [
     ],
     related: ["contractor-seo", "real-estate-seo", "home-services-seo"],
   },
+  {
+    slug: "therapist-seo",
+    name: "Therapists",
+    audience: "therapists and counseling practices",
+    title: "SEO for Therapists: Get Found by New Clients",
+    metaDescription:
+      "SEO for therapists: rank for \"therapist near me\" and your specialties, turn searches into consultations and rely less on paid directories.",
+    primaryKeyword: "seo for therapists",
+    secondaryKeywords: ["therapist seo", "counseling practice seo", "seo for counselors", "private practice seo"],
+    h1: "SEO for Therapists and Counseling Practices",
+    intro:
+      "Most people looking for a therapist start with a search: a specialty, an insurance plan or simply \"therapist near me.\" We help private practices and group practices show up for those searches on their own website and Google Business Profile, so new clients find you directly instead of only through paid directories.",
+    color: "lav",
+    schemaType: "MedicalBusiness",
+    updated: "2026-11-30",
+    answer:
+      "SEO for therapists is the work that gets your practice found on Google when people search for a therapist near them, a specialty such as anxiety or couples counseling, or a session type such as online therapy. It covers your Google Business Profile, specialty pages, reviews where your rules allow them and a fast, private-feeling website.",
+    extraSections: [
+      {
+        heading: "Who this is for.",
+        body: "Solo private practices, group practices and counseling centers that want more direct inquiries from Google. It fits therapists who rely heavily on paid directory listings and want their own website to bring in clients, and practices adding a new specialty, location or online therapy.",
+      },
+      {
+        heading: "How therapist SEO works.",
+        body: "This is the order we work in for counseling practices.",
+        steps: [
+          "Audit your website, Google Business Profile and directory listings for missing details and errors.",
+          "Map one page to each specialty, client group and session type people search for.",
+          "Write or improve those pages with plain answers on approach, fees or insurance, and how to book.",
+          "Make the contact path simple on mobile, with a clear consultation button on every page.",
+          "Earn local links and mentions, then report inquiries by page each month.",
+        ],
+      },
+      {
+        heading: "Your website compared with therapy directories.",
+        body: "Directories bring visibility fast, but you share the page with nearby competitors and pay every month. Your own website ranks for your name, your specialties and your town, and every inquiry is yours. Most practices do best keeping one or two directory profiles while building their own site. The [Google Business Profile](/services/google-business-profile-seo) is free and often brings more calls than either.",
+        table: {
+          head: ["", "Your website", "Therapy directory"],
+          rows: [
+            ["Cost", "SEO work, no fee per profile", "Monthly listing fee"],
+            ["Competition on the page", "Only you", "Nearby therapists beside you"],
+            ["Ranks for your specialties", "Yes, with a page for each", "Limited to the directory's filters"],
+            ["Ownership", "You own it", "Rented"],
+          ],
+        },
+      },
+      {
+        heading: "Pricing and proof.",
+        body: "Our prices are published. Starter is $1,500 a month for single-location practices and Growth is $3,500 a month for group practices in several cities. Every plan starts with a 90-day term, then runs month to month. See [pricing](/pricing). Our [case studies](/results) are real Google Search Console reports from client projects delivered by our partner agency.",
+      },
+    ],
+    challenges: [
+      { title: "Directories outrank practice websites", body: "Large therapy directories rank for broad searches in almost every city. A practice site has to win on specialties, location detail and its own name rather than the generic term alone." },
+      { title: "Specialty searches are very specific", body: "People search for EMDR, couples counseling, teen therapy or therapists who take a certain insurance plan. A single services page cannot rank for all of them, so each needs its own clear page." },
+      { title: "Reviews are sensitive", body: "Many licensing boards and professional codes limit asking clients for testimonials. Your review approach has to follow your own board's rules, which makes other trust signals on the site more important." },
+      { title: "Online therapy widens the field", body: "Telehealth lets clients search beyond their town, and national platforms compete for those searches. Practices need pages that explain where they are licensed and how online sessions work." },
+    ],
+    searches: [
+      { query: "therapist near me", intent: "Local" },
+      { query: "anxiety therapist near me", intent: "Local" },
+      { query: "couples counseling cost", intent: "Cost" },
+      { query: "online therapist licensed in texas", intent: "Commercial" },
+      { query: "therapist that takes aetna", intent: "Commercial" },
+      { query: "emdr therapy for trauma", intent: "Informational" },
+    ],
+    playbook: [
+      { title: "Complete the Google Business Profile", body: "We set the right category, hours, service area or office address, accessibility details and appointment link, and add real photos of the office if you see clients in person." },
+      { title: "Build specialty and session pages", body: "Each specialty, client group and session type gets a page that explains the approach, who it helps, fees or insurance, and how to book a consultation." },
+      { title: "Make booking simple and private", body: "We put a clear consultation button at the top of every page, keep forms short and make sure the site loads fast on phones." },
+      { title: "Earn local trust signals", body: "We pursue listings in professional association directories, local community resources and partner referrals, which build authority without relying on testimonials." },
+    ],
+    quickWins: [
+      "Add every specialty you treat as a service in your Google Business Profile.",
+      "List the insurance plans you accept, or say clearly that you are private pay, on your fees page.",
+      "Add a page that explains where you are licensed for online therapy.",
+      "Put your consultation booking link at the top of the homepage on mobile.",
+      "Use the same practice name, address and phone on your site and every directory profile.",
+    ],
+    faqs: [
+      { q: "Can a therapist rank above Psychology Today?", a: "For broad searches like \"therapist in Austin,\" directories are hard to beat. For specialty searches, your name and searches like \"EMDR therapist in a specific neighborhood,\" a well-built practice site can rank above them. Most practices aim to appear in both places rather than replace the directory entirely." },
+      { q: "Do therapists need a Google Business Profile?", a: "Yes, if you see clients in person, and often even if you work online with a service area. The profile is free, appears in Google Maps and the map pack, and is often the first thing a prospective client sees. Keep hours, address and booking link accurate." },
+      { q: "Can therapists ask clients for Google reviews?", a: "It depends on your licensing board and professional code, and many limit soliciting testimonials from current clients. Check your own rules first. If reviews are not an option, build trust with clear credentials, specialty pages and professional directory listings instead." },
+      { q: "How long does SEO take for a therapy practice?", a: "Google Business Profile and on-page fixes can bring more calls within weeks. Specialty pages usually take three to six months to rank steadily, longer in large cities. Starting with the specialties you most want to grow brings the earliest useful results." },
+      { q: "Should a therapist website list fees?", a: "If you can, yes. Fees, insurance and sliding scale details answer one of the first questions people have, and pages that answer cost questions often rank for searches like \"couples counseling cost.\" If fees vary, explain what affects them, such as session length or the type of therapy." },
+      { q: "Does online therapy need separate pages?", a: "Yes. A page for online therapy that states where you are licensed, how sessions work and how to book helps you rank for telehealth searches in your state and sets clear expectations before the first contact. Link to it from your homepage and every specialty page." },
+    ],
+    related: ["medical-seo", "chiropractor-seo", "yoga-studio-seo"],
+  },
+  {
+    slug: "moving-company-seo",
+    name: "Moving Companies",
+    audience: "moving companies",
+    title: "Moving Company SEO: Rank for Movers Near Me",
+    metaDescription:
+      "Moving company SEO: rank in Google Maps for movers near me, build pages for local, long-distance and office moves, and turn searches into quotes.",
+    primaryKeyword: "moving company seo",
+    secondaryKeywords: ["seo for movers", "movers seo", "moving company marketing seo", "local seo for movers"],
+    h1: "Moving Company SEO That Brings More Quote Requests",
+    intro:
+      "People choose movers fast and with little trust to go on, so they lean on Google reviews and the map pack. We help local and long-distance moving companies rank for the moves they want, explain pricing clearly and turn visits into booked quotes.",
+    color: "lime",
+    schemaType: "MovingCompany",
+    updated: "2026-11-30",
+    answer:
+      "Moving company SEO is the work that gets movers found on Google and in the map pack when people search for movers near them, long-distance movers or a specific move such as an apartment or office. It covers your Google Business Profile, a page for each move type and area, reviews, clear pricing information and quote tracking.",
+    extraSections: [
+      {
+        heading: "Who this is for.",
+        body: "Local movers, long-distance and interstate movers, and companies that also offer packing, storage or commercial moves. It suits owners who depend on lead marketplaces and want more quote requests coming straight from Google to their own site and phone.",
+      },
+      {
+        heading: "How moving company SEO works.",
+        body: "This is the order we work in for movers.",
+        steps: [
+          "Audit your Google Business Profile, website and directory listings for errors and gaps.",
+          "Build a page for each move type: local, long-distance, apartment, office, packing and storage.",
+          "Add pages for the main cities and neighborhoods you serve, with real local detail.",
+          "Answer price questions plainly and make the quote form short on mobile.",
+          "Grow reviews after every move and track quote requests by page each month.",
+        ],
+      },
+      {
+        heading: "SEO compared with lead marketplaces.",
+        body: "Moving lead marketplaces send leads quickly, but the same lead often goes to several movers and you pay for each one. SEO leads come only to you and cost nothing per lead once pages rank. Many movers keep a marketplace while SEO builds, then reduce it. Read [SEO vs PPC](/guides/seo-vs-ppc) for the same trade-off with paid ads.",
+        table: {
+          head: ["", "SEO", "Lead marketplace"],
+          rows: [
+            ["Who gets the lead", "Only you", "Often several movers"],
+            ["Cost", "Monthly work, no fee per lead", "Pay per lead"],
+            ["Speed", "Weeks for profile fixes, months for pages", "Immediate"],
+            ["Builds your brand", "Yes", "Mostly the marketplace's"],
+          ],
+        },
+      },
+      {
+        heading: "Pricing and proof.",
+        body: "Our prices are published. Starter is $1,500 a month for single-location movers and Growth is $3,500 a month for movers competing in several cities. Every plan starts with a 90-day term, then runs month to month. See [pricing](/pricing). A home services company, a client project delivered by our partner agency, earned 5.85K clicks from 822K impressions over 3 months, August to October 2022, according to Google Search Console. Read the [home services case study](/results/home-services-company).",
+      },
+    ],
+    challenges: [
+      { title: "Lead marketplaces dominate the top results", body: "Large moving directories and quote sites rank for broad searches in most cities. A moving company has to win the map pack and specific searches such as a move type plus a town." },
+      { title: "Trust decides the booking", body: "People hand their belongings to strangers, so they read reviews closely and avoid companies with thin profiles. Reviews, photos and clear licensing details carry more weight than in most trades." },
+      { title: "Interstate searches cover huge areas", body: "Long-distance moves are searched by route and by state. Ranking for them needs pages that explain routes, timelines and how pricing works for longer moves." },
+      { title: "Demand is seasonal", body: "Moving peaks in late spring and summer. Pages, profiles and reviews need to be ready before the busy season, not during it." },
+    ],
+    searches: [
+      { query: "movers near me", intent: "Local" },
+      { query: "local movers in phoenix", intent: "Local" },
+      { query: "how much do movers cost", intent: "Cost" },
+      { query: "long distance movers texas to florida", intent: "Commercial" },
+      { query: "office movers near me", intent: "Commercial" },
+      { query: "best moving company reviews", intent: "Comparison" },
+    ],
+    playbook: [
+      { title: "Fix the Google Business Profile", body: "We set the right category, service area, hours and services, add real photos of your trucks and crews, and set up a review request after every move." },
+      { title: "Build move-type and city pages", body: "Each move type and main service area gets its own page with what is included, how pricing works and how to get a quote." },
+      { title: "Make quoting easy", body: "We keep the quote form short, put a phone number at the top on mobile and track every quote request as a conversion." },
+      { title: "Earn local links", body: "We pursue links from realtors, apartment communities, storage partners and local news, which build authority in the areas you serve." },
+    ],
+    quickWins: [
+      "List every service in your Google Business Profile: local, long-distance, packing, storage and commercial moves.",
+      "Add your licensing details to your website footer and contact page.",
+      "Create a page that explains how your moving prices are calculated.",
+      "Text every customer a review link the day after their move.",
+      "Upload photos of your trucks, crews and packed loads to your profile each month.",
+    ],
+    faqs: [
+      { q: "How do moving companies get more leads from Google?", a: "Start with a complete Google Business Profile and steady reviews, then build pages for each move type and main service area with clear pricing information and a short quote form. Most moving leads start in the map pack, so the profile and reviews come first." },
+      { q: "Can a small moving company outrank the big lead sites?", a: "For broad searches, the big lead sites are hard to beat. For the map pack and specific searches such as a move type plus a town, a local mover with strong reviews and clear pages often ranks above them, and those searches bring more ready-to-book customers." },
+      { q: "Should movers publish prices on their website?", a: "Publishing exact prices is hard because every move differs, but explaining how pricing works helps. Describe what affects the cost, such as distance, volume and stairs, and give typical ranges if you can. Pages that answer cost questions often rank well." },
+      { q: "How long does SEO take for a moving company?", a: "Profile and review improvements can bring more calls within weeks. Move-type and city pages usually take three to six months to rank steadily. Starting before the spring and summer peak gives the best chance of benefiting during the busy season." },
+      { q: "Do movers need a page for every city?", a: "For the main cities and areas where you want more moves, yes, as long as each page has real local detail, such as typical moves, access issues and nearby areas served. Thin pages that only swap the city name do not rank well." },
+      { q: "Are lead marketplaces bad for moving companies?", a: "Not bad, but expensive over time, because you pay per lead and often compete with other movers for the same customer. Many movers use them while SEO builds, then rely on them less once their own site and profile bring steady quote requests." },
+    ],
+    related: ["home-services-seo", "contractor-seo", "locksmith-seo"],
+  },
 ];

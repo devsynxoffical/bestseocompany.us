@@ -482,6 +482,6 @@ export const guides2: GuidePage[] = [
         a: "You can handle a lot without code, including titles, content updates, internal links, reviews and your Google Business Profile. For crawl issues, site speed and structured data, you may need a developer or a technical SEO specialist.",
       },
     ],
-    related: ["/guides/best-seo-strategy", "/services/technical-seo", "/blog/core-web-vitals-inp", "/tools/seo-audit-tool"],
+    related: ["/guides/best-seo-strategy", "/services/technical-seo", "/blog/core-web-vitals-inp", "/tools/seo-audit-tool", "/tools/serp-snippet-preview"],
   },
 ];

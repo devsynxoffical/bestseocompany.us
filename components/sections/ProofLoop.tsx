@@ -11,6 +11,8 @@ import Link from "next/link";
  * Captions describe what each screenshot shows. Do not label these as SEO results.
  */
 type Item = { tilt: "t-n2" | "t-n1" | "t-p1" | "t-p2"; color: string; tag: string; image: string; caption: string; alt: string };
+/** Intrinsic sizes of the proof images, so the browser reserves space (no layout shift). */
+const SIZE: Record<string, [number, number]> = {"/proof/pf-analytics.webp": [1200, 696], "/proof/pf-anastasia.webp": [1200, 678], "/proof/pf-ann.webp": [1200, 378], "/proof/pf-edgar_jeermei.webp": [1200, 802], "/proof/pf-george.webp": [1200, 678], "/proof/pf-guilia.webp": [1200, 342], "/proof/pf-ig_shot.webp": [1200, 900], "/proof/pf-owne.webp": [1200, 541], "/proof/pf-sina.webp": [1200, 694]};
 
 const ITEMS: Item[] = [
   { tilt: "t-n2", color: "var(--lav)", tag: "Website review", image: "/proof/pf-anastasia.webp", caption: "Landing page walkthrough", alt: "Recorded client call reviewing a landing page on screen share" },
@@ -41,7 +43,7 @@ function Card({ it, dup, on, toggle }: { it: Item; dup: boolean; on: boolean; to
           <span className="pw-tag"><i aria-hidden="true" />{it.tag}</span>
         </div>
         <div className="pw-s">
-          <img src={it.image} alt={dup ? "" : it.alt} loading="lazy" decoding="async" />
+          <img src={it.image} alt={dup ? "" : it.alt} width={SIZE[it.image]?.[0]} height={SIZE[it.image]?.[1]} loading="lazy" decoding="async" />
           <span className="pw-g" aria-hidden="true" />
         </div>
         <div className="pw-f"><span>{it.caption}</span><b>Recorded call</b></div>

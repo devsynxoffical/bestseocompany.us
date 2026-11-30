@@ -186,7 +186,7 @@ export const industriesC: IndustryPage[] = [
         a: "Google Business Profile optimization, pages for the conditions and treatments patients search for such as back pain, sciatica and sports injuries, city pages, technical fixes, citations and a review process, with booked appointments tracked back to search.",
       },
     ],
-    related: ["medical-seo", "med-spa-seo", "gym-seo"],
+    related: ["medical-seo", "med-spa-seo", "gym-seo", "therapist-seo"],
     localProof: [
       { title: "New patient bookings from search", body: "Online bookings and calls from Google, tracked back to the page or profile that brought them." },
       { title: "Map pack rank on a geo-grid", body: "Where your clinic shows for \"chiropractor near me\" across a grid of points around your office." },

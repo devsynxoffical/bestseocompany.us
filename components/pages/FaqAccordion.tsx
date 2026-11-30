@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { FAQ } from "@/lib/pages/types";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
+import { rich } from "@/components/ui/Rich";
 
 export function FaqAccordion({ faqs, heading = "Frequently asked questions", idPrefix = "faq" }: { faqs: FAQ[]; heading?: string; idPrefix?: string }) {
   const [open, setOpen] = useState<number | null>(0);
@@ -23,7 +24,7 @@ export function FaqAccordion({ faqs, heading = "Frequently asked questions", idP
                   {f.q} <span className="pm" aria-hidden="true">+</span>
                 </button>
                 <div className="ans" id={`${idPrefix}-a${i}`} role="region" aria-labelledby={`${idPrefix}-q${i}`}>
-                  <div><p>{f.a}</p></div>
+                  <div><p>{rich(f.a)}</p></div>
                 </div>
               </Reveal>
             );

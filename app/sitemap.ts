@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...servicePages.map((p) => e(`/services/${p.slug}`, 0.9, "monthly", lm("lib/pages/services.ts", "lib/pages/services-b.ts", "app/services/[slug]/page.tsx"))),
     ...industryPages.map((p) => e(`/industries/${p.slug}`, 0.8, "monthly", lm("lib/pages/industries-a.ts", "lib/pages/industries-b.ts", "lib/pages/industries-c.ts", "lib/pages/industries-d.ts", "app/industries/[slug]/page.tsx"))),
     ...toolPages.map((p) => e(`/tools/${p.slug}`, p.slug === "seo-audit-tool" ? 0.9 : 0.7, "monthly", lm("lib/pages/tools.ts", "app/tools/[slug]/page.tsx"))),
-    ...guidePages.map((p) => e(`/guides/${p.slug}`, 0.7, "monthly", lm("lib/pages/guides-1.ts", "lib/pages/guides-2.ts", "lib/pages/guides-3.ts", "app/guides/[slug]/page.tsx"))),
+    ...guidePages.map((p) => e(`/guides/${p.slug}`, 0.7, "monthly", lm("lib/pages/guides-1.ts", "lib/pages/guides-2.ts", "lib/pages/guides-3.ts", "lib/pages/guides-4.ts", "lib/pages/guide-upgrades.ts", "app/guides/[slug]/page.tsx"))),
     ...blogPosts.map((p) => e(`/blog/${p.slug}`, 0.6, "monthly", new Date(`${p.date}T12:00:00Z`))),
     e("/locations", 0.8, "monthly", new Date("2026-11-25T12:00:00Z")),
     ...locationPages.map((p) => e(`/locations/${p.slug}`, 0.7, "monthly", new Date(`${p.updated}T12:00:00Z`))),

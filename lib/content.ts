@@ -9,7 +9,7 @@ export const site = {
   /** Canonical origin. Must match the host Vercel serves (www) and the Search Console property. */
   url: "https://www.bestseocompany.us",
   email: "hello@bestseocompany.us",
-  hours: "Mon–Fri, 9am–6pm ET",
+  hours: "Mon to Fri, 9am to 6pm ET",
   tagline: "SEO for US businesses that want more customers from search.",
   /** The one brand sentence. Reuse it word for word on Google Business Profile, Clutch, LinkedIn and every directory. */
   description:
@@ -32,11 +32,11 @@ export const hero = {
   badge: "Best SEO Company · US-based SEO agency",
   copy: "Best SEO Company helps US businesses get found first on Google. We grow your rankings with technical fixes, content people actually read, and links that hold up. You get monthly reports in plain English.",
   formNote: "Free 40-point audit. Results in 48 hours.",
-  // SAMPLE figures
+  // Real, published figures only (owner-supplied count and Search Console case studies).
   stickers: [
-    { label: "Avg. organic traffic", value: "+212%", className: "s1", depth: 30 },
-    { label: "Page-one keywords", value: "4,800+", className: "s2", depth: -20 },
-    { label: "Map pack", value: "Top 3 ✓", className: "s3", depth: 14 },
+    { label: "Websites optimized", value: "200+", className: "s1", depth: 30 },
+    { label: "Client CTR in 28 days", value: "26.9%", className: "s2", depth: -20 },
+    { label: "Search Console case studies", value: "10", className: "s3", depth: 14 },
   ],
 };
 
@@ -55,11 +55,11 @@ export const statement = {
     { text: "leads and revenue", chip: "pink" },
     ".",
   ] as Array<string | { text: string; chip: "lime" | "lav" | "pink" }>,
-  // SAMPLE figures
+  // Real figures only: owner-supplied website count, published case studies and the audit offer.
   stats: [
-    { value: 350, suffix: "+", label: "US businesses ranked" },
-    { value: 12, suffix: " yrs", label: "doing SEO since 2014" },
-    { value: 94, suffix: "%", label: "client retention after year one" },
+    { value: 200, suffix: "+", label: "websites optimized" },
+    { value: 10, suffix: "", label: "published Search Console case studies" },
+    { value: 40, suffix: "", label: "checks in our free SEO audit" },
     { value: 48, suffix: "h", label: "audit turnaround" },
   ],
 };
@@ -146,13 +146,13 @@ export const services: Service[] = [
   },
 ];
 
-// SAMPLE dashboard figures
+// Real client report: education website, Google Search Console, Apr to Oct 2026 (case study 01).
 export const dashboard = {
   kpis: [
-    { label: "Organic clicks", value: 48210, separator: true, delta: "▲ 212% YoY" },
-    { label: "Leads from search", value: 1284, separator: true, delta: "▲ 3.4×" },
-    { label: "Avg. position", value: 4.2, decimals: 1, delta: "▲ from 19.8" },
-    { label: "Keywords top 10", value: 612, delta: "▲ +488" },
+    { label: "Organic clicks", value: 42100, separator: true, delta: "6 months, Apr to Oct 2026" },
+    { label: "Impressions", value: 240000, separator: true, delta: "Google Search Console" },
+    { label: "Click-through rate (%)", value: 17.6, decimals: 1, delta: "About 1 in 6 searchers clicked" },
+    { label: "Avg. position", value: 7.5, decimals: 1, delta: "Page one of Google" },
   ],
   bars: [18, 22, 20, 26, 24, 30, 34, 40, 46, 52, 58, 62, 66, 70, 74, 80, 84, 88, 92, 96],
 };
@@ -196,9 +196,9 @@ export const caseStudies = [
 ] as const;
 
 export const processSteps = [
-  { num: "01", title: "Audit", copy: "A full crawl, backlink review and competitor scan. You get a prioritized fix list.", when: "Week 1–2" },
+  { num: "01", title: "Audit", copy: "A full crawl, backlink review and competitor scan. You get a prioritized fix list.", when: "Weeks 1 to 2" },
   { num: "02", title: "Strategy", copy: "We map keywords to pages and set targets for traffic, leads and revenue.", when: "Week 3" },
-  { num: "03", title: "Build", copy: "Technical fixes go live, new content ships and outreach starts.", when: "Month 1–3" },
+  { num: "03", title: "Build", copy: "Technical fixes go live, new content ships and outreach starts.", when: "Months 1 to 3" },
   { num: "04", title: "Report", copy: "A monthly call and a one-page report on rankings, leads and next steps.", when: "Every month" },
 ];
 
@@ -284,12 +284,12 @@ export const faqs = [
   },
 ];
 
-// SAMPLE split
+/** Search channels we optimize for (no percentages: we do not publish a lead split). */
 export const leadSources = [
-  { label: "Google Search", value: 62 },
-  { label: "Google Maps", value: 24 },
-  { label: "AI search", value: 9 },
-  { label: "Bing", value: 5 },
+  { label: "Google Search" },
+  { label: "Google Maps" },
+  { label: "AI search: ChatGPT, Gemini, Perplexity" },
+  { label: "Bing and Copilot" },
 ];
 
 export const bentoSteps = ["Audit", "Strategy", "Build", "Report", "Grow"];

@@ -15,7 +15,6 @@ import { ProofLoop } from "@/components/sections/ProofLoop";
 import "./proof-loop.css";
 import { BeforeAfter } from "@/components/sections/BeforeAfter";
 import { Process } from "@/components/sections/Process";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { Pricing } from "@/components/sections/Pricing";
 import { Blog } from "@/components/sections/Blog";
 import { Faq } from "@/components/sections/Faq";
@@ -48,7 +47,6 @@ export default function HomePage() {
         <GscResults ids={["01", "09", "07"]} heading="Real results from Search Console." />
         <BeforeAfter />
         <Process />
-        <Testimonials />
         <Pricing />
         <UsAgency />
         <Blog />

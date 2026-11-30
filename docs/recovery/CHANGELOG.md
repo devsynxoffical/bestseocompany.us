@@ -616,3 +616,68 @@ The 7-day waiting rule is dropped at the owner's request; changes ship once chec
 - Keyword map (including scheduled posts): 0 duplicate primaries, 0 overlaps.
 - Scheduled gating checked: today's post returns 200 and tomorrow's returns 404.
 - Mobile (390 px) and desktop: no horizontal overflow on the home, service or pricing answer blocks.
+
+## Batch 24: page standard upgrades, 6 new pages, honesty fixes (30 November 2026)
+
+Rules for this run: 7-day rule back in force. Guides (last changed 23 Nov) were eligible. Industry, service, tool, pricing and home pages were changed on 26 to 29 Nov but never deployed, so this release ships those changes once; only link additions and bug fixes were made to them today.
+
+### Fixes (bugs and rule breaks)
+- Removed the homepage testimonials section. Before: 5 sample quotes credited to "Client name" with a visible "Sample quotes" note. After: section removed until real reviews are supplied.
+- Replaced sample figures on the homepage with published facts:
+  - Hero stickers: before "+212% traffic", "4,800+ page-one keywords", "Top 3". After: "200+ websites optimized", "26.9% client CTR in 28 days", "10 Search Console case studies".
+  - Stats row: before "350+ businesses, 12 yrs since 2014, 94% retention". After: "200+ websites, 10 case studies, 40-point audit, 48h turnaround".
+  - Dashboard: before sample KPIs (48,210 clicks, 1,284 leads). After: the education website report (42,100 clicks, 240,000 impressions, 17.6% CTR, position 7.5, Apr to Oct 2026), linked to its case study.
+  - Before "4,800+ pages ranked" and a sample lead-source split. After: "200+ websites optimized" and a list of the channels we optimize for, with no percentages.
+  - Floating section: before "+212% traffic", "4.9 / 612 Google reviews" and an unsourced "97%" statistic. After: "26.9% CTR", "Your reviews on Google Maps" and "Most people search online...".
+- Removed the RankEmpire links from the AEO and GEO service pages (cross-family rule) and replaced them with internal guide links.
+- Removed the Roofing Systems partner link from the roofing page (sister-site links need approval).
+- Replaced every en and em dash in rendered copy (hours, process timeline, pricing table, audit tool messages).
+- Shortened 12 meta descriptions to 155 characters or fewer.
+- Added width and height to the 9 proof-loop images.
+- Fixed a hydration mismatch in the snippet preview tool.
+
+### Wrong page ranking
+- "seo consulting services" was ranking on /services. Added a link from /services to /services/seo-consultant with that anchor, plus an "ecommerce SEO services" link to /services/ecommerce-seo.
+- "free seo ranking tool" was ranking on /tools/free-seo-tools. Added a link from the hub to /tools/seo-rank-checker with that anchor.
+- Link building guide: added "link building services" link to /services/link-building at the top.
+
+### Guides upgraded to the page standard (6)
+track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, what-is-seo, seo-cost.
+- Changes on each guide:
+  - keyword-first titles where needed
+  - new descriptions
+  - a "Who this guide is for" section
+  - numbered steps
+  - a comparison section
+  - published pricing
+  - a dated, sourced case study result
+  - 6 FAQs of 40 to 80 words
+  - a real updated date in the page and in schema
+  - a call to action under the short answer
+- best-seo-strategy H1 changed from "What is the best strategy for SEO?" to "What is the best SEO strategy?" to contain the exact keyword.
+
+### New pages (6)
+- /tools/seo-roi-calculator (seo roi calculator): working calculator, formula, worked example, how to improve the number.
+- /tools/serp-snippet-preview (serp snippet preview tool): live Google snippet preview with character and pixel checks.
+- /guides/seo-vs-ppc (seo vs ppc): comparison, when to use each, how to combine them.
+- /guides/in-house-seo-vs-agency (in house seo vs agency): comparison, decision test, hybrid model.
+- /industries/therapist-seo (seo for therapists): who it is for, 5 steps, website vs directories, pricing.
+- /industries/moving-company-seo (moving company seo): who it is for, 5 steps, SEO vs lead marketplaces, pricing and proof.
+
+### Templates
+- Guides: per-guide published and updated dates, audit call to action above the fold.
+- Industry pages: optional custom answer, extra sections with steps and tables, WebPage schema with dateModified.
+- Tools: calculator mode, updated date, calls to action.
+- FAQs render links in the page and plain text in schema.
+- llms.txt: new pages and questions. llms-full.txt: adds tool pages and new industry sections; link markup converted to plain absolute URLs.
+- Scheduled checklist posts are linked from their industry pages automatically once published.
+
+### Validation
+- Build OK. Strict crawl of 130 sitemap URLs found 0 issues:
+  - titles 60 or fewer, descriptions 155 or fewer, no duplicates
+  - one H1 per page, self canonicals, valid JSON-LD
+  - no dash characters, OG and Twitter tags on every page
+  - image alt text and sizes set
+- Every new and upgraded page has 5 or more contextual internal links in.
+- Keyword map: 113 pages, 0 duplicate primaries, 0 overlaps.
+- Mobile (390 px) and desktop: no overflow, no page errors.

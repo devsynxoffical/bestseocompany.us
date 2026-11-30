@@ -5,8 +5,8 @@ import { cx } from "@/lib/utils";
 
 const PHASES = [
   { tab: "Month 1", title: "Audit and foundations", items: ["Full technical and local audit", "Fix indexing, speed and schema issues", "Google Business Profile categories, services and photos", "Keyword-to-page map agreed with you"], outcome: "A site Google can crawl and understand." },
-  { tab: "Months 2–3", title: "Pages that match searches", items: ["New or rewritten service and location pages", "FAQ and answer-first content for AI search", "Review request process in place", "Internal links to your money pages"], outcome: "More pages eligible to rank for buying searches." },
-  { tab: "Months 4–6", title: "Authority and expansion", items: ["Digital PR and local link building", "Citations cleaned up and expanded", "Content for the next tier of keywords", "Conversion tweaks on pages with traffic"], outcome: "Rankings climb and more visits turn into calls." },
+  { tab: "Months 2 to 3", title: "Pages that match searches", items: ["New or rewritten service and location pages", "FAQ and answer-first content for AI search", "Review request process in place", "Internal links to your money pages"], outcome: "More pages eligible to rank for buying searches." },
+  { tab: "Months 4 to 6", title: "Authority and expansion", items: ["Digital PR and local link building", "Citations cleaned up and expanded", "Content for the next tier of keywords", "Conversion tweaks on pages with traffic"], outcome: "Rankings climb and more visits turn into calls." },
   { tab: "Month 6+", title: "Compounding growth", items: ["Monthly reporting on leads and revenue", "Refresh pages that slip", "New services or locations as you grow", "Quarterly strategy review"], outcome: "Steady, compounding organic leads." },
 ];
 

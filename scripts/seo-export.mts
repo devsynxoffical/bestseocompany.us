@@ -14,6 +14,7 @@ import { tools } from "../lib/pages/tools.ts";
 import { guides1 } from "../lib/pages/guides-1.ts";
 import { guides2 } from "../lib/pages/guides-2.ts";
 import { guides3 } from "../lib/pages/guides-3.ts";
+import { guides4 } from "../lib/pages/guides-4.ts";
 import { allBlogPosts as blogPosts } from "../lib/pages/blog.ts";
 
 const SITE = "https://www.bestseocompany.us";
@@ -31,7 +32,7 @@ for (const [path, pk, sk, h1] of STATIC) rows.push([`${SITE}${path === "/" ? "" 
 for (const p of [...industriesA, ...industriesB, ...industriesC, ...industriesD]) rows.push([`${SITE}/industries/${p.slug}`, "Industry", p.primaryKeyword, p.secondaryKeywords.join("; "), p.title, p.title.length, p.metaDescription.length, p.h1]);
 for (const p of [...services, ...servicesB]) rows.push([`${SITE}/services/${p.slug}`, "Service", p.primaryKeyword, p.secondaryKeywords.join("; "), p.title, p.title.length, p.metaDescription.length, p.h1]);
 for (const p of tools) rows.push([`${SITE}/tools/${p.slug}`, "Tool", p.primaryKeyword, p.secondaryKeywords.join("; "), p.title, p.title.length, p.metaDescription.length, p.h1]);
-for (const p of [...guides1, ...guides2, ...guides3]) rows.push([`${SITE}/guides/${p.slug}`, "Guide", p.primaryKeyword, "", p.title, p.title.length, p.metaDescription.length, p.question]);
+for (const p of [...guides1, ...guides2, ...guides3, ...guides4]) rows.push([`${SITE}/guides/${p.slug}`, "Guide", p.primaryKeyword, "", p.title, p.title.length, p.metaDescription.length, p.question]);
 for (const p of blogPosts) rows.push([`${SITE}/blog/${p.slug}`, "Blog", p.primaryKeyword, p.tags.join("; "), p.seoTitle, p.seoTitle.length, p.metaDescription.length, p.title]);
 
 const esc = (v: string | number) => `"${String(v).replace(/"/g, '""')}"`;

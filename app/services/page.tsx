@@ -12,7 +12,7 @@ import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = buildMetadata({
   title: "SEO Services in the US | Best SEO Company",
-  description: "SEO services in the US for local businesses and national brands: local, technical, e-commerce, link building and AI search. Free audit, plans from $1,500/mo.",
+  description: "SEO services in the US for local businesses and national brands: local, technical, ecommerce, links and AI search. Free audit, plans from $1,500/mo.",
   path: "/services",
 });
 
@@ -108,6 +108,7 @@ export default function ServicesHub() {
             ))}
           </ol>
           <p className="how-more">See what each plan includes on our <Link href="/pricing">pricing page</Link>, or read <Link href="/guides/best-seo-agency-usa">how to pick the best SEO agency in the USA</Link>.</p>
+          <p className="how-more">Have an in-house team that needs expert direction? See our <Link href="/services/seo-consultant">SEO consulting services</Link>. Selling online? Our <Link href="/services/ecommerce-seo">ecommerce SEO services</Link> cover category pages, product pages and Shopify.</p>
         </div>
       </section>
       <FaqAccordion faqs={SERVICE_FAQS} heading="SEO services questions." />

@@ -37,7 +37,7 @@ export function auditHtml(html: string, pageUrl: string): Check[] {
     id: "title", group: "Content", label: "Title tag",
     status: !title ? "fail" : title.length < 25 || title.length > 65 ? "warn" : "pass",
     value: title ? `${title.length} characters` : "Missing",
-    detail: !title ? "Add a unique title that names the page topic and your brand." : `"${title}". Aim for roughly 30–60 characters so it isn't cut off in results.`,
+    detail: !title ? "Add a unique title that names the page topic and your brand." : `"${title}". Aim for roughly 30 to 60 characters so it isn't cut off in results.`,
   });
 
   // Meta description
@@ -46,7 +46,7 @@ export function auditHtml(html: string, pageUrl: string): Check[] {
     id: "description", group: "Content", label: "Meta description",
     status: !desc ? "fail" : desc.length < 70 || desc.length > 165 ? "warn" : "pass",
     value: desc ? `${desc.length} characters` : "Missing",
-    detail: desc ? `"${desc.slice(0, 180)}". Aim for about 120–160 characters that sell the click.` : "Write a short summary that tells searchers why to click. Google may still rewrite it.",
+    detail: desc ? `"${desc.slice(0, 180)}". Aim for about 120 to 160 characters that sell the click.` : "Write a short summary that tells searchers why to click. Google may still rewrite it.",
   });
 
   // Headings

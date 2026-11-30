@@ -3,7 +3,8 @@ import { buildMetadata } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getIndustry, industryPages, servicePages } from "@/lib/pages";
-import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/pages/schema";
+import { breadcrumbSchema, faqSchema, serviceSchema, ORG_ID } from "@/lib/pages/schema";
+import { site } from "@/lib/content";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { SerpVisual } from "@/components/pages/SerpVisual";
@@ -20,6 +21,7 @@ import { Timeline } from "@/components/pages/Timeline";
 import { TrustStrip } from "@/components/pages/TrustStrip";
 import { AnswerFacts } from "@/components/pages/AnswerFacts";
 import { statePages } from "@/data/locations";
+import { blogPosts } from "@/lib/pages/blog";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -44,6 +46,18 @@ const CHECKLIST: Record<string, string> = {
   "dental-seo": "Want a step-by-step version? Work through our [Dental SEO Checklist: 18 fixes](/blog/dental-seo-checklist).",
   "home-services-seo": "Learn how local rankings work in [How to Rank in the Google Map Pack](/blog/how-to-rank-in-google-map-pack).",
 };
+/** Checklist posts that go live on their scheduled date; linked only once published. */
+const SCHEDULED: Record<string, [string, string]> = {
+  "hvac-seo": ["hvac-seo-checklist", "Want a step-by-step version? Work through our [HVAC SEO Checklist: 15 fixes](/blog/hvac-seo-checklist)."],
+  "med-spa-seo": ["med-spa-seo-checklist", "Want a step-by-step version? Work through our [Med Spa SEO Checklist: 15 ways to book more treatments](/blog/med-spa-seo-checklist)."],
+  "law-firm-seo": ["law-firm-local-seo", "Focused on Google Maps? Read [Local SEO for Law Firms: How to Win the Map Pack](/blog/law-firm-local-seo)."],
+  "restaurant-seo": ["restaurant-seo-checklist", "Want a step-by-step version? Work through our [Restaurant SEO Checklist](/blog/restaurant-seo-checklist)."],
+  "real-estate-seo": ["real-estate-seo-tips", "Want quick wins? Read [Real Estate SEO: 12 Tips for Agents and Brokers](/blog/real-estate-seo-tips)."],
+};
+const checklistFor = (slug: string) => {
+  const s = SCHEDULED[slug];
+  return s && blogPosts.some((b) => b.slug === s[0]) ? s[1] : CHECKLIST[slug];
+};
 
 export default async function IndustryPageView({ params }: Params) {
   const p = getIndustry((await params).slug);
@@ -65,6 +79,7 @@ export default async function IndustryPageView({ params }: Params) {
           breadcrumbSchema(crumbs),
           serviceSchema({ name: `${p.name} SEO services`, description: p.metaDescription, path, serviceType: "Search engine optimization", audience: p.audience }),
           faqSchema(p.faqs),
+          ...(p.updated ? [{ "@context": "https://schema.org", "@type": "WebPage", name: p.title, url: `${site.url}${path}`, dateModified: p.updated, isPartOf: { "@id": `${site.url}/#website` }, publisher: { "@id": ORG_ID } }] : []),
         ]}
       />
       <PageHero
@@ -85,8 +100,9 @@ export default async function IndustryPageView({ params }: Params) {
       {/* AEO answer + GEO key facts */}
       <AnswerFacts
         q={`What is SEO for ${p.audience}?`}
-        a={`SEO for ${p.audience} is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "${p.searches[0].query}". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links${p.compliance ? ", written to the advertising rules of your profession" : ""}. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.`}
-        extra={p.partnerNote ?? CHECKLIST[p.slug]}
+        updated={p.updated ? new Date(`${p.updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : undefined}
+        a={p.answer ?? `SEO for ${p.audience} is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "${p.searches[0].query}". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links${p.compliance ? ", written to the advertising rules of your profession" : ""}. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.`}
+        extra={p.partnerNote ?? checklistFor(p.slug)}
         facts={[
           { k: "Who it's for", v: p.audience.charAt(0).toUpperCase() + p.audience.slice(1) },
           { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
@@ -96,6 +112,26 @@ export default async function IndustryPageView({ params }: Params) {
           { k: "Proof", v: "Real Search Console case studies", href: "/results" },
         ]}
       />
+
+      {p.extraSections?.map((s) => (
+        <section key={s.heading} className="block ix-sec" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="sec-head">
+              <SplitText parts={[s.heading]} />
+            </div>
+            <Reveal as="p" className="lead-p">{rich(s.body)}</Reveal>
+            {s.steps && <ol className="ix-steps">{s.steps.map((x) => <li key={x.slice(0, 30)}>{rich(x)}</li>)}</ol>}
+            {s.table && (
+              <Reveal className="g-table">
+                <table>
+                  <thead><tr>{s.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                  <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>))}</tr>)}</tbody>
+                </table>
+              </Reveal>
+            )}
+          </div>
+        </section>
+      ))}
 
       {/* Challenges */}
       <section className="block" style={{ paddingTop: 40 }}>

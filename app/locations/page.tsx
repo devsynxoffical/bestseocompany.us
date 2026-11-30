@@ -14,7 +14,7 @@ import { SplitText } from "@/components/ui/SplitText";
 
 export const metadata: Metadata = buildMetadata({
   title: "SEO Services Near Me: Local SEO by State | Best SEO Company",
-  description: "Looking for SEO services near you? We help US businesses rank in Google Maps and local search in every state. Plans from $1,500 a month. Free 40-point audit.",
+  description: "Looking for SEO services near you? We help US businesses rank in Google Maps and local search in every state. Plans from $1,500 a month. Free audit.",
   path: "/locations",
   keywords: ["seo services near me", "seo agency near me", "local seo company near me", "seo company by state"],
 });

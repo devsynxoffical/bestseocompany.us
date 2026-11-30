@@ -169,7 +169,7 @@ const CASES: CaseStudy[] = [
     id: "06",
     slug: "ecommerce-store",
     title: "Case Study: E-commerce Store, 2.26K Clicks in 24 Hours",
-    metaDescription: "SEO case study from Google Search Console: an e-commerce store earned 2.26K clicks and 129K impressions from Google in a single 24-hour period in December 2024.",
+    metaDescription: "SEO case study from Google Search Console: an e-commerce store earned 2.26K clicks and 129K impressions in a single 24-hour period in December 2024.",
     h1: "E-commerce store: 2.26K clicks from Google in 24 hours",
     inShort: "In a single 24-hour period in December 2024 this e-commerce store earned 2.26K clicks from 129K Google impressions, a 1.7 percent click-through rate at an average position of 30. That is about 94 clicks an hour from organic search during the holiday shopping season.",
     insights: [
@@ -186,7 +186,7 @@ const CASES: CaseStudy[] = [
     id: "10",
     slug: "b2b-saas-tool",
     title: "Case Study: B2B SaaS Tool, Clicks Up 47%",
-    metaDescription: "SEO case study from Google Search Console: a B2B SaaS tool grew clicks 47% and doubled its CTR from 2% to 4.1%, comparing the last 3 months with the 3 before.",
+    metaDescription: "SEO case study from Search Console: a B2B SaaS tool grew clicks 47% and doubled its CTR from 2% to 4.1%, last 3 months against the 3 before.",
     h1: "B2B SaaS tool: clicks up 47% and CTR doubled",
     inShort: "Comparing the last 3 months with the 3 months before, this B2B SaaS tool grew Google clicks from 469 to 693, up 47 percent, while impressions fell from 23K to 17.1K. Its click-through rate rose from 2 percent to 4.1 percent. Fewer, better-matched impressions produced more visitors.",
     insights: [

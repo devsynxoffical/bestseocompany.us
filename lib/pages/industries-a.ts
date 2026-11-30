@@ -576,7 +576,7 @@ export const industriesA: IndustryPage[] = [
     audience: "roofing contractors",
     title: "Roofing SEO Guide: How Roofers Rank on Google",
     metaDescription:
-      "A practical roofing SEO guide: how roofers win the map pack, which pages to build and how reviews help after storms. Plus where to get roofing marketing help.",
+      "A practical roofing SEO guide: how roofers win the map pack, which pages to build first and how reviews help after storms, with a step-by-step plan.",
     primaryKeyword: "roofing seo guide",
     secondaryKeywords: [
       "roofing seo",
@@ -662,7 +662,6 @@ export const industriesA: IndustryPage[] = [
       },
     ],
     related: ["home-services-seo", "solar-seo", "hvac-seo", "contractor-seo"],
-    partnerNote: "Want a team that only does roofing marketing? Our partner [Roofing Systems](https://www.roofingsystems.co/roofing-seo) specializes in SEO and lead generation for roofing companies.",
   },
 
   // 8. HVAC
@@ -947,7 +946,7 @@ export const industriesA: IndustryPage[] = [
         a: "Map pack and long-tail improvements often show within a few months. More competitive terms in larger cities take longer. We report calls and booked jobs monthly.",
       },
     ],
-    related: ["plumber-seo", "hvac-seo", "roofing-seo", "electrician-seo"],
+    related: ["plumber-seo", "hvac-seo", "roofing-seo", "electrician-seo", "moving-company-seo"],
   },
 
   // 11. Healthcare
@@ -1042,7 +1041,7 @@ export const industriesA: IndustryPage[] = [
         a: "Local searches and provider profiles often improve within a few months. Competitive conditions and specialties in big cities take longer. We track appointment requests to measure real results.",
       },
     ],
-    related: ["dental-seo", "chiropractor-seo", "med-spa-seo", "veterinary-seo"],
+    related: ["dental-seo", "chiropractor-seo", "med-spa-seo", "veterinary-seo", "therapist-seo"],
   },
 
   // 12. Wedding photographer

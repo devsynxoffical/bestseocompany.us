@@ -38,6 +38,12 @@ export type IndustryPage = {
   partnerNote?: string;
   /** Optional: a REAL client result. Leave undefined until the owner supplies verified numbers. */
   caseResult?: { client: string; location: string; metric: string; period: string; summary: string };
+  /** Optional 40 to 60 word direct answer that replaces the shared template answer. */
+  answer?: string;
+  /** Optional page-specific sections (who it is for, numbered steps, comparisons). Supports links. */
+  extraSections?: { heading: string; body: string; steps?: string[]; table?: { head: string[]; rows: string[][] } }[];
+  /** ISO date of the last real content change; shown on the page and in schema. */
+  updated?: string;
 };
 
 /** /services/[slug] — SEO service pages. */
@@ -81,7 +87,11 @@ export type ToolPage = {
   intro: string;
   color: Color;
   /** "live" = runs in the browser via our API; "report" = visitor requests a report by email. */
-  mode: "live" | "report";
+  mode: "live" | "report" | "calc";
+  /** For mode "calc": which in-browser widget to render. */
+  widget?: "roi" | "snippet";
+  /** ISO date of the last real content change; shown on the page. */
+  updated?: string;
   howItWorks: TitledText[];   // exactly 3 steps
   whatYouGet: TitledText[];   // exactly 6 checks/metrics explained
   explainer: { heading: string; paragraphs: string[] }[]; // 2-3 educational blocks
@@ -112,6 +122,10 @@ export type GuidePage = {
   sections: GuideSection[];   // 5-8 sections
   faqs: FAQ[];                // 3-4
   related: string[];          // 3-4 internal paths, e.g. "/services/local-seo", "/guides/what-is-seo"
+  /** ISO date of the last real content change (defaults to the publish date). */
+  updated?: string;
+  /** ISO publish date (defaults to 2026-11-18). */
+  published?: string;
 };
 
 /** /blog/[slug] — timely, practical posts (different topics from the evergreen guides). */

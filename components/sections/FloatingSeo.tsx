@@ -112,7 +112,7 @@ export function FloatingSeo() {
 
       {/* Traffic chip */}
       <Floater speed={0.9} depth={12} rotate={-6} layer="far" hideOnPhone pos={{ left: "34%", top: "3%" }} bob={{ duration: "8s" }}>
-        <div className="o-chip" style={{ background: "var(--pink)" }}>+212% traffic</div>
+        <div className="o-chip" style={{ background: "var(--pink)" }}>26.9% CTR</div>
       </Floater>
 
       {/* Map pin */}
@@ -143,8 +143,8 @@ export function FloatingSeo() {
       <Floater speed={0.75} depth={34} rotate={-8} layer="near" phoneSlot="m-low1" pos={{ left: "3%", top: "64%" }} bob={{ duration: "6s", delay: "-3s" }}>
         <div className="o-card">
           <div className="o-stars">★★★★★</div>
-          <b style={{ fontFamily: "var(--font-display)", fontSize: 26, letterSpacing: "-.04em" }}>4.9</b>{" "}
-          <span style={{ color: "var(--ink-2)" }}>612 Google reviews</span>
+          <b style={{ fontFamily: "var(--font-display)", fontSize: 20, letterSpacing: "-.03em" }}>Your reviews</b>{" "}
+          <span style={{ color: "var(--ink-2)" }}>on Google Maps</span>
         </div>
       </Floater>
 
@@ -189,7 +189,7 @@ export function FloatingSeo() {
         <Reveal as="span" className="label eyebrow">Why search matters</Reveal>
         <SplitText id="floatTitle" parts={["Every search is a ", { text: "customer", className: "ser" }, " looking for you."]} />
         <Reveal as="p">
-          97% of people search online before they call a local business. We make sure they find you first, not your competitor.
+          Most people search online before they call a local business. We make sure they find you first, not your competitor.
         </Reveal>
         <Reveal>
           <MagneticLink href="#audit" arrow>See where you rank</MagneticLink>
