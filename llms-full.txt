@@ -26,6 +26,10 @@ Key facts:
 - How much does local SEO cost? See https://www.bestseocompany.us/services/local-seo
 - SEO for plumbers: https://www.bestseocompany.us/industries/plumber-seo and the 21-fix checklist https://www.bestseocompany.us/blog/plumber-seo-checklist
 - SEO for contractors: https://www.bestseocompany.us/industries/contractor-seo
+- SEO vs PPC, which is better? See https://www.bestseocompany.us/guides/seo-vs-ppc
+- Should I hire in-house SEO or an agency? See https://www.bestseocompany.us/guides/in-house-seo-vs-agency
+- Is SEO worth it for my business? Calculate it with https://www.bestseocompany.us/tools/seo-roi-calculator
+- How to choose an SEO company? See https://www.bestseocompany.us/blog/how-to-choose-an-seo-company
 
 ## Services
 - [SEO Packages](https://www.bestseocompany.us/services/seo-packages): We publish our prices so you can judge fit before a sales call.
@@ -68,6 +72,7 @@ Key facts:
 - [Pest Control SEO](https://www.bestseocompany.us/industries/pest-control-seo): SEO for pest control companies. People searching for pest control usually have a problem right now and want it gone fast.
 - [Carpet Cleaning SEO](https://www.bestseocompany.us/industries/carpet-cleaning-seo): SEO for carpet cleaning companies. Carpet cleaning is a crowded local market with a lot of low-price ads.
 - [Locksmiths SEO](https://www.bestseocompany.us/industries/locksmith-seo): SEO for locksmiths. Locksmith search results are full of fake listings and call centers posing as local shops.
+- [Moving Companies SEO](https://www.bestseocompany.us/industries/moving-company-seo): SEO for moving companies. People choose movers fast and with little trust to go on, so they lean on Google reviews and the map pack.
 - [Medical SEO](https://www.bestseocompany.us/industries/medical-seo): SEO for medical practices and health professionals. Patients search for care by condition, specialty and location, and they read closely before booking.
 - [Dental SEO](https://www.bestseocompany.us/industries/dental-seo): SEO for dentists and dental practices. Patients choose a dentist by location, insurance and reviews, usually in a single search.
 - [Orthodontists SEO](https://www.bestseocompany.us/industries/orthodontist-seo): SEO for orthodontists. Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners.
@@ -78,6 +83,7 @@ Key facts:
 - [Gyms & Fitness Studios SEO](https://www.bestseocompany.us/industries/gym-seo): SEO for gyms and fitness studios. Most people pick a gym within a few miles of home or work, and they start that search on Google Maps.
 - [Yoga Studios SEO](https://www.bestseocompany.us/industries/yoga-studio-seo): SEO for yoga studios. New students usually find a yoga studio by searching for a style or a beginner class nearby.
 - [Hair Salons SEO](https://www.bestseocompany.us/industries/hair-salon-seo): SEO for hair salons. People choose a salon by looking at photos, reviews and whether someone nearby does the exact service they want.
+- [Therapists SEO](https://www.bestseocompany.us/industries/therapist-seo): SEO for therapists and counseling practices. Most people looking for a therapist start with a search: a specialty, an insurance plan or simply "therapist near me." We help private practices and group practices show up for those searches on their own website and Google Business Profile, so new clients find you directly instead of only through paid directories.
 - [Car Dealer SEO](https://www.bestseocompany.us/industries/car-dealer-seo): SEO for car dealerships. Car shoppers research online for weeks, then visit only a few dealers.
 - [Auto Repair SEO](https://www.bestseocompany.us/industries/auto-repair-seo): SEO for auto repair shops. Drivers look for a shop when a warning light comes on or they hear a new noise.
 - [Car Detailing SEO](https://www.bestseocompany.us/industries/car-detailing-seo): SEO for car detailing businesses. Detailing customers choose based on photos, reviews and convenience.
@@ -114,11 +120,13 @@ Key facts:
 - [SEO Company in California](https://www.bestseocompany.us/locations/california): Best SEO Company works with California law firms, accountants, architects, clinics and other businesses that need to stand out in some of the most crowded search results in the country.
 
 ## Free tools
-- [Free SEO Tools](https://www.bestseocompany.us/tools/free-seo-tools): Four free tools to check how your site is doing in search.
+- [Free SEO Tools](https://www.bestseocompany.us/tools/free-seo-tools): Six free tools to check how your site is doing in search.
 - [Free SEO Audit Tool](https://www.bestseocompany.us/tools/seo-audit-tool): Enter a URL and get an instant check of that page's technical and on-page SEO basics.
 - [Free Backlink Checker](https://www.bestseocompany.us/tools/backlink-checker): Find out who links to your website.
 - [Website Traffic Checker](https://www.bestseocompany.us/tools/website-traffic-checker): See how much organic search traffic a site may get and where it comes from.
 - [Free SEO Rank Checker](https://www.bestseocompany.us/tools/seo-rank-checker): Find out where your site ranks on Google for the keywords that matter to you.
+- [SEO ROI Calculator](https://www.bestseocompany.us/tools/seo-roi-calculator): Work out whether SEO pays for itself with your own numbers.
+- [SERP Snippet Preview Tool](https://www.bestseocompany.us/tools/serp-snippet-preview): See how a page will look in Google before you publish it.
 
 ## Guides
 - [What is SEO?](https://www.bestseocompany.us/guides/what-is-seo): SEO (search engine optimization) is the work of making a website easier for search engines to crawl, understand and trust, so its pages show up for the searches your customers make. It covers technical health, useful content, on-page signals, links and reviews from other sites, and local listings. Results usually build over several months.
@@ -127,15 +135,21 @@ Key facts:
 - [Which SEO agencies offer top AI SEO services?](https://www.bestseocompany.us/guides/ai-seo-services): Agencies offering strong AI SEO services do two things well. They improve your visibility in AI answers through technical access, answer-first content, schema and authority, and they use AI tools responsibly to speed up research and analysis. Judge any agency by its process, measurement and transparency, and avoid anyone guaranteeing AI citations.
 - [Can you recommend an SEO tool to improve AEO?](https://www.bestseocompany.us/guides/seo-tools-for-aeo): No single tool handles AEO on its own. Start with free tools: Google Search Console and Bing Webmaster Tools for indexing and search data, Google's Rich Results Test and the Schema.org validator for structured data, and a site audit tool for technical issues. Add Semrush or Ahrefs for research, plus an AI visibility tracker for citations.
 - [How much does SEO cost?](https://www.bestseocompany.us/guides/seo-cost): Most US businesses pay for SEO as a monthly retainer. Local, single-location work often starts around $1,000 to $2,000 a month, while competitive or multi-location programs commonly run several thousand dollars or more. Price depends on competition, site size, content volume and link building. Our own plans start at $1,500 a month.
-- [What is the best strategy for SEO?](https://www.bestseocompany.us/guides/best-seo-strategy): The best SEO strategy is the one that fits your business, competition and starting point. For most sites that means fixing technical problems first, mapping keywords to search intent, publishing content that shows real experience, linking pages internally, earning authority, strengthening local signals where relevant, and making content easy for AI answers to cite.
+- [What is the best SEO strategy?](https://www.bestseocompany.us/guides/best-seo-strategy): The best SEO strategy is the one that fits your business, competition and starting point. For most sites that means fixing technical problems first, mapping keywords to search intent, publishing content that shows real experience, linking pages internally, earning authority, strengthening local signals where relevant, and making content easy for AI answers to cite.
 - [What is the best SEO tool?](https://www.bestseocompany.us/guides/best-seo-tools): There is no single best SEO tool. Google Search Console is the most important free tool because it shows how Google sees your site. Pair it with Google Analytics 4 for conversions, a crawler like Screaming Frog for technical audits, and a paid suite such as Semrush, Ahrefs or Moz for keyword and backlink research.
 - [How can SEO be improved?](https://www.bestseocompany.us/guides/how-to-improve-seo): To improve SEO, fix technical issues that block crawling and indexing, match each page to one search intent, refresh content that is outdated, add internal links between related pages, show real expertise and trust, earn relevant links, strengthen local signals, and measure results in Search Console and Analytics so you can repeat what works.
 - [How to track SEO rankings](https://www.bestseocompany.us/guides/track-seo-rankings): Track SEO rankings by combining Google Search Console's Performance report, which shows average position from real impressions, with a rank tracker that checks fixed keywords by device and location. Add map-pack grid tracking for local businesses and manual or tool-based checks of AI answers. Report trends monthly, tied to clicks and leads.
 - [How to do SEO keyword research](https://www.bestseocompany.us/guides/seo-keyword-research): To do SEO keyword research, start with the words customers use, expand them with keyword tools, and check search intent by studying the results page. Weigh difficulty against business value, group related terms into clusters, and assign each cluster to one page. Add local modifiers and question keywords so pages can answer searches and AI prompts directly.
 - [What is SEO link building?](https://www.bestseocompany.us/guides/what-is-link-building): SEO link building is the work of earning links from other websites to yours. Search engines treat relevant links from trusted sites as a signal that your pages are credible and worth ranking. Good link building uses digital PR, useful content, partnerships and local relationships, and avoids paid or manipulative links that break Google's spam policies.
 - [What is SEO schema for real estate?](https://www.bestseocompany.us/guides/real-estate-schema): Real estate schema is structured data, usually in JSON-LD, that describes agents, brokerages, listings and events using schema.org types such as RealEstateAgent, Person, SingleFamilyResidence, Offer and Event. Google has no dedicated US listing rich result, so the value lies in clearer entity signals, eligibility for general features like breadcrumbs, and better understanding by AI systems.
+- [SEO vs PPC: which is better for your business?](https://www.bestseocompany.us/guides/seo-vs-ppc): PPC buys a place at the top of Google today and stops when you stop paying. SEO earns unpaid rankings that take months to build but keep bringing visits without a cost per click. Use PPC for fast leads, testing and seasonal pushes, and SEO for lower cost leads over time. Most businesses do best with both.
+- [In-house SEO vs agency: which should you hire?](https://www.bestseocompany.us/guides/in-house-seo-vs-agency): Hire in-house SEO when you have a large site, steady daily work and the budget for a full-time salary plus tools. Hire an agency when you need several skills at once, such as technical, content and links, without building a team. Many companies combine one in-house owner with an agency for specialist work.
 
 ## Blog
+- [HVAC SEO Checklist: 15 Fixes for More Service Calls](https://www.bestseocompany.us/blog/hvac-seo-checklist): A practical checklist for HVAC companies: what to fix so you show up when the AC dies in July or the furnace fails in January.
+- [How to Choose an SEO Company: 10 Questions to Ask](https://www.bestseocompany.us/blog/how-to-choose-an-seo-company): Ten questions that separate a good SEO company from an expensive mistake, and the answers to listen for.
+- [How to Rank in the Google Map Pack: 12 Steps for Local Businesses](https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack): The map pack decides most local calls. Here is how Google ranks it, in its own words, and the 12 steps that move a business into the top three.
+- [Dental SEO Checklist: 18 Fixes That Bring More Patients](https://www.bestseocompany.us/blog/dental-seo-checklist): A practical checklist for dental practices: what to fix in your Google profile, on your website and in your reviews to win more new patients from search.
 - [Plumber SEO Checklist: 21 Fixes That Bring More Calls](https://www.bestseocompany.us/blog/plumber-seo-checklist): A practical checklist for plumbing companies: what to fix in your Google profile, on your website and in your reviews to get more calls from search.
 - [How Long Does SEO Take for a Small Business?](https://www.bestseocompany.us/blog/how-long-does-seo-take): SEO is not instant, but it is not a mystery either. Here is what usually moves in the first weeks, what takes months, and what slows things down.
 - [The Google Business Profile Optimization Checklist for Local Businesses](https://www.bestseocompany.us/blog/google-business-profile-checklist): A field-tested checklist for setting up and maintaining a Google Business Profile that ranks in the map pack and turns searches into calls.
@@ -148,13 +162,13 @@ Key facts:
 - [The Website Redesign and Migration SEO Checklist](https://www.bestseocompany.us/blog/seo-site-migration-checklist): Redesigns and domain moves are common causes of lost traffic. This checklist covers what to do before, during and after launch to protect your rankings.
 
 ## Optional
-- [Full content for LLMs](https://www.bestseocompany.us/llms-full.txt): every guide, blog post, service and industry page as plain text
+- [Full content for LLMs](https://www.bestseocompany.us/llms-full.txt): every guide, blog post, free tool, service and industry page as plain text
 - [XML sitemap](https://www.bestseocompany.us/sitemap.xml)
 
 ---
 
 ## What is SEO?
-URL: https://www.bestseocompany.us/guides/what-is-seo
+URL: https://www.bestseocompany.us/guides/what-is-seo (updated 2026-11-30)
 
 **Short answer:** SEO (search engine optimization) is the work of making a website easier for search engines to crawl, understand and trust, so its pages show up for the searches your customers make. It covers technical health, useful content, on-page signals, links and reviews from other sites, and local listings. Results usually build over several months.
 
@@ -163,6 +177,9 @@ URL: https://www.bestseocompany.us/guides/what-is-seo
 - Technical, on-page, off-page and local SEO each solve a different problem.
 - AI search tools draw on the same foundations, so solid SEO still matters.
 
+### Who this guide is for
+
+Business owners and new marketers who want a plain explanation before spending money on search. When you are ready for help, our SEO services (https://www.bestseocompany.us/services) cover local, technical, content, links and AI search. Not sure whether to hire or outsource? Read in-house SEO vs agency (https://www.bestseocompany.us/guides/in-house-seo-vs-agency).
 ### SEO in one paragraph
 
 Search engine optimization is the practice of improving a website so it earns more visits from unpaid search results. When someone types or speaks a question into Google, Bing or an AI assistant, the engine picks the pages it believes answer that question best. SEO is the work of making your pages the ones it picks. That work spans your site's code, your content, your reputation across the web and your business listings.
@@ -236,16 +253,40 @@ Start by finding out what is holding your site back. Connect Google Search Conso
 Next, list the searches your best customers make and match each one to a page. Improve the pages that already get impressions before writing new ones. Fix your Google Business Profile if you serve a local area. Then build a steady rhythm of useful content and genuine outreach.
 
 If you'd rather have help, Best SEO Company runs technical, content, local, link building and AI visibility work for US businesses. Plans start at $1,500 per month, move to month-to-month after a 90-day start term and come with plain reporting on what was done and what changed.
+### How SEO works for a business in 5 steps
 
-**Is SEO still worth it with AI search?** Yes. AI search tools still rely on pages they can crawl, understand and trust, which is what SEO builds. The way you measure success broadens to include citations in AI answers, but the core work stays the same.
-**Can I do SEO myself?** Many small businesses handle the basics themselves, such as their Google Business Profile, page titles and simple content updates. Technical problems, competitive keywords and link building usually take more time and specialist skill. A free audit is a good way to see which category your site falls into.
-**What is the difference between SEO and SEM?** SEO focuses on earning unpaid search results. SEM usually refers to paid search ads, though some people use it to mean both. Paid ads stop when spending stops, while SEO gains tend to build over time.
-**Does SEO guarantee first-page rankings?** No. Search engines control their own results, and no honest agency can guarantee a position. What good SEO can do is remove barriers, improve relevance and quality, and raise your odds of ranking for searches that matter.
+This is the order most SEO programs follow.
+
+- 1. Audit the site for crawling, indexing, speed and mobile problems.
+
+- 2. Research the searches your customers make and map each to one page.
+
+- 3. Improve or build the pages that answer those searches, and check each title with the SERP snippet preview tool (https://www.bestseocompany.us/tools/serp-snippet-preview).
+
+- 4. Earn links and reviews from trusted sites and customers. See what SEO link building is (https://www.bestseocompany.us/guides/what-is-link-building).
+
+- 5. Measure clicks, calls and leads, then repeat the cycle.
+### SEO compared with paid search
+
+SEO earns unpaid results and builds over months. Paid search buys a place at the top today and stops when spending stops. Read SEO vs PPC (https://www.bestseocompany.us/guides/seo-vs-ppc) for a side-by-side comparison and when to use each.
+### What SEO results look like
+
+A home services company, a client project delivered by our partner agency, earned 5.85K clicks and 822K impressions from Google over 3 months, August to October 2022, according to its Google Search Console report. See the home services case study (https://www.bestseocompany.us/results/home-services-company) and all case studies (https://www.bestseocompany.us/results).
+### What it costs to have us do it
+
+Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our pricing page (https://www.bestseocompany.us/pricing) or see what each includes in our SEO packages (https://www.bestseocompany.us/services/seo-packages).
+
+**Is SEO still worth it with AI search?** Yes. AI search tools still rely on pages they can crawl, understand and trust, which is exactly what SEO builds. The way you measure success broadens to include mentions and citations in AI answers, but the core work of technical health, useful content and authority stays the same.
+**Can I do SEO myself?** Many small businesses handle the basics themselves, such as their Google Business Profile, page titles and simple content updates. Technical problems, competitive keywords and link building usually take more time and specialist skill. A free audit is a good way to see which parts your site needs help with.
+**What is the difference between SEO and SEM?** SEO focuses on earning unpaid search results. SEM usually refers to paid search ads, though some people use it to mean both paid and unpaid search marketing. Paid ads stop when spending stops, while SEO gains tend to build and last over time.
+**Does SEO guarantee first-page rankings?** No. Search engines control their own results, and no honest agency can guarantee a position. What good SEO can do is remove technical barriers, improve relevance and quality and raise your odds of ranking for the searches that bring customers.
+**How much does SEO cost?** Most US businesses pay a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month and growing regional or online businesses about $2,500 to $5,000. Our plans are published and start at $1,500 a month. See our guide to SEO costs for what each budget buys.
+**What are the three types of SEO?** On-page SEO covers the content and HTML of each page, such as titles, headings and copy. Off-page SEO covers signals from other sites, mainly links, mentions and reviews. Technical SEO covers how search engines crawl, render and index your site, including speed and structured data.
 
 ---
 
 ## What is the best SEO agency for the U.S. market?
-URL: https://www.bestseocompany.us/guides/best-seo-agency-usa
+URL: https://www.bestseocompany.us/guides/best-seo-agency-usa (updated 2026-11-18)
 
 **Short answer:** There is no single best SEO agency for every U.S. business. The best agency for you has proven experience in your market, uses white-hat methods, reports transparently, offers fair contract terms and can show verifiable results. Match the agency type, whether freelancer, boutique, full-service or enterprise, to your size, goals and budget.
 
@@ -355,7 +396,7 @@ You can start with our free 40-point audit or run our free live SEO audit tool t
 ---
 
 ## How do I choose an SEO agency for AEO visibility?
-URL: https://www.bestseocompany.us/guides/choose-seo-agency-for-aeo
+URL: https://www.bestseocompany.us/guides/choose-seo-agency-for-aeo (updated 2026-11-18)
 
 **Short answer:** Choose an agency that treats AEO as an extension of solid SEO. It should fix technical access, structure content as clear answers, add accurate schema, strengthen your brand's presence across trusted sources and track citations in AI answers over time. Avoid any agency that guarantees AI citations or sells AEO as a shortcut.
 
@@ -458,7 +499,7 @@ AEO work is included in our Growth plan at $3,500 per month and available as a f
 ---
 
 ## Which SEO agencies offer top AI SEO services?
-URL: https://www.bestseocompany.us/guides/ai-seo-services
+URL: https://www.bestseocompany.us/guides/ai-seo-services (updated 2026-11-18)
 
 **Short answer:** Agencies offering strong AI SEO services do two things well. They improve your visibility in AI answers through technical access, answer-first content, schema and authority, and they use AI tools responsibly to speed up research and analysis. Judge any agency by its process, measurement and transparency, and avoid anyone guaranteeing AI citations.
 
@@ -550,7 +591,7 @@ We don't guarantee rankings or AI citations, and we will tell you plainly if AI 
 ---
 
 ## Can you recommend an SEO tool to improve AEO?
-URL: https://www.bestseocompany.us/guides/seo-tools-for-aeo
+URL: https://www.bestseocompany.us/guides/seo-tools-for-aeo (updated 2026-11-18)
 
 **Short answer:** No single tool handles AEO on its own. Start with free tools: Google Search Console and Bing Webmaster Tools for indexing and search data, Google's Rich Results Test and the Schema.org validator for structured data, and a site audit tool for technical issues. Add Semrush or Ahrefs for research, plus an AI visibility tracker for citations.
 
@@ -634,7 +675,7 @@ Tools show you problems, but they don't fix them or set priorities for you. If y
 ---
 
 ## How much does SEO cost?
-URL: https://www.bestseocompany.us/guides/seo-cost
+URL: https://www.bestseocompany.us/guides/seo-cost (updated 2026-11-30)
 
 **Short answer:** Most US businesses pay for SEO as a monthly retainer. Local, single-location work often starts around $1,000 to $2,000 a month, while competitive or multi-location programs commonly run several thousand dollars or more. Price depends on competition, site size, content volume and link building. Our own plans start at $1,500 a month.
 
@@ -643,6 +684,9 @@ URL: https://www.bestseocompany.us/guides/seo-cost
 - Very cheap SEO usually means automated reports, thin content or risky links.
 - Judge ROI on leads and revenue from organic search, measured over months.
 
+### Who this guide is for
+
+Business owners comparing SEO quotes or setting a first budget. If you are also weighing a full-time hire, see in-house SEO vs agency (https://www.bestseocompany.us/guides/in-house-seo-vs-agency). If you want to see exactly what a set price buys, compare our SEO packages (https://www.bestseocompany.us/services/seo-packages) or go straight to our pricing page (https://www.bestseocompany.us/pricing).
 ### The four common SEO pricing models
 
 SEO is sold in four main ways. Each one fits a different kind of need, and many businesses use more than one over time. The model matters because it shapes what the provider is paid to focus on.
@@ -735,16 +779,35 @@ Ask who will do the work and how they communicate. Ask how they build links and 
 - Who owns the content, links and accounts if we part ways?
 
 - What does the contract require after the first term?
+### How to set your SEO budget in 4 steps
 
-**Is SEO a one-time cost?** Some SEO work is one-time, such as an audit or a site migration. Most businesses still need ongoing work because competitors publish, search results change and new content takes time to earn rankings. That is why retainers are the most common model.
-**How long before SEO pays off?** It depends on competition and your starting point. Many businesses see early signs within a few months, with more meaningful lead growth after that. Be wary of anyone who promises a fixed timeline.
-**Can I do SEO myself to save money?** Yes, many small businesses handle the basics themselves, such as their Google Business Profile, simple on-page fixes and review requests. Our free 40-point audit and free SEO audit tool can show you where to start. Paid help makes more sense once competition rises or the technical work gets complex.
-**Why do SEO quotes vary so much?** Providers scope work differently, and they use different mixes of senior and junior staff. One quote may include content and link building while another covers only reporting. Compare deliverables line by line, not just the monthly number.
+Work from the value of a customer, not from a number you heard.
+
+- 1. Find the gross profit from one average customer.
+
+- 2. Decide how many new customers a month SEO must bring to break even.
+
+- 3. Check how competitive your keywords and area are by looking at who ranks today.
+
+- 4. Pick the plan that covers the work needed, and judge it over 6 to 12 months.
+### Our published prices
+
+Starter is $1,500 a month for single-location businesses. Growth is $3,500 a month for regional businesses and online stores, adding more content, digital PR and link building. Scale is custom for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Use the SEO ROI calculator (https://www.bestseocompany.us/tools/seo-roi-calculator) to check what a plan needs to bring in to pay for itself.
+### SEO cost compared with paid ads
+
+With ads you pay for every click, so cost rises with traffic. With SEO you pay for the work, and traffic from pages that rank costs nothing extra per click. SEO costs more up front relative to early results and less over time. See SEO vs PPC (https://www.bestseocompany.us/guides/seo-vs-ppc) for the full comparison.
+
+**Is SEO a one-time cost?** Some SEO work is one-time, such as an audit or a site migration. Most businesses still need ongoing work because competitors publish, search results change and new content takes time to earn rankings. That is why monthly retainers are the most common way to buy SEO.
+**How long before SEO pays off?** It depends on competition and your starting point. Many businesses see early signs, such as more impressions and map pack calls, within a few months, with more meaningful lead growth after that. Judge the return over six to twelve months and be wary of anyone who promises a fixed timeline.
+**Can I do SEO myself to save money?** Yes, many small businesses handle the basics themselves, such as their Google Business Profile, simple on-page fixes and review requests. Our free 40-point audit and free SEO audit tool show where to start. Paid help makes more sense once competition rises or the technical work gets complex.
+**Why do SEO quotes vary so much?** Providers scope work differently and use different mixes of senior and junior staff. One quote may include content and link building while another covers only reporting. Compare deliverables, contract length and reporting line by line, not just the monthly number.
+**How much does local SEO cost?** Single-location local SEO commonly costs about $1,000 to $2,500 a month in the US, depending on the competition in your area and how much content and link work is needed. Our Starter plan for single-location businesses is $1,500 a month.
+**What should a monthly SEO retainer include?** A written plan, technical fixes, new or improved pages each month, link building, Google Business Profile work for local businesses and a monthly report on rankings, clicks, calls and leads. If a quote cannot list the monthly deliverables, ask for them before you sign.
 
 ---
 
-## What is the best strategy for SEO?
-URL: https://www.bestseocompany.us/guides/best-seo-strategy
+## What is the best SEO strategy?
+URL: https://www.bestseocompany.us/guides/best-seo-strategy (updated 2026-11-30)
 
 **Short answer:** The best SEO strategy is the one that fits your business, competition and starting point. For most sites that means fixing technical problems first, mapping keywords to search intent, publishing content that shows real experience, linking pages internally, earning authority, strengthening local signals where relevant, and making content easy for AI answers to cite.
 
@@ -753,6 +816,9 @@ URL: https://www.bestseocompany.us/guides/best-seo-strategy
 - Content that shows first-hand experience is harder for competitors to copy.
 - A 90-day plan with clear owners beats a long wish list.
 
+### Who this guide is for
+
+Owners and marketing leads planning SEO for the next quarter, whether you do the work yourself or hire help. If you run a local or small business, our SEO services for small business (https://www.bestseocompany.us/services/small-business-seo) follow the same framework.
 ### Why there is no one-size SEO strategy
 
 A local dentist, an online store and a B2B software company all want more organic traffic. Their customers search in very different ways, though, and their competitors are different too. A strategy that works for one can waste months for another.
@@ -844,15 +910,40 @@ Many teams also stop too early or change direction every month. SEO builds on it
 - Ignoring Google Business Profile when you serve a local area.
 
 - Judging success on rankings alone instead of leads and sales.
+### How to turn the strategy into a plan in 5 steps
 
-**Should I focus on content or links first?** Usually content first. Links help pages rank, but they work best when they point to useful pages that match search intent. Fix technical issues, build strong pages, then earn links to them.
-**How often should I change my SEO strategy?** Review it every quarter. The core framework rarely changes, but your priorities should shift as you see which pages and topics perform. Big changes in your business or market are also a reason to revisit it.
-**Does AI search need a separate strategy?** Mostly no. The same clear, well-structured and trustworthy content that ranks in search is what AI answers tend to cite. Add direct answers, schema and consistent business details to make your content easier to quote.
+Use these steps to go from framework to a written plan.
+
+- 1. Run an audit and list every problem blocking crawling, indexing and speed.
+
+- 2. Map one main keyword to each money page, with no two pages sharing a keyword.
+
+- 3. Rank the gaps by revenue: services and locations that bring customers first.
+
+- 4. Schedule the fixes, new pages and link work across 90 days.
+
+- 5. Set targets for clicks, calls and leads, and review them every month.
+### SEO strategy compared with paid ads
+
+Paid ads bring visits the day they start and stop the day spending stops. SEO is slower to start but keeps bringing visits from pages that rank. Most businesses do best with both: ads for fast leads while SEO builds. Read the full comparison in SEO vs PPC (https://www.bestseocompany.us/guides/seo-vs-ppc).
+### Proof that the framework works
+
+A B2B SaaS tool, a client project delivered by our partner agency, grew clicks 47%, from 469 to 693, and doubled its click-through rate from 2% to 4.1%, comparing the last 3 months with the previous 3 in Google Search Console. Read the B2B SaaS case study (https://www.bestseocompany.us/results/b2b-saas-tool) or see all case studies (https://www.bestseocompany.us/results).
+### What it costs to have us do it
+
+Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our pricing page (https://www.bestseocompany.us/pricing) or see what each includes in our SEO packages (https://www.bestseocompany.us/services/seo-packages).
+
+**Should I focus on content or links first?** Usually content first. Links help pages rank, but they work best when they point to useful pages that match search intent. Fix technical issues, build strong service and guide pages, then earn links to the pages that matter most for revenue. Our guide to SEO link building (https://www.bestseocompany.us/guides/what-is-link-building) covers the safe tactics.
+**How often should I change my SEO strategy?** Review it every quarter. The core framework rarely changes, but your priorities should shift as you see which pages and topics perform. Big changes in your business, such as a new service or location, or a major Google update, are also a reason to revisit it.
+**Does AI search need a separate strategy?** Mostly no. The same clear, well-structured and trustworthy content that ranks in search is what AI answers tend to cite. Add direct answers near the top of pages, schema and consistent business details across the web to make your content easier to quote.
+**What is the best SEO strategy for a small local business?** Start with your Google Business Profile, reviews and a page for each core service, then add pages for the main towns you serve. Fix technical basics and earn local links from suppliers, sponsorships and associations. This order brings calls fastest for most local businesses.
+**How long does an SEO strategy take to work?** Technical fixes and profile improvements can show results within weeks once Google recrawls them. New pages and links usually take three to six months to rank steadily, and longer in competitive markets. Plan in 90-day phases and judge results over six to twelve months.
+**Can I build an SEO strategy without paid tools?** Yes. Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed Insights give you real data about your site for free. Paid tools mainly help with competitor and keyword research. Many small businesses plan well with free tools and a clear list of services and locations.
 
 ---
 
 ## What is the best SEO tool?
-URL: https://www.bestseocompany.us/guides/best-seo-tools
+URL: https://www.bestseocompany.us/guides/best-seo-tools (updated 2026-11-30)
 
 **Short answer:** There is no single best SEO tool. Google Search Console is the most important free tool because it shows how Google sees your site. Pair it with Google Analytics 4 for conversions, a crawler like Screaming Frog for technical audits, and a paid suite such as Semrush, Ahrefs or Moz for keyword and backlink research.
 
@@ -861,6 +952,20 @@ URL: https://www.bestseocompany.us/guides/best-seo-tools
 - Crawlers find technical issues that suites and analytics can miss.
 - Paid suites help most with keyword research and competitor analysis.
 
+### Who this guide is for
+
+Small business owners, marketers and in-house teams choosing SEO software for the first time or trimming an expensive stack. If you want to try something right now, start with our free SEO tools (https://www.bestseocompany.us/tools/free-seo-tools): an instant page audit, a SERP snippet preview tool (https://www.bestseocompany.us/tools/serp-snippet-preview) and free reports on backlinks, traffic and rankings.
+### How to choose an SEO tool in 4 steps
+
+Pick the job first, then the tool.
+
+- 1. Set up the free tools from Google and Bing before buying anything.
+
+- 2. Write down the job you need done: research, technical audit, rank tracking or link analysis.
+
+- 3. Trial one paid suite for that job for two weeks with your own site and competitors.
+
+- 4. Keep the tool only if your team opens it every week.
 ### Pick tools by job, not by brand
 
 SEO covers several different jobs, and no single tool does all of them well. Some tools show your own site's data from the search engine. Others crawl your site like a bot, and others estimate data about the wider web and your competitors.
@@ -938,15 +1043,24 @@ AI answer engines such as Google's AI features, ChatGPT and Perplexity are a new
 The basics still come from the tools above. Search Console and Bing Webmaster Tools show whether your pages are indexed and discoverable. Schema validators confirm your structured data is correct, and a crawler checks that important content is in the HTML and not hidden behind scripts.
 
 A practical habit is to ask AI assistants the questions your customers ask and note which sources they cite. Compare those sources with your own pages to see what is missing, such as a clear answer, a comparison or up-to-date business details.
+### SEO tool compared with an SEO agency
 
-**Can I do SEO with only free tools?** Yes, many businesses do. Search Console, Analytics 4, Bing Webmaster Tools, PageSpeed Insights and Google Business Profile cover the core data. Paid tools mainly add competitor and keyword research.
-**Is Semrush or Ahrefs better?** Both are strong and overlap a lot. Ahrefs is often preferred for backlink research, while Semrush is often chosen for its broad toolkit. Try both and pick the one your team will use every week.
-**Are keyword volumes in SEO tools accurate?** They are estimates built from each tool's own data, so they often differ between tools. Use them to compare keywords against each other. Search Console shows real impressions for searches your site already appears for.
+Tools find problems; people fix them. A suite can list hundreds of issues, but deciding which ones matter, writing the pages and earning the links still takes skilled time. Many small businesses use free tools to understand their site, then hire help for the work itself. Our small business SEO service (https://www.bestseocompany.us/services/small-business-seo) includes the paid tools, so you do not pay for them separately.
+### What it costs to have us do it
+
+Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our pricing page (https://www.bestseocompany.us/pricing) or see what each includes in our SEO packages (https://www.bestseocompany.us/services/seo-packages).
+
+**Can I do SEO with only free tools?** Yes, many businesses do. Google Search Console, Google Analytics 4, Bing Webmaster Tools, PageSpeed Insights and Google Business Profile cover the core data. Paid tools mainly add competitor research, keyword volume estimates and backlink data. Start free and pay only when a specific job needs it.
+**Is Semrush or Ahrefs better?** Both are strong and overlap a lot. Ahrefs is often preferred for backlink research, while Semrush is often chosen for its broad toolkit, including local and advertising features. Run a trial of each on your own site and competitors, then pick the one your team will actually use every week.
+**Are keyword volumes in SEO tools accurate?** They are estimates built from each tool's own data, so they often differ between tools for the same keyword. Use them to compare keywords against each other rather than as exact numbers. Search Console shows real impressions for searches your site already appears for, which is the most reliable data you have.
+**What is the best free SEO analysis tool?** Google Search Console, because it uses Google's own data about your site: impressions, clicks, positions, indexing and errors. For a quick check of one page's titles, headings, schema and technical basics, use a page auditor such as our free SEO audit tool, which runs in your browser in seconds.
+**Do I need a crawler like Screaming Frog?** For sites with more than a few dozen pages, yes. A crawler finds broken links, redirect chains, duplicate titles and pages blocked from indexing across the whole site at once. The free version handles up to 500 URLs, which covers most small business websites.
+**How much do paid SEO tools cost?** Prices change often, so check each vendor's pricing page. As a rule, all-in-one suites cost more than single-purpose tools, and prices rise with the number of users, projects and keywords tracked. Many businesses spend less by combining free Google tools with one paid suite.
 
 ---
 
 ## How can SEO be improved?
-URL: https://www.bestseocompany.us/guides/how-to-improve-seo
+URL: https://www.bestseocompany.us/guides/how-to-improve-seo (updated 2026-11-18)
 
 **Short answer:** To improve SEO, fix technical issues that block crawling and indexing, match each page to one search intent, refresh content that is outdated, add internal links between related pages, show real expertise and trust, earn relevant links, strengthen local signals, and measure results in Search Console and Analytics so you can repeat what works.
 
@@ -1054,7 +1168,7 @@ If you want a starting list, run our free SEO audit tool or request our free 40-
 ---
 
 ## How to track SEO rankings
-URL: https://www.bestseocompany.us/guides/track-seo-rankings
+URL: https://www.bestseocompany.us/guides/track-seo-rankings (updated 2026-11-30)
 
 **Short answer:** Track SEO rankings by combining Google Search Console's Performance report, which shows average position from real impressions, with a rank tracker that checks fixed keywords by device and location. Add map-pack grid tracking for local businesses and manual or tool-based checks of AI answers. Report trends monthly, tied to clicks and leads.
 
@@ -1063,6 +1177,22 @@ URL: https://www.bestseocompany.us/guides/track-seo-rankings
 - Local businesses need grid tracking because map rankings change block by block.
 - Report ranking trends next to clicks, leads and revenue, usually once a month.
 
+### Who this guide is for
+
+Business owners and marketers who want to know where their pages rank on Google, how that changes over time and how to report it. If you only need a one-off check of a few keywords, use our free SEO ranking tool (https://www.bestseocompany.us/tools/seo-rank-checker) and skip to the report section.
+### How to track SEO rankings in 5 steps
+
+This is the setup we use for every client. It takes about an hour the first time.
+
+- 1. Verify your site in Google Search Console and Bing Webmaster Tools.
+
+- 2. List 20 to 50 keywords that bring customers, grouped by service and location.
+
+- 3. Add those keywords to a rank tracker set to your country, city and device.
+
+- 4. For local businesses, add a map pack grid check around your service area.
+
+- 5. Review the trend monthly next to clicks, calls and form leads, not on its own.
 ### Start with the Search Console Performance report
 
 Google Search Console is free and uses Google's own data, so it is the first place to check rankings. Open the Performance report, select Search results, and turn on the Average position metric alongside clicks, impressions and CTR. Switch to the Queries tab to see which searches triggered your pages, then the Pages tab to see which URLs earned those impressions. Set the date range to at least three months so short swings do not mislead you.
@@ -1140,16 +1270,39 @@ Keep the report simple and consistent. Use the same keyword groups, locations an
 - AI answer mentions and citations for a fixed prompt set
 
 - Pages gaining and losing traffic, with notes on cause
+### Rank tracking compared with traffic tracking
 
-**Why does my rank tracker show a different position than Search Console?** A rank tracker records one check from one location and device at one moment. Search Console averages your top position across every real impression, from many locations and devices. Both are valid, so use the tracker for controlled trends and Search Console for real-world performance.
-**How often should I check my SEO rankings?** Let a tool check daily or weekly so you catch sudden drops, but review and report monthly. Day-to-day movement is mostly noise. Judge strategy changes over a quarter or longer.
-**Is average position in Search Console a good KPI?** It is useful as a trend for a page or a group of related queries. It is weak as a sitewide KPI because new rankings for broad terms can lower the average while traffic grows. Pair it with clicks and conversions.
-**Can I track rankings for free?** Yes. Search Console is free and covers real Google data for your site. For spot checks of specific keywords you can use our free SEO rank checker, then move to a paid tracker when you need scheduled history.
+Rankings tell you where you appear. Traffic and leads tell you whether it pays. A page can rise from position 40 to 15 and still get almost no clicks, because most clicks go to the top results. Use rankings as an early signal and clicks and leads as the result.
+
+| Measure | Where to get it | What it tells you |
+
+| --- | --- | --- |
+
+| Average position | Google Search Console | Real-world ranking trend across all searches |
+
+| Exact position by keyword | Rank tracker | Controlled daily or weekly history |
+
+| Organic clicks | Google Search Console | Whether rankings bring visits |
+
+| Calls and form leads | GA4 and call tracking | Whether visits bring customers |
+### What our clients see in their reports
+
+Every client gets one plain-English report a month with rankings, clicks, calls and leads side by side. One education website, a client project delivered by our partner agency, averaged position 7.5 with 42.1K clicks and a 17.6% click-through rate over 6 months, April to October 2026, according to its Google Search Console report. Read the education website case study (https://www.bestseocompany.us/results/education-website-6-months) or see all case studies (https://www.bestseocompany.us/results).
+### What it costs to have us do it
+
+Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our pricing page (https://www.bestseocompany.us/pricing) or see what each includes in our SEO packages (https://www.bestseocompany.us/services/seo-packages).
+
+**Why does my rank tracker show a different position than Search Console?** A rank tracker records one check from one location and device at one moment. Search Console averages your top position across every real impression, from many locations and devices. Both are valid. Use the tracker for controlled trends on chosen keywords and Search Console for how your site performs with real searchers.
+**How often should I check my SEO rankings?** Let a tool check daily or weekly so you catch sudden drops, but review and report monthly. Day-to-day movement is mostly noise from testing and personalization. Judge the effect of a strategy change over a quarter or longer, and always next to clicks and leads.
+**Is average position in Search Console a good KPI?** It is useful as a trend for one page or a group of related queries. It is weak as a sitewide KPI because new rankings for broad terms can lower the average while traffic grows. Pair it with clicks, click-through rate and conversions so a falling average does not hide real growth.
+**Can I track rankings for free?** Yes. Google Search Console is free and shows real Google data for your own site. For spot checks of specific keywords, use our free SEO ranking tool, which sends a report by email. Move to a paid rank tracker when you need scheduled history for many keywords and locations.
+**How do I track local map pack rankings?** Use a grid tool that checks your position from many points across your service area, because map results change with the searcher's location. Track your main service keywords from the center of each town you serve. Your Google Business Profile performance report also shows searches, calls and direction requests.
+**Can I track rankings in ChatGPT or AI Overviews?** Not with a classic position, because AI answers do not have one. Track whether your brand is mentioned or cited for a fixed list of prompts, checked on a schedule. Some SEO tools now record AI Overview appearances. Treat this as a separate visibility measure alongside your normal rankings.
 
 ---
 
 ## How to do SEO keyword research
-URL: https://www.bestseocompany.us/guides/seo-keyword-research
+URL: https://www.bestseocompany.us/guides/seo-keyword-research (updated 2026-11-18)
 
 **Short answer:** To do SEO keyword research, start with the words customers use, expand them with keyword tools, and check search intent by studying the results page. Weigh difficulty against business value, group related terms into clusters, and assign each cluster to one page. Add local modifiers and question keywords so pages can answer searches and AI prompts directly.
 
@@ -1233,7 +1386,7 @@ The bakery maps its clusters to pages. "Custom cakes Columbus" and related terms
 ---
 
 ## What is SEO link building?
-URL: https://www.bestseocompany.us/guides/what-is-link-building
+URL: https://www.bestseocompany.us/guides/what-is-link-building (updated 2026-11-30)
 
 **Short answer:** SEO link building is the work of earning links from other websites to yours. Search engines treat relevant links from trusted sites as a signal that your pages are credible and worth ranking. Good link building uses digital PR, useful content, partnerships and local relationships, and avoids paid or manipulative links that break Google's spam policies.
 
@@ -1242,6 +1395,9 @@ URL: https://www.bestseocompany.us/guides/what-is-link-building
 - Digital PR, resource pages, broken links and local ties are durable tactics.
 - Paid links must use rel="sponsored"; buying links that pass PageRank breaks Google's rules.
 
+### Who this guide is for
+
+Business owners and marketers who want to understand backlinks before doing it themselves or hiring help. If you would rather have it done for you, see our link building services (https://www.bestseocompany.us/services/link-building), which earn links through digital PR, partnerships and local relationships, never bought link packages.
 ### What backlinks are and why they matter
 
 A backlink is a clickable link on another website that points to a page on yours. Google was built on the idea that links act like citations, and links remain one of the ways search engines discover pages and judge their importance. A page with relevant links from respected sites has an easier time ranking for competitive terms.
@@ -1329,16 +1485,49 @@ Start with a backlink audit. Review the links you already have, the competitors 
 Set targets around quality and relevance, such as a number of relevant editorial links per quarter. Track referring domains, the pages that receive links, referral traffic and ranking changes for the pages you are supporting. Link building is slow, so judge results over several months.
 
 Point links at pages that deserve them. Strong guides, tools and data pages attract links naturally, and internal links then pass that strength to service pages. If you prefer to hand this off, choose a provider that explains each tactic and refuses to sell links that break Google's rules.
+### How we run a link building campaign in 5 steps
 
-**How many backlinks do I need to rank?** There is no fixed number. It depends on the keyword, the competition and the quality of your content. A few relevant links from trusted sites can matter more than many weak ones.
-**Are nofollow links worthless?** No. Google treats nofollow as a hint, and these links still bring referral traffic and brand exposure. A natural link profile includes a mix of followed and nofollow links.
-**Is guest posting allowed?** Writing useful articles for relevant sites is fine. Large-scale guest posting done mainly to place keyword-rich links is treated as a link scheme. Write for the audience and keep links natural.
-**What should I do about spammy links pointing to my site?** Google usually ignores random low-quality links on its own. Use the disavow tool only if you have a manual action or know of a large set of paid or manipulative links tied to your site.
+This is the order we work in for clients.
+
+- 1. Audit existing links and compare them with the competitors that outrank you, using a tool such as our free backlink checker (https://www.bestseocompany.us/tools/backlink-checker).
+
+- 2. Pick the pages that deserve links: service pages, guides and tools people want to cite.
+
+- 3. Build reasons to link: original data, expert answers, local sponsorships and partner pages.
+
+- 4. Pitch relevant sites one by one and record every placement.
+
+- 5. Report links earned, referral traffic and ranking changes for the target pages each month.
+### Earned links compared with bought links
+
+Earned links come from sites that chose to cite you, so they last and carry trust. Bought links that pass PageRank break Google's spam policies and can be ignored or lead to a manual action. The table shows the trade-off.
+
+|  | Earned links | Bought link packages |
+
+| --- | --- | --- |
+
+| Risk | Low | High: against Google's spam policies |
+
+| Speed | Slower | Fast |
+
+| Lasting value | High | Often removed or ignored |
+
+| Referral traffic | Often real visitors | Usually none |
+### What it costs to have us do it
+
+Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our pricing page (https://www.bestseocompany.us/pricing) or see what each includes in our SEO packages (https://www.bestseocompany.us/services/seo-packages).
+
+**How many backlinks do I need to rank?** There is no fixed number. It depends on the keyword, the competition and the quality of your content. A few relevant links from trusted sites in your industry or area can matter more than many weak ones. Compare your links with the pages ranking above you to see the real gap.
+**Are nofollow links worthless?** No. Google treats nofollow as a hint rather than a strict rule, and these links still bring referral traffic and brand exposure. A natural link profile includes a mix of followed and nofollow links. Do not turn down a relevant mention because the link is nofollow.
+**Is guest posting allowed?** Writing useful articles for relevant sites is fine. Large-scale guest posting done mainly to place keyword-rich links is treated as a link scheme by Google. Write for the site's audience, link only where it helps the reader and avoid sites that publish anything for a fee.
+**What should I do about spammy links pointing to my site?** Google usually ignores random low-quality links on its own. Use the disavow tool only if you have a manual action in Search Console or know of a large set of paid or manipulative links tied to your site. Disavowing good links by mistake can hurt rankings.
+**How long does link building take to work?** Links take time to be found and counted, and their effect builds over months. Most campaigns show movement for target pages within three to six months, depending on competition. Steady link earning every month works better than a burst of links followed by nothing.
+**What are the safest link building tactics for a small business?** Local sponsorships, supplier and partner pages, chamber of commerce and trade association listings, local news coverage and genuinely useful resources on your own site. These links are relevant, hard for competitors to copy and fully within Google's rules. Start with the businesses you already work with every week.
 
 ---
 
 ## What is SEO schema for real estate?
-URL: https://www.bestseocompany.us/guides/real-estate-schema
+URL: https://www.bestseocompany.us/guides/real-estate-schema (updated 2026-11-18)
 
 **Short answer:** Real estate schema is structured data, usually in JSON-LD, that describes agents, brokerages, listings and events using schema.org types such as RealEstateAgent, Person, SingleFamilyResidence, Offer and Event. Google has no dedicated US listing rich result, so the value lies in clearer entity signals, eligibility for general features like breadcrumbs, and better understanding by AI systems.
 
@@ -1443,6 +1632,419 @@ Keep the markup honest and consistent. Your name, address and phone number shoul
 
 ---
 
+## SEO vs PPC: which is better for your business?
+URL: https://www.bestseocompany.us/guides/seo-vs-ppc (updated 2026-11-30)
+
+**Short answer:** PPC buys a place at the top of Google today and stops when you stop paying. SEO earns unpaid rankings that take months to build but keep bringing visits without a cost per click. Use PPC for fast leads, testing and seasonal pushes, and SEO for lower cost leads over time. Most businesses do best with both.
+
+- PPC is fast and controllable but you pay for every click.
+- SEO is slower to start but traffic from ranking pages has no cost per click.
+- PPC data shows which keywords convert, which helps SEO choose targets.
+- Judge PPC month by month and SEO over 6 to 12 months.
+
+### Who this guide is for
+
+Owners and marketing leads deciding where to put a limited search budget. If you already know you want organic growth, see our SEO services for small business (https://www.bestseocompany.us/services/small-business-seo). If you want to test the numbers first, use the SEO ROI calculator (https://www.bestseocompany.us/tools/seo-roi-calculator).
+### What SEO and PPC are
+
+SEO (search engine optimization) is the work of earning unpaid rankings: technical fixes, pages that answer what people search, links, reviews and a complete Google Business Profile. PPC (pay per click) means search ads, mostly Google Ads and Microsoft Ads, where you bid on keywords and pay each time someone clicks.
+
+Both show up on the same results page. Ads sit at the top and bottom, marked as sponsored. Organic results and the map pack sit in between. Read what is SEO (https://www.bestseocompany.us/guides/what-is-seo) for how rankings work.
+### SEO vs PPC compared
+
+The main differences, side by side.
+
+|  | SEO | PPC |
+
+| --- | --- | --- |
+
+| Cost model | Monthly work, no cost per click | Pay for every click |
+
+| Speed | Weeks for fixes, 3 to 6 months for new pages | Same day once ads are approved |
+
+| When you stop paying | Rankings fade slowly | Traffic stops at once |
+
+| Control | Google decides rankings | You choose keywords, ads and budget |
+
+| Trust | Many searchers skip ads and click organic results | Clearly marked as sponsored |
+
+| Best for | Steady, lower cost leads over time | Fast leads, tests and seasonal offers |
+### When to choose PPC first
+
+PPC makes sense when speed matters more than long-run cost.
+
+- You are a new business with no rankings yet and need calls this month.
+
+- You run a short promotion or a seasonal service.
+
+- You want to test which keywords turn into customers before investing in pages.
+
+- Your organic results are crowded by large brands for the main keyword.
+### When to choose SEO first
+
+SEO makes sense when you can wait a few months for a lower cost per lead.
+
+- Clicks in your industry are expensive and ad costs eat your margin.
+
+- Customers research before they buy and read several pages.
+
+- You serve a local area where the map pack brings most calls.
+
+- You want an asset that keeps working when the budget is paused.
+### How to use SEO and PPC together in 4 steps
+
+Most businesses get the best result by running both and letting each inform the other.
+
+- 1. Run search ads on your main services while SEO work starts.
+
+- 2. Use the ad data to find the keywords that turn into customers.
+
+- 3. Build and improve organic pages for those keywords.
+
+- 4. Lower ad spend on keywords where you rank in the top three organically.
+### What SEO costs with us
+
+Our prices are published: Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans. Every plan starts with a 90-day term and then runs month to month. See pricing (https://www.bestseocompany.us/pricing) and our guide to how much SEO costs (https://www.bestseocompany.us/guides/seo-cost).
+### What organic results can look like
+
+One student education platform, a client project delivered by our partner agency, earned 9.04K clicks from 33.6K impressions in 28 days, September to October 2026, with a 26.9% click-through rate and an average position of 6.1, according to its Google Search Console report. None of those clicks were paid. See the student education platform case study (https://www.bestseocompany.us/results/education-platform-28-days).
+
+**Is SEO cheaper than PPC?** Over time, usually yes, because you do not pay for each click from a page that ranks. In the first months SEO can cost more per lead, because the work comes before the rankings. Compare the two over 6 to 12 months using cost per lead, not cost per month.
+**Should a small business do SEO or PPC first?** If you need calls this month, start with PPC on your main services and begin SEO at the same time. If you can wait three to six months and clicks in your industry are expensive, put more into SEO. Many small businesses run a small ad budget while SEO builds.
+**Does running Google Ads help SEO rankings?** No. Google keeps ads and organic rankings separate, so paying for ads does not raise your organic position. Ads help SEO indirectly by showing which keywords and pages turn visitors into customers, so you know where to focus organic work.
+**How long does SEO take compared with PPC?** PPC can bring clicks the same day your ads are approved. SEO fixes to your Google Business Profile and site can show results within weeks, while new pages usually take three to six months to rank steadily, longer in competitive markets.
+**What happens if I stop paying for SEO or PPC?** When PPC stops, ad traffic stops at once. When SEO stops, rankings usually hold for a while and then slip as competitors keep working. That difference is why SEO is often described as building an asset and PPC as renting traffic.
+**Is SEM the same as PPC?** SEM, search engine marketing, is often used to mean paid search ads, which is the same as PPC on search engines. Some people use SEM to cover both paid and organic search. When comparing quotes, ask exactly which channels are included.
+
+---
+
+## In-house SEO vs agency: which should you hire?
+URL: https://www.bestseocompany.us/guides/in-house-seo-vs-agency (updated 2026-11-30)
+
+**Short answer:** Hire in-house SEO when you have a large site, steady daily work and the budget for a full-time salary plus tools. Hire an agency when you need several skills at once, such as technical, content and links, without building a team. Many companies combine one in-house owner with an agency for specialist work.
+
+- One in-house hire rarely covers technical SEO, content and links equally well.
+- An agency brings several specialists and the paid tools for one monthly fee.
+- In-house wins on product knowledge and speed of approvals.
+- A hybrid model often gives the best of both.
+
+### Who this guide is for
+
+Founders, owners and marketing leads deciding whether to hire an SEO specialist or an outside team. New to the topic? Start with what is SEO (https://www.bestseocompany.us/guides/what-is-seo). If you are comparing agencies, also read how to choose an SEO company (https://www.bestseocompany.us/blog/how-to-choose-an-seo-company) and our guide to the best SEO agency for the US market (https://www.bestseocompany.us/guides/best-seo-agency-usa).
+### In-house SEO vs agency compared
+
+The trade-offs most businesses weigh.
+
+|  | In-house SEO | SEO agency |
+
+| --- | --- | --- |
+
+| Cost | Salary, benefits and tools | One monthly fee, tools included |
+
+| Skills | Usually one person's strengths | Technical, content and link specialists |
+
+| Ramp-up | Hiring and onboarding take months | Work starts in the first weeks |
+
+| Business knowledge | Deep and daily | Learned over time from your team |
+
+| Approvals | Fast, inside the company | Depends on your review process |
+
+| Risk if someone leaves | Knowledge walks out | The agency covers the account |
+### When in-house SEO makes sense
+
+An in-house hire pays off when there is enough daily work to keep a specialist busy.
+
+- Your site has thousands of pages or ships changes every week.
+
+- SEO needs close work with developers and product teams.
+
+- You can afford a full-time salary plus paid SEO tools.
+
+- You already have content writers who need SEO direction.
+### When an agency makes sense
+
+An agency is often the better fit for small and mid-sized businesses.
+
+- You need technical fixes, new pages and links at the same time.
+
+- Your budget covers a monthly retainer but not a full-time hire.
+
+- You want results reported on calls and leads without managing the work.
+
+- You serve local markets where Google Business Profile work matters most.
+### How to decide in 4 steps
+
+Use this quick test.
+
+- 1. List the SEO work your site needs in the next 12 months: technical, content, links and local.
+
+- 2. Estimate the hours per month that work takes.
+
+- 3. Compare the full yearly cost of a hire, including tools, with a year of agency fees.
+
+- 4. Choose the option that covers every skill on the list, or combine an in-house owner with an agency.
+### The hybrid model
+
+Many growing companies keep one person in-house who owns SEO goals and approvals, and use an agency for technical audits, content and link building. The in-house owner knows the business; the agency brings the specialists. Our SEO consulting (https://www.bestseocompany.us/services/seo-consultant) supports in-house teams this way.
+### What an agency costs with us
+
+Our prices are published: Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. See pricing (https://www.bestseocompany.us/pricing), or check what a plan must bring in with the SEO ROI calculator (https://www.bestseocompany.us/tools/seo-roi-calculator).
+### Agency results you can check
+
+Our case studies are real Google Search Console reports from client projects delivered by our partner agency. One SaaS analytics blog earned 11.5K clicks from 314K impressions between March and May 2022. See the SaaS analytics blog case study (https://www.bestseocompany.us/results/saas-analytics-blog) and all case studies (https://www.bestseocompany.us/results).
+
+**Is it cheaper to hire an SEO agency or an in-house SEO?** For most small and mid-sized businesses, an agency costs less than a full-time hire once you add salary, benefits and paid SEO tools. In-house becomes better value when there is enough daily SEO work to keep a specialist busy all year, usually on large sites.
+**Can one in-house SEO person do everything?** Rarely. Technical SEO, content and link building are different skills, and most specialists are strong in one or two. A single hire often needs outside help for the rest, which is why many companies pair one in-house owner with an agency.
+**How do I manage an SEO agency well?** Agree on targets for clicks, calls and leads, ask for a written 90-day plan and a monthly report, and name one person on your side who approves changes quickly. Slow approvals are the most common reason agency work stalls, so agree on a turnaround time for reviews at the start.
+**Should a startup hire in-house SEO?** Usually not as the first marketing hire. Early on, an agency or consultant can set up the technical base, keyword plan and first pages faster. Hire in-house once SEO is a proven channel and there is steady work to own.
+**What should I ask an SEO agency before hiring?** Ask to see real results such as Search Console reports, a written plan for the first 90 days, the monthly price and what it includes, the contract terms, who does the work and how they build links. Avoid anyone who guarantees rankings.
+**Can I switch from an agency to in-house later?** Yes. Make sure you own your Google Search Console, Analytics, Business Profile and website accounts from day one, and ask for documentation of the work. A clean handover lets an in-house hire pick up the work without losing the history of what was changed and why.
+
+---
+
+## HVAC SEO Checklist: 15 Fixes for More Service Calls
+URL: https://www.bestseocompany.us/blog/hvac-seo-checklist (published 2026-11-30)
+
+**In short:** An HVAC SEO checklist covers five areas: a complete Google Business Profile with the right categories and service area, a page for each service such as AC repair, furnace repair and installs, seasonal content that matches what people search in summer and winter, a steady review process, and call tracking so you can see which work brings booked jobs.
+
+### Google Business Profile: 5 checks
+
+When an AC unit fails, people search on their phone and call one of the first businesses they see in Google Maps. Your profile is that listing. For how Google ranks it, read how to rank in the Google map pack (https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack).
+
+- Primary category that matches your main work, such as HVAC contractor, with accurate secondary categories.
+
+- Service area set to the towns you actually cover.
+
+- Every service listed: AC repair, furnace repair, heat pumps, installs, maintenance plans.
+
+- Hours that match reality, including emergency availability only if someone answers.
+
+- Photos of your vans, team and real installs, added every month.
+### Website pages: 5 checks
+
+Build a page for each service that brings real revenue. Our page on HVAC SEO (https://www.bestseocompany.us/industries/hvac-seo) explains how we plan these for heating and cooling companies.
+
+- Separate pages for AC repair, furnace repair, installation and maintenance plans.
+
+- Town pages for your main service areas, with local details rather than a swapped name.
+
+- Clear answers on each page: what is included, how fast you can come out, how to book.
+
+- A tap-to-call number at the top of every page on mobile.
+
+- LocalBusiness schema with the same name, phone and service area as your profile.
+### Seasonal content: 2 checks
+
+HVAC demand follows the weather. Update key pages and posts before each season rather than during the rush.
+
+- Before summer: AC tune-ups, signs your AC is failing, and repair or replace guidance.
+
+- Before winter: furnace safety checks, heat pump questions and maintenance plan reminders.
+### Reviews and tracking: 3 checks
+
+Reviews move you up the map pack, and tracking shows you which calls turn into jobs. See how to get more Google reviews (https://www.bestseocompany.us/blog/get-more-google-reviews) for a rule-safe process.
+
+- Ask every customer for a review by text right after the job.
+
+- Reply to every review, including the negative ones.
+
+- Track calls from your profile and website, and match them to booked jobs.
+
+**How long does HVAC SEO take?** Profile and review improvements can lift map pack visibility within a few weeks. Service and town pages usually take three to six months to rank steadily, and busy metros take longer.
+**Should HVAC companies write seasonal content?** Yes. Search demand for cooling and heating changes with the weather, so publishing or updating pages before each season helps you rank when people start searching.
+**Is SEO or Local Services Ads better for HVAC?** They work well together. Ads bring calls right away at a cost per lead; SEO builds calls you do not pay for per click. Strong reviews help both.
+
+---
+
+## How to Choose an SEO Company: 10 Questions to Ask
+URL: https://www.bestseocompany.us/blog/how-to-choose-an-seo-company (published 2026-11-29)
+
+**In short:** To choose an SEO company, ask to see real results, a written plan for the first 90 days, published prices, contract terms and who will do the work. Good companies explain how they build links, report on calls and leads rather than rankings alone, and never promise a number one ranking. Compare proposals by the monthly deliverables, not the price alone.
+
+### Why the choice matters
+
+SEO takes months to pay off, so a poor choice costs more than the fees. You lose time you cannot get back, and bad link building can leave your site worse off than before. A short checklist of questions protects you from most of those risks.
+### The 10 questions to ask
+
+Ask every company the same questions, in writing if you can, so you can compare the answers side by side.
+
+- Can you show real results, such as Google Search Console reports, from sites like mine?
+
+- What will you do in the first 90 days, step by step?
+
+- What does it cost each month, and what exactly is included?
+
+- How long is the contract, and how do I cancel?
+
+- Who will actually work on my account, and how experienced are they?
+
+- How do you build links, and can you show examples?
+
+- What will you report on each month, and how often will we talk?
+
+- How will you handle my Google Business Profile and reviews?
+
+- What do you need from me: access, content, approvals?
+
+- How will we know if it is working, and by when?
+### Answers that should worry you
+
+Some answers are reasons to keep looking, however good the sales call felt.
+
+- Guaranteed number one rankings. Nobody controls Google's results.
+
+- A fixed number of links for a fixed price, from sites they will not name.
+
+- Reports that only show rankings for terms nobody searches.
+
+- Long contracts with no way out if the work is not delivered.
+
+- No clear answer on who does the work.
+### How to compare proposals
+
+Put the proposals in a simple table: monthly price, deliverables, contract length, reporting and proof. The cheapest option often includes the least work, and the most expensive is not always the best fit. Look for the plan that matches the size of your market and the number of locations you serve.
+
+For context on typical costs, see our guide to how much SEO costs (https://www.bestseocompany.us/guides/seo-cost). Our own plans are published on our pricing page (https://www.bestseocompany.us/pricing), and our results are on our case studies page (https://www.bestseocompany.us/results).
+### Start with an audit
+
+A good first step with any company is an audit of your current site. It shows how they think, what they find and what they would fix first, before you commit. Ours is free: request a 40-point SEO audit (https://www.bestseocompany.us/free-seo-audit) and you will get your top five fixes within 48 hours.
+
+**How much should I pay an SEO company?** Most US businesses pay a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month, and growing regional or online businesses about $2,500 to $5,000. Compare what each plan includes, not just the price.
+**Should an SEO company guarantee rankings?** No. Google controls its results, so a guarantee is a warning sign. A good company commits to clear work, targets and honest reporting instead.
+**How long should an SEO contract be?** A short starting term, such as 90 days, gives the work time to show results. After that, month-to-month terms keep the company accountable.
+
+---
+
+## How to Rank in the Google Map Pack: 12 Steps for Local Businesses
+URL: https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack (published 2026-11-26)
+
+**In short:** To rank in the Google map pack, make your Google Business Profile as relevant, close and prominent as possible. Google says local results are based mainly on relevance, distance and prominence. In practice that means the right primary category, a complete profile, a real service area, steady reviews, consistent business details across the web and a website with a page for each service and town.
+
+### What the map pack is and why it matters
+
+The map pack is the group of three business listings with a map that Google shows for many local searches, such as "plumber near me" or "dentist in Mesa". It sits above or near the top of the regular results, so for urgent local searches it is often the first thing people see and the place they call from.
+
+Each listing in the map pack comes from a Google Business Profile. That is why most map pack work happens on your profile, backed up by your website and your reputation across the web. Our local SEO service (https://www.bestseocompany.us/services/local-seo) is built around exactly these steps.
+### How Google ranks the map pack
+
+Google explains in its own Business Profile help guide (https://support.google.com/business/answer/7091) that local results are based mainly on three things: relevance, distance and prominence.
+
+Relevance is how well your profile matches what someone searched for. Distance is how far your business is from the searcher or from the location in their search. Prominence is how well known your business is, which Google says draws on information from across the web, including links, articles and reviews.
+
+- Relevance: categories, services, description and website content that match the search.
+
+- Distance: your address or service area compared with where the searcher is.
+
+- Prominence: reviews, ratings, links, mentions and how well known the business is.
+### Steps 1 to 5: make your profile relevant
+
+Relevance is the factor you control most directly, so start here.
+
+- Choose the primary category that describes your main service as precisely as possible.
+
+- Add secondary categories only for work you really do.
+
+- List every service you offer, with a short description for each.
+
+- Write a plain description of what you do and the areas you serve, without stuffing keywords.
+
+- Keep your hours, phone number and website link accurate, including holiday hours.
+### Steps 6 to 9: build prominence
+
+Prominence is where competitors pull ahead over time, so it needs steady monthly work. The Google Business Profile service (https://www.bestseocompany.us/services/google-business-profile-seo) covers it in detail.
+
+- Ask every customer for a review with a direct link, and reply to every review. See how to get more Google reviews (https://www.bestseocompany.us/blog/get-more-google-reviews).
+
+- Keep your business name, address and phone the same everywhere online. See our local citations guide (https://www.bestseocompany.us/blog/local-citations-guide).
+
+- Earn links and mentions from local news, associations, suppliers and partners.
+
+- Add real photos of your team, location and work every month.
+### Steps 10 to 12: support it with your website
+
+Your website tells Google what you do and where. A strong site makes your profile more relevant and more trusted.
+
+- Build one page for each main service and each main town you serve, with real local detail.
+
+- Add LocalBusiness schema to your contact or home page with the same details as your profile. See our local business schema guide (https://www.bestseocompany.us/blog/local-business-schema).
+
+- Make the site fast on mobile, with your phone number easy to tap at the top of every page.
+### What you cannot control, and what to do about it
+
+You cannot move your business closer to every searcher, and Google does not allow fake addresses to get around distance. A business far from a town's center will find the map pack harder there. In those areas, strong service and town pages on your website can still win the regular results below the map.
+
+Track your position on a grid across your service area rather than from one spot, so you can see where you are strong and where you need more work. Trades such as plumbers (https://www.bestseocompany.us/industries/plumber-seo), electricians (https://www.bestseocompany.us/industries/electrician-seo) and dentists (https://www.bestseocompany.us/industries/dental-seo) all follow the same pattern.
+
+**How long does it take to rank in the Google map pack?** Profile, review and category fixes can improve map pack positions within a few weeks. Holding a top three spot in a competitive area usually takes three to six months of steady reviews, citations and links.
+**Do I need a physical address to rank in the map pack?** You need a real business address to verify a profile, but service-area businesses can hide it and show a service area instead. Never use a fake or virtual address; Google can suspend profiles that break its guidelines.
+**Do reviews help map pack rankings?** Yes. Google lists review count and score as part of prominence. A steady flow of recent, detailed reviews helps both rankings and the number of people who choose to call you.
+**Why does my ranking change when I search from a different place?** Because distance is one of the three ranking factors. Your position changes from one neighborhood to the next, which is why we measure it on a grid across your whole service area.
+
+---
+
+## Dental SEO Checklist: 18 Fixes That Bring More Patients
+URL: https://www.bestseocompany.us/blog/dental-seo-checklist (published 2026-11-26)
+
+**In short:** A dental SEO checklist covers five areas: a complete Google Business Profile with the right categories, a page for each treatment you want more of, a steady review process that respects patient privacy, technical basics such as speed and mobile layout, and tracking calls and online bookings so you know which work brings new patients.
+
+### Google Business Profile: 5 checks
+
+People searching for a dentist usually choose from the map pack. Your profile is the listing they see there, so it comes first. For the full picture, see how to rank in the Google map pack (https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack).
+
+- Primary category set to Dentist, or your specialty if that is what you mainly do, with secondary categories only for services you offer.
+
+- Each dentist listed correctly under Google's rules for practitioners and practices.
+
+- Services filled in for the treatments you offer, such as cleanings, implants, Invisalign and emergency care.
+
+- Opening hours that match reality, including emergency availability only if someone answers.
+
+- Real photos of the practice, the team and the treatment rooms, added every month.
+### Website pages: 5 checks
+
+Google needs a page that matches each search. Someone searching for dental implants should land on a page about implants, not on your homepage. Our page on SEO for dentists (https://www.bestseocompany.us/industries/dental-seo) explains how we plan these pages.
+
+- One page for each treatment that brings real revenue: implants, Invisalign or braces, veneers, crowns, emergency dentistry.
+
+- Clear answers on each page to what patients ask first: what the treatment involves, how long it takes and how to book.
+
+- Insurance and payment information that is easy to find.
+
+- A visible phone number and booking button at the top of every page on mobile.
+
+- Dentist or LocalBusiness schema with the same name, address and phone as your profile.
+### Reviews: 4 checks
+
+Reviews help you rank and help patients choose. In health care they also need extra care, because a reply can reveal that someone is a patient.
+
+- Ask every patient for a review, not only the happy ones. Selective asking breaks Google's rules.
+
+- Send a direct review link by text or email after the appointment.
+
+- Reply to every review without confirming the person is a patient or mentioning any treatment.
+
+- Never offer discounts or gifts for reviews. See how to get more Google reviews (https://www.bestseocompany.us/blog/get-more-google-reviews).
+### Technical basics: 2 checks
+
+Most patients search on a phone. A slow or awkward mobile site loses the booking to the next practice.
+
+- Pages load fast on mobile. Test them with our free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool).
+
+- Every treatment page is indexed. Check them in Google Search Console with URL Inspection.
+### Tracking: 2 checks
+
+Without tracking you cannot tell which treatments search brings in, or which pages to improve next.
+
+- Call tracking on your website and profile, connected to your booking system.
+
+- A monthly look at calls, online bookings and new patients by treatment.
+
+**How long does dental SEO take to work?** Google Business Profile and review improvements can lift your map pack position within a few weeks. Treatment pages usually take three to six months to rank steadily, and busy cities take longer.
+**Which dental treatments should have their own page?** Start with the treatments that bring the most revenue and the ones patients search for most, such as implants, Invisalign, veneers, crowns and emergency dentistry.
+**How should a dental practice reply to reviews?** Thank the reviewer and invite them to contact the practice directly for anything specific. Never confirm that the person is a patient or mention any treatment, even in a positive reply.
+
+---
+
 ## Plumber SEO Checklist: 21 Fixes That Bring More Calls
 URL: https://www.bestseocompany.us/blog/plumber-seo-checklist (published 2026-11-23)
 
@@ -1471,7 +2073,7 @@ Work through these checks once, then review them every quarter. Google changes t
 
 Google needs a page that matches the search. Someone searching for water heater repair in a nearby town should land on a page about water heater repair that mentions that town, not on your homepage.
 
-If you want the full approach behind these checks, our guide to [SEO for plumbers](/industries/plumber-seo) walks through how we plan pages, reviews and local signals for plumbing companies.
+If you want the full approach behind these checks, our guide to SEO for plumbers (https://www.bestseocompany.us/industries/plumber-seo) walks through how we plan pages, reviews and local signals for plumbing companies.
 
 - One page for each service that brings real revenue: drain cleaning, water heaters, leak detection, sewer lines, emergency repairs.
 
@@ -1499,7 +2101,7 @@ Reviews help you rank in the map pack and help people decide which plumber to ca
 
 Most plumbing customers search on a phone, often in a hurry. A slow or broken mobile page loses the call to the next result.
 
-- Pages load fast on mobile. Test them with Google PageSpeed Insights or our free [SEO audit tool](/tools/seo-audit-tool).
+- Pages load fast on mobile. Test them with Google PageSpeed Insights or our free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool).
 
 - Every service and town page is indexed. Check them in Google Search Console with the URL Inspection tool.
 
@@ -1513,7 +2115,7 @@ Review the numbers once a month: calls from Google, booked jobs, and which towns
 
 You can work through this checklist yourself in a few weekends. Where plumbers usually get stuck is writing a strong page for every service and town, and keeping reviews and photos flowing while running jobs.
 
-If you would rather have it done for you, see our [SEO services for small business](/services/small-business-seo), or ask for a free audit of your site and profile. Electricians and other trades can use the same checklist, and we cover them in [SEO for electricians](/industries/electrician-seo) and [SEO for contractors](/industries/contractor-seo).
+If you would rather have it done for you, see our SEO services for small business (https://www.bestseocompany.us/services/small-business-seo), or ask for a free audit of your site and profile. Electricians and other trades can use the same checklist, and we cover them in SEO for electricians (https://www.bestseocompany.us/industries/electrician-seo) and SEO for contractors (https://www.bestseocompany.us/industries/contractor-seo).
 
 **How long does plumber SEO take to work?** Google Business Profile and review improvements can show in the map pack within a few weeks. New service and town pages usually take three to six months to rank steadily, and busy metro areas take longer.
 **Should a plumber pay for Local Services Ads or SEO?** Both can work together. Local Services Ads bring leads right away at a cost per lead. SEO takes longer but keeps bringing calls without paying for each one. Strong reviews help both.
@@ -1546,7 +2148,7 @@ Some changes affect results quickly because Google already knows your business a
 
 New pages have to be found, crawled, indexed and then tested by Google against the pages that already rank. Each step takes time, and new pages often move around before they settle.
 
-This is the stage where most of the lasting growth comes from: service pages, town pages and helpful articles that answer what your customers search. Local businesses usually see this first, because local results are less crowded than national ones. Our pages on [SEO for contractors](/industries/contractor-seo) and [SEO for dentists](/industries/dental-seo) show how this plays out in two very different markets.
+This is the stage where most of the lasting growth comes from: service pages, town pages and helpful articles that answer what your customers search. Local businesses usually see this first, because local results are less crowded than national ones. Our pages on SEO for contractors (https://www.bestseocompany.us/industries/contractor-seo) and SEO for dentists (https://www.bestseocompany.us/industries/dental-seo) show how this plays out in two very different markets.
 ### What slows SEO down
 
 A few things reliably add months. Knowing about them helps you set fair expectations.
@@ -1579,7 +2181,7 @@ This is the order of work we follow for small business clients. The months are t
 
 Look at trends, not single days. In Google Search Console, impressions usually rise before clicks, and clicks rise before leads. If impressions are flat after three months of steady work, something is wrong and worth an audit.
 
-If you want a plan built around your market, see our [SEO services for small business](/services/small-business-seo) or the industry pages for [plumbers](/industries/plumber-seo), [electricians](/industries/electrician-seo) and [chiropractors](/industries/chiropractor-seo).
+If you want a plan built around your market, see our SEO services for small business (https://www.bestseocompany.us/services/small-business-seo) or the industry pages for plumbers (https://www.bestseocompany.us/industries/plumber-seo), electricians (https://www.bestseocompany.us/industries/electrician-seo) and chiropractors (https://www.bestseocompany.us/industries/chiropractor-seo).
 
 **Can SEO work in 30 days?** Some quick wins can show in 30 days, mainly Google Business Profile changes and fixes to pages that already rank. Most new pages need longer to rank steadily.
 **Why is my new website not showing on Google yet?** New sites have to be discovered and indexed first. Submit your sitemap in Google Search Console, link new pages from your homepage and main pages, and check their status with URL Inspection.
@@ -2297,6 +2899,171 @@ Content cuts are easy to miss. A cleaner design that removes text, FAQs or inter
 
 ---
 
+## Free SEO Tools
+URL: https://www.bestseocompany.us/tools/free-seo-tools
+
+Six free tools to check how your site is doing in search. The SEO Audit Tool, SEO ROI Calculator and SERP Snippet Preview Tool run right in your browser. The Backlink Checker, Website Traffic Checker and free SEO ranking tool are reports our team runs and emails to you.
+
+**What free SEO tools does Best SEO Company offer?** We offer four free SEO tools: an SEO audit tool that checks any page instantly in your browser, and a backlink checker, website traffic checker and keyword rank checker that send a report by email. None of them needs an account, and you can use them on your own site or a competitor's.
+
+### Which tool should you start with?
+Start with the SEO Audit Tool if you want a quick look at a page's health. It catches common problems like missing titles, noindex tags, and missing structured data. To see where you rank for a keyword, use our free SEO ranking tool (https://www.bestseocompany.us/tools/seo-rank-checker). To check whether SEO would pay for itself, try the SEO ROI calculator (https://www.bestseocompany.us/tools/seo-roi-calculator), and to test titles and descriptions before publishing, use the SERP snippet preview tool (https://www.bestseocompany.us/tools/serp-snippet-preview).
+Use the backlink, traffic, and rank reports when you want a wider view. They show who links to you, how much search traffic you may get, and where your keywords rank on Google.
+### What free tools can and can't tell you
+Free tools are a good first check. They don't replace a full audit of every page, and third-party traffic data is always an estimate. For your own site, Google Search Console and GA4 are the source of truth.
+If you want a deeper review, request our free 40-point audit. A person on our team looks at your whole site, your local presence, and your links.
+
+**Are these SEO tools really free?** Yes. The audit tool and the three reports are free. We may follow up by email about our services, and you can opt out at any time.
+**Why do some tools email a report?** Backlink, traffic, and ranking data come from professional data sources that we run on your behalf. Our team prepares the report and emails it to you.
+**Does the audit tool check my whole site?** No. It checks one URL at a time, plus whether your site has a robots.txt file and an XML sitemap. Run it on your key pages one by one.
+**Can these tools tell me why my rankings dropped?** They can point to clues, like a noindex tag, lost links, or lower estimated traffic. Finding the real cause usually needs your Search Console data and a closer review.
+**Are these SEO tools really free?** Yes. All four tools are free and need no sign-up. The audit tool runs instantly; the other three send a report to the email you enter.
+
+---
+
+## Free SEO Audit Tool
+URL: https://www.bestseocompany.us/tools/seo-audit-tool
+
+Enter a URL and get an instant check of that page's technical and on-page SEO basics. The tool runs live through our API and shows results on screen in seconds.
+
+**What does the free SEO audit tool check?** The free SEO audit tool checks a single page in seconds: title tag, meta description, headings, canonical tag, indexing signals, structured data, image alt text, mobile settings and other on-page basics. Enter any URL to see what passes, what fails and what to fix first. It runs instantly, with no sign-up.
+
+### What this audit covers
+The tool checks one page's technical and on-page basics. It looks at what's in the HTML and how the server responds. It also checks whether your site has a robots.txt file and an XML sitemap.
+It does not check backlinks, rankings, or traffic. It does not crawl your whole site or run a full JavaScript render. For links, traffic, and rankings, use our free report tools.
+### How to use the results
+Fix issues first, then warnings. A noindex tag or error status on an important page should be fixed right away. A slightly long title is a smaller task.
+Run the tool on each of your most important pages. Different templates often have different problems, so checking your homepage alone can miss issues on service or product pages.
+### When you need more than a single-page check
+Sites with many pages, indexing gaps, or recent traffic drops need a full technical review. Our free 40-point audit covers your whole site, local presence, and links, reviewed by a person on our team.
+
+**Is the SEO audit tool free?** Yes. You can run it on any public URL without signing up.
+**Does it audit my whole website?** No. It checks one URL per run, plus robots.txt and sitemap.xml at the site level. Run it on each key page to cover your main templates.
+**Why does my page fail even though it looks fine?** Many SEO issues live in the code. A missing canonical, a noindex tag, or empty alt text won't show up visually but still affects search.
+**Does a perfect score mean I'll rank?** No. These checks cover basics that help Google read your page. Rankings also depend on content quality, links, competition, and many other factors.
+**Is the SEO audit tool the same as the free 40-point audit?** No. The tool checks one page instantly. The free 40-point audit is a full review of your site, Google Business Profile, links and competitors by a strategist, sent within 48 hours.
+
+---
+
+## Free Backlink Checker
+URL: https://www.bestseocompany.us/tools/backlink-checker
+
+Find out who links to your website. Enter your domain and email, and our team emails your report with referring domains, anchor text, top linked pages, and a review of risky patterns.
+
+**What does the free backlink checker show?** The free backlink checker sends a report on the sites linking to a domain: the main referring domains, the pages they link to and signs of low-quality or spam links. Use it on your own site to spot risks or on a competitor to find link opportunities. The report is sent by email.
+
+### What are backlinks?
+A backlink is a link from another website to yours. Google uses links to discover pages and as one signal of how trusted a page is.
+Quality matters more than quantity. A link from a relevant news site, industry group, or local organization usually counts for more than many links from unrelated or low-quality sites.
+### How to read your backlink report
+Start with referring domains, since unique linking sites tell you more than total links. Then look at which pages earn links and whether the anchor text looks natural.
+Check new and lost links for anything important. If a valuable link disappeared because a page moved, a redirect or a quick email to the site owner may recover it.
+Keep in mind that every backlink tool sees only part of the web. Counts differ between tools, and none show every link Google knows about. Search Console's Links report shows a sample from Google's own data.
+
+**Is the backlink checker free?** Yes. Enter your domain and email, and our team emails your report at no cost.
+**Why do backlink counts differ between tools?** Each tool runs its own crawler and sees a different part of the web. Use any one tool to spot trends and compare sites. Don't treat its count as exact.
+**Should I disavow toxic links?** Usually not. Google ignores most spammy links on its own. Disavowing makes sense mainly if you have a manual action or know about past paid links.
+**How do I get more good backlinks?** Create content others want to cite, share original data, and build real relationships in your industry and community. Our link building service uses these white-hat methods.
+**Why do backlinks matter for SEO?** Links from trusted, relevant sites are one of the signals search engines use to judge authority. A few strong links usually do more than many weak ones, and spam links can hold a site back.
+
+---
+
+## Website Traffic Checker
+URL: https://www.bestseocompany.us/tools/website-traffic-checker
+
+See how much organic search traffic a site may get and where it comes from. Enter a domain, add competitors if you like, and our team emails your report.
+
+**How does the website traffic checker work?** Enter any website and the traffic checker sends a report that estimates its organic search traffic, the keywords it ranks for and its top pages. Figures for sites you don't own are estimates from third-party data, so use them to compare competitors, and use Google Search Console for your own exact numbers.
+
+### How traffic checkers estimate traffic
+Third-party tools can't see another site's analytics. They estimate traffic by tracking where a site ranks, how many people search each term, and how often people click each position.
+This makes the numbers estimates. They can be far off for any single site, especially for small sites, local businesses, and brand searches. They are most useful for comparing sites and spotting trends.
+### Your own data is the source of truth
+For your own site, use Google Search Console and Google Analytics 4. Search Console shows real clicks and impressions from Google. GA4 shows real visits and conversions.
+Use our traffic report to size up competitors and find keyword ideas. Use your own data to measure your results.
+
+**How accurate is a website traffic checker?** It gives estimates based on rankings and search volumes. The numbers can differ a lot from real traffic. Use them for comparisons and trends, and rely on Search Console and GA4 for your own site.
+**Is an SEO traffic checker different from a website traffic checker?** People use both terms. Our report focuses on organic search traffic from Google, which is what most SEO traffic checkers measure.
+**Can I check a competitor's traffic?** Yes. Add competitor domains and the report compares estimates side by side.
+**Why is my estimated traffic different from GA4?** Estimates miss many long-tail and local searches and can't see other channels. GA4 measures actual visits, so trust GA4 for your own site.
+**Is website traffic data accurate for other sites?** For sites you don't own, traffic tools give estimates based on keyword rankings and search volumes. They are useful for comparing competitors, but only Google Search Console and Analytics show a site's exact numbers.
+
+---
+
+## Free SEO Rank Checker
+URL: https://www.bestseocompany.us/tools/seo-rank-checker
+
+Find out where your site ranks on Google for the keywords that matter to you. Choose national US results or a specific city, and our team emails your report.
+
+**How do I check where my site ranks on Google?** Enter your website and the keywords you care about, and the free rank checker sends a report on where your pages rank in Google for each one. For ongoing tracking of your own site, Google Search Console shows average position for every query you appear for.
+
+### Why rankings look different for different people
+Google results change based on the searcher's location, device, language, and past activity. Two people searching the same term in different cities can see very different results, especially for local searches.
+That is why searching your own keywords on your phone is not a reliable check. A rank checker uses a neutral search from a set location to give a consistent view.
+### How to read your ranking report
+Look at the ranking page for each keyword. If the wrong page ranks, Google may be confused about which page covers the topic.
+Check SERP features too. A keyword where you rank third below an AI Overview and a map pack may get fewer clicks than the position suggests. For your own average positions over time, Search Console's Performance report uses Google's data.
+
+**Why is my ranking different when I search myself?** Your results are shaped by your location, device, and search history. Our report checks from a set location without personal history, which gives a more consistent view.
+**Can I check rankings for a specific city?** Yes. Choose a city and we check results as a searcher there would see them. This matters most for local businesses.
+**What is the map pack?** The map pack is the block of local businesses shown with a map for searches with local intent. It is ranked separately from the regular organic results.
+**How is this different from Search Console's average position?** Search Console averages your position across all the searches where you appeared. A rank checker shows the position for one keyword in one location at one point in time. Both are useful.
+**Why do my rankings look different when I search myself?** Google personalizes results by location, device and search history. A rank checker uses a neutral, location-set search, so its positions are more consistent than checking by hand.
+
+---
+
+## SEO ROI Calculator
+URL: https://www.bestseocompany.us/tools/seo-roi-calculator
+
+Work out whether SEO pays for itself with your own numbers. Enter your monthly organic visits, conversion rate, close rate, customer value, margin and SEO cost. The calculator shows leads, customers, revenue, ROI and how many customers you need to break even.
+
+**How do you calculate SEO ROI?** SEO ROI is gross profit from organic customers, minus what you spend on SEO, divided by what you spend on SEO. Multiply monthly organic visits by your conversion rate and close rate to get customers, multiply by average revenue and margin to get gross profit, then compare that with your monthly SEO cost.
+
+### The SEO ROI formula
+Customers = monthly organic visits x conversion rate x close rate. Gross profit = customers x average revenue per customer x gross margin. ROI = (gross profit - SEO cost) / SEO cost x 100.
+Use gross profit, not revenue. A $1,000 job with a 50% margin earns $500 toward the cost of SEO, not $1,000.
+### A worked example
+These are example inputs, not a forecast. A business gets 1,000 organic visits a month, converts 3% into leads (30 leads) and closes 25% of them (7.5 customers). At $1,000 average revenue that is $7,500 in revenue, and at a 50% margin, $3,750 in gross profit.
+With SEO at $1,500 a month, profit after the SEO cost is $2,250 and ROI is 150%. The break-even point is 3 customers a month. Our own plans start at $1,500 a month, which is why that is the default cost. See our pricing (https://www.bestseocompany.us/pricing).
+### How to improve your SEO ROI
+Raise traffic by ranking more service and location pages for searches with buyer intent. Raise conversion with a clear call to action, a phone number at the top on mobile and fast pages. Raise close rate by answering price, timeline and trust questions on the page before the call.
+SEO takes time, so judge ROI over 6 to 12 months, not the first month. Track calls and forms by landing page in Google Analytics so the inputs come from real data. Our small business SEO service (https://www.bestseocompany.us/services/small-business-seo) is built around those numbers, and you can check your current pages with the free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool).
+
+**What is a good ROI for SEO?** Any ROI above 0% means SEO more than pays for itself that month. What counts as good depends on your margin and how long a customer stays with you. A business with repeat customers can accept a lower first-month ROI, because each customer keeps buying after the first job.
+**How long does it take to see a return from SEO?** Google Business Profile and technical fixes can bring calls within weeks. New pages usually take three to six months to rank steadily, longer in busy markets. That is why it makes sense to measure SEO ROI over 6 to 12 months rather than judge it on the first month of work.
+**Where do I find my conversion rate and organic visits?** Google Analytics shows organic visits under traffic acquisition, filtered to organic search. Your conversion rate is the number of calls, forms and bookings from organic visitors divided by organic visits. If you do not track calls yet, set up call tracking first so the calculator uses real numbers.
+**Should I use revenue or profit to calculate SEO ROI?** Use gross profit. Revenue overstates the return because part of every sale pays for materials, labor or stock. This calculator multiplies revenue by your gross margin before comparing it with your SEO cost, so the ROI it shows is closer to what actually reaches your business.
+**Does the calculator include customer lifetime value?** It uses average revenue per customer, so you can enter the value of one job or the value of a customer over their lifetime. If customers come back every year, enter their total expected spend. Be consistent, and use the same figure when you compare SEO with paid ads.
+**Is SEO cheaper than paid ads over time?** Often, because you do not pay for each click. Ads stop the day you stop paying, while pages that rank keep bringing visits. Many businesses use both: ads for leads right away and SEO for lower cost leads over time. Read our guide to SEO vs PPC (https://www.bestseocompany.us/guides/seo-vs-ppc) for a full comparison.
+
+---
+
+## SERP Snippet Preview Tool
+URL: https://www.bestseocompany.us/tools/serp-snippet-preview
+
+See how a page will look in Google before you publish it. Type your title tag and meta description and the preview updates as you go, with character counts and estimated pixel widths that show when Google will cut the text off.
+
+**How long should a title tag and meta description be?** Keep title tags to about 60 characters and meta descriptions to about 155. Google actually cuts titles at around 600 pixels and descriptions at around 920 pixels on desktop, so wide letters run out sooner. Put the main keyword first and make the description promise a concrete benefit.
+
+### Why snippet length matters
+The title and description are your ad in the search results. A title cut off before the keyword or the brand loses clicks, and a description that ends mid-sentence looks careless. Writing to fit means searchers see the full promise.
+Google rewrites some titles and descriptions when it thinks they do not match the page. Writing a title that matches the H1 and a description that summarizes the page lowers the chance of a rewrite.
+### How to write a title tag that gets clicks
+Start with the exact phrase people search, then add what makes your page the better click: a location, a price signal, a free offer or the year for time-sensitive topics. Keep the brand short and at the end, or drop it on long titles.
+Write one unique title per page. Duplicate titles make Google guess which page to show. Our free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool) flags duplicate and missing titles across a page, and our technical SEO service (https://www.bestseocompany.us/services/technical-seo) fixes them site-wide.
+### How to write a meta description
+Summarize the page in one or two short sentences, include the main keyword once and end with a reason to click, such as same-day service or a free quote. Google bolds words that match the search, which helps the snippet stand out.
+For local service pages, mention the town and the service. For guides, promise the answer. For more on what makes pages rank, read how to improve SEO (https://www.bestseocompany.us/guides/how-to-improve-seo).
+
+**What is the ideal title tag length?** About 50 to 60 characters fits on most desktop results. Google cuts titles at roughly 600 pixels, so a title full of wide letters such as W and M runs out sooner than one with narrow letters. Use the preview to check the actual width rather than counting characters alone.
+**What is the ideal meta description length?** About 120 to 155 characters. Google cuts descriptions at roughly 920 pixels on desktop and shows less on some mobile results. Put the most important point in the first 100 characters so it survives on every device, and treat anything after that as a bonus.
+**Why does Google show a different title from mine?** Google rewrites titles it considers too long, stuffed with keywords or not a good match for the page. It often uses the H1 or anchor text from links instead. Writing a concise title that matches the page heading is the best way to keep the title you wrote.
+**Does the meta description affect rankings?** Not directly. Google has said the meta description is not a ranking factor. It does affect how many people click your result, and clicks are the reason to rank in the first place. A clear description that matches the search can win clicks from results above yours.
+**Is this tool accurate for mobile results?** The preview shows desktop sizes, which are the most common limit to write for. Mobile results wrap text over more lines and can show a little more or less depending on the device. If a title and description fit the desktop preview, they will usually read well on mobile too.
+**Is my text sent anywhere?** No. The SERP snippet preview tool runs entirely in your browser. Nothing you type is stored or sent to our servers, so you can safely test titles and descriptions for pages that are not published yet, including pages for clients or new products.
+
+---
+
 ## SEO Packages
 URL: https://www.bestseocompany.us/services/seo-packages
 
@@ -2351,7 +3118,7 @@ URL: https://www.bestseocompany.us/services/local-seo
 When someone nearby searches for what you sell, you want to appear in the map pack and the results below it. Our local SEO for small business focuses on the signals that drive those results and the calls that follow.
 
 Local SEO helps your business appear when people nearby search for your services, especially in the Google map pack.
-It combines your Google Business Profile, reviews, local citations, location pages and website signals that show Google where you work and what you do. It is the core of our [SEO services for small business](/services/small-business-seo).
+It combines your Google Business Profile, reviews, local citations, location pages and website signals that show Google where you work and what you do. It is the core of our SEO services for small business (https://www.bestseocompany.us/services/small-business-seo).
 
 Deliverables:
 - Google Business Profile: Profile optimization and weekly posts.
@@ -2544,7 +3311,7 @@ URL: https://www.bestseocompany.us/services/small-business-seo
 Small businesses can't do everything at once. Our SEO services for small business focus your budget on the few things that bring in customers first, then build from there.
 
 Small business SEO helps local and niche businesses show up when customers search for what they sell. It covers your website, your Google Business Profile, reviews, local citations and content.
-The goal is simple: more calls, form fills and visits from people already looking for you. If most of your customers come from nearby, start with [local SEO](/services/local-seo).
+The goal is simple: more calls, form fills and visits from people already looking for you. If most of your customers come from nearby, start with local SEO (https://www.bestseocompany.us/services/local-seo).
 
 Deliverables:
 - Keyword plan: The searches your customers use, with volume and difficulty.
@@ -3926,5 +4693,95 @@ Compliance note: Most states regulate use of the title "architect" and require a
 **Will SEO change how our site looks?** It doesn't need to. We add text, structure and speed improvements that fit your design. Most changes are in page content, image handling and metadata.
 **Should we target residential or commercial clients?** Whichever you want more of. Residential work leans on local search and reviews. Commercial work relies more on project-type pages, capabilities and industry links.
 **Do architects need a blog?** A few strong articles on costs, phases, permits and project planning can bring in early-stage clients. We skip general design trend posts that rarely lead to inquiries.
+
+---
+
+## Therapists SEO
+URL: https://www.bestseocompany.us/industries/therapist-seo
+
+Most people looking for a therapist start with a search: a specialty, an insurance plan or simply "therapist near me." We help private practices and group practices show up for those searches on their own website and Google Business Profile, so new clients find you directly instead of only through paid directories.
+
+**SEO for Therapists and Counseling Practices:** SEO for therapists is the work that gets your practice found on Google when people search for a therapist near them, a specialty such as anxiety or couples counseling, or a session type such as online therapy. It covers your Google Business Profile, specialty pages, reviews where your rules allow them and a fast, private-feeling website.
+
+### Who this is for
+Solo private practices, group practices and counseling centers that want more direct inquiries from Google. It fits therapists who rely heavily on paid directory listings and want their own website to bring in clients, and practices adding a new specialty, location or online therapy.
+
+### How therapist SEO works
+This is the order we work in for counseling practices.
+1. Audit your website, Google Business Profile and directory listings for missing details and errors.
+2. Map one page to each specialty, client group and session type people search for.
+3. Write or improve those pages with plain answers on approach, fees or insurance, and how to book.
+4. Make the contact path simple on mobile, with a clear consultation button on every page.
+5. Earn local links and mentions, then report inquiries by page each month.
+
+### Your website compared with therapy directories
+Directories bring visibility fast, but you share the page with nearby competitors and pay every month. Your own website ranks for your name, your specialties and your town, and every inquiry is yours. Most practices do best keeping one or two directory profiles while building their own site. The Google Business Profile (https://www.bestseocompany.us/services/google-business-profile-seo) is free and often brings more calls than either.
+
+### Pricing and proof
+Our prices are published. Starter is $1,500 a month for single-location practices and Growth is $3,500 a month for group practices in several cities. Every plan starts with a 90-day term, then runs month to month. See pricing (https://www.bestseocompany.us/pricing). Our case studies (https://www.bestseocompany.us/results) are real Google Search Console reports from client projects delivered by our partner agency.
+
+Challenges:
+- Directories outrank practice websites: Large therapy directories rank for broad searches in almost every city. A practice site has to win on specialties, location detail and its own name rather than the generic term alone.
+- Specialty searches are very specific: People search for EMDR, couples counseling, teen therapy or therapists who take a certain insurance plan. A single services page cannot rank for all of them, so each needs its own clear page.
+- Reviews are sensitive: Many licensing boards and professional codes limit asking clients for testimonials. Your review approach has to follow your own board's rules, which makes other trust signals on the site more important.
+- Online therapy widens the field: Telehealth lets clients search beyond their town, and national platforms compete for those searches. Practices need pages that explain where they are licensed and how online sessions work.
+
+Approach:
+1. Complete the Google Business Profile: We set the right category, hours, service area or office address, accessibility details and appointment link, and add real photos of the office if you see clients in person.
+2. Build specialty and session pages: Each specialty, client group and session type gets a page that explains the approach, who it helps, fees or insurance, and how to book a consultation.
+3. Make booking simple and private: We put a clear consultation button at the top of every page, keep forms short and make sure the site loads fast on phones.
+4. Earn local trust signals: We pursue listings in professional association directories, local community resources and partner referrals, which build authority without relying on testimonials.
+
+**Can a therapist rank above Psychology Today?** For broad searches like "therapist in Austin," directories are hard to beat. For specialty searches, your name and searches like "EMDR therapist in a specific neighborhood," a well-built practice site can rank above them. Most practices aim to appear in both places rather than replace the directory entirely.
+**Do therapists need a Google Business Profile?** Yes, if you see clients in person, and often even if you work online with a service area. The profile is free, appears in Google Maps and the map pack, and is often the first thing a prospective client sees. Keep hours, address and booking link accurate.
+**Can therapists ask clients for Google reviews?** It depends on your licensing board and professional code, and many limit soliciting testimonials from current clients. Check your own rules first. If reviews are not an option, build trust with clear credentials, specialty pages and professional directory listings instead.
+**How long does SEO take for a therapy practice?** Google Business Profile and on-page fixes can bring more calls within weeks. Specialty pages usually take three to six months to rank steadily, longer in large cities. Starting with the specialties you most want to grow brings the earliest useful results.
+**Should a therapist website list fees?** If you can, yes. Fees, insurance and sliding scale details answer one of the first questions people have, and pages that answer cost questions often rank for searches like "couples counseling cost." If fees vary, explain what affects them, such as session length or the type of therapy.
+**Does online therapy need separate pages?** Yes. A page for online therapy that states where you are licensed, how sessions work and how to book helps you rank for telehealth searches in your state and sets clear expectations before the first contact. Link to it from your homepage and every specialty page.
+
+---
+
+## Moving Companies SEO
+URL: https://www.bestseocompany.us/industries/moving-company-seo
+
+People choose movers fast and with little trust to go on, so they lean on Google reviews and the map pack. We help local and long-distance moving companies rank for the moves they want, explain pricing clearly and turn visits into booked quotes.
+
+**Moving Company SEO That Brings More Quote Requests:** Moving company SEO is the work that gets movers found on Google and in the map pack when people search for movers near them, long-distance movers or a specific move such as an apartment or office. It covers your Google Business Profile, a page for each move type and area, reviews, clear pricing information and quote tracking.
+
+### Who this is for
+Local movers, long-distance and interstate movers, and companies that also offer packing, storage or commercial moves. It suits owners who depend on lead marketplaces and want more quote requests coming straight from Google to their own site and phone.
+
+### How moving company SEO works
+This is the order we work in for movers.
+1. Audit your Google Business Profile, website and directory listings for errors and gaps.
+2. Build a page for each move type: local, long-distance, apartment, office, packing and storage.
+3. Add pages for the main cities and neighborhoods you serve, with real local detail.
+4. Answer price questions plainly and make the quote form short on mobile.
+5. Grow reviews after every move and track quote requests by page each month.
+
+### SEO compared with lead marketplaces
+Moving lead marketplaces send leads quickly, but the same lead often goes to several movers and you pay for each one. SEO leads come only to you and cost nothing per lead once pages rank. Many movers keep a marketplace while SEO builds, then reduce it. Read SEO vs PPC (https://www.bestseocompany.us/guides/seo-vs-ppc) for the same trade-off with paid ads.
+
+### Pricing and proof
+Our prices are published. Starter is $1,500 a month for single-location movers and Growth is $3,500 a month for movers competing in several cities. Every plan starts with a 90-day term, then runs month to month. See pricing (https://www.bestseocompany.us/pricing). A home services company, a client project delivered by our partner agency, earned 5.85K clicks from 822K impressions over 3 months, August to October 2022, according to Google Search Console. Read the home services case study (https://www.bestseocompany.us/results/home-services-company).
+
+Challenges:
+- Lead marketplaces dominate the top results: Large moving directories and quote sites rank for broad searches in most cities. A moving company has to win the map pack and specific searches such as a move type plus a town.
+- Trust decides the booking: People hand their belongings to strangers, so they read reviews closely and avoid companies with thin profiles. Reviews, photos and clear licensing details carry more weight than in most trades.
+- Interstate searches cover huge areas: Long-distance moves are searched by route and by state. Ranking for them needs pages that explain routes, timelines and how pricing works for longer moves.
+- Demand is seasonal: Moving peaks in late spring and summer. Pages, profiles and reviews need to be ready before the busy season, not during it.
+
+Approach:
+1. Fix the Google Business Profile: We set the right category, service area, hours and services, add real photos of your trucks and crews, and set up a review request after every move.
+2. Build move-type and city pages: Each move type and main service area gets its own page with what is included, how pricing works and how to get a quote.
+3. Make quoting easy: We keep the quote form short, put a phone number at the top on mobile and track every quote request as a conversion.
+4. Earn local links: We pursue links from realtors, apartment communities, storage partners and local news, which build authority in the areas you serve.
+
+**How do moving companies get more leads from Google?** Start with a complete Google Business Profile and steady reviews, then build pages for each move type and main service area with clear pricing information and a short quote form. Most moving leads start in the map pack, so the profile and reviews come first.
+**Can a small moving company outrank the big lead sites?** For broad searches, the big lead sites are hard to beat. For the map pack and specific searches such as a move type plus a town, a local mover with strong reviews and clear pages often ranks above them, and those searches bring more ready-to-book customers.
+**Should movers publish prices on their website?** Publishing exact prices is hard because every move differs, but explaining how pricing works helps. Describe what affects the cost, such as distance, volume and stairs, and give typical ranges if you can. Pages that answer cost questions often rank well.
+**How long does SEO take for a moving company?** Profile and review improvements can bring more calls within weeks. Move-type and city pages usually take three to six months to rank steadily. Starting before the spring and summer peak gives the best chance of benefiting during the busy season.
+**Do movers need a page for every city?** For the main cities and areas where you want more moves, yes, as long as each page has real local detail, such as typical moves, access issues and nearby areas served. Thin pages that only swap the city name do not rank well.
+**Are lead marketplaces bad for moving companies?** Not bad, but expensive over time, because you pay per lead and often compete with other movers for the same customer. Many movers use them while SEO builds, then rely on them less once their own site and profile bring steady quote requests.
 
 ---
