@@ -25,6 +25,7 @@ export default function ContactPage() {
           <Reveal className="tool-box" style={{ ["--pc" as string]: "var(--lime)" }}><ContactForm /></Reveal>
           <Reveal variant="right" className="contact-side">
             <div><span className="label">Email</span><p><a href={`mailto:${site.email}`}>{site.email}</a></p></div>
+            {site.whatsapp && <div><span className="label">WhatsApp</span><p><a href={`https://wa.me/${site.whatsapp}`} target="_blank" rel="noopener">Chat with us on WhatsApp</a></p></div>}
             <div><span className="label">Hours</span><p>{site.hours}</p></div>
             <div><span className="label">Prefer a quick answer?</span><p><Link href="/tools/seo-audit-tool">Run our free audit tool</Link> or <Link href="/free-seo-audit">request a full 40-point audit</Link>.</p></div>
             <div><span className="label">Where we work</span><p>We work with businesses across the United States, remotely.</p></div>

@@ -10,6 +10,7 @@ import { industryPages } from "@/lib/pages";
 import { buildMenu } from "@/lib/pages/menu";
 import { Analytics } from "@/components/Analytics";
 import { StickyCta } from "@/components/layout/StickyCta";
+import { ContactDock } from "@/components/layout/ContactDock";
 import "./globals.css";
 import "./pages.css";
 import "./footer.css";
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <Footer columns={footerColumns} />
         <StickyCta />
+        <ContactDock />
         <Analytics />
       </body>
     </html>

@@ -681,3 +681,10 @@ track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, wh
 - Every new and upgraded page has 5 or more contextual internal links in.
 - Keyword map: 113 pages, 0 duplicate primaries, 0 overlaps.
 - Mobile (390 px) and desktop: no overflow, no page errors.
+
+## 3 Dec 2026: contact dock
+
+- Added a floating contact button on every page with three options: WhatsApp, Email us (opens an email to hello@bestseocompany.us) and Send a message (a quick form in a popup).
+- The popup form uses the same form handler as the contact page, so every message is emailed to hello@bestseocompany.us.
+- The WhatsApp option and a WhatsApp line on /contact stay hidden until the owner supplies the number (one setting: `site.whatsapp` in `lib/content.ts`).
+- Lead email subject separator changed from a dash to "|".

@@ -9,6 +9,8 @@ export const site = {
   /** Canonical origin. Must match the host Vercel serves (www) and the Search Console property. */
   url: "https://www.bestseocompany.us",
   email: "hello@bestseocompany.us",
+  /** WhatsApp number in international format, digits only (for example 15551234567). The WhatsApp button stays hidden while this is empty. */
+  whatsapp: "",
   hours: "Mon to Fri, 9am to 6pm ET",
   tagline: "SEO for US businesses that want more customers from search.",
   /** The one brand sentence. Reuse it word for word on Google Business Profile, Clutch, LinkedIn and every directory. */
