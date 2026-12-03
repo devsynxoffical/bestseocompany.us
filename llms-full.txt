@@ -146,6 +146,9 @@ Key facts:
 - [In-house SEO vs agency: which should you hire?](https://www.bestseocompany.us/guides/in-house-seo-vs-agency): Hire in-house SEO when you have a large site, steady daily work and the budget for a full-time salary plus tools. Hire an agency when you need several skills at once, such as technical, content and links, without building a team. Many companies combine one in-house owner with an agency for specialist work.
 
 ## Blog
+- [Local SEO for Law Firms: How to Win the Map Pack](https://www.bestseocompany.us/blog/law-firm-local-seo): How law firms show up in Google Maps for the practice areas and cities they serve, while staying inside bar advertising rules.
+- [Home Services SEO: 12 Steps to More Booked Jobs](https://www.bestseocompany.us/blog/home-services-seo-tips): Twelve steps that work for almost every home service business, from plumbers to painters.
+- [Med Spa SEO Checklist: 15 Ways to Book More Treatments](https://www.bestseocompany.us/blog/med-spa-seo-checklist): What med spas should fix first to show up for treatment searches and turn that visibility into bookings.
 - [HVAC SEO Checklist: 15 Fixes for More Service Calls](https://www.bestseocompany.us/blog/hvac-seo-checklist): A practical checklist for HVAC companies: what to fix so you show up when the AC dies in July or the furnace fails in January.
 - [How to Choose an SEO Company: 10 Questions to Ask](https://www.bestseocompany.us/blog/how-to-choose-an-seo-company): Ten questions that separate a good SEO company from an expensive mistake, and the answers to listen for.
 - [How to Rank in the Google Map Pack: 12 Steps for Local Businesses](https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack): The map pack decides most local calls. Here is how Google ranks it, in its own words, and the 12 steps that move a business into the top three.
@@ -1799,6 +1802,159 @@ Our case studies are real Google Search Console reports from client projects del
 **Should a startup hire in-house SEO?** Usually not as the first marketing hire. Early on, an agency or consultant can set up the technical base, keyword plan and first pages faster. Hire in-house once SEO is a proven channel and there is steady work to own.
 **What should I ask an SEO agency before hiring?** Ask to see real results such as Search Console reports, a written plan for the first 90 days, the monthly price and what it includes, the contract terms, who does the work and how they build links. Avoid anyone who guarantees rankings.
 **Can I switch from an agency to in-house later?** Yes. Make sure you own your Google Search Console, Analytics, Business Profile and website accounts from day one, and ask for documentation of the work. A clean handover lets an in-house hire pick up the work without losing the history of what was changed and why.
+
+---
+
+## Local SEO for Law Firms: How to Win the Map Pack
+URL: https://www.bestseocompany.us/blog/law-firm-local-seo (published 2026-12-03)
+
+**In short:** Local SEO for law firms means a verified Google Business Profile for each real office, practice area pages and city pages with genuine local detail, reviews gathered within your state bar's rules, consistent listings on trusted legal directories and tracking of consultations and signed cases. Most people choose a lawyer near them, so the map pack is where many first calls start.
+
+### Google Business Profile for every office
+
+Google ranks the map pack on relevance, distance and prominence, so a profile only helps where you have a real office. Read how to rank in the Google map pack (https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack) for the details.
+
+- One verified profile per real office, with accurate hours and phone numbers.
+
+- Primary category that matches your main practice, such as personal injury attorney or family law attorney.
+
+- Attorney photos, office photos and a short description of your practice areas.
+
+- Never use virtual offices or fake addresses; Google can suspend the profile.
+### Practice area and city pages
+
+Our page on SEO services for lawyers (https://www.bestseocompany.us/industries/law-firm-seo) explains how we plan these. Injury firms should also see SEO for personal injury lawyers (https://www.bestseocompany.us/industries/personal-injury-seo).
+
+- A detailed page for each practice area, answering the questions clients ask first.
+
+- City pages for the courts and areas you serve, with real local information.
+
+- Attorney bio pages with bar admissions and credentials.
+
+- A clear free consultation offer, easy to find on mobile.
+### Reviews, directories and compliance
+
+Trust signals matter more in legal search than in most industries.
+
+- Ask every satisfied client for a review, within your state bar's rules on testimonials.
+
+- Reply professionally without revealing any client or case details.
+
+- Keep listings consistent on trusted legal directories and your state bar's directory.
+
+- Avoid outcome promises and comparative claims your rules do not allow.
+### Measure what matters
+
+Track calls and forms from search by practice area, and follow them through to signed cases. That is the number that tells you whether local SEO is paying off.
+
+**Can a law firm rank in cities where it has no office?** In the map pack, rarely, because distance is a ranking factor. In the regular results, yes, with strong city pages that genuinely serve clients in that area.
+**Are legal directories worth it for local SEO?** Trusted legal directories add citations, links and referrals. They work best alongside a strong website and Google Business Profile.
+**How long does local SEO take for a law firm?** Profile and review improvements can help within weeks. Competitive practice areas in large cities often take six to twelve months to rank strongly.
+
+---
+
+## Home Services SEO: 12 Steps to More Booked Jobs
+URL: https://www.bestseocompany.us/blog/home-services-seo-tips (published 2026-12-02)
+
+**In short:** Home services SEO works in 12 steps: complete your Google Business Profile, set a real service area, list every service, add photos, collect reviews, build a page per service, build pages for your main towns, make pages fast on mobile, add tap-to-call, add LocalBusiness schema, earn local links and track calls to booked jobs. The same steps work for plumbers, electricians, HVAC and contractors.
+
+### Steps 1 to 5: your Google Business Profile
+
+Your profile is the listing people call from. Read how to rank in the Google map pack (https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack) for the ranking factors behind these steps.
+
+- Choose the most precise primary category for your main service.
+
+- Set your service area to the towns you actually cover.
+
+- List every service with a short description.
+
+- Add real photos of jobs, vans and the team every month.
+
+- Ask every customer for a review and reply to all of them.
+### Steps 6 to 10: your website
+
+Your site tells Google what you do and where. Our home services SEO (https://www.bestseocompany.us/industries/home-services-seo) page explains how we build these pages.
+
+- One page for each service that brings real revenue.
+
+- One page for each main town, with local detail.
+
+- Fast pages on mobile, tested with our free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool).
+
+- Tap-to-call at the top of every page.
+
+- LocalBusiness schema that matches your profile exactly.
+### Steps 11 and 12: authority and tracking
+
+Links and measurement are what separate steady growth from guesswork.
+
+- Earn local links from suppliers, trade associations, sponsorships and local news.
+
+- Track calls and forms back to the page or profile that brought them, and to booked jobs.
+### Trade-specific guides
+
+Each trade has its own searches and seasons. See our guides for plumbers (https://www.bestseocompany.us/blog/plumber-seo-checklist) and HVAC companies (https://www.bestseocompany.us/blog/hvac-seo-checklist), and our pages on contractor SEO (https://www.bestseocompany.us/industries/contractor-seo), electrician SEO (https://www.bestseocompany.us/industries/electrician-seo) and moving company SEO (https://www.bestseocompany.us/industries/moving-company-seo).
+
+**What is home services SEO?** It is the work that helps home service businesses, such as plumbers, electricians, HVAC companies and contractors, rank on Google and in the map pack for the jobs they want in the towns they serve.
+**How long does home services SEO take?** Profile and review fixes can help within weeks. Service and town pages usually take three to six months to rank steadily.
+**Do home service businesses need a page for every town?** For the main towns you want more work in, yes, as long as each page has real local detail. Thin pages that only swap the town name can hurt more than help.
+
+---
+
+## Med Spa SEO Checklist: 15 Ways to Book More Treatments
+URL: https://www.bestseocompany.us/blog/med-spa-seo-checklist (published 2026-12-01)
+
+**In short:** A med spa SEO checklist covers a complete Google Business Profile, one page for each treatment you want more of, clear and compliant claims, reviews gathered without breaking platform rules, local pages for the areas you serve, and tracking of online bookings and calls by treatment. Treatment pages that answer price, downtime and results questions usually win the most bookings.
+
+### Google Business Profile: 4 checks
+
+Many clients search "med spa near me" or a treatment plus their town and choose from the map pack.
+
+- Primary category that matches your business, with secondary categories for services you actually offer.
+
+- Treatments listed as services with short, accurate descriptions.
+
+- Real photos of your space and team, added regularly.
+
+- Booking link pointing to your online scheduler.
+### Treatment pages: 5 checks
+
+Each high-value treatment deserves its own page. Our page on med spa SEO (https://www.bestseocompany.us/industries/med-spa-seo) shows how we plan them.
+
+- One page each for your main treatments, such as injectables, laser treatments, facials and body treatments.
+
+- Clear answers on what the treatment is, who it suits, typical downtime and how many sessions.
+
+- Pricing guidance or starting prices where you can share them.
+
+- Credentials of the providers who perform each treatment.
+
+- A booking button at the top and bottom of every page.
+### Compliance and trust: 3 checks
+
+Health and beauty claims are held to a higher standard by Google and by regulators.
+
+- Avoid promises of guaranteed results; describe typical outcomes honestly.
+
+- Only use before-and-after photos with written client consent.
+
+- Follow your state's rules on medical advertising and who can perform which treatments.
+### Reviews and tracking: 3 checks
+
+Reviews build trust before the first visit. Use a rule-safe process: see how to get more Google reviews (https://www.bestseocompany.us/blog/get-more-google-reviews).
+
+- Ask every client for a review after their appointment.
+
+- Reply without confirming any treatment or medical detail.
+
+- Track online bookings and calls by treatment each month.
+### Related health practices
+
+The same treatment-page approach works for other health and wellness practices. See our pages on SEO for therapists (https://www.bestseocompany.us/industries/therapist-seo) and chiropractor SEO (https://www.bestseocompany.us/industries/chiropractor-seo).
+
+**How long does med spa SEO take?** Profile and review work can improve map pack visibility within weeks. Treatment pages usually take three to six months to rank steadily, longer in busy cities.
+**Should a med spa show prices online?** Where you can, yes. Price ranges answer one of the first questions clients ask and help pages rank for cost searches. Where prices vary, explain what affects them.
+**Can a med spa use before-and-after photos?** Yes, with written client consent and honest captions. Check your state's advertising rules for medical treatments before publishing.
 
 ---
 

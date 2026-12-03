@@ -58,7 +58,7 @@ $delivered = false;
 if (LEAD_EMAIL !== '') {
     $labels = ['audit' => 'Free SEO audit request', 'contact' => 'Contact message', 'newsletter' => 'Newsletter signup',
                'backlink-report' => 'Backlink report request', 'traffic-report' => 'Traffic report request', 'rank-report' => 'Rank report request'];
-    $subject = '[bestseocompany.us] ' . $labels[$lead['type']] . ($lead['website'] ? ' – ' . $lead['website'] : '');
+    $subject = '[bestseocompany.us] ' . $labels[$lead['type']] . ($lead['website'] ? ' | ' . $lead['website'] : '');
     $body = '';
     foreach ($lead as $k => $v) if ($v !== '') $body .= str_pad(ucfirst($k) . ':', 13) . $v . "\n";
     $headers = 'From: Best SEO Company <' . LEAD_FROM . ">\r\nContent-Type: text/plain; charset=UTF-8\r\n";
