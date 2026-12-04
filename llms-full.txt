@@ -146,6 +146,7 @@ Key facts:
 - [In-house SEO vs agency: which should you hire?](https://www.bestseocompany.us/guides/in-house-seo-vs-agency): Hire in-house SEO when you have a large site, steady daily work and the budget for a full-time salary plus tools. Hire an agency when you need several skills at once, such as technical, content and links, without building a team. Many companies combine one in-house owner with an agency for specialist work.
 
 ## Blog
+- [Restaurant SEO Checklist: Get Found on Google Maps](https://www.bestseocompany.us/blog/restaurant-seo-checklist): What restaurants should fix so hungry people nearby find them first on Google and Maps.
 - [Local SEO for Law Firms: How to Win the Map Pack](https://www.bestseocompany.us/blog/law-firm-local-seo): How law firms show up in Google Maps for the practice areas and cities they serve, while staying inside bar advertising rules.
 - [Home Services SEO: 12 Steps to More Booked Jobs](https://www.bestseocompany.us/blog/home-services-seo-tips): Twelve steps that work for almost every home service business, from plumbers to painters.
 - [Med Spa SEO Checklist: 15 Ways to Book More Treatments](https://www.bestseocompany.us/blog/med-spa-seo-checklist): What med spas should fix first to show up for treatment searches and turn that visibility into bookings.
@@ -1802,6 +1803,55 @@ Our case studies are real Google Search Console reports from client projects del
 **Should a startup hire in-house SEO?** Usually not as the first marketing hire. Early on, an agency or consultant can set up the technical base, keyword plan and first pages faster. Hire in-house once SEO is a proven channel and there is steady work to own.
 **What should I ask an SEO agency before hiring?** Ask to see real results such as Search Console reports, a written plan for the first 90 days, the monthly price and what it includes, the contract terms, who does the work and how they build links. Avoid anyone who guarantees rankings.
 **Can I switch from an agency to in-house later?** Yes. Make sure you own your Google Search Console, Analytics, Business Profile and website accounts from day one, and ask for documentation of the work. A clean handover lets an in-house hire pick up the work without losing the history of what was changed and why.
+
+---
+
+## Restaurant SEO Checklist: Get Found on Google Maps
+URL: https://www.bestseocompany.us/blog/restaurant-seo-checklist (published 2026-12-04)
+
+**In short:** A restaurant SEO checklist starts with your Google Business Profile: the right category, accurate hours, a current menu, fresh photos and links to ordering and reservations. Add a steady stream of reviews with replies, a fast mobile site with your menu as text, and mentions from local food sites and news. Most diners decide from the map pack, so the profile comes first.
+
+### Google Business Profile: 6 checks
+
+Read how to rank in the Google map pack (https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack) for how Google picks the top three.
+
+- Primary category that matches your cuisine or concept, such as Italian restaurant.
+
+- Accurate hours, including holiday and special hours.
+
+- Menu added to the profile and kept current.
+
+- Links to online ordering and reservations.
+
+- New photos of dishes, the dining room and the team every month.
+
+- Attributes filled in, such as outdoor seating or delivery, where they apply.
+### Website: 4 checks
+
+Our page on restaurant SEO (https://www.bestseocompany.us/industries/restaurant-seo) covers how we plan restaurant sites.
+
+- Menu on the website as text, so Google can read it.
+
+- Fast loading on mobile, tested with our free SEO audit tool (https://www.bestseocompany.us/tools/seo-audit-tool).
+
+- Address, hours and phone at the top of the page on mobile.
+
+- Restaurant schema with your menu link, hours and price range.
+### Reviews and local mentions: 4 checks
+
+Reviews and local buzz build the prominence that moves you up the map pack.
+
+- Invite every guest to leave a review, without incentives.
+
+- Reply to reviews, especially the critical ones, calmly and quickly.
+
+- Get listed on local food guides and neighborhood sites.
+
+- Pitch local news and food writers when you launch something new.
+
+**How do restaurants rank higher on Google Maps?** Choose the right category, keep hours and menu current, add photos often, collect and reply to reviews and earn local mentions. Google ranks local results on relevance, distance and prominence.
+**Should my menu be a PDF?** Offer the PDF if you like, but also put the menu on your site as text. Text is easier for Google and for diners on phones.
+**Do restaurants need a blog?** Not usually. Accurate profile details, photos, reviews and a fast menu page matter far more for most restaurants.
 
 ---
 
