@@ -688,3 +688,4 @@ track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, wh
 - The popup form uses the same form handler as the contact page, so every message is emailed to hello@bestseocompany.us.
 - The WhatsApp option and a WhatsApp line on /contact stay hidden until the owner supplies the number (one setting: `site.whatsapp` in `lib/content.ts`).
 - Lead email subject separator changed from a dash to "|".
+- 4 Dec 2026: WhatsApp number supplied by the owner and switched on (floating contact menu and /contact).
