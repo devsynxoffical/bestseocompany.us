@@ -689,3 +689,13 @@ track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, wh
 - The WhatsApp option and a WhatsApp line on /contact stay hidden until the owner supplies the number (one setting: `site.whatsapp` in `lib/content.ts`).
 - Lead email subject separator changed from a dash to "|".
 - 4 Dec 2026: WhatsApp number supplied by the owner and switched on (floating contact menu and /contact).
+
+## 4 Dec 2026: agent readiness
+
+- MCP Server Card published at /.well-known/mcp/server-card.json, pointing at a new read-only MCP server at /mcp (tools: get_business_info, search_pages, get_page). Runs as api/mcp.php on Hostinger.
+- Organization schema now typed as Organization plus ProfessionalService, so agents find an Organization node.
+- robots.txt now carries a Content-Signal line: search=yes, ai-input=yes, ai-train=yes (matches the existing policy of allowing AI crawlers).
+- Every page has a Markdown copy. Requests with "Accept: text/markdown" get Markdown, others get HTML (Vary: Accept). Each page also links its Markdown copy in the head.
+- Homepage sends an RFC 8288 Link header pointing at the Markdown copy, llms.txt, llms-full.txt, the MCP card and the sitemap. Other pages link llms.txt and the MCP card.
+- llms.txt contact line now lists email, WhatsApp and the contact form.
+- Not done: sameAs. No real social or directory profiles exist yet; add them to site.sameAs once they are live.

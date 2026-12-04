@@ -5,7 +5,8 @@ import { servicePages } from "@/lib/pages";
 export function OrgSchema() {
   const org = {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
+    // Organization first so agents and validators find it; ProfessionalService (a LocalBusiness type) keeps the service details valid.
+    "@type": ["Organization", "ProfessionalService"],
     "@id": `${site.url}/#organization`,
     name: site.name,
     alternateName: site.domain,

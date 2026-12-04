@@ -26,7 +26,12 @@ export function buildMetadata(o: Opts): Metadata {
     title: { absolute: o.title },
     description: o.description,
     keywords: o.keywords,
-    alternates: { canonical: o.path, languages: { "en-US": url, "x-default": url } },
+    // The Markdown twin (built by scripts/md-export.mjs) is advertised so agents can fetch a lighter copy.
+    alternates: {
+      canonical: o.path,
+      languages: { "en-US": url, "x-default": url },
+      ...(o.noindex ? {} : { types: { "text/markdown": `${site.url}${o.path === "/" ? "/index" : o.path}.md` } }),
+    },
     openGraph: {
       type: o.type ?? "website",
       url,

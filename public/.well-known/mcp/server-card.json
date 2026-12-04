@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "name": "bestseocompany-us",
+  "title": "Best SEO Company",
+  "version": "1.0.0",
+  "description": "Read-only MCP server for bestseocompany.us, a US-based SEO agency. Look up services, pricing, free offers and contact details, search the site's pages and read any page as Markdown.",
+  "websiteUrl": "https://www.bestseocompany.us",
+  "endpoint": "https://www.bestseocompany.us/mcp",
+  "serverInfo": {
+    "name": "bestseocompany-us",
+    "title": "Best SEO Company",
+    "version": "1.0.0"
+  },
+  "protocolVersion": "2025-06-18",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.bestseocompany.us/mcp",
+    "url": "https://www.bestseocompany.us/mcp"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://www.bestseocompany.us/mcp" }
+  ],
+  "capabilities": {
+    "tools": { "listChanged": false },
+    "resources": {},
+    "prompts": {}
+  },
+  "authentication": { "required": false, "schemes": [] },
+  "tools": [
+    { "name": "get_business_info", "description": "Who Best SEO Company is: services, pricing, free offers, published results and how to contact us." },
+    { "name": "search_pages", "description": "Find pages on bestseocompany.us whose title or description matches a query." },
+    { "name": "get_page", "description": "Return the Markdown version of one page on bestseocompany.us." }
+  ],
+  "contact": { "email": "hello@bestseocompany.us", "url": "https://www.bestseocompany.us/contact" }
+}

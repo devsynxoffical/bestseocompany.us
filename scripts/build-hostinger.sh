@@ -15,6 +15,7 @@ rm -rf out .next
 STATIC_EXPORT=1 npx next build
 restore; trap - EXIT
 
+node scripts/md-export.mjs out
 cp hostinger/.htaccess out/.htaccess
 mkdir -p out/api && cp hostinger/api/*.php out/api/
 cp hostinger/README.md out/HOSTINGER-README.md

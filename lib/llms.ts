@@ -24,7 +24,7 @@ export function buildLlmsTxt() {
     `- Pricing: ${plans.map((p) => `${p.name} ${p.monthly ? `$${p.monthly.toLocaleString("en-US")}/month` : "custom"}`).join(", ")}; month to month after a 90-day starting term; 15% off when billed yearly`,
     "- Free offers: 40-point SEO audit and a live single-page SEO audit tool",
     `- Published results: ${gscResults.length} Google Search Console reports (${u("/results")}). ${RESULTS_DISCLOSURE}`,
-    `- Contact: ${site.email}`,
+    `- Contact: email ${site.email}${site.whatsapp ? `, WhatsApp +${site.whatsapp} (https://wa.me/${site.whatsapp})` : ""}, or the form at ${u("/contact")}`,
     "",
   );
   lines.push("## Company", `- [About](${u("/about")}): who we are and how we work`, `- [Pricing](${u("/pricing")}): plans from $1,500 a month, what each includes, and how much SEO costs`, `- [Results](${u("/results")}): real Google Search Console reports from client projects`, `- [Free SEO audit](${u("/free-seo-audit")}): what the 40-point audit covers`, `- [Contact](${u("/contact")})`, `- [Editorial policy](${u("/editorial-policy")}): how we research and write`, "");
