@@ -1,4 +1,10 @@
+# As a condition of accessing this website, you agree to abide by the following content signals:
+# search: building a search index and providing search results (links and short excerpts).
+# ai-input: inputting content into AI models for real-time answers (retrieval, grounding, citations).
+# ai-train: training or fine-tuning AI models.
+
 User-Agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 
@@ -18,6 +24,7 @@ User-Agent: PerplexityBot
 User-Agent: Perplexity-User
 User-Agent: CCBot
 User-Agent: Meta-ExternalAgent
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 
