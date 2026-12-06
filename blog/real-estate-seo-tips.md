@@ -79,6 +79,9 @@ It helps search engines understand your business, your agents and your listings.
 [Industry **Real Estate SEO**](https://www.bestseocompany.us/industries/real-estate-seo)
 [Guide **What is SEO schema for real estate?**](https://www.bestseocompany.us/guides/real-estate-schema)
 [Service **Local SEO**](https://www.bestseocompany.us/services/local-seo)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
+[Latest post **Home Services SEO: 12 Steps to More Booked Jobs**](https://www.bestseocompany.us/blog/home-services-seo-tips)
 
 ## Want an expert to look at your site?
 

@@ -90,6 +90,9 @@ They work well together. Ads bring calls right away at a cost per lead; SEO buil
 [Industry **HVAC SEO**](https://www.bestseocompany.us/industries/hvac-seo)
 [Service **Local SEO**](https://www.bestseocompany.us/services/local-seo)
 [Blog **How to Rank in the Google Map Pack: 12 Steps for Local Businesses**](https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

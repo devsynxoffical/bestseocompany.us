@@ -86,6 +86,9 @@ Profile and review improvements can help within weeks. Competitive practice area
 [Industry **Law Firms SEO**](https://www.bestseocompany.us/industries/law-firm-seo)
 [Industry **Personal Injury SEO**](https://www.bestseocompany.us/industries/personal-injury-seo)
 [Blog **How to Rank in the Google Map Pack: 12 Steps for Local Businesses**](https://www.bestseocompany.us/blog/how-to-rank-in-google-map-pack)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Home Services SEO: 12 Steps to More Booked Jobs**](https://www.bestseocompany.us/blog/home-services-seo-tips)
 
 ## Want an expert to look at your site?
 

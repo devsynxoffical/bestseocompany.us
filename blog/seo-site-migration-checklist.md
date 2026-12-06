@@ -135,6 +135,9 @@ Use it only when moving to a new domain or subdomain, after your 301 redirects a
 [Service **Technical SEO**](https://www.bestseocompany.us/services/technical-seo)
 [Guide **How to track SEO rankings**](https://www.bestseocompany.us/guides/track-seo-rankings)
 [Free tool **Free SEO Audit Tool**](https://www.bestseocompany.us/tools/seo-audit-tool)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

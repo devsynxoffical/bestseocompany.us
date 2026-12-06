@@ -95,6 +95,9 @@ Yes, with written client consent and honest captions. Check your state's adverti
 [Industry **Med Spas SEO**](https://www.bestseocompany.us/industries/med-spa-seo)
 [Industry **Plastic Surgeons SEO**](https://www.bestseocompany.us/industries/plastic-surgeon-seo)
 [Blog **How to Get More Google Reviews Without Breaking the Rules**](https://www.bestseocompany.us/blog/get-more-google-reviews)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

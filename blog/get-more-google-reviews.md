@@ -118,6 +118,9 @@ Only if it breaks Google's policies, such as spam, off-topic content, harassment
 [Industry **Medical SEO**](https://www.bestseocompany.us/industries/medical-seo)
 [Blog **The Google Business Profile Optimization Checklist for Local Businesses**](https://www.bestseocompany.us/blog/google-business-profile-checklist)
 [Blog **How AI Overviews and AI Search Change Things for Local Service Businesses**](https://www.bestseocompany.us/blog/ai-overviews-local-businesses)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

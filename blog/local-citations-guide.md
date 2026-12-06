@@ -119,6 +119,9 @@ If you manage both, remove the extra one or contact support to merge them. If yo
 [Service **Local SEO**](https://www.bestseocompany.us/services/local-seo)
 [Service **Multi-Location SEO**](https://www.bestseocompany.us/services/multi-location-seo)
 [Blog **The Google Business Profile Optimization Checklist for Local Businesses**](https://www.bestseocompany.us/blog/google-business-profile-checklist)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

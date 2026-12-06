@@ -86,6 +86,9 @@ For the main towns you want more work in, yes, as long as each page has real loc
 [Industry **Home Services SEO**](https://www.bestseocompany.us/industries/home-services-seo)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)
 [Blog **Plumber SEO Checklist: 21 Fixes That Bring More Calls**](https://www.bestseocompany.us/blog/plumber-seo-checklist)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

@@ -120,6 +120,9 @@ It can help at the margins, especially against similar competitors, but relevanc
 [Free tool **Free SEO Audit Tool**](https://www.bestseocompany.us/tools/seo-audit-tool)
 [Guide **How can SEO be improved?**](https://www.bestseocompany.us/guides/how-to-improve-seo)
 [Blog **The Website Redesign and Migration SEO Checklist**](https://www.bestseocompany.us/blog/seo-site-migration-checklist)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

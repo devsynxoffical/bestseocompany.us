@@ -108,6 +108,9 @@ A brand-new domain usually takes longer: often six to twelve months to rank for 
 [Service **Small Business SEO**](https://www.bestseocompany.us/services/small-business-seo)
 [Guide **How much does SEO cost?**](https://www.bestseocompany.us/guides/seo-cost)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 

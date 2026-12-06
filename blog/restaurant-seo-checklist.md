@@ -83,6 +83,9 @@ Not usually. Accurate profile details, photos, reviews and a fast menu page matt
 [Industry **Restaurants SEO**](https://www.bestseocompany.us/industries/restaurant-seo)
 [Industry **Cafe SEO**](https://www.bestseocompany.us/industries/cafe-seo)
 [Blog **How to Get More Google Reviews Without Breaking the Rules**](https://www.bestseocompany.us/blog/get-more-google-reviews)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
+[Latest post **Home Services SEO: 12 Steps to More Booked Jobs**](https://www.bestseocompany.us/blog/home-services-seo-tips)
 
 ## Want an expert to look at your site?
 

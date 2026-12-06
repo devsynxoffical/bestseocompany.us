@@ -121,6 +121,9 @@ Only if you can make each page genuinely useful with local details, projects or 
 [Industry **Home Services SEO**](https://www.bestseocompany.us/industries/home-services-seo)
 [Blog **Schema Markup for Local Businesses: A Practical Guide**](https://www.bestseocompany.us/blog/local-business-schema)
 [Blog **Core Web Vitals in Plain English, With a Focus on INP**](https://www.bestseocompany.us/blog/core-web-vitals-inp)
+[Latest post **Real Estate SEO: 12 Tips for Agents and Brokers**](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Latest post **Restaurant SEO Checklist: Get Found on Google Maps**](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest post **Local SEO for Law Firms: How to Win the Map Pack**](https://www.bestseocompany.us/blog/law-firm-local-seo)
 
 ## Want an expert to look at your site?
 
