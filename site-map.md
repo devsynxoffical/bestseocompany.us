@@ -169,6 +169,7 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 ## Blog
 
 - [All posts](https://www.bestseocompany.us/blog)
+- [Real Estate SEO: 12 Tips for Agents and Brokers](https://www.bestseocompany.us/blog/real-estate-seo-tips)
 - [Restaurant SEO Checklist: Get Found on Google Maps](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
 - [Local SEO for Law Firms: How to Win the Map Pack](https://www.bestseocompany.us/blog/law-firm-local-seo)
 - [Home Services SEO: 12 Steps to More Booked Jobs](https://www.bestseocompany.us/blog/home-services-seo-tips)

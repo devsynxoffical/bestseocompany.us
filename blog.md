@@ -13,7 +13,8 @@ Blog
 
 Short, specific posts on the tactics that move local and national rankings. Written by practitioners, reviewed for accuracy.
 
-[Latest · Dec 4, 2026 · 6 min read **Restaurant SEO Checklist: Get Found on Google Maps** What restaurants should fix so hungry people nearby find them first on Google and Maps. *Local SEO**Restaurants**Checklist*](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
+[Latest · Dec 5, 2026 · 7 min read **Real Estate SEO: 12 Tips for Agents and Brokers** Twelve practical ways agents and brokers can win local searches that portals usually dominate. *Local SEO**Real estate*](https://www.bestseocompany.us/blog/real-estate-seo-tips)
+[Dec 4, 2026 · 6 min read **Restaurant SEO Checklist: Get Found on Google Maps** What restaurants should fix so hungry people nearby find them first on Google and Maps.](https://www.bestseocompany.us/blog/restaurant-seo-checklist)
 [Dec 3, 2026 · 7 min read **Local SEO for Law Firms: How to Win the Map Pack** How law firms show up in Google Maps for the practice areas and cities they serve, while staying inside bar advertising rules.](https://www.bestseocompany.us/blog/law-firm-local-seo)
 [Dec 2, 2026 · 7 min read **Home Services SEO: 12 Steps to More Booked Jobs** Twelve steps that work for almost every home service business, from plumbers to painters.](https://www.bestseocompany.us/blog/home-services-seo-tips)
 [Dec 1, 2026 · 7 min read **Med Spa SEO Checklist: 15 Ways to Book More Treatments** What med spas should fix first to show up for treatment searches and turn that visibility into bookings.](https://www.bestseocompany.us/blog/med-spa-seo-checklist)
