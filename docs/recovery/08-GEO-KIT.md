@@ -34,7 +34,7 @@ Fields that need the owner's real details before submitting (do not guess): lega
 |---|---|---|---|
 | 1 | Bing Webmaster Tools (import from GSC) | ChatGPT search and Copilot use Bing's index | To do |
 | 2 | Google Business Profile (service-area business if no office) | Feeds Gemini and Google AI Overviews for local prompts | To do |
-| 3 | LinkedIn company page | Strong entity source, often cited | To do |
+| 3 | LinkedIn company page | Strong entity source, often cited | Live: https://www.linkedin.com/company/best-seo-companyus |
 | 4 | Clutch | Most cited agency directory in AI answers about "best SEO company" | To do |
 | 5 | GoodFirms | Agency directory, frequently cited | To do |
 | 6 | UpCity | US agency directory | To do |
@@ -43,6 +43,9 @@ Fields that need the owner's real details before submitting (do not guess): lega
 | 9 | Crunchbase | Company entity data | To do |
 | 10 | Trustpilot | Reviews from real clients only | To do |
 | 11 | BBB (if eligible) | Trust signal for US buyers | To do |
+| 12a | Facebook page | Social entity signal | Live: https://www.facebook.com/profile.php?id=61596558002953 |
+| 12b | YouTube channel | Video answers, Google surfaces | Live: https://www.youtube.com/@bestseocompanyus |
+| 12c | Instagram | Social entity signal | To do |
 | 12 | Wikidata item (after 3 or more independent sources exist) | Direct knowledge-graph input | Later |
 
 After each profile goes live, add its URL to `sameAs` in `components/StructuredData.tsx` (the `OrgSchema` already outputs `sameAs` when the list is not empty) and to the footer if wanted.

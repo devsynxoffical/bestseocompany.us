@@ -18,7 +18,11 @@ export const site = {
     "Best SEO Company is a US-based SEO agency helping small businesses and national brands rank on Google, Maps and AI search, with plans from $1,500 a month.",
   foundedYear: 2014,
   /** Official social / directory profiles (LinkedIn, Google Business Profile, Clutch...). Added to Organization schema as sameAs. */
-  sameAs: [] as string[],
+  sameAs: [
+    "https://www.facebook.com/profile.php?id=61596558002953",
+    "https://www.linkedin.com/company/best-seo-companyus",
+    "https://www.youtube.com/@bestseocompanyus",
+  ] as string[],
 };
 
 export const nav = [

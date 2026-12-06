@@ -141,6 +141,20 @@ export function Footer({ columns }: { columns: FooterColumn[] }) {
             <div><dt>Email</dt><dd><a href={`mailto:${site.email}`} className="ft-ul">{site.email}</a></dd></div>
             <div><dt>Hours</dt><dd><span className="ft-live" aria-hidden="true" />{site.hours}</dd></div>
           </dl>
+          {site.sameAs.length > 0 && (
+            <ul className="ft-social" aria-label="Best SEO Company on social media">
+              {site.sameAs.map((u) => {
+                const n = /linkedin/.test(u) ? "LinkedIn" : /youtube/.test(u) ? "YouTube" : /facebook/.test(u) ? "Facebook" : /instagram/.test(u) ? "Instagram" : "Profile";
+                return (
+                  <li key={u}>
+                    <a href={u} target="_blank" rel="noopener me" aria-label={`Best SEO Company on ${n}`}>
+                      <SocialIcon name={n} /><span>{n}</span>
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
           <div className="ft-ps">
             <span className="ft-label">Follow us on Google</span>
             <PreferredSourceButton placement="footer" />
@@ -224,4 +238,15 @@ export function Footer({ columns }: { columns: FooterColumn[] }) {
       </div>
     </footer>
   );
+}
+
+/** Small brand glyphs for the footer profile links. */
+function SocialIcon({ name }: { name: string }) {
+  const d: Record<string, string> = {
+    Facebook: "M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z",
+    LinkedIn: "M4 9h4v12H4zM6 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zm4 6h4v2c.6-1.1 2-2.2 4-2.2 4 0 4.6 2.6 4.6 6V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H10z",
+    YouTube: "M22 8.2a3 3 0 0 0-2-2.1C18.2 5.6 12 5.6 12 5.6s-6.2 0-8 .5a3 3 0 0 0-2 2.1A31 31 0 0 0 1.6 12a31 31 0 0 0 .4 3.8 3 3 0 0 0 2 2.1c1.8.5 8 .5 8 .5s6.2 0 8-.5a3 3 0 0 0 2-2.1 31 31 0 0 0 .4-3.8 31 31 0 0 0-.4-3.8zM10 15V9l5.2 3z",
+    Instagram: "M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6-1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z",
+  };
+  return <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d={d[name] ?? d.LinkedIn} /></svg>;
 }

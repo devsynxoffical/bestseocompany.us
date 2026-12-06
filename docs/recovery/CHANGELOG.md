@@ -699,3 +699,8 @@ track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, wh
 - Homepage sends an RFC 8288 Link header pointing at the Markdown copy, llms.txt, llms-full.txt, the MCP card and the sitemap. Other pages link llms.txt and the MCP card.
 - llms.txt contact line now lists email, WhatsApp and the contact form.
 - Not done: sameAs. No real social or directory profiles exist yet; add them to site.sameAs once they are live.
+
+## 6 Dec 2026: official profiles linked
+
+- Facebook, LinkedIn and YouTube profiles supplied by the owner added to Organization schema `sameAs`, to the footer (profile buttons on every page) and to llms.txt.
+- GEO kit profile table updated.

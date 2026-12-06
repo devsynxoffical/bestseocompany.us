@@ -185,3 +185,9 @@ body:has(.lead-band, main .cta) .ft-cta{display:none}
 }
 @media (max-width:1100px){.ft-orb.o1,.ft-orb.o2{display:none}}
 @media (max-width:640px){.ft-floor{height:26%}.ft-link:hover{transform:translateX(12px)}}
+
+/* Official profile links */
+.ft-social{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;padding:0}
+.ft-social a{display:inline-flex;align-items:center;gap:7px;padding:7px 12px 7px 9px;border:1px solid currentColor;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;color:inherit;opacity:.85;transition:opacity .2s,transform .2s}
+.ft-social a:hover{opacity:1;transform:translateY(-1px)}
+.ft-social a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
