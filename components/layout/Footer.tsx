@@ -1,5 +1,6 @@
 "use client";
 
+import { webmcp } from "@/lib/webmcp";
 import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties, type PointerEvent } from "react";
 import { site } from "@/lib/content";
@@ -181,7 +182,7 @@ export function Footer({ columns }: { columns: FooterColumn[] }) {
       {/* Newsletter card (3D tilt + rotating gradient border) */}
       <div className="wrap ft-rv" style={{ "--d": 6 } as CSSProperties}>
         <div className="ft-news-wrap" onPointerMove={(e) => tilt(e, 6)} onPointerLeave={untilt}>
-          <form className="ft-news" onSubmit={onSubmit} noValidate>
+          <form className="ft-news" onSubmit={onSubmit} noValidate {...webmcp("subscribe_seo_newsletter", "Subscribe an email address to the Best SEO Company newsletter.")}>
             <span className="ft-news-shine" aria-hidden="true" />
             <div className="ft-news-copy">
               <label htmlFor="newsEmail" className="ft-label">SEO tips, monthly</label>

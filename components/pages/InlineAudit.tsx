@@ -1,5 +1,6 @@
 "use client";
 
+import { webmcp } from "@/lib/webmcp";
 import { useState } from "react";
 import { submitLead } from "@/lib/lead";
 import type { Color } from "@/lib/pages/types";
@@ -32,7 +33,7 @@ export function InlineAudit({ heading, copy, color = "lime", points }: { heading
         <p>{copy}</p>
         <ul>{points.map((p) => <li key={p}>{p}</li>)}</ul>
       </div>
-      <form className="ia-form" onSubmit={onSubmit} noValidate>
+      <form className="ia-form" onSubmit={onSubmit} noValidate {...webmcp("request_free_seo_audit", "Request a free 40-point SEO audit from Best SEO Company. Needs the website address and an email to send the results to.")}>
         <label htmlFor="ia-site">Your website</label>
         <input id="ia-site" type="text" inputMode="url" placeholder="yourwebsite.com" value={website} onChange={(e) => setWebsite(e.target.value)} disabled={done} />
         <label htmlFor="ia-email">Where should we send it?</label>

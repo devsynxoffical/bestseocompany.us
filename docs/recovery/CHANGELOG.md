@@ -704,3 +704,16 @@ track-seo-rankings, best-seo-tools, what-is-link-building, best-seo-strategy, wh
 
 - Facebook, LinkedIn and YouTube profiles supplied by the owner added to Organization schema `sameAs`, to the footer (profile buttons on every page) and to llms.txt.
 - GEO kit profile table updated.
+
+## 6 Dec 2026: full-site audit with the claude-seo toolkit
+
+Ran the claude-seo audit scripts (crawler, on-page checks, content quality, agent readiness) against the built site.
+- Crawl: 136 pages, all 200, 0 duplicate titles/descriptions/H1s, 0 broken links, 0 orphans, 0 redirect chains.
+- On-page: 0 invalid JSON-LD, 0 images missing alt or dimensions. Lazy-loaded first images on /, /results and location pages are all below the fold on desktop and mobile (correct as is).
+- Content quality: average 80.6/100, 0 filler or AI-pattern matches.
+- Agent readiness: all P0 and P1 checks pass.
+Fixes shipped:
+- llms.txt "Common questions" rewritten as proper Markdown links (Lighthouse llms.txt format warning).
+- Blog posts now link the three newest other posts under "Read next", so each new post gets links from every article on publish day (newest posts had only 2 to 3 links in).
+- Declarative WebMCP annotations (toolname, tooldescription) on the contact, free audit, report and newsletter forms.
+Queued (7-day rule): /contact is under 200 words; add a "what happens next" section and FAQs on or after 11 Dec.

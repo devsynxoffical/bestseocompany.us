@@ -1,5 +1,6 @@
 "use client";
 
+import { webmcp } from "@/lib/webmcp";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { hero } from "@/lib/content";
 import { hasFinePointer, prefersReducedMotion } from "@/hooks/useReducedMotion";
@@ -452,7 +453,7 @@ function AuditForm() {
 
   return (
     <>
-      <form className="audit" onSubmit={onSubmit} noValidate>
+      <form className="audit" onSubmit={onSubmit} noValidate {...webmcp("request_free_seo_audit", "Request a free 40-point SEO audit from Best SEO Company for a website address.")}>
         <label htmlFor="site" className="sr">Your website</label>
         <input
           ref={input}

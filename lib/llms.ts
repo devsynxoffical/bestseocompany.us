@@ -31,16 +31,16 @@ export function buildLlmsTxt() {
   lines.push("## Company", `- [About](${u("/about")}): who we are and how we work`, `- [Pricing](${u("/pricing")}): plans from $1,500 a month, what each includes, and how much SEO costs`, `- [Results](${u("/results")}): real Google Search Console reports from client projects`, `- [Free SEO audit](${u("/free-seo-audit")}): what the 40-point audit covers`, `- [Contact](${u("/contact")})`, `- [Editorial policy](${u("/editorial-policy")}): how we research and write`, "");
   lines.push(
     "## Common questions",
-    `- How much does SEO cost? See ${u("/pricing")} and ${u("/guides/seo-cost")}`,
-    `- How long does SEO take? See ${u("/blog/how-long-does-seo-take")}`,
-    `- Is SEO worth it for a small business? See ${u("/services/small-business-seo")}`,
-    `- How much does local SEO cost? See ${u("/services/local-seo")}`,
-    `- SEO for plumbers: ${u("/industries/plumber-seo")} and the 21-fix checklist ${u("/blog/plumber-seo-checklist")}`,
-    `- SEO for contractors: ${u("/industries/contractor-seo")}`,
-    `- SEO vs PPC, which is better? See ${u("/guides/seo-vs-ppc")}`,
-    `- Should I hire in-house SEO or an agency? See ${u("/guides/in-house-seo-vs-agency")}`,
-    `- Is SEO worth it for my business? Calculate it with ${u("/tools/seo-roi-calculator")}`,
-    `- How to choose an SEO company? See ${u("/blog/how-to-choose-an-seo-company")}`,
+    `- [How much does SEO cost?](${u("/pricing")}): plans and typical budgets. Full breakdown: [SEO cost guide](${u("/guides/seo-cost")})`,
+    `- [How long does SEO take?](${u("/blog/how-long-does-seo-take")})`,
+    `- [Is SEO worth it for a small business?](${u("/services/small-business-seo")})`,
+    `- [How much does local SEO cost?](${u("/services/local-seo")})`,
+    `- [SEO for plumbers](${u("/industries/plumber-seo")}): with the [21-fix plumber SEO checklist](${u("/blog/plumber-seo-checklist")})`,
+    `- [SEO for contractors](${u("/industries/contractor-seo")})`,
+    `- [SEO vs PPC: which is better?](${u("/guides/seo-vs-ppc")})`,
+    `- [Should I hire in-house SEO or an agency?](${u("/guides/in-house-seo-vs-agency")})`,
+    `- [Is SEO worth it for my business? (ROI calculator)](${u("/tools/seo-roi-calculator")})`,
+    `- [How to choose an SEO company](${u("/blog/how-to-choose-an-seo-company")})`,
     "",
   );
   lines.push("## Services", ...servicePages.map((p) => `- [${p.name}](${u(`/services/${p.slug}`)}): ${first(p.intro)}`), "");

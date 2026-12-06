@@ -1,5 +1,6 @@
 "use client";
 
+import { webmcp } from "@/lib/webmcp";
 import { useState } from "react";
 import { submitLead } from "@/lib/lead";
 
@@ -25,7 +26,7 @@ export function ContactForm({ idp = "c" }: { idp?: string }) {
   };
 
   return (
-    <form className="rform" onSubmit={onSubmit} noValidate>
+    <form className="rform" onSubmit={onSubmit} noValidate {...webmcp("contact_best_seo_company", "Send a message to Best SEO Company. Needs the person name, email and a short message; website is optional. The team replies by email within one business day.")}>
       <div className="rform-2">
         <div className="rform-row"><label htmlFor={`${idp}-name`}>Name</label><input id={`${idp}-name`} autoComplete="name" value={f.name} onChange={set("name")} disabled={done} /></div>
         <div className="rform-row"><label htmlFor={`${idp}-email`}>Email</label><input id={`${idp}-email`} type="email" autoComplete="email" value={f.email} onChange={set("email")} disabled={done} /></div>

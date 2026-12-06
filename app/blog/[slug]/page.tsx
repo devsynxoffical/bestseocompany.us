@@ -36,6 +36,13 @@ export default async function BlogPostView({ params }: Params) {
     if (r.startsWith("/blog/")) { const b = getPost(r.split("/")[2]); return b ? { href: r, label: b.title, kind: "Blog" } : null; }
     return titleForPath(r);
   }).filter((x): x is NonNullable<typeof x> => !!x);
+  // Three newest other posts, so every new post gets internal links from the whole blog on the day it publishes.
+  const seen = new Set([path, ...related.map((r) => r.href)]);
+  const latest = [...blogPosts]
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .filter((b) => !seen.has(`/blog/${b.slug}`))
+    .slice(0, 3)
+    .map((b) => ({ href: `/blog/${b.slug}`, label: b.title, kind: "Latest post" }));
 
   return (
     <main>
@@ -69,7 +76,7 @@ export default async function BlogPostView({ params }: Params) {
       </header>
       <ArticleBody takeaways={p.keyTakeaways} sections={p.sections} />
       <FaqAccordion faqs={p.faqs} heading="Questions about this post." />
-      <RelatedLinks heading="Read next" items={related} />
+      <RelatedLinks heading="Read next" items={[...related, ...latest]} />
       <LeadBand heading="Want an expert to look at your site?" copy="Send your website and we'll audit it for free, then tell you what to fix first." />
     </main>
   );

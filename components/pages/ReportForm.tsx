@@ -1,5 +1,6 @@
 "use client";
 
+import { webmcp } from "@/lib/webmcp";
 import { useState } from "react";
 import { submitLead, type LeadType } from "@/lib/lead";
 
@@ -27,7 +28,7 @@ export function ReportForm({ type, cta, withKeywords }: { type: LeadType; cta: s
   };
 
   return (
-    <form className="rform" onSubmit={onSubmit} noValidate>
+    <form className="rform" onSubmit={onSubmit} noValidate {...webmcp("request_seo_report", "Request a free SEO report (rank, backlink or traffic) for a website, sent by email.")}>
       <div className="rform-row">
         <label htmlFor={`${type}-site`}>Website</label>
         <input id={`${type}-site`} type="text" inputMode="url" placeholder="yourwebsite.com" value={website} onChange={(e) => setWebsite(e.target.value)} disabled={done} />
