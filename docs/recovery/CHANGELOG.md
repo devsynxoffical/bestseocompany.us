@@ -720,17 +720,16 @@ Queued (7-day rule): /contact is under 200 words; add a "what happens next" sect
 
 ## 7 Dec 2026: four new case studies from seven Search Console reports
 
-Source: seven Google Search Console screenshots supplied by the owner. Two of them are this site's own property; that was checked against our Search Console data, which gives 189,152 impressions and 7 clicks for the same window. The other five come from three client sites; screenshots of the same site were matched by their chart lines.
+Source: seven Google Search Console screenshots of client sites, supplied by the owner. They cover four sites; screenshots of the same site were matched by their chart lines. Update the same day: the owner confirmed all seven are client case studies, so the 189K report is labeled as a client website (it was first labeled as our own site).
 
 | New URL | Reports |
 |---|---|
 | /results/client-website-28-days-15-percent-ctr | 4.86K clicks, 28 days; plus 1.17K clicks, 7 days (same site) |
 | /results/client-website-impressions-growth | 40.2K impressions, 3 months; plus 41.7K, 9 Aug to 4 Dec (same site) |
 | /results/client-website-159k-impressions | 159K impressions, 28 days |
-| /results/bestseocompany-us-first-weeks | Our own site: 189K impressions, 28 days; plus 11.9K, 24 hours |
+| /results/client-website-189k-impressions-28-days | 189K impressions, 28 days; plus 11.9K, 24 hours (same site) |
 
 - The case study page can now show more than one report for the same site.
-- The own-site case says clearly that it is our own website and not client work.
 - /results now opens with an index of all 14 case studies, above the 17 reports.
 - Counts are now computed, not hard-coded: home answer, about page, mega menu and the /results description.
 - The new screenshots carry the same watermark as the existing ones. One overlay thumbnail was cropped out of the 24-hour screenshot.

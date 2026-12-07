@@ -21,7 +21,7 @@ export default function ResultsPage() {
   return (
     <main>
       <JsonLd data={breadcrumbSchema(crumbs)} />
-      <PageHero crumbs={crumbs} eyebrow="Results" h1="SEO results, straight from Search Console." intro="No mock-ups and no rounded-up claims. These are Google Search Console performance reports from real client projects, plus our own website, with the period each one covers." color="lime" wide />
+      <PageHero crumbs={crumbs} eyebrow="Results" h1="SEO results, straight from Search Console." intro="No mock-ups and no rounded-up claims. These are Google Search Console performance reports from real client projects, with the period each one covers." color="lime" wide />
       <RelatedLinks
         heading={`${caseStudies.length} case studies.`}
         items={caseStudies.map((c) => ({ href: `/results/${c.slug}`, label: c.h1, kind: c.r.own ? "Our own site" : "Case study", blurb: `${c.r.clicks} clicks, ${c.r.impressions} impressions, ${c.r.ctr} CTR, position ${c.r.position}. ${c.r.period}.` }))}

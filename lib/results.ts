@@ -24,7 +24,7 @@ export const gscAlt = (r: GscResult) =>
   `Google Search Console performance report, ${r.client.toLowerCase()}: ${r.clicks} clicks, ${r.impressions} impressions, ${r.ctr} CTR, average position ${r.position}, ${r.period}`;
 
 export const RESULTS_DISCLOSURE =
-  "Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.";
+  "Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.";
 
 export const gscResults: GscResult[] = [
   { id: "01", img: "/gsc/01-education-website-6-months.webp", width: 1400, height: 760, client: "Education website", period: "6 months, Apr to Oct 2026", clicks: "42.1K", impressions: "240K", ctr: "17.6%", position: "7.5" },
@@ -42,6 +42,6 @@ export const gscResults: GscResult[] = [
   { id: "15", img: "/gsc/15-new-client-site-3-months.webp", width: 1400, height: 678, client: "Client website", period: "3 months, 6 Sep to 5 Dec 2026", clicks: "135", impressions: "40.2K", ctr: "0.3%", position: "42" },
   { id: "16", img: "/gsc/16-new-client-site-4-months.webp", width: 1400, height: 549, client: "Client website", period: "9 Aug to 4 Dec 2026", clicks: "171", impressions: "41.7K", ctr: "0.4%", position: "42.6", note: "The same site as the 3-month report above, over a longer window." },
   { id: "12", img: "/gsc/12-client-site-impressions-28-days.webp", width: 1400, height: 663, client: "Client website", period: "28 days, 8 Nov to 5 Dec 2026", clicks: "14", impressions: "159K", ctr: "0%", position: "74.9" },
-  { id: "11", img: "/gsc/11-bestseocompany-us-28-days.webp", width: 1400, height: 754, client: "bestseocompany.us (our own site)", period: "28 days to 5 Dec 2026", clicks: "7", impressions: "189K", ctr: "0%", position: "24.8", own: true, note: "First impressions in Google: 18 Nov 2026." },
-  { id: "17", img: "/gsc/17-bestseocompany-us-24-hours.webp", width: 1400, height: 686, client: "bestseocompany.us (our own site)", period: "24 hours, 6 Dec 2026", clicks: "1", impressions: "11.9K", ctr: "0%", position: "28.8", own: true, note: "Our own website, not client work." },
+  { id: "11", img: "/gsc/11-client-site-189k-impressions-28-days.webp", width: 1400, height: 754, client: "Client website", period: "28 days to 5 Dec 2026", clicks: "7", impressions: "189K", ctr: "0%", position: "24.8" },
+  { id: "17", img: "/gsc/17-client-site-24-hours.webp", width: 1400, height: 686, client: "Client website", period: "24 hours, 6 Dec 2026", clicks: "1", impressions: "11.9K", ctr: "0%", position: "28.8", note: "The last 24 hours of the same site as the 189K report above." },
 ];
