@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { SplitText } from "@/components/ui/SplitText";
 import { Reveal } from "@/components/ui/Reveal";
-import { gscResults, RESULTS_DISCLOSURE, type GscResult } from "@/lib/results";
-import { caseSlugForResult } from "@/lib/case-studies";
+import { gscResults, gscAlt, RESULTS_DISCLOSURE, type GscResult } from "@/lib/results";
+import { caseSlugForResult, caseStudies } from "@/lib/case-studies";
 
 /** One result per row: the full Search Console screenshot beside its numbers. */
 function ResultCard({ r, n }: { r: GscResult; n: number }) {
   return (
     <Reveal as="figure" className={`gsc-card${n % 2 === 0 ? " flip" : ""}`}>
       <div className="gsc-shot">
-        <img src={r.img} width={r.width} height={r.height} alt={`Google Search Console report for a ${r.client.toLowerCase()}: ${r.clicks} clicks and ${r.impressions} impressions over ${r.period.toLowerCase()}`} loading="lazy" decoding="async" />
+        <img src={r.img} width={r.width} height={r.height} alt={gscAlt(r)} loading="lazy" decoding="async" />
       </div>
       <figcaption>
         <span className="gsc-num">Result {String(n).padStart(2, "0")}</span>
@@ -48,7 +48,7 @@ export function GscResults({ ids, heading = "Real Search Console results.", id =
         </div>
         {ids && (
           <Reveal className="gsc-more">
-            <Link href="/results" className="btn">See all {gscResults.length} case studies <span className="arrow" aria-hidden="true">↗</span></Link>
+            <Link href="/results" className="btn">See all {caseStudies.length} case studies <span className="arrow" aria-hidden="true">↗</span></Link>
           </Reveal>
         )}
       </div>

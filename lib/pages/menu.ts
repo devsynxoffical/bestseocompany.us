@@ -141,7 +141,7 @@ export function buildMenu(): MenuItem[] {
       columns: [
         { title: "Company", tone: "var(--taupe)", links: [
           { href: "/about", label: "About us", desc: "Who we are and how we work", icon: "info" },
-          { href: "/results", label: "Results", desc: "All 10 case studies", icon: "trophy" },
+          { href: "/results", label: "Results", desc: `All ${caseStudies.length} case studies`, icon: "trophy" },
           { href: "/contact", label: "Contact", desc: "Talk to a strategist", icon: "mail" },
           { href: "/free-seo-audit", label: "Free SEO audit", desc: "The best place to start", icon: "check" },
         ] },

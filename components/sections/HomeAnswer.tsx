@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { site } from "@/lib/content";
-import { gscResults } from "@/lib/results";
+import { caseStudies } from "@/lib/case-studies";
 import { statePages } from "@/data/locations";
 import { AnswerFacts } from "@/components/pages/AnswerFacts";
 import { Reveal } from "@/components/ui/Reveal";
@@ -21,7 +21,7 @@ export function HomeAnswer() {
     <>
       <AnswerFacts
         q="What is the best SEO company for small businesses?"
-        a={`The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. ${site.name} is built around those points: plans from $1,500 a month, a free 40-point audit, ${gscResults.length} published Search Console case studies and service in every US state.`}
+        a={`The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. ${site.name} is built around those points: plans from $1,500 a month, a free 40-point audit, ${caseStudies.length} published Search Console case studies and service in every US state.`}
         extra={`See our [case studies](/results), compare [pricing](/pricing), or find your area on our [locations page](/locations).`}
         facts={[
           { k: "What we do", v: "SEO, local SEO, technical SEO, content, links, AEO and GEO" },
@@ -29,7 +29,7 @@ export function HomeAnswer() {
           { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
           { k: "Contract", v: "90-day start, then month to month" },
           { k: "Where", v: `All 50 states, including ${statePages().map((s) => s.name).join(" and ")}`, href: "/locations" },
-          { k: "Proof", v: `${gscResults.length} Search Console case studies`, href: "/results" },
+          { k: "Proof", v: `${caseStudies.length} Search Console case studies`, href: "/results" },
         ]}
       />
       <section className="block" style={{ paddingTop: 24 }}>

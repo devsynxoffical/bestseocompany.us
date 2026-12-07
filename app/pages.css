@@ -567,6 +567,7 @@ main{overflow-x:clip}
 .cs-shot{margin:0;border:1px solid var(--line);border-radius:26px;background:#f6f8fc;padding:clamp(12px,2vw,24px);display:grid;gap:12px}
 .cs-shot img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 8px 30px rgba(17,17,17,.08)}
 .cs-shot figcaption{font-size:13px;color:var(--ink-2)}
+.cs-shot+.cs-shot{margin-top:16px}
 .cs-two{display:grid;gap:16px}
 @media(min-width:900px){.cs-two{grid-template-columns:1fr 1fr}}
 .cs-read,.cs-note{border:1px solid var(--line);border-radius:24px;padding:clamp(20px,3vw,30px);background:var(--white);display:grid;gap:12px;align-content:start}

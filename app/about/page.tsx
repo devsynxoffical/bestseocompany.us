@@ -6,6 +6,7 @@ import { industryPages, servicePages } from "@/lib/pages";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/lib/pages/schema";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { gscResults } from "@/lib/results";
+import { caseStudies } from "@/lib/case-studies";
 import { statePages } from "@/data/locations";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
@@ -31,7 +32,7 @@ export default function AboutPage() {
     ["Where", "United States, working remotely with clients nationwide"],
     ["Pricing", "Plans from $1,500 a month (Starter) and $3,500 a month (Growth); Scale is custom"],
     ["Contract terms", "90-day starting term, then month to month"],
-    ["Published results", `${gscResults.length} Google Search Console reports, shown at bestseocompany.us/results`],
+    ["Published results", `${gscResults.length} Google Search Console reports and ${caseStudies.length} case studies, shown at bestseocompany.us/results`],
     ["Contact", site.email],
   ];
   const faqs = [
@@ -39,7 +40,7 @@ export default function AboutPage() {
     { q: "What services does Best SEO Company offer?", a: "Local SEO and Google Business Profile optimization, technical SEO, content, link building and digital PR, e-commerce and Shopify SEO, and AI search visibility (answer engine and generative engine optimization), plus consulting and white label SEO for agencies." },
     { q: "Where is Best SEO Company based?", a: `We are a US-based SEO agency serving clients remotely across the United States. We do not claim local offices; our location pages, such as ${statePages().map((s) => s.name).join(" and ")}, explain how we work in each market.` },
     { q: "How much does Best SEO Company charge?", a: "Plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several cities, with custom pricing for larger programs. Every plan starts with a free 40-point audit and is month to month after 90 days." },
-    { q: "Where can I see Best SEO Company's results?", a: `On our results page we publish ${gscResults.length} Google Search Console reports, each with its own case study, shown exactly as Google reports them.` },
+    { q: "Where can I see Best SEO Company's results?", a: `On our results page we publish ${gscResults.length} Google Search Console reports and ${caseStudies.length} case studies built on them, shown exactly as Google reports them.` },
   ];
   return (
     <main>

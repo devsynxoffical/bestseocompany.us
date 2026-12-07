@@ -1,5 +1,5 @@
 /**
- * Case study pages built from the 10 Search Console reports in lib/results.ts.
+ * Case study pages built from the Search Console reports in lib/results.ts.
  *
  * Rules:
  * - Every figure comes from the screenshot (via lib/results.ts) or is simple math on those
@@ -17,6 +17,10 @@ export type CaseStudy = {
   h1: string;
   inShort: string;            // 40 to 70 word answer block
   insights: { title: string; body: string }[]; // what the numbers and chart show
+  /** Extra reports (result ids) for the same site, shown under the main one. */
+  more?: string[];
+  /** ISO date the case study was first published. Defaults to 2026-11-24. */
+  published?: string;
   /** Optional, owner-verified description of the work done. Leave undefined until confirmed. */
   approach?: string[];
   related: { href: string; label: string; kind: string }[];
@@ -199,13 +203,98 @@ const CASES: CaseStudy[] = [
       { href: "/guides/best-seo-strategy", label: "What is the best strategy for SEO?", kind: "Guide" },
     ],
   },
+  {
+    id: "14",
+    more: ["13"],
+    published: "2026-12-07",
+    slug: "client-website-28-days-15-percent-ctr",
+    title: "Case Study: 4.86K Google Clicks in 28 Days at 15.1% CTR",
+    metaDescription: "SEO case study from Google Search Console: a client website earned 4.86K clicks from 32.2K impressions in 28 days, a 15.1% CTR at average position 7.5.",
+    h1: "Client website: 4.86K clicks from Google in 28 days",
+    inShort: "Between 8 November and 5 December 2026 this client website earned 4.86K clicks from 32.2K Google impressions. That is about 174 clicks a day, a 15.1 percent click-through rate and an average position of 7.5, on page one. Its last 7 days alone brought 1.17K clicks at an 11.7 percent CTR.",
+    insights: [
+      { title: "About 174 clicks a day", body: "4.86K clicks over 28 days works out to about 174 clicks a day from Google Search." },
+      { title: "Roughly 1 in 7 searchers clicked", body: "A 15.1 percent click-through rate means about 1 in 7 people who saw the site in Google chose it." },
+      { title: "Page one on average", body: "An average position of 7.5 across every query means the site sat, on average, on the first page of results." },
+      { title: "Impressions grew through the month", body: "The chart shows daily impressions rising from about 700 in early November to between 1.2K and 1.6K a day from late November, while clicks stayed between about 100 and 240 a day." },
+      { title: "The last 7 days held the pace", body: "From 29 November to 5 December the site earned 1.17K clicks from 10K impressions, an 11.7 percent CTR at position 9.5. That is about 167 clicks a day, close to the 28-day average." },
+    ],
+    related: [
+      { href: "/services/technical-seo", label: "Technical SEO", kind: "Service" },
+      { href: "/guides/how-to-improve-seo", label: "How can SEO be improved?", kind: "Guide" },
+    ],
+  },
+  {
+    id: "15",
+    more: ["16"],
+    published: "2026-12-07",
+    slug: "client-website-impressions-growth",
+    title: "Case Study: From Near Zero to 40.2K Google Impressions",
+    metaDescription: "SEO case study from Google Search Console: a client website went from near zero to 40.2K impressions and 135 clicks in 3 months, most of it from November.",
+    h1: "Client website: from near zero to 40.2K Google impressions",
+    inShort: "From 6 September to 5 December 2026 this client website earned 135 clicks from 40.2K Google impressions at an average position of 42. The chart shows impressions close to zero through September and October, then climbing from early November to between about 1.3K and 3K a day. Nearly all of its impressions since August came in these 3 months.",
+    insights: [
+      { title: "Visibility arrived in November", body: "Daily impressions stayed close to zero in September and October. From early November they climb steadily, reaching about 3K on the best day in late November." },
+      { title: "Clicks followed", body: "Before November the site mostly earned 0 to 3 clicks a day. In late November the chart shows days with 4 to 6 clicks." },
+      { title: "Nearly all of it is recent", body: "Over the longer window from 9 August to 4 December the site had 171 clicks and 41.7K impressions. 135 of those clicks and 40.2K of those impressions fall in the last 3 months." },
+      { title: "Room to climb", body: "An average position of 42 means most of its queries still rank beyond page one. Impressions usually rise before clicks do, as pages move up." },
+    ],
+    related: [
+      { href: "/blog/how-long-does-seo-take", label: "How long does SEO take?", kind: "Blog" },
+      { href: "/services/small-business-seo", label: "SEO services for small business", kind: "Service" },
+    ],
+  },
+  {
+    id: "12",
+    published: "2026-12-07",
+    slug: "client-website-159k-impressions",
+    title: "Case Study: 159K Google Impressions in 28 Days",
+    metaDescription: "SEO case study from Google Search Console: a client website reached 159K impressions in 28 days, with daily impressions rising from about 3K to 8K to 10K.",
+    h1: "Client website: 159K Google impressions in 28 days",
+    inShort: "Between 8 November and 5 December 2026 this client website appeared in Google results 159K times and earned 14 clicks, at an average position of 74.9. The chart shows daily impressions rising from about 3K at the start of the period to between about 8K and 10K a day from late November.",
+    insights: [
+      { title: "About 5.7K impressions a day", body: "159K impressions over 28 days works out to about 5.7K a day, on average." },
+      { title: "Impressions roughly tripled", body: "Daily impressions start near 3K in early November and settle between about 8K and 10K a day from late November." },
+      { title: "Early-stage rankings", body: "An average position of 74.9 means most of these impressions come from results pages well beyond page one, which is why clicks are still low at 14." },
+      { title: "First clicks coming in", body: "The chart shows clicks on several days, with up to 3 on the best days in late November and early December." },
+    ],
+    related: [
+      { href: "/guides/seo-keyword-research", label: "SEO keyword research", kind: "Guide" },
+      { href: "/services/link-building", label: "Link building", kind: "Service" },
+    ],
+  },
+  {
+    id: "11",
+    more: ["17"],
+    published: "2026-12-07",
+    slug: "bestseocompany-us-first-weeks",
+    title: "Case Study: Our New Site's First 189K Google Impressions",
+    metaDescription: "Our own Search Console report: bestseocompany.us first showed in Google on 18 Nov 2026 and reached 189K impressions in 28 days at average position 24.8.",
+    h1: "bestseocompany.us: 189K Google impressions in its first weeks",
+    inShort: "This is our own website, not client work. It first appeared in Google on 18 November 2026. In the 28 days to 5 December it earned 189K impressions and 7 clicks at an average position of 24.8. On 6 December alone it had 11.9K impressions at an average position of 28.8.",
+    insights: [
+      { title: "From zero to about 53K in a day", body: "The site's first impressions came on 18 November. Its best day so far, 30 November, brought about 53K impressions, the peak in the chart." },
+      { title: "Page three on average", body: "An average position of 24.8 puts most queries on the third page of results. That is a starting point for a site this new." },
+      { title: "Clicks come later", body: "7 clicks and a 0 percent CTR are normal at this stage. Clicks grow as pages move onto page one, where most searchers click." },
+      { title: "Visibility is holding", body: "The 24-hour report for 6 December shows 11.9K impressions, 1 click and an average position of 28.8." },
+    ],
+    related: [
+      { href: "/services/google-seo", label: "Google SEO services", kind: "Service" },
+      { href: "/blog/how-long-does-seo-take", label: "How long does SEO take?", kind: "Blog" },
+    ],
+  },
 ];
 
-export type CaseStudyFull = CaseStudy & { r: GscResult };
-export const caseStudies: CaseStudyFull[] = CASES.map((c) => {
-  const r = gscResults.find((x) => x.id === c.id);
-  if (!r) throw new Error(`case study ${c.slug}: no result ${c.id}`);
-  return { ...c, r };
-});
+export type CaseStudyFull = CaseStudy & { r: GscResult; extra: GscResult[] };
+const findResult = (slug: string, id: string) => {
+  const r = gscResults.find((x) => x.id === id);
+  if (!r) throw new Error(`case study ${slug}: no result ${id}`);
+  return r;
+};
+export const caseStudies: CaseStudyFull[] = CASES.map((c) => ({
+  ...c,
+  r: findResult(c.slug, c.id),
+  extra: (c.more ?? []).map((id) => findResult(c.slug, id)),
+}));
 export const getCaseStudy = (slug: string) => caseStudies.find((c) => c.slug === slug);
-export const caseSlugForResult = (id: string) => CASES.find((c) => c.id === id)?.slug;
+export const caseSlugForResult = (id: string) => CASES.find((c) => c.id === id || c.more?.includes(id))?.slug;
