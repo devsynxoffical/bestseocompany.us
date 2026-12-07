@@ -146,6 +146,10 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 - [SEO consultant site: 5.21K clicks and 7.37M impressions in 16 months](https://www.bestseocompany.us/results/seo-consultant-site)
 - [E-commerce store: 2.26K clicks from Google in 24 hours](https://www.bestseocompany.us/results/ecommerce-store)
 - [B2B SaaS tool: clicks up 47% and CTR doubled](https://www.bestseocompany.us/results/b2b-saas-tool)
+- [Client website: 4.86K clicks from Google in 28 days](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+- [Client website: from near zero to 40.2K Google impressions](https://www.bestseocompany.us/results/client-website-impressions-growth)
+- [Client website: 159K Google impressions in 28 days](https://www.bestseocompany.us/results/client-website-159k-impressions)
+- [bestseocompany.us: 189K Google impressions in its first weeks](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
 
 ## Guides
 

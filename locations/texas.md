@@ -132,17 +132,17 @@ For e-commerce, SaaS and multi-location brands with big targets.
 
 ## Results from our network (not Texas-specific).
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
-Google Search Console report for a home services company: 5.85K clicks and 822K impressions over 3 months, aug to oct 2022
+Google Search Console performance report, home services company: 5.85K clicks, 822K impressions, 0.7% CTR, average position 33.4, 3 months, Aug to Oct 2022
 
 Result 01 **Home services company** 3 months, Aug to Oct 2022 **Clicks** 5.85K **Impressions** 822K **CTR** 0.7% **Avg. position** 33.4 [Read the case study](https://www.bestseocompany.us/results/home-services-company)
 
-Google Search Console report for a education website: 42.1K clicks and 240K impressions over 6 months, apr to oct 2026
+Google Search Console performance report, education website: 42.1K clicks, 240K impressions, 17.6% CTR, average position 7.5, 6 months, Apr to Oct 2026
 
 Result 02 **Education website** 6 months, Apr to Oct 2026 **Clicks** 42.1K **Impressions** 240K **CTR** 17.6% **Avg. position** 7.5 [Read the case study](https://www.bestseocompany.us/results/education-website-6-months)
 
-[See all 10 case studies](https://www.bestseocompany.us/results)
+[See all 14 case studies](https://www.bestseocompany.us/results)
 
 ## Areas we cover in Texas
 

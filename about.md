@@ -69,7 +69,7 @@ Plans from $1,500 a month (Starter) and $3,500 a month (Growth); Scale is custom
 
 **Published results**
 
-10 Google Search Console reports, shown at bestseocompany.us/results
+17 Google Search Console reports and 14 case studies, shown at bestseocompany.us/results
 
 **Contact**
 
@@ -110,7 +110,7 @@ We are a US-based SEO agency serving clients remotely across the United States. 
 
 Plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several cities, with custom pricing for larger programs. Every plan starts with a free 40-point audit and is month to month after 90 days.
 
-On our results page we publish 10 Google Search Console reports, each with its own case study, shown exactly as Google reports them.
+On our results page we publish 17 Google Search Console reports and 14 case studies built on them, shown exactly as Google reports them.
 
 ## See how we'd grow your business.
 

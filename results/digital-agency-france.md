@@ -12,14 +12,14 @@ Case study · 28 days, Aug 2025
 
 # Digital agency, France: 15.6K clicks and 5.52M impressions in 28 days
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **15.6K**
 Impressions **5.52M**
 CTR **0.3%**
 Avg. position **16.6**
 
-Google Search Console performance report for a digital agency, france: 15.6K clicks, 5.52M impressions, 0.3% CTR, average position 16.6, 28 days, aug 2025
+Google Search Console performance report, digital agency, france: 15.6K clicks, 5.52M impressions, 0.3% CTR, average position 16.6, 28 days, Aug 2025
 
 Google Search Console, Performance report. 28 days, Aug 2025. Shown exactly as Google reports it.
 

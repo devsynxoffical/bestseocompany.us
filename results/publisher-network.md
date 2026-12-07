@@ -12,14 +12,14 @@ Case study · 3 months, Jul to Oct 2022
 
 # Publisher network: 3.45M clicks and 421M impressions in 3 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **3.45M**
 Impressions **421M**
 CTR **0.8%**
 Avg. position **14.4**
 
-Google Search Console performance report for a publisher network: 3.45M clicks, 421M impressions, 0.8% CTR, average position 14.4, 3 months, jul to oct 2022
+Google Search Console performance report, publisher network: 3.45M clicks, 421M impressions, 0.8% CTR, average position 14.4, 3 months, Jul to Oct 2022
 
 Google Search Console, Performance report. 3 months, Jul to Oct 2022. Shown exactly as Google reports it.
 

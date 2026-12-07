@@ -12,14 +12,14 @@ Case study · 3 months, Aug to Oct 2022
 
 # Home services company: 5.85K clicks and 822K impressions in 3 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **5.85K**
 Impressions **822K**
 CTR **0.7%**
 Avg. position **33.4**
 
-Google Search Console performance report for a home services company: 5.85K clicks, 822K impressions, 0.7% CTR, average position 33.4, 3 months, aug to oct 2022
+Google Search Console performance report, home services company: 5.85K clicks, 822K impressions, 0.7% CTR, average position 33.4, 3 months, Aug to Oct 2022
 
 Google Search Console, Performance report. 3 months, Aug to Oct 2022. Shown exactly as Google reports it.
 

@@ -8,7 +8,7 @@ Key facts:
 - Services: technical SEO, local SEO and Google Business Profile, content, link building and digital PR, e-commerce and Shopify SEO, answer engine optimization (AEO) and generative engine optimization (GEO)
 - Pricing: Starter $1,500/month, Growth $3,500/month, Scale custom; month to month after a 90-day starting term; 15% off when billed yearly
 - Free offers: 40-point SEO audit and a live single-page SEO audit tool
-- Published results: 10 Google Search Console reports (https://www.bestseocompany.us/results). Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+- Published results: 17 Google Search Console reports (https://www.bestseocompany.us/results). Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 - Contact: email hello@bestseocompany.us, WhatsApp +918287782334 (https://wa.me/918287782334), or the form at https://www.bestseocompany.us/contact
 - Official profiles: https://www.facebook.com/profile.php?id=61596558002953, https://www.linkedin.com/company/best-seo-companyus, https://www.youtube.com/@bestseocompanyus
 
@@ -114,6 +114,10 @@ Key facts:
 - [SEO consultant site: 5.21K clicks and 7.37M impressions in 16 months](https://www.bestseocompany.us/results/seo-consultant-site): 5.21K clicks, 7.37M impressions, 0.1% CTR, position 34.5 (16 months).
 - [E-commerce store: 2.26K clicks from Google in 24 hours](https://www.bestseocompany.us/results/ecommerce-store): 2.26K clicks, 129K impressions, 1.7% CTR, position 30 (24 hours, Dec 2024).
 - [B2B SaaS tool: clicks up 47% and CTR doubled](https://www.bestseocompany.us/results/b2b-saas-tool): 693 clicks, 17.1K impressions, 4.1% CTR, position 45.6 (Last 3 months vs previous 3 months).
+- [Client website: 4.86K clicks from Google in 28 days](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr): 4.86K clicks, 32.2K impressions, 15.1% CTR, position 7.5 (28 days, 8 Nov to 5 Dec 2026).
+- [Client website: from near zero to 40.2K Google impressions](https://www.bestseocompany.us/results/client-website-impressions-growth): 135 clicks, 40.2K impressions, 0.3% CTR, position 42 (3 months, 6 Sep to 5 Dec 2026).
+- [Client website: 159K Google impressions in 28 days](https://www.bestseocompany.us/results/client-website-159k-impressions): 14 clicks, 159K impressions, 0% CTR, position 74.9 (28 days, 8 Nov to 5 Dec 2026).
+- [bestseocompany.us: 189K Google impressions in its first weeks](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks): 7 clicks, 189K impressions, 0% CTR, position 24.8 (28 days to 5 Dec 2026).
 
 ## Locations
 - [SEO services by state](https://www.bestseocompany.us/locations): local SEO across the US (served remotely, no local offices)

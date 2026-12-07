@@ -12,14 +12,14 @@ Case study · Last 3 months vs previous 3 months
 
 # B2B SaaS tool: clicks up 47% and CTR doubled
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **693**
 Impressions **17.1K**
 CTR **4.1%**
 Avg. position **45.6**
 
-Google Search Console performance report for a b2b saas tool: 693 clicks, 17.1K impressions, 4.1% CTR, average position 45.6, last 3 months vs previous 3 months
+Google Search Console performance report, b2b saas tool: 693 clicks, 17.1K impressions, 4.1% CTR, average position 45.6, Last 3 months vs previous 3 months
 
 Google Search Console, Performance report. Last 3 months vs previous 3 months. Shown exactly as Google reports it.
 
@@ -79,9 +79,9 @@ Related: [SaaS SEO](https://www.bestseocompany.us/industries/saas-seo) , [What i
 
 ## More case studies
 
-[42.1K clicks **Education website: 42.1K clicks from Google in 6 months**](https://www.bestseocompany.us/results/education-website-6-months)
-[9.04K clicks **Student education platform: 9.04K clicks and a 26.9% CTR in 28 days**](https://www.bestseocompany.us/results/education-platform-28-days)
-[25.4K clicks **Education website: 25.4K clicks in 3 months at a 19.5% CTR**](https://www.bestseocompany.us/results/education-website-3-months)
+[4.86K clicks **Client website: 4.86K clicks from Google in 28 days**](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+[135 clicks **Client website: from near zero to 40.2K Google impressions**](https://www.bestseocompany.us/results/client-website-impressions-growth)
+[14 clicks **Client website: 159K Google impressions in 28 days**](https://www.bestseocompany.us/results/client-website-159k-impressions)
 
 ## Want results like these?
 

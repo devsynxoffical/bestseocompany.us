@@ -12,14 +12,14 @@ Case study · 24 hours, Dec 2024
 
 # E-commerce store: 2.26K clicks from Google in 24 hours
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **2.26K**
 Impressions **129K**
 CTR **1.7%**
 Avg. position **30**
 
-Google Search Console performance report for a e-commerce store: 2.26K clicks, 129K impressions, 1.7% CTR, average position 30, 24 hours, dec 2024
+Google Search Console performance report, e-commerce store: 2.26K clicks, 129K impressions, 1.7% CTR, average position 30, 24 hours, Dec 2024
 
 Google Search Console, Performance report. 24 hours, Dec 2024. Shown exactly as Google reports it.
 
@@ -78,8 +78,8 @@ Related: [SEO services for ecommerce](https://www.bestseocompany.us/services/eco
 ## More case studies
 
 [693 clicks **B2B SaaS tool: clicks up 47% and CTR doubled**](https://www.bestseocompany.us/results/b2b-saas-tool)
-[42.1K clicks **Education website: 42.1K clicks from Google in 6 months**](https://www.bestseocompany.us/results/education-website-6-months)
-[9.04K clicks **Student education platform: 9.04K clicks and a 26.9% CTR in 28 days**](https://www.bestseocompany.us/results/education-platform-28-days)
+[4.86K clicks **Client website: 4.86K clicks from Google in 28 days**](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+[135 clicks **Client website: from near zero to 40.2K Google impressions**](https://www.bestseocompany.us/results/client-website-impressions-growth)
 
 ## Want results like these?
 

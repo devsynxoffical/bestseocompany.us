@@ -12,14 +12,14 @@ Case study · 16 months
 
 # SEO consultant site: 5.21K clicks and 7.37M impressions in 16 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **5.21K**
 Impressions **7.37M**
 CTR **0.1%**
 Avg. position **34.5**
 
-Google Search Console performance report for a seo consultant site: 5.21K clicks, 7.37M impressions, 0.1% CTR, average position 34.5, 16 months
+Google Search Console performance report, seo consultant site: 5.21K clicks, 7.37M impressions, 0.1% CTR, average position 34.5, 16 months
 
 Google Search Console, Performance report. 16 months. Shown exactly as Google reports it.
 
@@ -79,7 +79,7 @@ Related: [SEO consulting](https://www.bestseocompany.us/services/seo-consultant)
 
 [2.26K clicks **E-commerce store: 2.26K clicks from Google in 24 hours**](https://www.bestseocompany.us/results/ecommerce-store)
 [693 clicks **B2B SaaS tool: clicks up 47% and CTR doubled**](https://www.bestseocompany.us/results/b2b-saas-tool)
-[42.1K clicks **Education website: 42.1K clicks from Google in 6 months**](https://www.bestseocompany.us/results/education-website-6-months)
+[4.86K clicks **Client website: 4.86K clicks from Google in 28 days**](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
 
 ## Want results like these?
 

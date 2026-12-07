@@ -24,7 +24,7 @@ Technical SEO Local SEO Content strategy Link building Digital PR E-commerce SEO
 
 ## What is the best SEO company for small businesses?
 
-The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit, 10 published Search Console case studies and service in every US state.
+The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit, 14 published Search Console case studies and service in every US state.
 
 See our [case studies](https://www.bestseocompany.us/results), compare [pricing](https://www.bestseocompany.us/pricing), or find your area on our [locations page](https://www.bestseocompany.us/locations).
 
@@ -53,7 +53,7 @@ US small businesses and national brands
 
 **Proof**
 
-[10 Search Console case studies](https://www.bestseocompany.us/results)
+[14 Search Console case studies](https://www.bestseocompany.us/results)
 
 ## How we compare.
 
@@ -272,21 +272,21 @@ We keep clients by getting results, not by locking them into long contracts.
 
 ## Real results from Search Console.
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
-Google Search Console report for a education website: 42.1K clicks and 240K impressions over 6 months, apr to oct 2026
+Google Search Console performance report, education website: 42.1K clicks, 240K impressions, 17.6% CTR, average position 7.5, 6 months, Apr to Oct 2026
 
 Result 01 **Education website** 6 months, Apr to Oct 2026 **Clicks** 42.1K **Impressions** 240K **CTR** 17.6% **Avg. position** 7.5 [Read the case study](https://www.bestseocompany.us/results/education-website-6-months)
 
-Google Search Console report for a publisher network: 3.45M clicks and 421M impressions over 3 months, jul to oct 2022
+Google Search Console performance report, publisher network: 3.45M clicks, 421M impressions, 0.8% CTR, average position 14.4, 3 months, Jul to Oct 2022
 
 Result 02 **Publisher network** 3 months, Jul to Oct 2022 **Clicks** 3.45M **Impressions** 421M **CTR** 0.8% **Avg. position** 14.4 [Read the case study](https://www.bestseocompany.us/results/publisher-network)
 
-Google Search Console report for a home services company: 5.85K clicks and 822K impressions over 3 months, aug to oct 2022
+Google Search Console performance report, home services company: 5.85K clicks, 822K impressions, 0.7% CTR, average position 33.4, 3 months, Aug to Oct 2022
 
 Result 03 **Home services company** 3 months, Aug to Oct 2022 **Clicks** 5.85K **Impressions** 822K **CTR** 0.7% **Avg. position** 33.4 [Read the case study](https://www.bestseocompany.us/results/home-services-company)
 
-[See all 10 case studies](https://www.bestseocompany.us/results)
+[See all 14 case studies](https://www.bestseocompany.us/results)
 
 Before & after
 

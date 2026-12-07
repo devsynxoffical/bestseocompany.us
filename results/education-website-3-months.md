@@ -12,14 +12,14 @@ Case study · 3 months, Jul to Oct 2026
 
 # Education website: 25.4K clicks in 3 months at a 19.5% CTR
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **25.4K**
 Impressions **130K**
 CTR **19.5%**
 Avg. position **7.5**
 
-Google Search Console performance report for a education website: 25.4K clicks, 130K impressions, 19.5% CTR, average position 7.5, 3 months, jul to oct 2026
+Google Search Console performance report, education website: 25.4K clicks, 130K impressions, 19.5% CTR, average position 7.5, 3 months, Jul to Oct 2026
 
 Google Search Console, Performance report. 3 months, Jul to Oct 2026. Shown exactly as Google reports it.
 
