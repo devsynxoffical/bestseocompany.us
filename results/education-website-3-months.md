@@ -12,7 +12,7 @@ Case study · 3 months, Jul to Oct 2026
 
 # Education website: 25.4K clicks in 3 months at a 19.5% CTR
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **25.4K**
 Impressions **130K**

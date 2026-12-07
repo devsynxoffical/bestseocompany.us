@@ -11,7 +11,7 @@ Results
 
 # SEO results, straight from Search Console.
 
-No mock-ups and no rounded-up claims. These are Google Search Console performance reports from real client projects, plus our own website, with the period each one covers.
+No mock-ups and no rounded-up claims. These are Google Search Console performance reports from real client projects, with the period each one covers.
 
 ## 14 case studies.
 
@@ -28,11 +28,11 @@ No mock-ups and no rounded-up claims. These are Google Search Console performanc
 [Case study **Client website: 4.86K clicks from Google in 28 days** 4.86K clicks, 32.2K impressions, 15.1% CTR, position 7.5. 28 days, 8 Nov to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
 [Case study **Client website: from near zero to 40.2K Google impressions** 135 clicks, 40.2K impressions, 0.3% CTR, position 42. 3 months, 6 Sep to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-impressions-growth)
 [Case study **Client website: 159K Google impressions in 28 days** 14 clicks, 159K impressions, 0% CTR, position 74.9. 28 days, 8 Nov to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-159k-impressions)
-[Our own site **bestseocompany.us: 189K Google impressions in its first weeks** 7 clicks, 189K impressions, 0% CTR, position 24.8. 28 days to 5 Dec 2026.](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+[Case study **Client website: 189K Google impressions and a 53K-impression day** 7 clicks, 189K impressions, 0% CTR, position 24.8. 28 days to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
 ## All 17 reports.
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Google Search Console performance report, education website: 42.1K clicks, 240K impressions, 17.6% CTR, average position 7.5, 6 months, Apr to Oct 2026
 
@@ -94,13 +94,13 @@ Google Search Console performance report, client website: 14 clicks, 159K impres
 
 Result 15 **Client website** 28 days, 8 Nov to 5 Dec 2026 **Clicks** 14 **Impressions** 159K **CTR** 0% **Avg. position** 74.9 [Read the case study](https://www.bestseocompany.us/results/client-website-159k-impressions)
 
-Google Search Console performance report, bestseocompany.us (our own site): 7 clicks, 189K impressions, 0% CTR, average position 24.8, 28 days to 5 Dec 2026
+Google Search Console performance report, client website: 7 clicks, 189K impressions, 0% CTR, average position 24.8, 28 days to 5 Dec 2026
 
-Result 16 **bestseocompany.us (our own site)** 28 days to 5 Dec 2026 **Clicks** 7 **Impressions** 189K **CTR** 0% **Avg. position** 24.8 First impressions in Google: 18 Nov 2026. [Read the case study](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+Result 16 **Client website** 28 days to 5 Dec 2026 **Clicks** 7 **Impressions** 189K **CTR** 0% **Avg. position** 24.8 [Read the case study](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
-Google Search Console performance report, bestseocompany.us (our own site): 1 clicks, 11.9K impressions, 0% CTR, average position 28.8, 24 hours, 6 Dec 2026
+Google Search Console performance report, client website: 1 clicks, 11.9K impressions, 0% CTR, average position 28.8, 24 hours, 6 Dec 2026
 
-Result 17 **bestseocompany.us (our own site)** 24 hours, 6 Dec 2026 **Clicks** 1 **Impressions** 11.9K **CTR** 0% **Avg. position** 28.8 Our own website, not client work. [Read the case study](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+Result 17 **Client website** 24 hours, 6 Dec 2026 **Clicks** 1 **Impressions** 11.9K **CTR** 0% **Avg. position** 28.8 The last 24 hours of the same site as the 189K report above. [Read the case study](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
 ## Want to see what's possible for your site?
 

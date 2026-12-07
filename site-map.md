@@ -149,7 +149,7 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 - [Client website: 4.86K clicks from Google in 28 days](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
 - [Client website: from near zero to 40.2K Google impressions](https://www.bestseocompany.us/results/client-website-impressions-growth)
 - [Client website: 159K Google impressions in 28 days](https://www.bestseocompany.us/results/client-website-159k-impressions)
-- [bestseocompany.us: 189K Google impressions in its first weeks](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+- [Client website: 189K Google impressions and a 53K-impression day](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
 ## Guides
 

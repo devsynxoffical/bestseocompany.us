@@ -12,7 +12,7 @@ Case study · Mar to May 2022
 
 # SaaS analytics blog: 11.5K clicks and 314K impressions
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **11.5K**
 Impressions **314K**

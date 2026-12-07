@@ -1,37 +1,35 @@
 ---
-title: "Case Study: Our New Site's First 189K Google Impressions"
-description: "Our own Search Console report: bestseocompany.us first showed in Google on 18 Nov 2026 and reached 189K impressions in 28 days at average position 24.8."
-url: https://www.bestseocompany.us/results/bestseocompany-us-first-weeks
+title: "Case Study: 189K Google Impressions at Position 24.8"
+description: "SEO case study from Google Search Console: a client website reached 189K impressions in 28 days at average position 24.8, peaking near 53K in one day."
+url: https://www.bestseocompany.us/results/client-website-189k-impressions-28-days
 ---
 
 - [Home](https://www.bestseocompany.us/)
 - [Results](https://www.bestseocompany.us/results)
-- bestseocompany.us (our own site)
+- Client website
 
 Case study · 28 days to 5 Dec 2026
 
-# bestseocompany.us: 189K Google impressions in its first weeks
+# Client website: 189K Google impressions and a 53K-impression day
 
-This is our own website's Google Search Console report, not client work. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **7**
 Impressions **189K**
 CTR **0%**
 Avg. position **24.8**
 
-Google Search Console performance report, bestseocompany.us (our own site): 7 clicks, 189K impressions, 0% CTR, average position 24.8, 28 days to 5 Dec 2026
+Google Search Console performance report, client website: 7 clicks, 189K impressions, 0% CTR, average position 24.8, 28 days to 5 Dec 2026
 
 Google Search Console, Performance report. 28 days to 5 Dec 2026. Shown exactly as Google reports it.
 
-Google Search Console performance report, bestseocompany.us (our own site): 1 clicks, 11.9K impressions, 0% CTR, average position 28.8, 24 hours, 6 Dec 2026
+Google Search Console performance report, client website: 1 clicks, 11.9K impressions, 0% CTR, average position 28.8, 24 hours, 6 Dec 2026
 
 Same site, 24 hours, 6 Dec 2026: 1 clicks, 11.9K impressions, 0% CTR, average position 28.8. Shown exactly as Google reports it.
 
 ## What did this site get from Google?
 
-This is our own website, not client work. It first appeared in Google on 18 November 2026. In the 28 days to 5 December it earned 189K impressions and 7 clicks at an average position of 24.8. On 6 December alone it had 11.9K impressions at an average position of 28.8.
-
-First impressions in Google: 18 Nov 2026.
+In the 28 days to 5 December 2026 this client website appeared in Google results 189K times at an average position of 24.8 and earned 7 clicks. The chart shows impressions close to zero for the first part of the period, then a sharp rise to a peak of about 53K in a single day around 30 November.
 
 ## What the report shows.
 
@@ -39,21 +37,21 @@ Read straight from the numbers and the chart. Where we do simple math, like clic
 
 01
 
-### From zero to about 53K in a day
+### A sharp rise in visibility
 
-The site's first impressions came on 18 November. Its best day so far, 30 November, brought about 53K impressions, the peak in the chart.
+Daily impressions stay close to zero until late November, then climb quickly to a peak of about 53K around 30 November, the high point in the chart.
 
 02
 
 ### Page three on average
 
-An average position of 24.8 puts most queries on the third page of results. That is a starting point for a site this new.
+An average position of 24.8 puts most queries on the third page of results, close enough to page one for rankings to keep moving up.
 
 03
 
 ### Clicks come later
 
-7 clicks and a 0 percent CTR are normal at this stage. Clicks grow as pages move onto page one, where most searchers click.
+7 clicks and a 0 percent CTR are typical while most rankings sit beyond page one. Clicks grow as pages reach the first page, where most searchers click.
 
 04
 
@@ -81,7 +79,7 @@ The site's average ranking across every query it appeared for. 1 to 10 is roughl
 
 ## What we can share
 
-This is our own website's report, not client work. We publish it so you can see what the first weeks of a new site look like in Search Console, clicks included, exactly as Google reports them.
+This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

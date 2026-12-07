@@ -12,7 +12,7 @@ Case study · 28 days, 8 Nov to 5 Dec 2026
 
 # Client website: 159K Google impressions in 28 days
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **14**
 Impressions **159K**
@@ -83,7 +83,7 @@ Related: [SEO keyword research](https://www.bestseocompany.us/guides/seo-keyword
 
 ## More case studies
 
-[7 clicks **bestseocompany.us: 189K Google impressions in its first weeks**](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+[7 clicks **Client website: 189K Google impressions and a 53K-impression day**](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 [42.1K clicks **Education website: 42.1K clicks from Google in 6 months**](https://www.bestseocompany.us/results/education-website-6-months)
 [9.04K clicks **Student education platform: 9.04K clicks and a 26.9% CTR in 28 days**](https://www.bestseocompany.us/results/education-platform-28-days)
 

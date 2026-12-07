@@ -12,7 +12,7 @@ Case study · 24 hours, Dec 2024
 
 # E-commerce store: 2.26K clicks from Google in 24 hours
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **2.26K**
 Impressions **129K**

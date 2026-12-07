@@ -12,7 +12,7 @@ Case study · 6 months, Apr to Oct 2026
 
 # Education website: 42.1K clicks from Google in 6 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **42.1K**
 Impressions **240K**

@@ -132,7 +132,7 @@ For e-commerce, SaaS and multi-location brands with big targets.
 
 ## Results from our network (not Texas-specific).
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Google Search Console performance report, home services company: 5.85K clicks, 822K impressions, 0.7% CTR, average position 33.4, 3 months, Aug to Oct 2022
 

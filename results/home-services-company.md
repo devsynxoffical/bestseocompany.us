@@ -12,7 +12,7 @@ Case study · 3 months, Aug to Oct 2022
 
 # Home services company: 5.85K clicks and 822K impressions in 3 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **5.85K**
 Impressions **822K**

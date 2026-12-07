@@ -272,7 +272,7 @@ We keep clients by getting results, not by locking them into long contracts.
 
 ## Real results from Search Console.
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Google Search Console performance report, education website: 42.1K clicks, 240K impressions, 17.6% CTR, average position 7.5, 6 months, Apr to Oct 2026
 

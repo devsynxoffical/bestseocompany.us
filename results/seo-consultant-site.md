@@ -12,7 +12,7 @@ Case study · 16 months
 
 # SEO consultant site: 5.21K clicks and 7.37M impressions in 16 months
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **5.21K**
 Impressions **7.37M**

@@ -12,7 +12,7 @@ Case study · 28 days, 8 Nov to 5 Dec 2026
 
 # Client website: 4.86K clicks from Google in 28 days
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **4.86K**
 Impressions **32.2K**
@@ -95,7 +95,7 @@ Related: [Technical SEO](https://www.bestseocompany.us/services/technical-seo) ,
 
 [135 clicks **Client website: from near zero to 40.2K Google impressions**](https://www.bestseocompany.us/results/client-website-impressions-growth)
 [14 clicks **Client website: 159K Google impressions in 28 days**](https://www.bestseocompany.us/results/client-website-159k-impressions)
-[7 clicks **bestseocompany.us: 189K Google impressions in its first weeks**](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+[7 clicks **Client website: 189K Google impressions and a 53K-impression day**](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
 ## Want results like these?
 

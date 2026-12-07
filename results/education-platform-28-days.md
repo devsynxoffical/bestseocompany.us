@@ -12,7 +12,7 @@ Case study · 28 days, Sep to Oct 2026
 
 # Student education platform: 9.04K clicks and a 26.9% CTR in 28 days
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **9.04K**
 Impressions **33.6K**

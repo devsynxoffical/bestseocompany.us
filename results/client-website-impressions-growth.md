@@ -12,7 +12,7 @@ Case study · 3 months, 6 Sep to 5 Dec 2026
 
 # Client website: from near zero to 40.2K Google impressions
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **135**
 Impressions **40.2K**
@@ -88,7 +88,7 @@ Related: [How long does SEO take?](https://www.bestseocompany.us/blog/how-long-d
 ## More case studies
 
 [14 clicks **Client website: 159K Google impressions in 28 days**](https://www.bestseocompany.us/results/client-website-159k-impressions)
-[7 clicks **bestseocompany.us: 189K Google impressions in its first weeks**](https://www.bestseocompany.us/results/bestseocompany-us-first-weeks)
+[7 clicks **Client website: 189K Google impressions and a 53K-impression day**](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 [42.1K clicks **Education website: 42.1K clicks from Google in 6 months**](https://www.bestseocompany.us/results/education-website-6-months)
 
 ## Want results like these?

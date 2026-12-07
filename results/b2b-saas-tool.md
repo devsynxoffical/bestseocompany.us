@@ -12,7 +12,7 @@ Case study · Last 3 months vs previous 3 months
 
 # B2B SaaS tool: clicks up 47% and CTR doubled
 
-Google Search Console reports from client projects delivered by our partner agency, shared with permission, plus this website's own report, which is labeled. Client names are hidden. Every figure is shown exactly as Google reports it.
+Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
 Clicks **693**
 Impressions **17.1K**
