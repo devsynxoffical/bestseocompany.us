@@ -735,3 +735,24 @@ Source: seven Google Search Console screenshots of client sites, supplied by the
 - The new screenshots carry the same watermark as the existing ones. One overlay thumbnail was cropped out of the 24-hour screenshot.
 - Industries are not named for the new client sites, because the screenshots do not show them. They are labeled "Client website".
 - Checks: build passes. Crawl: 140 pages, all 200, 0 broken links, 0 orphans. JSON-LD is valid. No overflow at 390px or 1366px.
+
+## 8 Dec 2026: international pages, phase 1
+
+Owner request: country and city pages for international markets, with the US kept as the primary market. Plan and rules: `docs/recovery/09-INTERNATIONAL-PLAN.md`.
+
+| New URL | Main keyword |
+|---|---|
+| /international | global seo company |
+| /uk, /uk/london | seo company uk, seo company london |
+| /australia, /australia/sydney | seo company australia, seo company sydney |
+| /canada, /canada/toronto | seo company canada, seo company toronto |
+| /germany, /germany/berlin | seo company germany, seo company berlin |
+| /uae | seo company uae |
+
+- **Facts:** every figure links to an official source checked on 8 Dec 2026. Sources: UK Government and ONS; ABS and ASBFEO; ISED, Statistics Canada and the City of Toronto; Destatis and Amt fuer Statistik Berlin-Brandenburg; World Bank; Statcounter.
+- **Claims:** no offices or local teams claimed. Prices are in US dollars. Service schema with areaServed.
+- **Links:** mega menu Locations now has a United States column and an International column. The footer Company column links /international. All new pages are in llms.txt and both sitemaps.
+- **Uniqueness checker:** `npm run seo:uniq` now checks US and international pages together, and all 11 pass. The two US state pages also still pass, at 62.4% and 61.0%.
+- **Network:** the environment's network allowlist gained the official statistics hosts needed for this research, approved by the owner.
+- **Checks:** the build passes. Crawl: 150 pages, all 200, 0 broken links, 0 orphans. JSON-LD is valid. No overflow at 390px or 1366px.
+- **Not built:** Dubai, because no verified Dubai figures were available.

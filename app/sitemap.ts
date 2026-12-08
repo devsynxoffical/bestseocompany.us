@@ -3,6 +3,8 @@ import { site } from "@/lib/content";
 import { guidePages, industryPages, servicePages, toolPages } from "@/lib/pages";
 import { blogPosts } from "@/lib/pages/blog-index";
 import { locationPages } from "@/data/locations";
+import { intlPages } from "@/data/international";
+import { intlPath } from "@/data/international-types";
 import { caseStudies } from "@/lib/case-studies";
 import { lastModified as lm } from "@/lib/lastmod";
 
@@ -21,6 +23,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...blogPosts.map((p) => e(`/blog/${p.slug}`, 0.6, "monthly", new Date(`${p.date}T12:00:00Z`))),
     e("/locations", 0.8, "monthly", new Date("2026-11-25T12:00:00Z")),
     ...locationPages.map((p) => e(`/locations/${p.slug}`, 0.7, "monthly", new Date(`${p.updated}T12:00:00Z`))),
+    e("/international", 0.7, "monthly", new Date("2026-12-08T12:00:00Z")),
+    ...intlPages.map((p) => e(intlPath(p), 0.6, "monthly", new Date(`${p.updated}T12:00:00Z`))),
     e("/site-map", 0.3, "monthly", lm("app/site-map")), e("/editorial-policy", 0.3, "yearly", lm("lib/pages/policies.ts")), e("/privacy", 0.2, "yearly", lm("lib/pages/policies.ts")), e("/terms", 0.2, "yearly", lm("lib/pages/policies.ts")),
   ];
 }

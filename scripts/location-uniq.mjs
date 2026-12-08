@@ -6,7 +6,8 @@
 const BASE = process.env.BASE || "http://localhost:3000";
 const MIN_WORDS = Number(process.env.MIN_WORDS || 800), MIN_UNIQUE = 0.6;
 const sm = await (await fetch(`${BASE}/sitemap-locations.xml`)).text();
-const paths = [...sm.matchAll(/<loc>[^<]*?(\/locations\/[^<]+)<\/loc>/g)].map((m) => m[1]);
+// Every state, city and international page (hubs excluded).
+const paths = [...sm.matchAll(/<loc>https?:\/\/[^/<]+(\/[^<]+)<\/loc>/g)].map((m) => m[1]).filter((p) => p !== "/locations" && p !== "/international");
 const text = (h) => (h.match(/<main[\s\S]*<\/main>/) || [""])[0].replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").replace(/&[a-z#0-9]+;/gi, " ").toLowerCase().replace(/[^a-z0-9$%,.' ]+/g, " ").split(/\s+/).filter(Boolean);
 const pages = {};
 for (const p of paths) pages[p] = text(await (await fetch(BASE + p)).text());

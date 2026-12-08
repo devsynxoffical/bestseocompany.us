@@ -1,6 +1,7 @@
 import { industryPages, servicePages } from "./index";
 import { caseStudies } from "../case-studies";
 import { locationPages } from "../../data/locations";
+import { countryPages } from "../../data/international";
 
 export type MenuIconName =
   | "pin" | "gear" | "search" | "link" | "store" | "spark" | "robot" | "user" | "branches" | "bag" | "cart" | "building"
@@ -124,14 +125,18 @@ export function buildMenu(): MenuItem[] {
     {
       label: "Locations",
       href: "/locations",
-      size: "sm",
+      size: "md",
       columns: [
-        { title: "SEO by location", tone: "var(--lime)", links: [
+        { title: "United States", tone: "var(--lime)", links: [
           { href: "/locations", label: "All locations", desc: "SEO services near you, by state", icon: "pin" },
           ...locationPages.map((l) => ({ href: `/locations/${l.slug}`, label: `SEO in ${l.name}`, desc: `${l.facts[0].stat} small businesses`, icon: "pin" as MenuIconName })),
         ] },
+        { title: "International", tone: "var(--lav)", links: [
+          { href: "/international", label: "All countries", desc: "SEO services by country", icon: "pin" as MenuIconName },
+          ...countryPages().map((c) => ({ href: `/${c.slug}`, label: `SEO in ${c.short.replace(/^the /, "the ")}`, desc: c.name, icon: "pin" as MenuIconName })),
+        ] },
       ],
-      footer: { text: "More states and cities coming soon.", links: [{ href: "/contact", label: "Ask about your area" }] },
+      footer: { text: "More states, countries and cities coming soon.", links: [{ href: "/contact", label: "Ask about your area" }] },
     },
     { label: "Pricing", href: "/pricing" },
     {
