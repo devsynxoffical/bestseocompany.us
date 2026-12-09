@@ -43,8 +43,13 @@ const EASE = "cubic-bezier(.5,0,.2,1)";
 
 /** Splits text into letters (kept as real text for SEO) so the build can type them one by one. */
 const LETTER_MS = 55;
+/**
+ * One span per word group, revealed left to right with a stepped clip (typewriter look).
+ * The text stays whole in the HTML, so crawlers read "Rank #1 with Best SEO Company.",
+ * not single letters.
+ */
 function typeLetters(text: string, base = 0) {
-  return [...text].map((ch, i) => (ch === " " ? " " : <i key={i} className="tl" style={{ ["--n" as string]: base + i }}>{ch}</i>));
+  return <i className="tl" style={{ ["--n" as string]: base, ["--c" as string]: text.length }}>{text}</i>;
 }
 const ROW_LETTERS = [8, 7, 8]; // "Rank" + "with", "Best SEO", "Company."
 

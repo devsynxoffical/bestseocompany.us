@@ -12,8 +12,8 @@ import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = buildMetadata({
-  title: "SEO Pricing: Plans From $1,500/Month | Best SEO Company",
-  description: "Transparent SEO pricing from Best SEO Company. Starter $1,500/month, Growth $3,500/month, custom Scale plans. Month-to-month after 90 days, 15% off yearly.",
+  title: "Affordable SEO Services and Pricing: From $1,500 a Month",
+  description: "Affordable SEO services with published prices: Starter $1,500 a month, Growth $3,500 a month, custom Scale. Month to month after 90 days, 15% off yearly.",
   path: "/pricing",
 });
 
@@ -51,13 +51,13 @@ export default function PricingPage() {
           priceSpecification: { "@type": "UnitPriceSpecification", price: p.monthly, priceCurrency: "USD", unitText: "MONTH" },
         })),
       }]} />
-      <PageHero crumbs={crumbs} eyebrow="Pricing" h1="Simple, transparent SEO pricing." intro="Three plans, published prices, no setup fees. Month to month after your first 90 days." color="lime" wide />
+      <PageHero crumbs={crumbs} eyebrow="Pricing" h1="Simple, transparent SEO pricing." intro="Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days." color="lime" wide />
       <section className="block" style={{ paddingTop: 8, paddingBottom: 0 }}>
         <div className="wrap">
           <Reveal className="loc-answer">
             <h2>How much does SEO cost?</h2>
             <p>Most US businesses pay for SEO as a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month, growing regional or online businesses about $2,500 to $5,000, and multi-location or highly competitive programs $5,000 and up. Our plans are $1,500 a month (Starter), $3,500 a month (Growth) and custom pricing for Scale, all month to month after a 90-day start.</p>
-            <span className="loc-updated">Updated November 2026</span>
+            <span className="loc-updated">Updated December 2026</span>
           </Reveal>
         </div>
       </section>
@@ -81,9 +81,9 @@ export default function PricingPage() {
             <table>
               <thead><tr><th scope="col">Business</th><th scope="col">Typical US range</th><th scope="col">What it usually covers</th><th scope="col">Our plan</th></tr></thead>
               <tbody>
-                <tr><th scope="row">Single-location local business</th><td>$1,000 to $2,500 / month</td><td>Local SEO, on-page work, a few content pieces, citations</td><td>Starter, $1,500</td></tr>
+                <tr><th scope="row">Single-location local business</th><td>$1,000 to $2,500 / month</td><td><Link href="/services/local-seo">Local SEO services</Link>, <Link href="/services/google-business-profile-seo">Google Business Profile optimization</Link>, on-page work, citations</td><td>Starter, $1,500</td></tr>
                 <tr><th scope="row">Growing regional or online business</th><td>$2,500 to $5,000 / month</td><td>Regular content, technical SEO, link building, AI search visibility</td><td>Growth, $3,500</td></tr>
-                <tr><th scope="row">Multi-location, e-commerce, competitive niche</th><td>$5,000 and up / month</td><td>Large content programs, digital PR, technical work at scale</td><td>Scale, custom</td></tr>
+                <tr><th scope="row">Multi-location, e-commerce, competitive niche</th><td>$5,000 and up / month</td><td>Large content programs, digital PR, technical work at scale, <Link href="/services/ecommerce-seo">ecommerce SEO services</Link></td><td>Scale, custom</td></tr>
               </tbody>
             </table>
           </Reveal>

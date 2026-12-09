@@ -73,6 +73,8 @@ export type ServicePage = {
   timelineCopy?: string;      // "Your first six months." intro
   /** Optional: a REAL client result. Leave undefined until the owner supplies verified numbers. */
   caseResult?: { client: string; location: string; metric: string; period: string; summary: string };
+  /** Optional page-specific sections (packages, checklists, industry links). Supports links. */
+  extraSections?: { heading: string; body: string; steps?: string[]; table?: { head: string[]; rows: string[][] } }[];
 };
 
 /** /tools/[slug] — free tool pages. */

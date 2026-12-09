@@ -42,7 +42,7 @@ export const hero = {
   stickers: [
     { label: "Websites optimized", value: "200+", className: "s1", depth: 30 },
     { label: "Client CTR in 28 days", value: "26.9%", className: "s2", depth: -20 },
-    { label: "Search Console case studies", value: "10", className: "s3", depth: 14 },
+    { label: "Search Console case studies", value: "14", className: "s3", depth: 14 },
   ],
 };
 
@@ -64,7 +64,7 @@ export const statement = {
   // Real figures only: owner-supplied website count, published case studies and the audit offer.
   stats: [
     { value: 200, suffix: "+", label: "websites optimized" },
-    { value: 10, suffix: "", label: "published Search Console case studies" },
+    { value: 14, suffix: "", label: "published Search Console case studies" },
     { value: 40, suffix: "", label: "checks in our free SEO audit" },
     { value: 48, suffix: "h", label: "audit turnaround" },
   ],

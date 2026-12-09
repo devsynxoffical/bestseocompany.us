@@ -756,3 +756,23 @@ Owner request: country and city pages for international markets, with the US kep
 - **Network:** the environment's network allowlist gained the official statistics hosts needed for this research, approved by the owner.
 - **Checks:** the build passes. Crawl: 150 pages, all 200, 0 broken links, 0 orphans. JSON-LD is valid. No overflow at 390px or 1366px.
 - **Not built:** Dubai, because no verified Dubai figures were available.
+
+## 9 Dec 2026: SEO fix plan (owner PDF, 9 Dec)
+
+| Page | Change |
+|---|---|
+| / (home) | H1 is now real words: "Rank #1 with Best SEO Company." The typing effect uses one clip per word instead of one tag per letter, so search engines and screen readers read normal words. Title, logo label and Organization schema already used the normal spelling. |
+| /services/local-seo | Title "Local SEO Services for Small Businesses \| Best SEO Company", main keyword "local seo services", new meta and H1. New sections: packages and prices (from the published plans), local SEO checklist, local SEO by industry (HVAC, plumber, dental, med spa, home services), and what the free 40-point audit covers. FAQs rewritten to the brief's four questions, 40 to 60 words each. Service schema now has Offers; FAQPage matches the visible FAQs. |
+| /services/google-business-profile-seo | Title "Google Business Profile Optimization Service \| Best SEO", main keyword "google business profile optimization service", new meta. |
+| /pricing | Title "Affordable SEO Services and Pricing: From $1,500 a Month", main keyword "affordable seo services" (moved from /services/small-business-seo, so no two pages share it). "SEO packages" stays with /services/seo-packages. Cost table now links local SEO services, Google Business Profile optimization and ecommerce SEO services. |
+| /services/small-business-seo | Cost note links /pricing ("affordable SEO services"), /services/local-seo and the GBP page. |
+| Home hero and stats | Case study count corrected from 10 to 14. |
+| All service pages | Service schema lists the Starter and Growth monthly Offers. |
+
+- **Internal links:** every money page in the plan has at least 8 linking pages; local SEO 85, pricing 108, GBP 18, ecommerce 8, HVAC 11, home services 23, plumber 13, dental 10, med spa 11.
+- **/industries:** already links all 52 industry pages with a one-line summary each.
+- **404s:** every page Google Search Console reports for the last 3 months returns 200. No 301 was needed.
+- **Sitemap:** every URL returns 200 and none is noindex.
+- **Left out (no verified data):** the map pack before/after case study for /services/local-seo.
+- **Waiting on owner:** noindex for industry pages without proof, disavow, paid links, directory profiles, and the keywordkrusher subdomain returning 502.
+- **Checks:** build passes. Crawl: 150 pages, all 200, 0 broken links, 0 orphans. All 11 location uniqueness checks pass.

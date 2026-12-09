@@ -18,6 +18,7 @@ import { RankGrid } from "@/components/pages/RankGrid";
 import { InlineAudit } from "@/components/pages/InlineAudit";
 import { Timeline } from "@/components/pages/Timeline";
 import { TrustStrip } from "@/components/pages/TrustStrip";
+import { plans } from "@/lib/content";
 
 const LOCAL_SERVICES = ["local-seo", "google-business-profile-seo", "multi-location-seo", "small-business-seo"];
 
@@ -82,7 +83,7 @@ export default async function ServicePageView({ params }: Params) {
 
   return (
     <main>
-      <JsonLd data={[breadcrumbSchema(crumbs), serviceSchema({ name: p.name, description: p.metaDescription, path, serviceType: p.name }), faqSchema(p.faqs)]} />
+      <JsonLd data={[breadcrumbSchema(crumbs), serviceSchema({ name: p.name, description: p.metaDescription, path, serviceType: p.name, offers: plans.filter((x) => x.monthly).map((x) => ({ name: `${p.name}: ${x.name} plan`, price: x.monthly as number })) }), faqSchema(p.faqs)]} />
       <PageHero
         crumbs={crumbs}
         eyebrow="SEO service"
@@ -186,6 +187,26 @@ export default async function ServicePageView({ params }: Params) {
           </Reveal>
         </div>
       </section>
+
+      {p.extraSections?.map((s) => (
+        <section key={s.heading} className="block ix-sec" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="sec-head">
+              <SplitText parts={[s.heading]} />
+            </div>
+            <Reveal as="p" className="lead-p">{rich(s.body)}</Reveal>
+            {s.steps && <ol className="ix-steps">{s.steps.map((x) => <li key={x.slice(0, 30)}>{rich(x)}</li>)}</ol>}
+            {s.table && (
+              <Reveal className="g-table">
+                <table>
+                  <thead><tr>{s.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                  <tbody>{s.table.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => (i === 0 ? <th key={i} scope="row">{rich(c)}</th> : <td key={i}>{rich(c)}</td>))}</tr>)}</tbody>
+                </table>
+              </Reveal>
+            )}
+          </div>
+        </section>
+      ))}
 
       {LOCAL_SERVICES.includes(p.slug) && (
         <section className="block" style={{ paddingTop: 10 }}>

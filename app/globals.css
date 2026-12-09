@@ -617,9 +617,9 @@ html.hero-build .hero:not(.built) [data-build="pill"].on,
 html.hero-build .hero:not(.built) [data-build="form"].on{animation:fadeUp .5s var(--ease) both}
 html.hero-build .hero:not(.built) [data-build="copy"].on{opacity:1}
 html.hero-build .hero:not(.built) h1 .row>span{animation:none}
-html.hero-build .hero:not(.built) h1 .tl{opacity:0}
-html.hero-build .hero:not(.built) h1 .row.on .tl{animation:typeIn .14s steps(1,end) both;animation-delay:calc(var(--n) * 55ms)}
-@keyframes typeIn{from{opacity:0}to{opacity:1}}
+html.hero-build .hero:not(.built) h1 .tl{clip-path:inset(-.25em 100% -.25em -.1em)}
+html.hero-build .hero:not(.built) h1 .row.on .tl{animation:typeIn calc(var(--c) * 55ms) steps(var(--c),end) both;animation-delay:calc(var(--n) * 55ms)}
+@keyframes typeIn{from{clip-path:inset(-.25em 100% -.25em -.1em)}to{clip-path:inset(-.25em -.1em -.25em -.1em)}}
 html.hero-build .hero:not(.built) .hl::before{animation:none;transform:rotate(-1.5deg) scaleX(0)}
 html.hero-build .hero:not(.built) .hl.on::before{animation:mark .6s var(--ease) both}
 html.hero-build .hero:not(.built) .serp{animation:none;transform:translateY(-.06em) scale(0)}
@@ -706,4 +706,4 @@ html.hero-build .hero.built .sticker{animation:none}
 .gsc-note{margin:0;font-size:14.5px;color:var(--ink-2)}
 .gsc-more{margin-top:26px;display:flex;justify-content:center}
 
-.hero h1 .tl{font-style:normal}
+.hero h1 .tl{font-style:normal;display:inline-block}

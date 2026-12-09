@@ -16,7 +16,9 @@ export const faqSchema = (faqs: FAQ[]) => ({
   mainEntity: faqs.map((f) => ({ "@type": "Question", name: plain(f.q), acceptedAnswer: { "@type": "Answer", text: plain(f.a) } })),
 });
 
-export const serviceSchema = (opts: { name: string; description: string; path: string; serviceType: string; audience?: string }) => ({
+export type MonthlyOffer = { name: string; price: number };
+
+export const serviceSchema = (opts: { name: string; description: string; path: string; serviceType: string; audience?: string; offers?: MonthlyOffer[] }) => ({
   "@context": "https://schema.org",
   "@type": "Service",
   name: opts.name,
@@ -26,4 +28,16 @@ export const serviceSchema = (opts: { name: string; description: string; path: s
   areaServed: { "@type": "Country", name: "United States" },
   provider: { "@type": "ProfessionalService", "@id": ORG_ID, name: site.name, url: site.url },
   ...(opts.audience ? { audience: { "@type": "BusinessAudience", audienceType: opts.audience } } : {}),
+  ...(opts.offers?.length
+    ? {
+        offers: opts.offers.map((o) => ({
+          "@type": "Offer",
+          name: o.name,
+          url: `${site.url}/pricing`,
+          priceCurrency: "USD",
+          price: o.price,
+          priceSpecification: { "@type": "UnitPriceSpecification", price: o.price, priceCurrency: "USD", unitText: "MONTH", referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitCode: "MON" } },
+        })),
+      }
+    : {}),
 });
