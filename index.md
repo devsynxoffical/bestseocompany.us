@@ -16,7 +16,7 @@ Websites optimized 200+
 
 Client CTR in 28 days 26.9%
 
-Search Console case studies 10
+Search Console case studies 14
 
 Google Search Google Maps AI Overviews ChatGPT Search Bing Perplexity YouTube
 
@@ -75,7 +75,7 @@ About us
 We don't sell rankings for vanity keywords. We find the searches that bring paying customers , fix what stops Google from trusting your site , and report on leads and revenue .
 
 ** 200+ ** websites optimized
-** 10 ** published Search Console case studies
+** 14 ** published Search Console case studies
 ** 40 ** checks in our free SEO audit
 ** 48h ** audit turnaround
 

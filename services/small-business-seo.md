@@ -104,7 +104,7 @@ Rankings, traffic, calls and what comes next.
 
 ### How much does SEO cost for a small business?
 
-Small business SEO is usually a monthly retainer. The price depends on how competitive your industry is, how many locations you serve and how much content is needed. Ask for a clear list of monthly deliverables, not just a price.
+Small business SEO is usually a monthly retainer. The price depends on how competitive your industry is, how many locations you serve and how much content is needed. Ask for a clear list of monthly deliverables, not just a price. Our [affordable SEO services](https://www.bestseocompany.us/pricing) start at $1,500 a month, and most single-location businesses begin with [local SEO services](https://www.bestseocompany.us/services/local-seo) and [Google Business Profile optimization](https://www.bestseocompany.us/services/google-business-profile-seo).
 
 Free · no obligation
 

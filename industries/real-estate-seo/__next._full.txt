@@ -1,12 +1,12 @@
 1:"$Sreact.fragment"
-c:"/_next/static/chunks/2gu1q-o4plmpp.js"
+c:"/_next/static/chunks/2xpva7yvj6zfv.js"
 d:"/_next/static/chunks/0y7ardrocsk_q.js"
 e:I[68027,["$c","$d"],"default",1]
-:HL["/_next/static/chunks/1-kr8hl5tbqo0.css","style"]
+:HL["/_next/static/chunks/16j_dazkq8xqa.css","style"]
 :HL["/_next/static/chunks/1ztqkiekyde8_.css","style"]
-:HL["/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/0d3323de857e1fce-s.p.38hmww4cj4vme.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/4a0b7dd978568ff2-s.p.3fofz6dws3mg0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/86fd170c8543a779-s.p.2yee423r7ahpo.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -14,7 +14,7 @@ e:I[68027,["$c","$d"],"default",1]
 9:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$La","p":false,"v":null}}]]
 7:[["children",{"s":{"n":"slug","t":"d","k":"real-estate-seo","s":[]},"h":66048,"d":{"r":"$L8","p":false,"v":"$6"},"c":"$Q9"}]]
 4:[["children",{"s":"industries","h":131584,"d":{"r":"$L5","p":false,"v":"$6"},"c":"$Q7"}]]
-0:{"P":null,"c":["","industries","real-estate-seo"],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1-kr8hl5tbqo0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1ztqkiekyde8_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2gu1q-o4plmpp.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0y7ardrocsk_q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-US","className":"_0bjUvq_variable AGOoxq_variable TeWtiG_variable ZPbyaG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(location.pathname==='/'&&innerWidth>=1024&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('hero-build');setTimeout(function(){if(!d.dataset.heroReady)d.classList.remove('hero-build')},8000)}}catch(e){}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3"]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$Lb","p":false,"v":null}},"m":"$undefined","G":["$e",["$Lf","$L10"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"fN-MR1BwB8p8p2rN46949"}
+0:{"P":null,"c":["","industries","real-estate-seo"],"q":"","i":false,"t":{"t":{"s":"","h":131600,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/16j_dazkq8xqa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1ztqkiekyde8_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/2xpva7yvj6zfv.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0y7ardrocsk_q.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-US","className":"_0bjUvq_variable AGOoxq_variable TeWtiG_variable ZPbyaG_variable","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{if(location.pathname==='/'&&innerWidth>=1024&&!matchMedia('(prefers-reduced-motion: reduce)').matches){var d=document.documentElement;d.classList.add('hero-build');setTimeout(function(){if(!d.dataset.heroReady)d.classList.remove('hero-build')},8000)}}catch(e){}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$2"}}]]}],"$L3"]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$Lb","p":false,"v":null}},"m":"$undefined","G":["$e",["$Lf","$L10"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"8l9WcIeIZtOWyjXdmy6RA"}
 11:I[69782,["$c","$d"],"ScrollProgress"]
 12:I[96901,["$c","$d"],"CustomCursor"]
 13:I[93983,["$c","$d"],"Header"]
@@ -32,7 +32,7 @@ e:I[68027,["$c","$d"],"default",1]
 8:["$","$1","c",{"children":[null,["$","$L1a",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1b",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 a:["$","$1","c",{"children":["$L1c",[["$","script","script-0",{"src":"/_next/static/chunks/1hv1p_r-gon6m.js","async":true,"nonce":"$undefined"}]],["$","$L1d",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@1f"}]}]]}]
 b:["$","$1","h",{"children":[null,["$","$L21",null,{"children":"$L22"}],["$","$L24",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":"$L25"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1-kr8hl5tbqo0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/16j_dazkq8xqa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 10:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1ztqkiekyde8_.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 26:"/_next/static/chunks/1hv1p_r-gon6m.js"
 27:I[22016,["$c","$d","$26"],""]

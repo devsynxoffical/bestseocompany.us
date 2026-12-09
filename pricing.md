@@ -1,6 +1,6 @@
 ---
-title: "SEO Pricing: Plans From $1,500/Month | Best SEO Company"
-description: "Transparent SEO pricing from Best SEO Company. Starter $1,500/month, Growth $3,500/month, custom Scale plans. Month-to-month after 90 days, 15% off yearly."
+title: "Affordable SEO Services and Pricing: From $1,500 a Month"
+description: "Affordable SEO services with published prices: Starter $1,500 a month, Growth $3,500 a month, custom Scale. Month to month after 90 days, 15% off yearly."
 url: https://www.bestseocompany.us/pricing
 ---
 
@@ -11,13 +11,13 @@ Pricing
 
 # Simple, transparent SEO pricing.
 
-Three plans, published prices, no setup fees. Month to month after your first 90 days.
+Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days.
 
 ## How much does SEO cost?
 
 Most US businesses pay for SEO as a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month, growing regional or online businesses about $2,500 to $5,000, and multi-location or highly competitive programs $5,000 and up. Our plans are $1,500 a month (Starter), $3,500 a month (Growth) and custom pricing for Scale, all month to month after a 90-day start.
 
-Updated November 2026
+Updated December 2026
 
 ## Simple monthly plans.
 
@@ -86,9 +86,9 @@ Typical US monthly ranges, from our guide to [how much SEO costs](https://www.be
 
 | Business | Typical US range | What it usually covers | Our plan |
 | --- | --- | --- | --- |
-| Single-location local business | $1,000 to $2,500 / month | Local SEO, on-page work, a few content pieces, citations | Starter, $1,500 |
+| Single-location local business | $1,000 to $2,500 / month | [Local SEO services](https://www.bestseocompany.us/services/local-seo), [Google Business Profile optimization](https://www.bestseocompany.us/services/google-business-profile-seo), on-page work, citations | Starter, $1,500 |
 | Growing regional or online business | $2,500 to $5,000 / month | Regular content, technical SEO, link building, AI search visibility | Growth, $3,500 |
-| Multi-location, e-commerce, competitive niche | $5,000 and up / month | Large content programs, digital PR, technical work at scale | Scale, custom |
+| Multi-location, e-commerce, competitive niche | $5,000 and up / month | Large content programs, digital PR, technical work at scale, [ecommerce SEO services](https://www.bestseocompany.us/services/ecommerce-seo) | Scale, custom |
 
 FAQ
 

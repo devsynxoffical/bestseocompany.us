@@ -1,6 +1,6 @@
 ---
-title: "Google Business Profile (GMB) Optimization Services"
-description: "Google Business Profile optimization, formerly Google My Business. We fix categories, services, photos, posts, and reviews so you show up in the map pack."
+title: "Google Business Profile Optimization Service | Best SEO"
+description: "Google Business Profile optimization service (formerly GMB). We fix categories, services, photos, posts and reviews so you rank in the map pack."
 url: https://www.bestseocompany.us/services/google-business-profile-seo
 ---
 
