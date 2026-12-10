@@ -15,7 +15,7 @@ Tell us about your business and goals. A senior strategist reads every message a
 
 Email
 
-[hello@bestseocompany.us](mailto:hello@bestseocompany.us)
+[info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 WhatsApp
 

@@ -34,7 +34,7 @@ See how your site scores in under a minute.
 [Run the audit](https://www.bestseocompany.us/tools/seo-audit-tool)
 
 **Key takeaways**
-- Questions? Email hello@bestseocompany.us.
+- Questions? Email info@bestseocompany.us.
 - Last updated Nov 18, 2026.
 
 ## Who we are
@@ -103,7 +103,7 @@ You are in control of what you send us. The forms only ask for what we need to r
 
 You can unsubscribe from our newsletter at any time using the link in any newsletter email, or by emailing us.
 
-You can ask us to tell you what personal information we hold about you, to correct it, or to delete it by emailing hello@bestseocompany.us. We may need to confirm your identity before acting on a request, and we may keep some information where the law requires us to. We will not treat you differently for making a request.
+You can ask us to tell you what personal information we hold about you, to correct it, or to delete it by emailing info@bestseocompany.us. We may need to confirm your identity before acting on a request, and we may keep some information where the law requires us to. We will not treat you differently for making a request.
 
 ## US state privacy rights
 
@@ -117,7 +117,7 @@ Several US states, including California, give residents specific privacy rights.
 
 ## Children's privacy
 
-This website is meant for businesses and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, please email hello@bestseocompany.us and we will delete it.
+This website is meant for businesses and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, please email info@bestseocompany.us and we will delete it.
 
 ## Security and international visitors
 
@@ -129,4 +129,4 @@ Our business and website are based in the United States, and our service provide
 
 We may update this policy when our practices change, for example if we add analytics or new tools. When we do, we will change the "last updated" date at the top of this page, and for significant changes we may give additional notice.
 
-For privacy questions or requests, email hello@bestseocompany.us or write to [Legal entity name], [Business address].
+For privacy questions or requests, email info@bestseocompany.us or write to [Legal entity name], [Business address].

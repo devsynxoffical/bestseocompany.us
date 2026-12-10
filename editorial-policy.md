@@ -31,7 +31,7 @@ See how your site scores in under a minute.
 [Run the audit](https://www.bestseocompany.us/tools/seo-audit-tool)
 
 **Key takeaways**
-- Questions? Email hello@bestseocompany.us.
+- Questions? Email info@bestseocompany.us.
 - Last updated Nov 18, 2026.
 
 ## Who writes our content
@@ -63,7 +63,7 @@ We do not publish AI-generated content without human review.
 
 ## Corrections
 
-If you spot an error, an outdated recommendation or a broken source, please email hello@bestseocompany.us with the page address and what needs fixing. We review every correction request.
+If you spot an error, an outdated recommendation or a broken source, please email info@bestseocompany.us with the page address and what needs fixing. We review every correction request.
 
 When we confirm a mistake, we fix it promptly. For corrections that change the meaning or advice of a page, we note the correction on the page.
 
@@ -87,4 +87,4 @@ This content is general information about SEO and marketing. It is not legal, me
 
 ## Contact
 
-Questions about this policy or our content can be sent to hello@bestseocompany.us.
+Questions about this policy or our content can be sent to info@bestseocompany.us.

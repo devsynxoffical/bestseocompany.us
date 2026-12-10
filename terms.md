@@ -34,7 +34,7 @@ See how your site scores in under a minute.
 [Run the audit](https://www.bestseocompany.us/tools/seo-audit-tool)
 
 **Key takeaways**
-- Questions? Email hello@bestseocompany.us.
+- Questions? Email info@bestseocompany.us.
 - Last updated Nov 18, 2026.
 
 ## Acceptance of these terms
@@ -99,4 +99,4 @@ We may update these terms from time to time. When we do, we will change the "las
 
 ## Contact
 
-Questions about these terms can be sent to hello@bestseocompany.us or by mail to [Legal entity name], [Business address].
+Questions about these terms can be sent to info@bestseocompany.us or by mail to [Legal entity name], [Business address].

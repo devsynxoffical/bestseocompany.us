@@ -73,7 +73,7 @@ Plans from $1,500 a month (Starter) and $3,500 a month (Growth); Scale is custom
 
 **Contact**
 
-hello@bestseocompany.us
+info@bestseocompany.us
 
 What we do
 
