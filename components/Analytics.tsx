@@ -6,7 +6,8 @@ import Script from "next/script";
  * Conversion events are sent from lib/analytics.ts.
  */
 export function Analytics() {
-  const id = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+  // The site's GA4 property (Best SEO Company, property 568942912). An env value overrides it.
+  const id = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || "G-1C5NFTENX8";
   if (!id || !/^G-[A-Z0-9]+$/.test(id)) return null;
   return (
     <>

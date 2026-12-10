@@ -784,3 +784,9 @@ Owner request: country and city pages for international markets, with the US kep
 - Footer: new "Send us a message" form on every page, next to the email address. It uses the same contact form and handler as /contact.
 - Owner action: create the info@bestseocompany.us mailbox in Hostinger Emails (noreply@ stays the sender). If the live server keeps its own config, set LEAD_EMAIL to info@bestseocompany.us in public_html/api/config.php.
 - Checks: build passes, no layout overflow at 390px or 1440px.
+
+## 10 Dec 2026: Google Analytics 4 switched on (owner request)
+
+- GA4 measurement ID G-1C5NFTENX8 (property 568942912) is now built into every page. Before this, the tag only loaded when the ID was set as a build setting, so the Hostinger builds sent no analytics.
+- The existing events keep working: generate_lead on every form (contact, footer form, free audit, reports, newsletter) and contact_click for WhatsApp, email and the message button.
+- Owner action: in GA4, mark generate_lead as a key event so form leads count as conversions.
