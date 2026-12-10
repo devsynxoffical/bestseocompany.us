@@ -87,7 +87,7 @@ export const policies: PolicyPage[] = [
         paragraphs: [
           "You are in control of what you send us. The forms only ask for what we need to respond, and optional fields can be left blank.",
           "You can unsubscribe from our newsletter at any time using the link in any newsletter email, or by emailing us.",
-          "You can ask us to tell you what personal information we hold about you, to correct it, or to delete it by emailing hello@bestseocompany.us. We may need to confirm your identity before acting on a request, and we may keep some information where the law requires us to. We will not treat you differently for making a request.",
+          "You can ask us to tell you what personal information we hold about you, to correct it, or to delete it by emailing info@bestseocompany.us. We may need to confirm your identity before acting on a request, and we may keep some information where the law requires us to. We will not treat you differently for making a request.",
         ],
       },
       {
@@ -106,7 +106,7 @@ export const policies: PolicyPage[] = [
       {
         heading: "Children's privacy",
         paragraphs: [
-          "This website is meant for businesses and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, please email hello@bestseocompany.us and we will delete it.",
+          "This website is meant for businesses and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, please email info@bestseocompany.us and we will delete it.",
         ],
       },
       {
@@ -120,7 +120,7 @@ export const policies: PolicyPage[] = [
         heading: "Changes and contact",
         paragraphs: [
           "We may update this policy when our practices change, for example if we add analytics or new tools. When we do, we will change the \"last updated\" date at the top of this page, and for significant changes we may give additional notice.",
-          "For privacy questions or requests, email hello@bestseocompany.us or write to [Legal entity name], [Business address].",
+          "For privacy questions or requests, email info@bestseocompany.us or write to [Legal entity name], [Business address].",
         ],
       },
     ],
@@ -215,7 +215,7 @@ export const policies: PolicyPage[] = [
       {
         heading: "Contact",
         paragraphs: [
-          "Questions about these terms can be sent to hello@bestseocompany.us or by mail to [Legal entity name], [Business address].",
+          "Questions about these terms can be sent to info@bestseocompany.us or by mail to [Legal entity name], [Business address].",
         ],
       },
     ],
@@ -265,7 +265,7 @@ export const policies: PolicyPage[] = [
       {
         heading: "Corrections",
         paragraphs: [
-          "If you spot an error, an outdated recommendation or a broken source, please email hello@bestseocompany.us with the page address and what needs fixing. We review every correction request.",
+          "If you spot an error, an outdated recommendation or a broken source, please email info@bestseocompany.us with the page address and what needs fixing. We review every correction request.",
           "When we confirm a mistake, we fix it promptly. For corrections that change the meaning or advice of a page, we note the correction on the page.",
         ],
       },
@@ -293,7 +293,7 @@ export const policies: PolicyPage[] = [
       {
         heading: "Contact",
         paragraphs: [
-          "Questions about this policy or our content can be sent to hello@bestseocompany.us.",
+          "Questions about this policy or our content can be sent to info@bestseocompany.us.",
         ],
       },
     ],

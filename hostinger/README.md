@@ -22,7 +22,7 @@ The `hostinger` branch of the GitHub repo holds the **ready-to-upload website**:
 ## After the files are live
 1. **Domain:** point `bestseocompany.us` to Hostinger (hPanel → Domains; if DNS is elsewhere, use Hostinger's A record/nameservers) and **remove the old Vercel DNS records**.
 2. **SSL:** hPanel → Security → SSL → install the free SSL for `bestseocompany.us` and `www.bestseocompany.us`. The `.htaccess` already redirects everything to `https://www.bestseocompany.us`.
-3. **Form emails:** hPanel → Emails → create `hello@bestseocompany.us` (receives leads) and `noreply@bestseocompany.us` (sender). Then edit `public_html/api/config.php` if you want a different address, a webhook (Zapier/Make/CRM) or a CSV backup.
+3. **Form emails:** hPanel → Emails → create `info@bestseocompany.us` (receives leads) and `noreply@bestseocompany.us` (sender). Then edit `public_html/api/config.php` if you want a different address, a webhook (Zapier/Make/CRM) or a CSV backup.
 4. **Test:** open the site, submit the contact form, and check the inbox. Run the free audit tool on any website.
 5. **Search Console:** nothing to change (the verification tag is in every page). Re-submit `https://www.bestseocompany.us/sitemap.xml`.
 

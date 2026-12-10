@@ -8,7 +8,7 @@ export const site = {
   domain: "bestseocompany.us",
   /** Canonical origin. Must match the host Vercel serves (www) and the Search Console property. */
   url: "https://www.bestseocompany.us",
-  email: "hello@bestseocompany.us",
+  email: "info@bestseocompany.us",
   /** WhatsApp number in international format, digits only (for example 15551234567). The WhatsApp button stays hidden while this is empty. */
   whatsapp: "918287782334",
   hours: "Mon to Fri, 9am to 6pm ET",

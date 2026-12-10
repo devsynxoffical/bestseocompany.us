@@ -776,3 +776,11 @@ Owner request: country and city pages for international markets, with the US kep
 - **Left out (no verified data):** the map pack before/after case study for /services/local-seo.
 - **Waiting on owner:** noindex for industry pages without proof, disavow, paid links, directory profiles, and the keywordkrusher subdomain returning 502.
 - **Checks:** build passes. Crawl: 150 pages, all 200, 0 broken links, 0 orphans. All 11 location uniqueness checks pass.
+
+## 10 Dec 2026: new contact email and footer message form (owner request)
+
+- Contact email is now info@bestseocompany.us everywhere: footer, contact page, contact dock, About page, Organization schema, llms.txt, the MCP server card, policy pages and form error messages.
+- Form submissions (contact, free audit, reports, newsletter) are now emailed to info@bestseocompany.us.
+- Footer: new "Send us a message" form on every page, next to the email address. It uses the same contact form and handler as /contact.
+- Owner action: create the info@bestseocompany.us mailbox in Hostinger Emails (noreply@ stays the sender). If the live server keeps its own config, set LEAD_EMAIL to info@bestseocompany.us in public_html/api/config.php.
+- Checks: build passes, no layout overflow at 390px or 1440px.

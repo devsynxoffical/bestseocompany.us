@@ -129,7 +129,7 @@ const contact = P("cover end", `
     <div class="on"><span>Step 2</span><b>Your plan</b><span>Keywords mapped to pages, with clear targets for traffic, calls and leads.</span></div>
     <div><span>Step 3</span><b>Growth</b><span>SEO, AEO and GEO work every month, with a plain-English report on results.</span></div>
   </div>
-  <div class="contact"><a href="https://www.bestseocompany.us/free-seo-audit">bestseocompany.us/free-seo-audit ↗</a><a href="mailto:hello@bestseocompany.us">hello@bestseocompany.us</a><span>Month to month after 90 days</span></div>`);
+  <div class="contact"><a href="https://www.bestseocompany.us/free-seo-audit">bestseocompany.us/free-seo-audit ↗</a><a href="mailto:info@bestseocompany.us">info@bestseocompany.us</a><span>Month to month after 90 days</span></div>`);
 
 const css = `
 @page{size:Letter;margin:0}

@@ -7,6 +7,7 @@ import { site } from "@/lib/content";
 import { LogoMark } from "@/components/ui/Logo";
 import { submitLead } from "@/lib/lead";
 import { PreferredSourceButton } from "@/components/ui/PreferredSource";
+import { ContactForm } from "@/components/pages/ContactForm";
 
 export type FooterLink = { href: string; label: string };
 export type FooterColumn = { title: string; links: FooterLink[]; more?: FooterLink };
@@ -177,6 +178,19 @@ export function Footer({ columns }: { columns: FooterColumn[] }) {
             </div>
           ))}
         </nav>
+      </div>
+
+      {/* Message form: every page can send a message straight to the inbox */}
+      <div className="wrap ft-rv" id="footer-contact" style={{ "--d": 5 } as CSSProperties}>
+        <div className="ft-msg">
+          <div className="ft-msg-copy">
+            <span className="ft-label">Send us a message</span>
+            <h2>Questions? Write to us.</h2>
+            <p>Fill in the form and it goes straight to our inbox. A strategist replies by email within one business day.</p>
+            <p className="ft-msg-mail">Or email <a href={`mailto:${site.email}`} className="ft-ul">{site.email}</a></p>
+          </div>
+          <div className="ft-msg-form"><ContactForm idp="ft" /></div>
+        </div>
       </div>
 
       {/* Newsletter card (3D tilt + rotating gradient border) */}

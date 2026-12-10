@@ -31,5 +31,5 @@
     { "name": "search_pages", "description": "Find pages on bestseocompany.us whose title or description matches a query." },
     { "name": "get_page", "description": "Return the Markdown version of one page on bestseocompany.us." }
   ],
-  "contact": { "email": "hello@bestseocompany.us", "url": "https://www.bestseocompany.us/contact" }
+  "contact": { "email": "info@bestseocompany.us", "url": "https://www.bestseocompany.us/contact" }
 }

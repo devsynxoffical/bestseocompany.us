@@ -6,7 +6,7 @@
 
 // Where form submissions are emailed (free audit, contact, report requests, newsletter).
 // Create this mailbox in Hostinger → Emails, or use any address you read.
-const LEAD_EMAIL = 'hello@bestseocompany.us';
+const LEAD_EMAIL = 'info@bestseocompany.us';
 
 // "From" address for those emails. Must be a mailbox on your domain or Hostinger may reject it.
 const LEAD_FROM = 'noreply@bestseocompany.us';

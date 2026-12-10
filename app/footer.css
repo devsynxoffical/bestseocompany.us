@@ -191,3 +191,13 @@ body:has(.lead-band, main .cta) .ft-cta{display:none}
 .ft-social a{display:inline-flex;align-items:center;gap:7px;padding:7px 12px 7px 9px;border:1px solid currentColor;border-radius:999px;font-size:13px;font-weight:600;text-decoration:none;color:inherit;opacity:.85;transition:opacity .2s,transform .2s}
 .ft-social a:hover{opacity:1;transform:translateY(-1px)}
 .ft-social a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+/* Footer message form */
+.ft-msg{display:grid;gap:28px;padding:clamp(24px,4vw,44px);margin-bottom:28px;border-radius:28px;background:color-mix(in srgb,var(--ffg) 6%,transparent);border:1px solid color-mix(in srgb,var(--ffg) 14%,transparent)}
+@media(min-width:960px){.ft-msg{grid-template-columns:1fr 1.25fr;align-items:start;gap:48px}}
+.ft-msg-copy{display:grid;gap:12px;align-content:start}
+.ft-msg-copy h2{font-size:clamp(30px,3.6vw,48px);letter-spacing:-.045em;line-height:1;color:var(--ffg)}
+.ft-msg-copy p{color:var(--fmut);max-width:44ch}
+.ft-msg-mail a{color:var(--ffg);font-weight:600}
+.ft-msg-form{background:var(--white);color:var(--ink);border-radius:22px;padding:clamp(18px,3vw,28px)}
+.ft-msg-form .rform{max-width:none}
+.ft-msg-form .lead-note{color:var(--ink)}
