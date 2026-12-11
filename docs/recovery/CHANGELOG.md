@@ -799,3 +799,15 @@ Owner request: country and city pages for international markets, with the US kep
 - New hero: picks panel (6 picks linking to their sections), stats strip (12 tools, 8 free, 9 jobs), second call to action to the free SEO audit tool. Built as an optional `hero` on the guide template so other guides can use it.
 - New content: "12 best SEO tools at a glance" table and a numbered section for each tool with best for, cost and watch out. Results section from the 28-day and education website case studies. 8 FAQs (added beginners and ranking tool questions). Plain-text tool URL turned into links.
 - Checks: build passes, 0 dashes, all anchors and internal links return 200, no horizontal scroll at 390px.
+
+## 11 Dec 2026: images and lead blocks on every guide and blog post (owner request)
+- All 15 guides and 19 blog posts now carry two lead blocks:
+  - Mid-article "Rather have us do this for you?": three relevant services picked from the article topic, a free consultation button, pricing link and a real Search Console proof image from the 28-day case study.
+  - End of article "Talk to an SEO strategist": the site contact form (sends the same generate_lead event), email link and three plain facts (free 40-point audit on request, prices from $1,500, monthly report).
+- Tool logos next to any heading that names a tool. Real marks from the Simple Icons set for Search Console, Google Analytics, PageSpeed Insights, Lighthouse, Keyword Planner (Google Ads), Google, Semrush, Perplexity and Yoast. Neutral monograms for Bing Webmaster Tools, Screaming Frog, Ahrefs, Moz and our own tools (no published icon).
+- Real screenshots only, no generated images:
+  - best-seo-tools: Search Console report (case study 14), our SEO audit tool run on www.gov.uk, our SERP snippet preview checking the guide's own title and description.
+  - track-seo-rankings: Search Console Performance report (case study 01). Updated date set to 11 Dec.
+- best-seo-tools meta description shortened to 130 characters after our snippet tool showed the previous one at about 934 px, over the 920 px limit.
+- Bug fix: the audit tool API returned "30–60" and "120–160" with en dashes; now "30 to 60" and "120 to 160".
+- Checks: build passes, crawl 150 pages all 200, 0 broken links, 0 dashes, no horizontal scroll at 390 px.

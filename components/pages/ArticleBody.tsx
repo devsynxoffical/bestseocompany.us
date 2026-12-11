@@ -4,11 +4,25 @@ import type { GuideSection } from "@/lib/pages/types";
 import { TocSpy } from "./TocSpy";
 import { Reveal } from "@/components/ui/Reveal";
 import { PreferredSourceCallout } from "@/components/ui/PreferredSource";
+import { logoForHeading } from "@/lib/tool-logos";
+import type { ReactNode } from "react";
+import { Fragment } from "react";
 
 export const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 /** Two-column article layout: sticky table of contents + takeaways, sections, tables and code. */
-export function ArticleBody({ takeaways, sections, followCta = true }: { takeaways: string[]; sections: GuideSection[]; followCta?: boolean }) {
+function HeadingLogo({ heading }: { heading: string }) {
+  const l = logoForHeading(heading);
+  if (!l) return null;
+  return l.src ? (
+    <span className="g-logo"><img src={l.src} alt="" width={28} height={28} loading="lazy" /></span>
+  ) : (
+    <span className="g-logo g-logo--mono" aria-hidden="true">{l.mono}</span>
+  );
+}
+
+export function ArticleBody({ takeaways, sections, followCta = true, midSlot, endSlot, logos = false }: { takeaways: string[]; sections: GuideSection[]; followCta?: boolean; midSlot?: ReactNode; endSlot?: ReactNode; logos?: boolean }) {
+  const mid = Math.max(1, Math.floor(sections.length / 2));
   const toc = sections.map((s) => ({ id: anchor(s.heading), label: s.heading }));
   return (
     <div className="wrap g-body">
@@ -25,9 +39,11 @@ export function ArticleBody({ takeaways, sections, followCta = true }: { takeawa
           <b>Key takeaways</b>
           <ul>{takeaways.map((t) => <li key={t}>{t}</li>)}</ul>
         </Reveal>
-        {sections.map((s) => (
-          <section key={s.heading} id={anchor(s.heading)} className="g-sec">
-            <h2>{s.heading}</h2>
+        {sections.map((s, si) => (
+          <Fragment key={s.heading}>
+          {midSlot && si === mid && midSlot}
+          <section id={anchor(s.heading)} className="g-sec">
+            <h2>{logos && <HeadingLogo heading={s.heading} />}{s.heading}</h2>
             {s.paragraphs.map((t, i) =>
               t.trim().startsWith("{") || t.includes('"@context"') ? (
                 <pre key={i} className="g-code"><code>{t}</code></pre>
@@ -44,8 +60,20 @@ export function ArticleBody({ takeaways, sections, followCta = true }: { takeawa
                 </table>
               </div>
             )}
+            {s.figure && (
+              <figure className="g-fig">
+                {s.figure.href ? (
+                  <Link href={s.figure.href}><img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" /></Link>
+                ) : (
+                  <img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+                )}
+                <figcaption>{rich(s.figure.caption)}</figcaption>
+              </figure>
+            )}
           </section>
+          </Fragment>
         ))}
+        {endSlot}
         {followCta && <PreferredSourceCallout />}
       </article>
     </div>

@@ -8,6 +8,7 @@ import { site } from "@/lib/content";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { Breadcrumbs } from "@/components/pages/Breadcrumbs";
 import { ArticleBody } from "@/components/pages/ArticleBody";
+import { ServicePromo, InlineContact } from "@/components/pages/GuideLead";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
@@ -74,7 +75,7 @@ export default async function BlogPostView({ params }: Params) {
           </Reveal>
         </div>
       </header>
-      <ArticleBody takeaways={p.keyTakeaways} sections={p.sections} />
+      <ArticleBody logos takeaways={p.keyTakeaways} sections={p.sections} midSlot={<ServicePromo topic={`${p.slug} ${p.primaryKeyword} ${p.tags.join(" ")}`} />} endSlot={<InlineContact />} />
       <FaqAccordion faqs={p.faqs} heading="Questions about this post." />
       <RelatedLinks heading="Read next" items={[...related, ...latest]} />
       <LeadBand heading="Want an expert to look at your site?" copy="Send your website and we'll audit it for free, then tell you what to fix first." />

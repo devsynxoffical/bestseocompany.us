@@ -26,6 +26,14 @@ export const guides3: GuidePage[] = [
           "Average position is the mean of your topmost position each time your site appeared in results. A query where you showed at position 3 once and position 15 once averages out to 9, which matches neither real result. Position is also only recorded when an impression happens, so a page that drops off page one may show fewer impressions rather than a worse average. Read position together with impressions and clicks before you draw conclusions.",
           "Use filters to make the data useful. Filter by country to isolate US traffic, by device to compare mobile and desktop, and by page to check a single URL's queries. The compare mode lets you set two date ranges side by side, which is the quickest way to see whether a site update or algorithm change moved your positions.",
         ],
+        figure: {
+          src: "/gsc/01-education-website-6-months.webp",
+          width: 1400,
+          height: 760,
+          alt: "Google Search Console Performance report with clicks, impressions, CTR and average position turned on: 42.1K clicks, 240K impressions, 17.6% CTR, position 7.5",
+          caption: "The Performance report with all four metrics turned on, from our [education website case study](/results/education-website-6-months): 42.1K clicks at an average position of 7.5 over 6 months.",
+          href: "/results/education-website-6-months",
+        },
         bullets: [
           "Queries with high impressions and an average position of 8 to 20 are usually your best quick-win targets.",
           "A falling average position with rising impressions often means you started ranking for new, broader terms.",

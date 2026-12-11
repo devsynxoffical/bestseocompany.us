@@ -37,7 +37,7 @@ const BEST_TOOLS_REST: GuideSection[] = (guides2.find((g) => g.slug === "best-se
 export const guideUpgrades: Record<string, Upgrade> = {
   "track-seo-rankings": {
     metaDescription: "How to track SEO rankings step by step: Search Console, rank trackers, local grids and AI answers, plus a monthly report template that ties ranks to leads.",
-    updated: "2026-11-30",
+    updated: "2026-12-11",
     before: [
       {
         heading: "Who this guide is for",
@@ -95,7 +95,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
   "best-seo-tools": {
     title: "Best SEO Tool in 2026: 12 Free and Paid Tools Compared",
     question: "What is the best SEO tool in 2026?",
-    metaDescription: "Looking for the best SEO tool? We compare 12 free and paid SEO tools by job, from Google Search Console to Semrush, Ahrefs and Screaming Frog.",
+    metaDescription: "The best SEO tool for each job: 12 free and paid tools compared, from Google Search Console to Semrush, Ahrefs and Screaming Frog.",
     answer:
       "There is no single best SEO tool for every job. Google Search Console is the best free SEO tool because it shows real Google data for your own site. Add Google Analytics 4 for conversions, Screaming Frog for technical audits, and one paid suite such as Semrush or Ahrefs for keyword and backlink research.",
     keyTakeaways: [
@@ -129,6 +129,14 @@ export const guideUpgrades: Record<string, Upgrade> = {
         paragraphs: [
           "Small business owners, marketers and in-house teams choosing SEO software for the first time or trimming an expensive stack. If you want to try something right now, start with our [free SEO tools](/tools/free-seo-tools): an instant page audit, a [SERP snippet preview tool](/tools/serp-snippet-preview) and free reports on backlinks, traffic and rankings.",
         ],
+        figure: {
+          src: "/guides/serp-snippet-preview.webp",
+          width: 1400,
+          height: 499,
+          alt: "SERP snippet preview tool showing how the title and description of this guide appear in Google, with pixel width checks",
+          caption: "Our [SERP snippet preview tool](/tools/serp-snippet-preview) checking this guide's own title and description: both fit within Google's pixel limits.",
+          href: "/tools/serp-snippet-preview",
+        },
       },
       {
         heading: "The 12 best SEO tools at a glance",
@@ -169,6 +177,14 @@ export const guideUpgrades: Record<string, Upgrade> = {
           "Search Console shows which searches bring impressions and clicks, the average position of each query and page, which pages are indexed, and what problems Google found. You can inspect single URLs, request indexing and submit sitemaps. If you only use one SEO tool, use this one.",
           "We use it on every client site and for our own reporting, because it is Google's own data and not an estimate. Its main limit is that it only covers your site, so it cannot show competitors.",
         ],
+        figure: {
+          src: "/gsc/14-client-site-28-days.webp",
+          width: 1400,
+          height: 579,
+          alt: "Google Search Console performance report showing 4.86K clicks, 32.2K impressions, 15.1% CTR and average position 7.5 over 28 days",
+          caption: "A real Search Console performance report from one of our [published case studies](/results/client-website-28-days-15-percent-ctr): 4.86K clicks and 32.2K impressions in 28 days.",
+          href: "/results/client-website-28-days-15-percent-ctr",
+        },
         bullets: [
           "Best for: real rankings, clicks, indexing and crawl errors.",
           "Cost: free.",
@@ -290,6 +306,14 @@ export const guideUpgrades: Record<string, Upgrade> = {
         paragraphs: [
           "Our [free SEO audit tool](/tools/seo-audit-tool) checks any URL in your browser in seconds: title and description length, headings, canonical, noindex, structured data, image alt text and other on-page basics. No account is needed. To see where you rank, use our [free SEO ranking tool](/tools/seo-rank-checker); for links, use the [free backlink checker](/tools/backlink-checker).",
         ],
+        figure: {
+          src: "/guides/seo-audit-tool.webp",
+          width: 1400,
+          height: 659,
+          alt: "Best SEO Company free SEO audit tool showing a score of 88 out of 100 with 20 checks for www.gov.uk",
+          caption: "Our [free SEO audit tool](/tools/seo-audit-tool) run on www.gov.uk on 11 December 2026: a score of 88 across 20 checks, with each pass and fix explained.",
+          href: "/tools/seo-audit-tool",
+        },
         bullets: [
           "Best for: a fast check of one page before or after an edit.",
           "Cost: free, no account.",

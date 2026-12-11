@@ -10,6 +10,7 @@ import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { ArticleBody } from "@/components/pages/ArticleBody";
+import { ServicePromo, InlineContact } from "@/components/pages/GuideLead";
 import { Reveal } from "@/components/ui/Reveal";
 import { MagneticLink } from "@/components/ui/MagneticLink";
 import { SplitText } from "@/components/ui/SplitText";
@@ -110,7 +111,7 @@ export default async function GuidePageView({ params }: Params) {
         </div>
       </header>
 
-      <ArticleBody takeaways={p.keyTakeaways} sections={p.sections} />
+      <ArticleBody logos takeaways={p.keyTakeaways} sections={p.sections} midSlot={<ServicePromo topic={`${p.slug} ${p.primaryKeyword} ${p.category}`} />} endSlot={<InlineContact />} />
 
       <FaqAccordion faqs={p.faqs} heading="Follow-up questions." />
       <RelatedLinks heading="Read next" items={related} />

@@ -142,12 +142,12 @@ function auditHtml(string $html, string $pageUrl): array {
     $title = $titleNode ? $text($titleNode) : '';
     $checks[] = c('title', 'Content', 'Title tag', !$title ? 'fail' : ((len($title) < 25 || len($title) > 65) ? 'warn' : 'pass'),
         $title ? len($title) . ' characters' : 'Missing',
-        $title ? "\"$title\". Aim for roughly 30–60 characters so it isn't cut off in results." : 'Add a unique title that names the page topic and your brand.');
+        $title ? "\"$title\". Aim for roughly 30 to 60 characters so it isn't cut off in results." : 'Add a unique title that names the page topic and your brand.');
 
     $desc = $meta('name', 'description');
     $checks[] = c('description', 'Content', 'Meta description', !$desc ? 'fail' : ((len($desc) < 70 || len($desc) > 165) ? 'warn' : 'pass'),
         $desc ? len($desc) . ' characters' : 'Missing',
-        $desc ? '"' . mb_substr($desc, 0, 180) . '". Aim for about 120–160 characters that sell the click.' : 'Write a short summary that tells searchers why to click. Google may still rewrite it.');
+        $desc ? '"' . mb_substr($desc, 0, 180) . '". Aim for about 120 to 160 characters that sell the click.' : 'Write a short summary that tells searchers why to click. Google may still rewrite it.');
 
     $h1s = array_values(array_filter(array_map($text, iterator_to_array($xp->query('//body//h1')))));
     $n1 = count($h1s);

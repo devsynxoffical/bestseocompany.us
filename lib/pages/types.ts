@@ -108,6 +108,8 @@ export type GuideSection = {
   paragraphs: string[];
   bullets?: string[];
   table?: { head: string[]; rows: string[][] };
+  /** A real screenshot shown under the section text (never generated images). */
+  figure?: { src: string; alt: string; width: number; height: number; caption: string; href?: string };
 };
 
 /** /guides/[slug] — question-led articles written for search and answer engines. */
