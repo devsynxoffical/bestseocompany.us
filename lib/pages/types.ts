@@ -128,6 +128,15 @@ export type GuidePage = {
   updated?: string;
   /** ISO publish date (defaults to 2026-11-18). */
   published?: string;
+  /** Optional richer hero: a picks panel beside the H1 and a short stats strip. */
+  hero?: GuideHero;
+};
+
+export type GuideHero = {
+  picksHeading: string;
+  picks: { label: string; name: string; note: string; href?: string }[];
+  stats?: { value: string; label: string }[];
+  secondaryCta?: { href: string; label: string };
 };
 
 /** /blog/[slug] — timely, practical posts (different topics from the evergreen guides). */

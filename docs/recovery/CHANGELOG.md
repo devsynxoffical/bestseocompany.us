@@ -790,3 +790,12 @@ Owner request: country and city pages for international markets, with the US kep
 - GA4 measurement ID G-1C5NFTENX8 (property 568942912) is now built into every page. Before this, the tag only loaded when the ID was set as a build setting, so the Hostinger builds sent no analytics.
 - The existing events keep working: generate_lead on every form (contact, footer form, free audit, reports, newsletter) and contact_click for WhatsApp, email and the message button.
 - Owner action: in GA4, mark generate_lead as a key event so form leads count as conversions.
+
+## 11 Dec 2026: best SEO tool guide rebuilt (owner request)
+- Page: /guides/best-seo-tools (main keyword "best seo tool"). Edited on the owner's request, inside the 7-day window.
+- Why: Search Console, 11 Nov to 8 Dec, shows 158,303 impressions at average position 9.6 for "best seo tool" and 0 clicks. The old title and snippet did not match list intent.
+- Title: "Best SEO Tool: Free and Paid Picks by Use Case" to "Best SEO Tool in 2026: 12 Free and Paid Tools Compared".
+- Description rewritten (142 characters). H1 now "What is the best SEO tool in 2026?".
+- New hero: picks panel (6 picks linking to their sections), stats strip (12 tools, 8 free, 9 jobs), second call to action to the free SEO audit tool. Built as an optional `hero` on the guide template so other guides can use it.
+- New content: "12 best SEO tools at a glance" table and a numbered section for each tool with best for, cost and watch out. Results section from the 28-day and education website case studies. 8 FAQs (added beginners and ranking tool questions). Plain-text tool URL turned into links.
+- Checks: build passes, 0 dashes, all anchors and internal links return 200, no horizontal scroll at 390px.

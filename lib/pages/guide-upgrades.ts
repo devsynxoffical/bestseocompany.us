@@ -1,4 +1,5 @@
-import type { FAQ, GuidePage, GuideSection } from "./types";
+import type { FAQ, GuideHero, GuidePage, GuideSection } from "./types";
+import { guides2 } from "./guides-2";
 
 /**
  * Page-standard upgrades for existing guides (30 Nov 2026). Each entry overrides metadata,
@@ -9,6 +10,12 @@ type Upgrade = {
   title?: string;
   question?: string;
   metaDescription?: string;
+  answer?: string;
+  keyTakeaways?: string[];
+  readMinutes?: number;
+  hero?: GuideHero;
+  /** Replaces the base guide's sections instead of wrapping them. */
+  sections?: GuideSection[];
   updated: string;
   before?: GuideSection[];
   after?: GuideSection[];
@@ -22,6 +29,10 @@ const PRICING: GuideSection = {
     "Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our [pricing page](/pricing) or see what each includes in our [SEO packages](/services/seo-packages).",
   ],
 };
+
+/** Sections kept from the original best-seo-tools guide, placed after the numbered list. */
+const KEEP = ["Comparison by use case", "A simple tool stack for most businesses", "Tools for AI search visibility"];
+const BEST_TOOLS_REST: GuideSection[] = (guides2.find((g) => g.slug === "best-seo-tools")?.sections ?? []).filter((x) => KEEP.includes(x.heading));
 
 export const guideUpgrades: Record<string, Upgrade> = {
   "track-seo-rankings": {
@@ -82,9 +93,36 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "best-seo-tools": {
-    title: "Best SEO Tool: Free and Paid Picks by Use Case",
-    metaDescription: "The best SEO tool for each job: Search Console, GA4, Screaming Frog, Semrush, Ahrefs and Moz compared, plus a free tool stack for small businesses.",
-    updated: "2026-11-30",
+    title: "Best SEO Tool in 2026: 12 Free and Paid Tools Compared",
+    question: "What is the best SEO tool in 2026?",
+    metaDescription: "Looking for the best SEO tool? We compare 12 free and paid SEO tools by job, from Google Search Console to Semrush, Ahrefs and Screaming Frog.",
+    answer:
+      "There is no single best SEO tool for every job. Google Search Console is the best free SEO tool because it shows real Google data for your own site. Add Google Analytics 4 for conversions, Screaming Frog for technical audits, and one paid suite such as Semrush or Ahrefs for keyword and backlink research.",
+    keyTakeaways: [
+      "Google Search Console is the best free SEO tool and the one to set up first.",
+      "8 of the 12 tools in this guide are free to use.",
+      "Semrush and Ahrefs lead for keyword, competitor and backlink research.",
+      "Pick one tool per job and keep only the ones your team opens every week.",
+    ],
+    readMinutes: 12,
+    updated: "2026-12-11",
+    hero: {
+      picksHeading: "Our picks at a glance",
+      picks: [
+        { label: "Best free SEO tool", name: "Google Search Console", note: "Real Google clicks, rankings and indexing for your site.", href: "#1-google-search-console-best-free-seo-tool" },
+        { label: "Best all-in-one suite", name: "Semrush", note: "Keywords, competitors, audits and rank tracking in one place.", href: "#8-semrush-best-all-in-one-seo-suite" },
+        { label: "Best for backlinks", name: "Ahrefs", note: "Deep link index and strong content research.", href: "#9-ahrefs-best-for-backlink-research" },
+        { label: "Best technical crawler", name: "Screaming Frog SEO Spider", note: "Finds broken links, redirects and duplicate titles.", href: "#6-screaming-frog-seo-spider-best-seo-crawler" },
+        { label: "Best for local SEO", name: "Google Business Profile", note: "Your listing in Maps and the local pack.", href: "#5-google-business-profile-best-for-local-seo" },
+        { label: "Free instant check", name: "Our SEO audit tool", note: "Audit any page in your browser, no account.", href: "/tools/seo-audit-tool" },
+      ],
+      stats: [
+        { value: "12", label: "SEO tools compared" },
+        { value: "8", label: "free to use" },
+        { value: "9", label: "jobs matched to a tool" },
+      ],
+      secondaryCta: { href: "/tools/seo-audit-tool", label: "Try our free SEO audit tool" },
+    },
     before: [
       {
         heading: "Who this guide is for",
@@ -92,6 +130,175 @@ export const guideUpgrades: Record<string, Upgrade> = {
           "Small business owners, marketers and in-house teams choosing SEO software for the first time or trimming an expensive stack. If you want to try something right now, start with our [free SEO tools](/tools/free-seo-tools): an instant page audit, a [SERP snippet preview tool](/tools/serp-snippet-preview) and free reports on backlinks, traffic and rankings.",
         ],
       },
+      {
+        heading: "The 12 best SEO tools at a glance",
+        paragraphs: [
+          "Each tool below is the best pick for one job, not for every job. Costs change often, so check each vendor's own pricing page before you buy.",
+        ],
+        table: {
+          head: ["Tool", "Best for", "Cost"],
+          rows: [
+            ["1. Google Search Console", "Your real Google rankings, clicks and indexing", "Free"],
+            ["2. Google Analytics 4", "Leads and sales from organic search", "Free"],
+            ["3. Bing Webmaster Tools", "Bing visibility and site scans", "Free"],
+            ["4. PageSpeed Insights", "Page speed and Core Web Vitals", "Free"],
+            ["5. Google Business Profile", "Local SEO and Maps", "Free"],
+            ["6. Screaming Frog SEO Spider", "Technical crawls and audits", "Free up to 500 URLs, paid licence above"],
+            ["7. Rich Results Test", "Checking schema markup", "Free"],
+            ["8. Semrush", "All-in-one research, audits and rank tracking", "Paid, limited free account"],
+            ["9. Ahrefs", "Backlink and content research", "Paid, free Webmaster Tools for your own site"],
+            ["10. Moz Pro", "Beginner friendly research and Domain Authority", "Paid, some free tools"],
+            ["11. Google Keyword Planner", "Keyword ideas from Google Ads data", "Free with a Google Ads account"],
+            ["12. Our free SEO audit tool", "A quick on-page check of any URL", "Free, no account"],
+          ],
+        },
+      },
+    ],
+    sections: [
+      {
+        heading: "Pick tools by job, not by brand",
+        paragraphs: [
+          "SEO covers several different jobs, and no single tool does all of them well. Some tools show your own site's data from the search engine. Others crawl your site like a bot, and others estimate data about the wider web and your competitors.",
+          "The right setup depends on what you need to answer. A local business may only need Search Console, Analytics and its Google Business Profile. An agency or an ecommerce team will likely add a crawler and a paid research suite.",
+          "Start with the free tools. They use real data from search engines, which estimates from third-party tools cannot fully replace. Add paid tools when you have a clear question the free ones cannot answer.",
+        ],
+      },
+      {
+        heading: "1. Google Search Console: best free SEO tool",
+        paragraphs: [
+          "Search Console shows which searches bring impressions and clicks, the average position of each query and page, which pages are indexed, and what problems Google found. You can inspect single URLs, request indexing and submit sitemaps. If you only use one SEO tool, use this one.",
+          "We use it on every client site and for our own reporting, because it is Google's own data and not an estimate. Its main limit is that it only covers your site, so it cannot show competitors.",
+        ],
+        bullets: [
+          "Best for: real rankings, clicks, indexing and crawl errors.",
+          "Cost: free.",
+          "Watch out: data is about 2 to 3 days behind and covers only sites you verify.",
+        ],
+      },
+      {
+        heading: "2. Google Analytics 4: best for SEO conversions",
+        paragraphs: [
+          "Analytics 4 tracks what visitors do after they arrive. Filter by the Organic Search channel to see which landing pages lead to calls, form fills or purchases. Mark the actions that matter as key events so every report ties traffic to leads.",
+        ],
+        bullets: [
+          "Best for: proving which organic pages bring leads and sales.",
+          "Cost: free.",
+          "Watch out: set up key events first, or the reports show only traffic.",
+        ],
+      },
+      {
+        heading: "3. Bing Webmaster Tools: best for Bing and AI search",
+        paragraphs: [
+          "Bing Webmaster Tools gives the same kind of site data for Bing: queries, clicks, indexing and a built-in site scan. It matters more than its search share suggests because some AI assistants draw on Bing's index. It also supports IndexNow, so new pages can be found faster.",
+        ],
+        bullets: [
+          "Best for: Bing performance, IndexNow and a free site scan.",
+          "Cost: free.",
+          "Watch out: you can import your sites from Search Console to save setup time.",
+        ],
+      },
+      {
+        heading: "4. PageSpeed Insights: best for page speed",
+        paragraphs: [
+          "PageSpeed Insights tests a page's loading performance and Core Web Vitals, using lab data and real-user field data where Google has enough of it. Use it on your home page and main money pages after every design change.",
+        ],
+        bullets: [
+          "Best for: Core Web Vitals and speed fixes on single pages.",
+          "Cost: free.",
+          "Watch out: lab scores move between runs; trust the field data when it is shown.",
+        ],
+      },
+      {
+        heading: "5. Google Business Profile: best for local SEO",
+        paragraphs: [
+          "Google Business Profile manages how a local business appears in Maps and the local pack, including categories, services, hours, photos and reviews. Its performance report shows searches, calls, website clicks and direction requests. For a local business this is often worth more than any paid tool. See our [Google Business Profile optimization service](/services/google-business-profile-seo) if you want help.",
+        ],
+        bullets: [
+          "Best for: local pack and Maps visibility.",
+          "Cost: free.",
+          "Watch out: map rankings change with the searcher's location, so use a grid tracker to measure them.",
+        ],
+      },
+      {
+        heading: "6. Screaming Frog SEO Spider: best SEO crawler",
+        paragraphs: [
+          "Screaming Frog crawls your site the way a search engine bot would. It finds broken links, redirect chains, missing or duplicate titles, thin pages, canonical issues and pages blocked from indexing, all in one crawl. Analytics shows a traffic drop; a crawl usually tells you why.",
+        ],
+        bullets: [
+          "Best for: full technical audits and site migrations.",
+          "Cost: free version up to 500 URLs, paid licence for larger sites and extra features.",
+          "Watch out: it is a desktop program, so large crawls need a capable computer.",
+        ],
+      },
+      {
+        heading: "7. Rich Results Test: best for schema markup",
+        paragraphs: [
+          "Google's Rich Results Test shows whether a page qualifies for rich results such as FAQs, products, reviews and breadcrumbs. Pair it with the Schema Markup Validator at schema.org, which checks general schema syntax. Run both whenever you add or change markup.",
+        ],
+        bullets: [
+          "Best for: testing structured data before and after release.",
+          "Cost: free.",
+          "Watch out: valid schema does not guarantee Google will show a rich result.",
+        ],
+      },
+      {
+        heading: "8. Semrush: best all-in-one SEO suite",
+        paragraphs: [
+          "Semrush is known for a broad toolkit: keyword research, competitor analysis, site audits, rank tracking, local listings and advertising research in one subscription. It suits teams that want one tool for most jobs and agencies that report on many sites.",
+        ],
+        bullets: [
+          "Best for: one subscription that covers most SEO jobs.",
+          "Cost: paid plans, with a limited free account.",
+          "Watch out: volumes and traffic figures are estimates; compare them, do not treat them as exact.",
+        ],
+      },
+      {
+        heading: "9. Ahrefs: best for backlink research",
+        paragraphs: [
+          "Ahrefs is known for its large backlink index and strong keyword and content research. It is a common choice for link building, competitor content gaps and finding pages that earn links. Ahrefs Webmaster Tools gives a free site audit and backlink data for sites you can verify.",
+        ],
+        bullets: [
+          "Best for: backlinks, content gaps and competitor research.",
+          "Cost: paid plans, with free Webmaster Tools for your own sites.",
+          "Watch out: like every suite, its keyword numbers are estimates.",
+        ],
+      },
+      {
+        heading: "10. Moz Pro: best for beginners",
+        paragraphs: [
+          "Moz Pro offers keyword research, rank tracking, site crawls and link data with an approachable interface. Its Domain Authority score is widely used to compare sites, though it is Moz's own metric and not used by Google. Moz also offers free tools such as the MozBar browser extension.",
+        ],
+        bullets: [
+          "Best for: teams new to SEO who want clear explanations.",
+          "Cost: paid plans, with some free tools.",
+          "Watch out: Domain Authority is a comparison score, not a ranking factor.",
+        ],
+      },
+      {
+        heading: "11. Google Keyword Planner: best free keyword tool",
+        paragraphs: [
+          "Keyword Planner sits inside Google Ads and suggests keywords with search volume ranges from Google's own advertising data. It is a good free starting point for keyword ideas, especially for local services. Pair it with the queries Search Console already shows for your site.",
+        ],
+        bullets: [
+          "Best for: free keyword ideas and rough volume ranges.",
+          "Cost: free with a Google Ads account.",
+          "Watch out: without active ad spend it shows broad ranges, not exact volumes.",
+        ],
+      },
+      {
+        heading: "12. Our free SEO audit tool: best quick page check",
+        paragraphs: [
+          "Our [free SEO audit tool](/tools/seo-audit-tool) checks any URL in your browser in seconds: title and description length, headings, canonical, noindex, structured data, image alt text and other on-page basics. No account is needed. To see where you rank, use our [free SEO ranking tool](/tools/seo-rank-checker); for links, use the [free backlink checker](/tools/backlink-checker).",
+        ],
+        bullets: [
+          "Best for: a fast check of one page before or after an edit.",
+          "Cost: free, no account.",
+          "Watch out: it checks one page at a time; use a crawler for the whole site.",
+        ],
+      },
+      ...BEST_TOOLS_REST,
+    ],
+    after: [
       {
         heading: "How to choose an SEO tool in 4 steps",
         paragraphs: ["Pick the job first, then the tool."],
@@ -102,8 +309,14 @@ export const guideUpgrades: Record<string, Upgrade> = {
           "4. Keep the tool only if your team opens it every week.",
         ],
       },
-    ],
-    after: [
+      {
+        heading: "Results from this tool stack",
+        paragraphs: [
+          "Tools only matter if the work they guide moves the numbers. Every case study we publish is measured in Google Search Console, the first tool on this list.",
+          "One client website earned 4.86K clicks from 32.2K Google impressions in 28 days, from 8 November to 5 December 2026, a 15.1% click-through rate at an average position of 7.5, according to its Google Search Console report. Read the [28-day case study](/results/client-website-28-days-15-percent-ctr).",
+          "An education website, a client project delivered by our partner agency, earned 42.1K clicks and 240K impressions over 6 months, April to October 2026, at a 17.6% click-through rate and an average position of 7.5. Read the [education website case study](/results/education-website-6-months) or see [all case studies](/results).",
+        ],
+      },
       {
         heading: "SEO tool compared with an SEO agency",
         paragraphs: [
@@ -113,16 +326,17 @@ export const guideUpgrades: Record<string, Upgrade> = {
       PRICING,
     ],
     faqs: [
+      { q: "What is the best SEO tool for beginners?", a: "Start with Google Search Console, because it is free and shows how Google sees your own site. If you want a paid suite, Moz Pro and Semrush both explain their data clearly and include guided site audits. Learn one tool well before adding another, and judge it by whether you act on what it shows." },
       { q: "Can I do SEO with only free tools?", a: "Yes, many businesses do. Google Search Console, Google Analytics 4, Bing Webmaster Tools, PageSpeed Insights and Google Business Profile cover the core data. Paid tools mainly add competitor research, keyword volume estimates and backlink data. Start free and pay only when a specific job needs it." },
       { q: "Is Semrush or Ahrefs better?", a: "Both are strong and overlap a lot. Ahrefs is often preferred for backlink research, while Semrush is often chosen for its broad toolkit, including local and advertising features. Run a trial of each on your own site and competitors, then pick the one your team will actually use every week." },
-      { q: "Are keyword volumes in SEO tools accurate?", a: "They are estimates built from each tool's own data, so they often differ between tools for the same keyword. Use them to compare keywords against each other rather than as exact numbers. Search Console shows real impressions for searches your site already appears for, which is the most reliable data you have." },
+      { q: "What is the best SEO ranking tool?", a: "For your own site, Google Search Console is the most accurate, because it averages your real positions across every search. For tracking chosen keywords daily, or watching competitors, use the rank tracker in a suite such as Semrush or Ahrefs. For a quick free check of a few keywords, try our free SEO ranking tool." },
       { q: "What is the best free SEO analysis tool?", a: "Google Search Console, because it uses Google's own data about your site: impressions, clicks, positions, indexing and errors. For a quick check of one page's titles, headings, schema and technical basics, use a page auditor such as our free SEO audit tool, which runs in your browser in seconds." },
+      { q: "Are keyword volumes in SEO tools accurate?", a: "They are estimates built from each tool's own data, so they often differ between tools for the same keyword. Use them to compare keywords against each other rather than as exact numbers. Search Console shows real impressions for searches your site already appears for, which is the most reliable data you have." },
       { q: "Do I need a crawler like Screaming Frog?", a: "For sites with more than a few dozen pages, yes. A crawler finds broken links, redirect chains, duplicate titles and pages blocked from indexing across the whole site at once. The free version handles up to 500 URLs, which covers most small business websites." },
       { q: "How much do paid SEO tools cost?", a: "Prices change often, so check each vendor's pricing page. As a rule, all-in-one suites cost more than single-purpose tools, and prices rise with the number of users, projects and keywords tracked. Many businesses spend less by combining free Google tools with one paid suite." },
     ],
-    related: ["/tools/free-seo-tools", "/tools/serp-snippet-preview", "/guides/seo-tools-for-aeo", "/guides/track-seo-rankings"],
+    related: ["/tools/seo-audit-tool", "/tools/free-seo-tools", "/guides/seo-tools-for-aeo", "/guides/track-seo-rankings"],
   },
-
   "what-is-link-building": {
     title: "SEO Link Building: What It Is and Tactics That Work",
     metaDescription: "SEO link building explained: what makes a quality backlink, white-hat tactics that earn links and the practices that break Google's spam policies.",
@@ -330,8 +544,12 @@ export function applyGuideUpgrades(list: GuidePage[]): GuidePage[] {
       title: u.title ?? g.title,
       question: u.question ?? g.question,
       metaDescription: u.metaDescription ?? g.metaDescription,
+      answer: u.answer ?? g.answer,
+      keyTakeaways: u.keyTakeaways ?? g.keyTakeaways,
+      readMinutes: u.readMinutes ?? g.readMinutes,
+      hero: u.hero ?? g.hero,
       updated: u.updated,
-      sections: [...(u.before ?? []), ...g.sections, ...(u.after ?? [])],
+      sections: [...(u.before ?? []), ...(u.sections ?? g.sections), ...(u.after ?? [])],
       faqs: u.faqs,
       related: u.related ?? g.related,
     };

@@ -13,6 +13,7 @@ import { ArticleBody } from "@/components/pages/ArticleBody";
 import { Reveal } from "@/components/ui/Reveal";
 import { MagneticLink } from "@/components/ui/MagneticLink";
 import { SplitText } from "@/components/ui/SplitText";
+import Link from "next/link";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -64,19 +65,48 @@ export default async function GuidePageView({ params }: Params) {
         ]}
       />
 
-      <header className="g-head">
+      <header className={p.hero ? "g-head g-head--hero" : "g-head"}>
         <div className="wrap">
           <Breadcrumbs items={crumbs} />
-          <div className="g-meta"><span className="g-cat">{p.category}</span><span>{p.readMinutes} min read</span><span>Updated <time dateTime={updated}>{fmt(updated)}</time></span></div>
-          <SplitText as="h1" parts={[p.question]} className="g-h1" />
-          <Reveal className="g-answer">
-            <span className="label">Short answer</span>
-            <p>{p.answer}</p>
-          </Reveal>
-          <div className="g-cta">
-            <MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink>
-            <span>Your top five fixes, sent within 48 hours.</span>
+          <div className={p.hero ? "g-hero-grid" : undefined}>
+            <div className="g-hero-main">
+              <div className="g-meta"><span className="g-cat">{p.category}</span><span>{p.readMinutes} min read</span><span>Updated <time dateTime={updated}>{fmt(updated)}</time></span></div>
+              <SplitText as="h1" parts={[p.question]} className="g-h1" />
+              <Reveal className="g-answer">
+                <span className="label">Short answer</span>
+                <p>{p.answer}</p>
+              </Reveal>
+              <div className="g-cta">
+                <MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink>
+                {p.hero?.secondaryCta ? (
+                  <Link href={p.hero.secondaryCta.href} className="g-cta-2">{p.hero.secondaryCta.label} <span aria-hidden="true">→</span></Link>
+                ) : (
+                  <span>Your top five fixes, sent within 48 hours.</span>
+                )}
+              </div>
+            </div>
+            {p.hero && (
+              <Reveal className="g-picks">
+                <span className="label">{p.hero.picksHeading}</span>
+                <ol>
+                  {p.hero.picks.map((k) => (
+                    <li key={k.name}>
+                      <small>{k.label}</small>
+                      {k.href ? <a href={k.href}><b>{k.name}</b></a> : <b>{k.name}</b>}
+                      <span>{k.note}</span>
+                    </li>
+                  ))}
+                </ol>
+              </Reveal>
+            )}
           </div>
+          {p.hero?.stats && (
+            <dl className="g-stats">
+              {p.hero.stats.map((x) => (
+                <div key={x.label}><dt>{x.value}</dt><dd>{x.label}</dd></div>
+              ))}
+            </dl>
+          )}
         </div>
       </header>
 

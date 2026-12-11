@@ -653,3 +653,28 @@ main{overflow-x:clip}
 .cdock-x{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;border-radius:50%;background:var(--line);font-size:22px;cursor:pointer}
 @media(max-width:1059px){.cdock{bottom:calc(82px + env(safe-area-inset-bottom,0px));right:12px}.cdock-toggle{width:50px;height:50px}}
 @media(prefers-reduced-motion:reduce){.cdock-btn{animation:none}}
+
+/* Guide hero with picks panel (e.g. best SEO tools) */
+.g-head--hero{background:linear-gradient(180deg,#F7FDF3 0%,#fff 100%);border-bottom:1.5px solid var(--line);padding-block:40px 36px}
+.g-head--hero .g-h1{font-size:clamp(38px,5.2vw,72px);max-width:16ch}
+.g-head--hero .g-answer{background:#fff}
+.g-hero-grid{display:grid;gap:28px}
+@media(min-width:1040px){.g-hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr);gap:48px;align-items:start}}
+.g-hero-main{min-width:0}
+.g-cta-2{font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.g-cta-2:hover{color:var(--ink-2)}
+.g-picks{background:var(--ink);color:#fff;border-radius:var(--r);padding:24px 22px;margin-top:28px;box-shadow:8px 8px 0 var(--lime)}
+.g-picks .label{color:var(--lime)}
+.g-picks ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px;counter-reset:pk}
+.g-picks li{counter-increment:pk;display:grid;grid-template-columns:34px 1fr;column-gap:10px;padding:11px 0;border-top:1px solid rgba(255,255,255,.14)}
+.g-picks li:first-child{border-top:0}
+.g-picks li::before{content:counter(pk,decimal-leading-zero);grid-row:1/4;font-family:var(--font-mono);font-size:13px;color:var(--lime);padding-top:2px}
+.g-picks small{font-family:var(--font-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#BDBDB7}
+.g-picks b{font-size:18px;line-height:1.25}
+.g-picks a{color:#fff;text-decoration:none}
+.g-picks a:hover b{text-decoration:underline;text-underline-offset:3px}
+.g-picks li span{font-size:14px;color:#D9D9D4;line-height:1.4}
+.g-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:30px 0 0;max-width:780px}
+.g-stats div{border:1.5px solid var(--ink);border-radius:18px;padding:14px 16px;background:#fff}
+.g-stats dt{font-family:var(--font-display);font-size:clamp(28px,3.4vw,40px);font-weight:700;letter-spacing:-.04em;line-height:1}
+.g-stats dd{margin:6px 0 0;font-size:13px;color:var(--ink-2)}

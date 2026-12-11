@@ -328,7 +328,7 @@ export const guides2: GuidePage[] = [
         heading: "A simple tool stack for most businesses",
         paragraphs: [
           "Most small and mid-sized businesses can do a lot with a lean stack. Set up Search Console, Analytics 4 and Bing Webmaster Tools on day one. Claim and complete your Google Business Profile if you serve a local area.",
-          "For a quick health check, run your site through our free SEO audit tool at /tools/seo-audit-tool. It flags common technical and on-page issues in your browser. For a deeper review, request our free 40-point audit and a strategist will look at your site by hand.",
+          "For a quick health check, run your site through our [free SEO audit tool](/tools/seo-audit-tool). It flags common technical and on-page issues in your browser. For a deeper review, request our [free 40-point SEO audit](/free-seo-audit) and a strategist will look at your site by hand.",
           "Add a crawler and a paid suite when you start publishing content regularly or competing on harder keywords. Tools only help if someone reviews the data and acts on it, so budget time for analysis as well as subscriptions.",
         ],
       },
