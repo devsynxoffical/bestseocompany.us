@@ -92,6 +92,22 @@ Private blog networks, or PBNs, are groups of sites built or bought to link to a
 
 Excessive link exchanges, such as "link to me and I'll link to you" arrangements at scale, also count as spam. So do automated links from comment spam, forum profiles and low-quality directories, and large-scale guest posting with keyword-rich anchor text. Google may ignore these links or take manual action against the site, and recovery can take a long time.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Link building** Relevant, white-hat links that build trust with Google.](https://www.bestseocompany.us/services/link-building)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Using rel="sponsored", rel="nofollow" and rel="ugc"
 
 Google supports link attributes that tell it how to treat a link. Use rel="sponsored" for links that are ads, sponsorships or other paid placements. Use rel="ugc" for links inside user-generated content, such as comments and forum posts. Use rel="nofollow" when you do not want to vouch for a link and the other attributes do not fit.
@@ -148,6 +164,18 @@ Earned links come from sites that chose to cite you, so they last and carry trus
 ## What it costs to have us do it
 
 Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our [pricing page](https://www.bestseocompany.us/pricing) or see what each includes in our [SEO packages](https://www.bestseocompany.us/services/seo-packages).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

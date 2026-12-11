@@ -73,6 +73,22 @@ Attributes describe things like accessibility, payment options, online appointme
 | Website and booking links | Links work and point to the right page | Every quarter |
 | Service areas | Matches where you actually work | Twice a year |
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Google Business Profile optimization** Categories, services, photos and reviews set up to win calls.](https://www.bestseocompany.us/services/google-business-profile-seo)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Add photos, videos and posts that look real
 
 Photos help customers decide whether to call you. Upload your logo and cover photo, then add real images of your team, vehicles, storefront, finished work and workspace. Avoid stock images, because they tell customers nothing and Google can remove photos that do not represent the business.
@@ -100,6 +116,18 @@ Suspensions usually follow a guideline problem. If your profile is suspended, fi
 - Do not create separate profiles for each service you offer.
 - Merge or remove duplicate listings for the same location.
 - Keep the name, address and phone consistent with your website.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

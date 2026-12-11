@@ -73,6 +73,22 @@ Use staging to check SEO elements before launch. Compare titles, meta descriptio
 - Confirm internal links use the new final URLs.
 - Test redirects on staging if your setup allows it.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Launch day checklist
 
 Launch at a quiet time for your business, with developers available to fix issues. Remove any noindex tags and robots.txt blocks carried over from staging. This is one of the most common and damaging migration mistakes.
@@ -113,6 +129,18 @@ Content cuts are easy to miss. A cleaner design that removes text, FAQs or inter
 - Using 302 redirects where 301s are needed.
 - Dropping content or internal links from top pages.
 - Forgetting to move analytics and conversion tracking.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

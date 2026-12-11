@@ -8,7 +8,7 @@ url: https://www.bestseocompany.us/guides/track-seo-rankings
 - [Guides](https://www.bestseocompany.us/guides)
 - How to track SEO rankings
 
-Measurement 8 min read Updated Nov 30, 2026
+Measurement 8 min read Updated Dec 11, 2026
 
 # How to track SEO rankings
 
@@ -70,6 +70,10 @@ Use filters to make the data useful. Filter by country to isolate US traffic, by
 - A falling average position with rising impressions often means you started ranking for new, broader terms.
 - Search Console data is sampled and anonymized for rare queries, so totals will not match keyword-level sums.
 
+[Google Search Console Performance report with clicks, impressions, CTR and average position turned on: 42.1K clicks, 240K impressions, 17.6% CTR, position 7.5](https://www.bestseocompany.us/results/education-website-6-months)
+
+The Performance report with all four metrics turned on, from our [education website case study](https://www.bestseocompany.us/results/education-website-6-months): 42.1K clicks at an average position of 7.5 over 6 months.
+
 ## Use a rank tracker for fixed, repeatable checks
 
 A rank tracker checks a fixed list of keywords on a set schedule and records the exact position your page held at that moment. This gives you a clean history for the terms that matter most to the business, even when Search Console has little data for them. Most trackers also show which SERP features appeared, such as a map pack, People Also Ask or an AI Overview, and whether your page owned any of them.
@@ -93,6 +97,22 @@ Rankings differ between mobile and desktop because the layouts, features and som
 Location matters even for non-local keywords. A national query can return different results in different states, and city-level differences are common for service terms. Set your rank tracker to the cities or ZIP codes where your customers are, and avoid checking rankings by searching in your own browser.
 
 Your own searches are shaped by your location, history and signed-in state, so they rarely match what a customer sees. If you must check by hand, use a private window, sign out, and confirm the location setting. Treat manual checks as a sanity test and rely on tools for reporting.
+
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
 
 ## Track visibility in AI answers
 
@@ -148,6 +168,18 @@ Every client gets one plain-English report a month with rankings, clicks, calls 
 ## What it costs to have us do it
 
 Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our [pricing page](https://www.bestseocompany.us/pricing) or see what each includes in our [SEO packages](https://www.bestseocompany.us/services/seo-packages).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

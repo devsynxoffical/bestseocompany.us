@@ -69,6 +69,22 @@ Search Console's Core Web Vitals report groups similar URLs and shows which grou
 - Use Chrome DevTools Performance panel to find slow interactions on your own device.
 - Add the web-vitals JavaScript library if you want your own real-user data.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Common INP fixes
 
 Most INP problems trace back to JavaScript blocking the main thread. Third-party scripts such as chat widgets, tag managers, ad scripts and heatmap tools are frequent causes. Large single-page app bundles and heavy page builder themes are others.
@@ -97,6 +113,18 @@ If your site runs on WordPress or a page builder, check plugins first. Each plug
 - Fix the slowest lead-generating template first.
 - Remove or delay third-party scripts that are not essential.
 - Retest after each change so you know what helped.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

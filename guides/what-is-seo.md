@@ -98,6 +98,22 @@ The good news is that the foundations are the same. AI search systems still need
 
 In practice, that means writing direct answers near the top of a page, using clear headings that match real questions, adding accurate structured data and keeping facts about your business consistent across the web. It also means measuring visibility in AI answers alongside classic rankings, since a page can be cited without ranking first.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## How long SEO takes to work
 
 SEO is a medium-term investment. Technical fixes can show effects within weeks once pages are recrawled. New content and authority-building usually take several months to gain traction, and competitive national terms can take longer. Your timeline depends on your site's starting point, your competition and how consistently the work gets done.
@@ -138,6 +154,18 @@ A home services company, a client project delivered by our partner agency, earne
 ## What it costs to have us do it
 
 Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our [pricing page](https://www.bestseocompany.us/pricing) or see what each includes in our [SEO packages](https://www.bestseocompany.us/services/seo-packages).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

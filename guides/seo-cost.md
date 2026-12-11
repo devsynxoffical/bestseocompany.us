@@ -102,6 +102,22 @@ Be careful with any offer that promises page one or a number-one ranking. No one
 - Long contracts with no way out if results do not show up.
 - No access to your own Search Console, Analytics or Google Business Profile data.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**SEO packages** Clear monthly plans with published prices.](https://www.bestseocompany.us/services/seo-packages)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## How to judge SEO ROI
 
 SEO return comes from organic visitors who turn into leads, calls, bookings or sales. Rankings and traffic are useful signals, but they are not the goal. Set up tracking for the actions that matter to your business before you judge results.
@@ -137,6 +153,18 @@ Starter is $1,500 a month for single-location businesses. Growth is $3,500 a mon
 ## SEO cost compared with paid ads
 
 With ads you pay for every click, so cost rises with traffic. With SEO you pay for the work, and traffic from pages that rank costs nothing extra per click. SEO costs more up front relative to early results and less over time. See [SEO vs PPC](https://www.bestseocompany.us/guides/seo-vs-ppc) for the full comparison.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

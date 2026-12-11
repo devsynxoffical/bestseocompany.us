@@ -75,6 +75,22 @@ An agency is often the better fit for small and mid-sized businesses.
 - You want results reported on calls and leads without managing the work.
 - You serve local markets where Google Business Profile work matters most.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**SEO packages** Clear monthly plans with published prices.](https://www.bestseocompany.us/services/seo-packages)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## How to decide in 4 steps
 
 Use this quick test.
@@ -95,6 +111,18 @@ Our prices are published: Starter is $1,500 a month and Growth is $3,500 a month
 ## Agency results you can check
 
 Our case studies are real Google Search Console reports from client projects delivered by our partner agency. One SaaS analytics blog earned 11.5K clicks from 314K impressions between March and May 2022. See the [SaaS analytics blog case study](https://www.bestseocompany.us/results/saas-analytics-blog) and [all case studies](https://www.bestseocompany.us/results).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

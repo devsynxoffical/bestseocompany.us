@@ -72,6 +72,22 @@ Ask them to walk through a page on your own site. How would they restructure it?
 - How do you build the third-party mentions that AI tools draw on?
 - How will you report AI visibility alongside rankings and leads?
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Answer engine optimization** Get your business quoted in AI answers and featured snippets.](https://www.bestseocompany.us/services/answer-engine-optimization)
+- [**Generative engine optimization** Visibility in ChatGPT, Gemini, Perplexity and AI Overviews.](https://www.bestseocompany.us/services/generative-engine-optimization)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## How AI visibility should be measured
 
 AI answers change often. The same prompt can produce different answers on different days, in different locations and for different users. So AI visibility is best measured as a trend across a fixed set of prompts, not as a single snapshot.
@@ -109,6 +125,18 @@ We treat AEO and GEO as part of one SEO program. Every engagement starts with a 
 We track AI visibility with a defined prompt set, checked on a regular schedule, and report it alongside rankings, traffic and leads. We don't promise citations. We show you the trend, the sources that compete with you and the work we did to change it.
 
 AEO work is included in our Growth plan at $3,500 per month and available as a focus within custom Scale plans. Our free 40-point audit includes a basic AI readiness review, so you can see where you stand before you commit.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

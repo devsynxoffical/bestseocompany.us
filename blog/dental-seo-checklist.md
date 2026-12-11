@@ -55,6 +55,22 @@ Google needs a page that matches each search. Someone searching for dental impla
 - A visible phone number and booking button at the top of every page on mobile.
 - Dentist or LocalBusiness schema with the same name, address and phone as your profile.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Google Business Profile optimization** Categories, services, photos and reviews set up to win calls.](https://www.bestseocompany.us/services/google-business-profile-seo)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Reviews: 4 checks
 
 Reviews help you rank and help patients choose. In health care they also need extra care, because a reply can reveal that someone is a patient.
@@ -77,6 +93,18 @@ Without tracking you cannot tell which treatments search brings in, or which pag
 
 - Call tracking on your website and profile, connected to your booking system.
 - A monthly look at calls, online bookings and new patients by treatment.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

@@ -74,6 +74,22 @@ Price ranges vary widely by region and scope, so ask each provider for a written
 | Full-service agency | Businesses wanting SEO plus ads, web and social | One partner for many channels, coordinated strategy | SEO may be one service among many, risk of junior staffing |
 | Enterprise agency | Large brands, big sites, multiple markets | Scale, process, broad specialist bench | Higher fees, slower pace, long contracts, less senior time for smaller accounts |
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**SEO packages** Clear monthly plans with published prices.](https://www.bestseocompany.us/services/seo-packages)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Questions to ask before you hire
 
 A short list of direct questions will reveal more than any sales deck. Ask the same questions of every agency on your shortlist so you can compare answers side by side. Good agencies welcome these questions and answer them plainly.
@@ -117,6 +133,18 @@ Once you have two or three finalists, ask each one for a short written plan base
 Check references, read the contract carefully and confirm who your day-to-day contact will be. Then choose the agency whose plan, people and terms you trust most. The best agency for you is the one that does good work on your site, explains it clearly and keeps earning your business every month.
 
 You can start with our free 40-point audit or run our free live SEO audit tool to see where your site stands today.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

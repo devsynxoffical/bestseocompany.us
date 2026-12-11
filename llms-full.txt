@@ -1307,7 +1307,7 @@ If you want a starting list, run our free SEO audit tool or request our free 40-
 ---
 
 ## How to track SEO rankings
-URL: https://www.bestseocompany.us/guides/track-seo-rankings (updated 2026-11-30)
+URL: https://www.bestseocompany.us/guides/track-seo-rankings (updated 2026-12-11)
 
 **Short answer:** Track SEO rankings by combining Google Search Console's Performance report, which shows average position from real impressions, with a rank tracker that checks fixed keywords by device and location. Add map-pack grid tracking for local businesses and manual or tool-based checks of AI answers. Report trends monthly, tied to clicks and leads.
 

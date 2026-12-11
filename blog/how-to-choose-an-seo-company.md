@@ -54,6 +54,22 @@ Ask every company the same questions, in writing if you can, so you can compare 
 - What do you need from me: access, content, approvals?
 - How will we know if it is working, and by when?
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**SEO packages** Clear monthly plans with published prices.](https://www.bestseocompany.us/services/seo-packages)
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Answers that should worry you
 
 Some answers are reasons to keep looking, however good the sales call felt.
@@ -73,6 +89,18 @@ For context on typical costs, see our guide to [how much SEO costs](https://www.
 ## Start with an audit
 
 A good first step with any company is an audit of your current site. It shows how they think, what they find and what they would fix first, before you commit. Ours is free: request a [40-point SEO audit](https://www.bestseocompany.us/free-seo-audit) and you will get your top five fixes within 48 hours.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

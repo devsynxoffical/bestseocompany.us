@@ -75,6 +75,22 @@ Use BreadcrumbList on every page with a clear hierarchy, such as Home, Neighborh
 | FAQPage | Visible Q&A sections | mainEntity with Question and acceptedAnswer |
 | Event | Open houses | name, startDate, endDate, location, organizer |
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+- [**SEO consulting** A senior strategist to audit, plan and guide your team.](https://www.bestseocompany.us/services/seo-consultant)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Schema for listings, neighborhoods and open houses
 
 For a listing page, describe the property with the most specific residence type that fits. SingleFamilyResidence suits detached homes, Apartment suits a unit, and Residence is the general fallback. Add the address, geo coordinates, number of rooms and floor size as shown on the page.
@@ -116,6 +132,18 @@ Keep the markup honest and consistent. Your name, address and phone number shoul
 - Inconsistent business name, address or phone across schema and listings
 - Duplicate or conflicting blocks from a theme and a plugin at once
 - Expecting a special listing rich result that Google does not offer in the US
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

@@ -80,6 +80,22 @@ Show who is behind your content and why they know the subject. Use real examples
 - Show reviews, licenses, certifications and a real address where relevant.
 - Keep an About page and contact page that are complete and current.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Earn links, build local signals and improve page experience
 
 Links from relevant, trusted sites still help pages rank. Focus on earning them with useful resources, original data, partnerships, local sponsorships and press coverage. Avoid buying links in bulk, which can lead to penalties and wasted budget.
@@ -120,6 +136,18 @@ Track progress so you know which changes work. In Search Console, watch impressi
 Keep a simple log of changes with dates. When rankings or traffic move, you can match the change to what you did. Review results monthly and plan the next set of tasks each quarter.
 
 If you want a starting list, run our free SEO audit tool or request our free 40-point audit. Both give you specific issues to fix, sorted so you know where to begin.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

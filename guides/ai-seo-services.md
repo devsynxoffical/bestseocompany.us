@@ -66,6 +66,22 @@ The table below lists the AI SEO services you are most likely to see in proposal
 | AI visibility tracking | Checking a defined prompt set across AI tools on a schedule | Trend reporting on mentions, citations and competing sources |
 | AI-assisted SEO operations | Using AI for research, clustering and analysis with human review | Faster turnaround on analysis, with specialists making the decisions |
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Answer engine optimization** Get your business quoted in AI answers and featured snippets.](https://www.bestseocompany.us/services/answer-engine-optimization)
+- [**Generative engine optimization** Visibility in ChatGPT, Gemini, Perplexity and AI Overviews.](https://www.bestseocompany.us/services/generative-engine-optimization)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Which AI SEO services matter most
 
 Start with the foundation. If AI crawlers and search bots can't reach or render your pages, no amount of content work will help. A technical review should come first, followed by the pages that drive the most business for you.
@@ -101,6 +117,18 @@ Best SEO Company provides AEO and GEO services as part of a full SEO program for
 Our Starter plan at $1,500 per month covers technical and local foundations. Our Growth plan at $3,500 per month adds ongoing content, link building and AI visibility work. Custom Scale plans suit larger sites and multi-location brands. Every plan moves to month-to-month after a 90-day start term.
 
 We don't guarantee rankings or AI citations, and we will tell you plainly if AI visibility work isn't the best use of your budget yet. Start with our free 40-point audit or the free live SEO audit tool to see your current position.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

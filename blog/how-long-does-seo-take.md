@@ -56,6 +56,22 @@ New pages have to be found, crawled, indexed and then tested by Google against t
 
 This is the stage where most of the lasting growth comes from: service pages, town pages and helpful articles that answer what your customers search. Local businesses usually see this first, because local results are less crowded than national ones. Our pages on [SEO for contractors](https://www.bestseocompany.us/industries/contractor-seo) and [SEO for dentists](https://www.bestseocompany.us/industries/dental-seo) show how this plays out in two very different markets.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## What slows SEO down
 
 A few things reliably add months. Knowing about them helps you set fair expectations.
@@ -82,6 +98,18 @@ This is the order of work we follow for small business clients. The months are t
 Look at trends, not single days. In Google Search Console, impressions usually rise before clicks, and clicks rise before leads. If impressions are flat after three months of steady work, something is wrong and worth an audit.
 
 If you want a plan built around your market, see our [SEO services for small business](https://www.bestseocompany.us/services/small-business-seo) or the industry pages for [plumbers](https://www.bestseocompany.us/industries/plumber-seo), [electricians](https://www.bestseocompany.us/industries/electrician-seo) and [chiropractors](https://www.bestseocompany.us/industries/chiropractor-seo).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

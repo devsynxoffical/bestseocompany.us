@@ -102,6 +102,22 @@ If you are unsure where you stand, run a technical audit and look at which searc
 | B2B or SaaS | Intent mapping, comparison and solution pages | Expert content clusters, digital PR |
 | Publisher or content site | Site structure and content quality | Topical depth, refresh cycles, authority |
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## A 90-day SEO plan
 
 Ninety days is long enough to fix the foundation and get new content indexed. It is usually too short to judge the full result, so treat it as the first phase. Set clear owners for each task so work does not stall.
@@ -148,6 +164,18 @@ A B2B SaaS tool, a client project delivered by our partner agency, grew clicks 4
 ## What it costs to have us do it
 
 Our prices are published. Starter is $1,500 a month and Growth is $3,500 a month, with custom Scale plans for national and multi-location brands. Every plan starts with a 90-day term and then runs month to month. Compare the plans on our [pricing page](https://www.bestseocompany.us/pricing) or see what each includes in our [SEO packages](https://www.bestseocompany.us/services/seo-packages).
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

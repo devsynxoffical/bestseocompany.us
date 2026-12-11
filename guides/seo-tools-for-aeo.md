@@ -67,6 +67,22 @@ Remember that valid schema only helps if it is accurate. Markup should describe 
 - Schema.org validator: checks markup against the full vocabulary.
 - Search Console enhancement reports: track schema issues across the site over time.
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Answer engine optimization** Get your business quoted in AI answers and featured snippets.](https://www.bestseocompany.us/services/answer-engine-optimization)
+- [**Generative engine optimization** Visibility in ChatGPT, Gemini, Perplexity and AI Overviews.](https://www.bestseocompany.us/services/generative-engine-optimization)
+- [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Research and competitive tools
 
 Semrush and Ahrefs are well-known SEO platforms used for keyword research, competitor analysis, backlink analysis and site audits. For AEO, they help you find the questions people search for, see which pages rank for them and spot which sites earn links and mentions in your space.
@@ -103,6 +119,18 @@ Our free live SEO audit tool checks a page in real time for common technical and
 For a deeper review, request our free 40-point audit. A specialist looks at your site's technical health, content structure, local presence and AI readiness, and sends you a prioritized list of fixes. There is no obligation to hire us.
 
 Tools show you problems, but they don't fix them or set priorities for you. If you want help turning the data into a plan, Best SEO Company runs AEO and GEO work as part of its Growth and Scale plans, on month-to-month terms after a 90-day start.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 

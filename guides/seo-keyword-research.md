@@ -68,6 +68,22 @@ Check what the ranking pages cover and how deep they go. Look at their headings,
 - Transactional: "water heater installation near me"
 - Navigational: a brand name plus "login" or "phone number"
 
+Done for you
+
+## Rather have us do this for you?
+
+Best SEO Company plans and does the work: technical fixes, content, local SEO and links, with one plain-English report every month. Plans start at $1,500 a month.
+
+- [**Small business SEO** A full monthly plan with the paid tools included.](https://www.bestseocompany.us/services/small-business-seo)
+- [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
+- [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
+
+[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+
+[Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+**Real result:** a client website earned 4.86K clicks from Google in 28 days at a 15.1% click-through rate. [See all case studies](https://www.bestseocompany.us/results)
+
 ## Step 4: Weigh difficulty against business value
 
 Volume and difficulty scores are a starting point, but business value decides priority. A keyword with low volume and high purchase intent can be worth more than a broad term with large volume and no buyers. Score each keyword on how closely it matches what you sell, from high to low.
@@ -105,6 +121,18 @@ This is an illustrative example. The business, location and keyword choices are 
 Seed topics from the owner and customer emails include custom birthday cakes, wedding cakes, cake tasting, gluten-free cakes and cupcakes for events. Tool expansion adds variants such as "custom cakes near me", "wedding cake bakery Columbus" and "how far in advance to order a wedding cake". A SERP check shows the map pack and local bakery sites for "custom cakes Columbus", while the lead-time question returns guides and People Also Ask boxes.
 
 The bakery maps its clusters to pages. "Custom cakes Columbus" and related terms go to a custom cakes page. Wedding cake terms go to a wedding cakes page with a tasting section. The lead-time and cost questions become a short FAQ guide that links to both service pages. Neighborhood terms, such as German Village or Clintonville, are mentioned naturally on the pages and in the Google Business Profile instead of on thin duplicate pages.
+
+Free consultation
+
+## Talk to an SEO strategist
+
+Tell us about your website and goals. A strategist replies by email within one business day with what to fix first and how we can help.
+
+- Ask for a free 40-point SEO audit of your site
+- Published prices, from $1,500 a month
+- One plain-English report every month
+
+Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
 **Found this useful?**
 
