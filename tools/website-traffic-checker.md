@@ -62,6 +62,8 @@ For your own site, use Google Search Console and Google Analytics 4. Search Cons
 
 Use our traffic report to size up competitors and find keyword ideas. Use your own data to measure your results.
 
+For ongoing competitor traffic estimates, you need a paid platform such as Semrush or Ahrefs. We compare them in our guide to the [best SEO tools](https://www.bestseocompany.us/guides/best-seo-tools).
+
 FAQ
 
 ## Website Traffic Checker questions.

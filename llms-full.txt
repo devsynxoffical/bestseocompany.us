@@ -126,8 +126,12 @@ Key facts:
 - [SEO services by country](https://www.bestseocompany.us/international): the US is the main market; we also serve the UK, Australia, Canada, Germany and the UAE (remotely, no local offices, prices in US dollars)
 - [SEO Company for UK Businesses](https://www.bestseocompany.us/uk): Best SEO Company helps UK trades, professional firms and online shops rank on Google UK and in the map pack for the towns they serve.
 - [SEO Company in London](https://www.bestseocompany.us/uk/london): Best SEO Company helps London firms, trades and online businesses rank in some of the most crowded search results in Europe.
+- [SEO Company in Manchester](https://www.bestseocompany.us/uk/manchester): Manchester firms, venues and trades use Best SEO Company to turn Google and AI search into steady enquiries.
+- [SEO Company in Birmingham, UK](https://www.bestseocompany.us/uk/birmingham): For Birmingham, UK firms, Best SEO Company turns search demand into calls and bookings.
 - [SEO Company for Australian Businesses](https://www.bestseocompany.us/australia): Best SEO Company helps Australian tradies, property businesses, professional firms and online stores rank on Google and in the map pack across the suburbs and regions they serve.
 - [SEO Company in Sydney](https://www.bestseocompany.us/australia/sydney): Best SEO Company helps Sydney professional firms, property businesses and trades rank in Google across the suburbs and regions of the city, from the CBD to Western Sydney.
+- [SEO Company in Melbourne](https://www.bestseocompany.us/australia/melbourne): Melbourne advisers, hospitality venues and service firms work with Best SEO Company to be found on Google and named in AI answers.
+- [SEO Company in Brisbane](https://www.bestseocompany.us/australia/brisbane): Brisbane tradies, property firms, clinics and practices hire Best SEO Company to win more jobs through Google and AI search.
 - [SEO Company for Businesses in Germany](https://www.bestseocompany.us/germany): Best SEO Company helps businesses in Germany rank on Google.de, from international firms and English-speaking companies to German SMEs selling abroad.
 - [SEO Company in Berlin](https://www.bestseocompany.us/germany/berlin): Best SEO Company helps Berlin start-ups, software companies, shops and service businesses rank on Google.de and in international search.
 - [SEO Company for Canadian Businesses](https://www.bestseocompany.us/canada): Best SEO Company helps Canadian contractors, clinics, professional firms and online stores rank on Google and in the map pack across the cities and provinces they serve.
@@ -3297,6 +3301,7 @@ Start with the SEO Audit Tool if you want a quick look at a page's health. It ca
 Use the backlink, traffic, and rank reports when you want a wider view. They show who links to you, how much search traffic you may get, and where your keywords rank on Google.
 ### What free tools can and can't tell you
 Free tools are a good first check. They don't replace a full audit of every page, and third-party traffic data is always an estimate. For your own site, Google Search Console and GA4 are the source of truth.
+Not sure which paid tool is worth it? Our guide to the best SEO tool (https://www.bestseocompany.us/guides/best-seo-tools) for each job compares 12 free and paid options, from Search Console to Semrush and Ahrefs.
 If you want a deeper review, request our free 40-point audit. A person on our team looks at your whole site, your local presence, and your links.
 
 **Are these SEO tools really free?** Yes. The audit tool and the three reports are free. We may follow up by email about our services, and you can opt out at any time.
@@ -3322,6 +3327,7 @@ Fix issues first, then warnings. A noindex tag or error status on an important p
 Run the tool on each of your most important pages. Different templates often have different problems, so checking your homepage alone can miss issues on service or product pages.
 ### When you need more than a single-page check
 Sites with many pages, indexing gaps, or recent traffic drops need a full technical review. Our free 40-point audit covers your whole site, local presence, and links, reviewed by a person on our team.
+If you plan to run the checks yourself, a site crawler does the whole-site part. See how the crawler and audit tools compare in our best SEO tool comparison (https://www.bestseocompany.us/guides/best-seo-tools).
 
 **Is the SEO audit tool free?** Yes. You can run it on any public URL without signing up.
 **Does it audit my whole website?** No. It checks one URL per run, plus robots.txt and sitemap.xml at the site level. Run it on each key page to cover your main templates.
@@ -3367,6 +3373,7 @@ This makes the numbers estimates. They can be far off for any single site, espec
 ### Your own data is the source of truth
 For your own site, use Google Search Console and Google Analytics 4. Search Console shows real clicks and impressions from Google. GA4 shows real visits and conversions.
 Use our traffic report to size up competitors and find keyword ideas. Use your own data to measure your results.
+For ongoing competitor traffic estimates, you need a paid platform such as Semrush or Ahrefs. We compare them in our guide to the best SEO tools (https://www.bestseocompany.us/guides/best-seo-tools).
 
 **How accurate is a website traffic checker?** It gives estimates based on rankings and search volumes. The numbers can differ a lot from real traffic. Use them for comparisons and trends, and rely on Search Console and GA4 for your own site.
 **Is an SEO traffic checker different from a website traffic checker?** People use both terms. Our report focuses on organic search traffic from Google, which is what most SEO traffic checkers measure.
@@ -3389,6 +3396,7 @@ That is why searching your own keywords on your phone is not a reliable check. A
 ### How to read your ranking report
 Look at the ranking page for each keyword. If the wrong page ranks, Google may be confused about which page covers the topic.
 Check SERP features too. A keyword where you rank third below an AI Overview and a map pack may get fewer clicks than the position suggests. For your own average positions over time, Search Console's Performance report uses Google's data.
+To track rankings every day, use a dedicated rank tracker. Our best SEO tool guide (https://www.bestseocompany.us/guides/best-seo-tools) compares the rank tracking options in each paid suite and what each one is best for.
 
 **Why is my ranking different when I search myself?** Your results are shaped by your location, device, and search history. Our report checks from a set location without personal history, which gives a more consistent view.
 **Can I check rankings for a specific city?** Yes. Choose a city and we check results as a searcher there would see them. This matters most for local businesses.

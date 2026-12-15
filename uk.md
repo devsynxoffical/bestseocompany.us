@@ -181,6 +181,8 @@ Profile, review and technical fixes can show movement within weeks. New service 
 ## Keep exploring
 
 [City **SEO company in London**](https://www.bestseocompany.us/uk/london)
+[City **SEO company in Manchester**](https://www.bestseocompany.us/uk/manchester)
+[City **SEO company in Birmingham**](https://www.bestseocompany.us/uk/birmingham)
 [International **SEO services by country**](https://www.bestseocompany.us/international)
 [USA **SEO services in the United States**](https://www.bestseocompany.us/locations)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)

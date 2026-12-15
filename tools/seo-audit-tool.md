@@ -66,6 +66,8 @@ Run the tool on each of your most important pages. Different templates often hav
 
 Sites with many pages, indexing gaps, or recent traffic drops need a full technical review. Our free 40-point audit covers your whole site, local presence, and links, reviewed by a person on our team.
 
+If you plan to run the checks yourself, a site crawler does the whole-site part. See how the crawler and audit tools compare in our [best SEO tool comparison](https://www.bestseocompany.us/guides/best-seo-tools).
+
 FAQ
 
 ## Free SEO Audit Tool questions.

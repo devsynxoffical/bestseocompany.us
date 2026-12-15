@@ -24,8 +24,8 @@ A global SEO company helps a business rank in the search results of each country
 Each page has public data on the market, how people there search, matched industries and pricing. City and region pages follow.
 
 [US **SEO company in the United States** Our home market. State and city pages with local data, matched industries and pricing. See the US](https://www.bestseocompany.us/locations)
-[UK **SEO Company for UK Businesses** 5.6 million private sector businesses operated in the UK at the start of 2026. Also: London See the UK](https://www.bestseocompany.us/uk)
-[AU **SEO Company for Australian Businesses** 2,814,778 actively trading businesses operated in Australia at 30 June 2026, 996,203 of them employing staff. Also: Sydney See Australia](https://www.bestseocompany.us/australia)
+[UK **SEO Company for UK Businesses** 5.6 million private sector businesses operated in the UK at the start of 2026. Also: London, Manchester, Birmingham See the UK](https://www.bestseocompany.us/uk)
+[AU **SEO Company for Australian Businesses** 2,814,778 actively trading businesses operated in Australia at 30 June 2026, 996,203 of them employing staff. Also: Sydney, Melbourne, Brisbane See Australia](https://www.bestseocompany.us/australia)
 [DE **SEO Company for Businesses in Germany** 3.2 million small and medium-sized enterprises operated in Germany in 2024, 99.3% of all enterprises. Also: Berlin See Germany](https://www.bestseocompany.us/germany)
 [CA **SEO Company for Canadian Businesses** 1.10 million employer businesses operated in Canada in December 2024, and 98.2% of them (1.08 million) were small businesses with 1 to 99 employees. Also: Toronto See Canada](https://www.bestseocompany.us/canada)
 [AE **SEO Company for UAE Businesses** 96.26% of searches in the UAE went through Google in November 2026. Bing was second at 2.35%. See the UAE](https://www.bestseocompany.us/uae)

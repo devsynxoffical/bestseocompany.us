@@ -62,6 +62,8 @@ Look at the ranking page for each keyword. If the wrong page ranks, Google may b
 
 Check SERP features too. A keyword where you rank third below an AI Overview and a map pack may get fewer clicks than the position suggests. For your own average positions over time, Search Console's Performance report uses Google's data.
 
+To track rankings every day, use a dedicated rank tracker. Our [best SEO tool guide](https://www.bestseocompany.us/guides/best-seo-tools) compares the rank tracking options in each paid suite and what each one is best for.
+
 FAQ
 
 ## Free SEO Rank Checker questions.

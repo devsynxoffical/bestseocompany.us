@@ -181,6 +181,8 @@ Profile and review improvements can lift map pack visibility within a few weeks.
 ## Keep exploring
 
 [City **SEO company in Sydney**](https://www.bestseocompany.us/australia/sydney)
+[City **SEO company in Melbourne**](https://www.bestseocompany.us/australia/melbourne)
+[City **SEO company in Brisbane**](https://www.bestseocompany.us/australia/brisbane)
 [International **SEO services by country**](https://www.bestseocompany.us/international)
 [USA **SEO services in the United States**](https://www.bestseocompany.us/locations)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)
