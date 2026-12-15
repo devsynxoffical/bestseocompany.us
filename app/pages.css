@@ -688,7 +688,7 @@ main{overflow-x:clip}
 .g-fig img{display:block;width:100%;height:auto;border-radius:16px;border:1.5px solid var(--line);box-shadow:0 18px 40px -28px rgba(0,0,0,.35)}
 .g-fig a{display:block}
 .g-fig figcaption{margin-top:10px;font-size:14px;color:var(--ink-2);line-height:1.5}
-.g-fig figcaption a{text-decoration:underline}
+.g-fig figcaption a{display:inline;text-decoration:underline}
 
 /* Mid-article service promo and end-of-article contact */
 .g-promo{display:grid;gap:24px;margin:44px 0;padding:26px;border-radius:var(--r);background:var(--ink);color:#fff;box-shadow:8px 8px 0 var(--lime)}
@@ -715,3 +715,9 @@ main{overflow-x:clip}
 .g-contact-mail{margin-top:14px;font-size:15px}
 .g-contact-mail a{text-decoration:underline}
 .g-contact-form{background:#fff;border-radius:20px;padding:18px;border:1px solid var(--line)}
+
+/* Contact page proof block */
+.contact-proof { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; align-items: center; }
+.contact-proof h2 { margin: 0 0 12px; }
+.contact-proof p { margin: 0 0 12px; }
+@media (max-width: 860px) { .contact-proof { grid-template-columns: 1fr; gap: 20px; } }

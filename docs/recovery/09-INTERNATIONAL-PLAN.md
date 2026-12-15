@@ -38,10 +38,20 @@ The US stays the primary market. International pages are built alongside the US 
 | /germany/berlin | 1,208 | 65.3% |
 | /uae | 1,162 | 64.7% |
 
+## Built 15 Dec 2026 (4 pages)
+| Page | Words | Unique |
+|---|---|---|
+| /uk/manchester | 1,253 | 71.6% |
+| /uk/birmingham | 1,203 | 71.1% |
+| /australia/melbourne | 1,292 | 71.9% |
+| /australia/brisbane | 1,250 | 69.5% |
+
+Sources: ONS UK business 2026 workbook (Tables 1 and 10), ONS mid-2025 population (MYE2), ABS Counts of Australian Businesses data cube 10 (local government areas, June 2025) and ABS Regional population 2024-25. Birmingham's title and H1 say "UK" to separate it from Birmingham, Alabama, which is not in the US city plan.
+
 ## Next runs (3 to 4 pages per run, after the facts are verified)
 1. **Dubai** (/uae/dubai). Blocked on facts: the Dubai Statistics Center and Dubai Economy sites did not return usable pages. It needs an official Dubai population and business licence source.
-2. **UK:** Manchester, Birmingham, Scotland (region), Leeds. For Birmingham, check that results for Birmingham, AL do not overlap with the US city plan.
-3. **Australia:** Melbourne, Brisbane, New South Wales (region), Perth.
+2. **UK:** Scotland (region), Leeds. (Manchester and Birmingham built 15 Dec.)
+3. **Australia:** New South Wales (region), Perth. (Melbourne and Brisbane built 15 Dec.)
 4. **Canada:** Vancouver, Ontario (region), Calgary, Montreal (needs a French content decision).
 5. **Germany:** Munich, Hamburg, Frankfurt. German-language versions need an owner decision.
 6. **UAE:** Abu Dhabi.

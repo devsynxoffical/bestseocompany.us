@@ -1,6 +1,7 @@
 /**
  * International pages (owner request, 8 Dec 2026). Rules: see data/international-types.ts.
- * Facts verified on the linked source pages on 8 Dec 2026.
+ * Facts verified on the linked source pages on 8 Dec 2026 (Manchester, Birmingham, Melbourne
+ * and Brisbane on 15 Dec 2026).
  */
 import type { Source } from "./locations";
 import type { IntlPage } from "./international-types";
@@ -22,6 +23,7 @@ const ONS_POP_TABLE: Source = { label: "Office for National Statistics, Populati
 const ONS_DEMOG: Source = { label: "Office for National Statistics, Business demography, UK: 2025", url: "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/businessdemography/latest" };
 const ONS_UKBUS: Source = { label: "Office for National Statistics, UK business: activity, size and location: 2026", url: "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/bulletins/ukbusinessactivitysizeandlocation/latest" };
 const ONS_UKBUS_XLS: Source = { label: "Office for National Statistics, UK business: activity, size and location 2026 workbook, Table 1", url: "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/ukbusinessactivitysizeandlocation/2026/ukbusinessworkbook2026.xlsx" };
+const ONS_UKBUS_T10: Source = { label: "Office for National Statistics, UK business: activity, size and location 2026 workbook, Table 10", url: "https://www.ons.gov.uk/file?uri=/businessindustryandtrade/business/activitysizeandlocation/datasets/ukbusinessactivitysizeandlocation/2026/ukbusinessworkbook2026.xlsx" };
 
 // Australia
 const ABS_COUNTS: Source = { label: "Australian Bureau of Statistics, Counts of Australian Businesses, July 2022 to June 2026", url: "https://www.abs.gov.au/statistics/economy/business-indicators/counts-australian-businesses-including-entries-and-exits/latest-release" };
@@ -155,6 +157,111 @@ export const intlPages: IntlPage[] = [
     updated: "2026-12-08",
   },
 
+  {
+    slug: "manchester",
+    parent: "uk",
+    kind: "city",
+    name: "Manchester",
+    short: "Manchester",
+    country: "United Kingdom",
+    keyword: "seo company manchester",
+    title: "SEO Company Manchester | Best SEO Company",
+    metaDescription: "SEO company for Manchester businesses: local SEO by district, technical SEO, content and links. Published plans from $1,500 a month. Free SEO audit.",
+    h1: "SEO Company in Manchester",
+    answer:
+      "Manchester firms, venues and trades use Best SEO Company to turn Google and AI search into steady enquiries. Our work covers district service pages, technical repairs, a well kept Google Business Profile and links earned from British websites. Three quarters of Manchester businesses employ fewer than five people, so every pound of budget goes to searches with buying intent first. Pricing is published: Starter is $1,500 a month after a 90-day start.",
+    marketIntro:
+      "Manchester is the business centre of the North West, and Greater Manchester holds more than a hundred thousand registered businesses. Most of them are small firms chasing identical local searches, which makes a clear, well built website one of the cheapest ways to stand out.",
+    facts: [
+      { stat: "24,550", text: "VAT or PAYE based enterprises traded in the Manchester city council area in 2026.", source: ONS_UKBUS_XLS },
+      { stat: "108,685", text: "VAT or PAYE based enterprises traded across Greater Manchester as a whole in 2026.", source: ONS_UKBUS_XLS },
+      { stat: "4,455", text: "Manchester enterprises sit in professional, scientific and technical activities, more than any other group. Retail (2,915) and accommodation and food services (2,035) come next.", source: ONS_UKBUS_XLS },
+      { stat: "76%", text: "of Manchester enterprises (18,690) have between zero and four employees.", source: ONS_UKBUS_T10 },
+      { stat: "588,256", text: "residents made up the Manchester council area population at mid-2025.", source: ONS_POP_TABLE },
+    ],
+    industries: [
+      { slug: "accountant-seo", why: "More Manchester enterprises do professional, scientific and technical work than anything else. For an accountancy practice that means dozens of rivals within a mile, so pages for each specialism, visible qualifications and recent client reviews decide who is shortlisted." },
+      { slug: "restaurant-seo", why: "Over two thousand Manchester enterprises run kitchens, bars or rooms. Diners pick from Google Maps on a phone, so current opening times, readable menus, plenty of photos and fresh reviews do most of the selling." },
+      { slug: "contractor-seo", why: "Construction accounts for nearly 1,900 firms inside the city and over 13,000 across Greater Manchester. A roofer or builder gets most calls from the map pack for jobs like loft conversion Stockport or extension Sale." },
+    ],
+    industriesNote: "matched to the largest business groups in Manchester and Greater Manchester",
+    searchNotes: [
+      { title: "City centre versus the boroughs", body: "Searches made in the Northern Quarter, Salford or Stockport return different map results. Anyone serving the whole conurbation needs separate landing pages and listing signals for each area covered, not one page that says Greater Manchester." },
+      { title: "Small firms, big competitors", body: "Most Manchester companies are micro businesses up against national chains and comparison sites on page one. They win by owning narrow searches with clear intent, such as a service plus a district, rather than broad terms." },
+      { title: "Reviews decide close calls", body: "When several Manchester firms offer an identical service at similar prices, searchers choose whoever has recent, detailed reviews and a straight answer to their question. A simple review routine tips that choice your way." },
+      { title: "AI answers for local questions", body: "People now ask AI assistants which accountant, builder or restaurant to try in Manchester. Consistent business details everywhere online, answer first service pages and genuine reviews raise the chance that you are named." },
+    ],
+    offer: [
+      { title: "District level local SEO", body: "Grid based map pack tracking across Ancoats, Salford, Didsbury or wherever you trade, and a landing page for each district worth winning.", href: "/services/local-seo" },
+      { title: "Google Business Profile", body: "Categories, services, photos and posts set up properly, with a simple review habit your team can keep up.", href: "/services/google-business-profile-seo" },
+      { title: "Technical clean up", body: "Broken redirects, slow templates and missing schema fixed first, because content cannot rank on a site Google struggles to read.", href: "/services/technical-seo" },
+      { title: "Small business SEO", body: "A focused plan for firms with a small team: the handful of pages most likely to bring Manchester enquiries, done first.", href: "/services/small-business-seo" },
+    ],
+    areas: ["City Centre", "Northern Quarter", "Ancoats", "Spinningfields", "Salford", "Trafford", "Stockport", "Didsbury", "Chorlton", "Oldham"],
+    areasNote: "Our Manchester work reaches the ten boroughs of Greater Manchester. Typical target areas include:",
+    results: ["07"],
+    faqs: [
+      { q: "Is your team in Manchester?", a: "Our strategists work remotely, not from a Manchester office, and we are upfront about it. Strategy calls run on video, reports arrive by email, and no invented local address ever goes on your listing." },
+      { q: "Which plan suits a Manchester firm?", a: "Most single site firms in the city begin on Starter at $1,500 a month. Growth at $3,500 a month adds more content and link building for crowded sectors. Both are billed in US dollars." },
+      { q: "Can you help us rank in Salford, Trafford or Stockport too?", a: "Yes. We plan pages and profile work for each borough you serve, so you can compete around the city as well as in the centre." },
+      { q: "What moves first for a Manchester business?", a: "Profile changes and technical repairs tend to show up in weeks. Fresh service pages often need three to six months, longer where rivals have years of links behind them." },
+      { q: "Do you write for British English searches?", a: "Yes. Pages use British spelling and the words Manchester customers type, such as solicitor, joiner or postcode, so they match how people actually search." },
+    ],
+    updated: "2026-12-15",
+  },
+  {
+    slug: "birmingham",
+    parent: "uk",
+    kind: "city",
+    name: "Birmingham",
+    short: "Birmingham",
+    country: "United Kingdom",
+    keyword: "seo company birmingham",
+    title: "SEO Company Birmingham UK | Best SEO Company",
+    metaDescription: "SEO company for Birmingham, UK businesses: local SEO, technical SEO, content and links. Published plans from $1,500 a month. Free 40-point SEO audit.",
+    h1: "SEO Company in Birmingham, UK",
+    answer:
+      "For Birmingham, UK firms, Best SEO Company turns search demand into calls and bookings. Trades, clinics and shops get district level work; professional firms get city wide pages; everyone gets technical fixes, a sharper Google Business Profile and earned British links. No UK local authority has more residents than Birmingham, so there is plenty of demand to capture. Starter costs $1,500 a month and every plan is published.",
+    marketIntro:
+      "Birmingham is the biggest local authority in the UK by population and home to almost forty thousand registered businesses. Demand is large, yet most rivals are small local firms that rarely invest in SEO properly, which leaves room for a business that does.",
+    facts: [
+      { stat: "1,176,960", text: "residents lived in Birmingham at mid-2025, the biggest population of any UK local authority.", source: ONS_POP_TABLE },
+      { stat: "38,605", text: "VAT or PAYE based enterprises traded in Birmingham during 2026.", source: ONS_UKBUS_XLS },
+      { stat: "5,245", text: "Birmingham enterprises carry out professional, scientific and technical work, the biggest single group. Retail (4,695) and construction (3,795) are second and third.", source: ONS_UKBUS_XLS },
+      { stat: "78%", text: "of Birmingham enterprises (30,070) have no more than four employees.", source: ONS_UKBUS_T10 },
+      { stat: "2,900", text: "Birmingham enterprises operate in health.", source: ONS_UKBUS_XLS },
+    ],
+    industries: [
+      { slug: "contractor-seo", why: "Close to 3,800 Birmingham businesses build, repair or fit out. Homeowners in Harborne or Sutton Coldfield call the first credible firm in the map pack, which rewards complete profiles and job photos." },
+      { slug: "medical-seo", why: "Around 2,900 Birmingham businesses provide health services. Private clinics, physios and dentists fill diaries with a page per treatment, clear prices where possible and reviews that mention the treatment by name." },
+      { slug: "law-firm-seo", why: "Professional and technical services lead Birmingham's business count. Solicitors there compete hardest on conveyancing, family and employment work, so one strong page per practice area, real fee information and named lawyers make the difference." },
+    ],
+    industriesNote: "matched to large business groups in Birmingham",
+    searchNotes: [
+      { title: "Birmingham, UK or Birmingham, Alabama", body: "Google usually shows UK results to UK searchers, but some national and AI answers mix the two cities. UK phone numbers, postcodes, local landmarks and British links all tell search engines which Birmingham you serve." },
+      { title: "A big city made of districts", body: "Searches from Edgbaston, Erdington or Solihull return different map packs. Start with the districts where your team can reach customers quickly, rank there, then spread outwards." },
+      { title: "Retail and services on the high street", body: "With nearly 4,700 retail businesses, shoppers compare opening hours, stock and reviews on Google before visiting. An accurate profile and quick product or service pages turn those searches into footfall." },
+      { title: "Small teams need focus", body: "Most Birmingham firms have fewer than five staff. Budget goes on the few pages and searches most likely to bring enquiries, and reports show calls and leads, not vanity numbers." },
+    ],
+    offer: [
+      { title: "Local SEO by district", body: "Map rankings checked street by street across your Birmingham patch, with district pages for Digbeth, Moseley or wherever enquiries come from.", href: "/services/local-seo" },
+      { title: "Site health", body: "Crawl errors, duplicate pages and slow mobile templates fixed, so Google can index everything you publish.", href: "/services/technical-seo" },
+      { title: "Authority and links", body: "Coverage from Midlands publications, local organisations and trade bodies, earned rather than bought.", href: "/services/link-building" },
+      { title: "Profile management", body: "Every location listed accurately, with services, photos and a review request sent after every visit or project.", href: "/services/google-business-profile-seo" },
+    ],
+    areas: ["City Centre", "Jewellery Quarter", "Digbeth", "Edgbaston", "Harborne", "Moseley", "Erdington", "Selly Oak", "Sutton Coldfield", "Solihull"],
+    areasNote: "Our Birmingham work reaches across the West Midlands. Districts we often target include:",
+    results: ["01"],
+    faqs: [
+      { q: "Where is your team based?", a: "Our strategists work remotely rather than from a Birmingham office, and we tell every client so. Calls happen on video, reports come by email, and no invented address is ever added to your listing." },
+      { q: "What will SEO cost a Birmingham business?", a: "Starter is $1,500 a month and Growth is $3,500 a month, billed in US dollars, while Scale is quoted per project. After the first 90 days every plan runs month to month." },
+      { q: "Will Birmingham, Alabama results get mixed up with ours?", a: "UK searchers mostly see UK results. We still add clear UK signals to your site and profile, such as postcodes, local areas and British links, so Google and AI tools match you to the right city." },
+      { q: "When do Birmingham clients see movement?", a: "Listing and technical changes can lift map rankings within weeks. Brand new pages in busy Birmingham sectors usually need a full quarter or two before they hold a top spot." },
+      { q: "Can you handle several West Midlands locations?", a: "Yes. Each branch gets its own profile, its own page and its own map tracking, so Solihull and Wolverhampton sites do not compete with each other." },
+    ],
+    updated: "2026-12-15",
+  },
+
   // ───────────────────────────── Australia
   {
     slug: "australia",
@@ -257,6 +364,111 @@ export const intlPages: IntlPage[] = [
       { q: "When will a Sydney business see results?", a: "Map pack gains from profile work often show in the first month. Competitive CBD and North Shore terms can take half a year of steady content and links before they hold a first-page spot." },
     ],
     updated: "2026-12-08",
+  },
+
+  {
+    slug: "melbourne",
+    parent: "australia",
+    kind: "city",
+    name: "Melbourne",
+    short: "Melbourne",
+    country: "Australia",
+    keyword: "seo company melbourne",
+    title: "SEO Company Melbourne | Best SEO Company",
+    metaDescription: "SEO company for Melbourne businesses: suburb-level local SEO, technical SEO, content and links. Published plans from $1,500 USD a month. Free audit.",
+    h1: "SEO Company in Melbourne",
+    answer:
+      "Melbourne advisers, hospitality venues and service firms work with Best SEO Company to be found on Google and named in AI answers. We write pages for the suburbs and services that pay, repair technical faults, tidy your Google Business Profile and win coverage on Australian websites. No other Australian capital added as many residents in 2024-25, so new customers are searching all the time. Starter is $1,500 USD monthly.",
+    marketIntro:
+      "Greater Melbourne added more people than any other Australian capital in the latest year, most of them from overseas. Each newcomer has to find a GP, an accountant, a cafe and a tradie from scratch, and nearly all of that hunting starts on a phone.",
+    facts: [
+      { stat: "5,435,590", text: "residents made up Greater Melbourne's estimated population on 30 June 2025. The 2024-25 rise of 105,030 (2.0%) was bigger than in any other capital.", source: ABS_REGPOP },
+      { stat: "81,168", text: "was Greater Melbourne's net overseas migration in 2024-25, the highest overseas gain among Australia's capitals.", source: ABS_REGPOP },
+      { stat: "46,783", text: "businesses were counted inside the City of Melbourne local government area in June 2025.", source: ABS_LGA_XLS },
+      { stat: "10,002", text: "of those City of Melbourne businesses provide professional, scientific and technical services. Financial and insurance services (7,356) and rental, hiring and real estate (6,922) rank next.", source: ABS_LGA_XLS },
+      { stat: "2,962", text: "City of Melbourne businesses work in accommodation and food services, and 1,203 of them employ five or more people.", source: ABS_LGA_XLS },
+    ],
+    industries: [
+      { slug: "accountant-seo", why: "Ten thousand City of Melbourne firms sell professional expertise. Accounting practices stand out with a page for each client type, such as sole traders, SMSF trustees or property investors, plus reviews that describe the outcome." },
+      { slug: "financial-services-seo", why: "Finance and insurance is the next biggest group in the council area. Mortgage brokers and planners earn trust with licence details on show, worked examples and calculators that answer the question being typed." },
+      { slug: "restaurant-seo", why: "Close to three thousand City of Melbourne businesses serve food or offer rooms. Laneway cafes and hotels alike win bookings from Maps listings with current hours, readable menus and new photos each season." },
+    ],
+    industriesNote: "matched to large business groups in the City of Melbourne",
+    searchNotes: [
+      { title: "Inner city and growth corridors", body: "The CBD, Southbank and Fitzroy behave very differently from the booming outer west and north. Serving both calls for separate pages and listings, since map results shift from one suburb to the next." },
+      { title: "Newcomers search from zero", body: "Overseas arrivals account for most of Greater Melbourne's growth. People new to Victoria have no favourite provider yet, so clear pages, accurate listings and content in the languages your customers speak can win them early." },
+      { title: "Hospitality lives on Maps", body: "Diners choose from the map pack and reviews on their phone. Up to date hours, a menu Google can parse and a review request after each booking matter more than a homepage slogan." },
+      { title: "Advice buyers do their homework", body: "People choosing an accountant or financial adviser compare several websites before calling. Named advisers, specific services, fees where you can share them and an obvious next step turn that comparison into an enquiry." },
+    ],
+    offer: [
+      { title: "Suburb by suburb rankings", body: "A tracking grid laid over Richmond, Box Hill, Footscray or any suburb you serve, with a dedicated page wherever demand justifies one.", href: "/services/local-seo" },
+      { title: "Technical foundations", body: "Core Web Vitals, crawl paths and schema sorted, so Google and AI assistants can read every service you offer.", href: "/services/technical-seo" },
+      { title: "AI search visibility", body: "Short, direct answers in the opening lines of each page and identical business details across the web, so assistants describe you accurately.", href: "/services/answer-engine-optimization" },
+      { title: "Listings per venue", body: "Each venue or office gets a complete Google profile, the right categories and a fresh set of photos and posts.", href: "/services/google-business-profile-seo" },
+    ],
+    areas: ["Melbourne CBD", "Southbank", "Docklands", "Fitzroy", "Richmond", "St Kilda", "South Yarra", "Box Hill", "Footscray", "Werribee"],
+    areasNote: "Our Melbourne work spans the inner city and the outer growth suburbs. Places we often target:",
+    results: ["16"],
+    faqs: [
+      { q: "Are you based in Melbourne?", a: "No. Our strategists work remotely and we say so at the start. Everything from the audit to the monthly report is handled online, and we never invent a Victorian street address for anyone." },
+      { q: "What do your plans cost in Australian terms?", a: "We publish prices in US dollars only: Starter is $1,500 USD and Growth is $3,500 USD per month, and Scale is quoted per project. Your bank converts at the rate on the day." },
+      { q: "Can you help a cafe or restaurant in Melbourne?", a: "Yes. For venues most of the work is the Google listing, reviews, photos, menus and fast mobile pages, with a page per venue when you run more than one." },
+      { q: "How quickly can a Melbourne business see results?", a: "Listing improvements often lift map rankings inside a month. Crowded CBD and advice sector searches usually need two quarters of steady publishing and link earning." },
+      { q: "Can you target customers who search in other languages?", a: "We can plan pages for languages your customers use, provided your team can supply or check the translated copy. Our own work and reports are in English." },
+    ],
+    updated: "2026-12-15",
+  },
+  {
+    slug: "brisbane",
+    parent: "australia",
+    kind: "city",
+    name: "Brisbane",
+    short: "Brisbane",
+    country: "Australia",
+    keyword: "seo company brisbane",
+    title: "SEO Company Brisbane | Best SEO Company",
+    metaDescription: "SEO company for Brisbane businesses: local SEO by suburb, technical SEO, content and links. Published plans from $1,500 USD a month. Free SEO audit.",
+    h1: "SEO Company in Brisbane",
+    answer:
+      "Brisbane tradies, property firms, clinics and practices hire Best SEO Company to win more jobs through Google and AI search. We aim at the suburbs you cover, clear technical problems, build service pages that answer real questions, strengthen your Google listing and earn Australian links. Brisbane's council area counts more registered businesses than the City of Sydney, so standing out takes a plan. Starter is $1,500 USD monthly.",
+    marketIntro:
+      "Brisbane is growing in two ways at once: people arrive from overseas and from other Australian states. That steady stream of new residents, plus a council area with almost 146,000 registered businesses, makes local search both busy and worth winning.",
+    facts: [
+      { stat: "2,833,524", text: "people called Greater Brisbane home on 30 June 2025. Its 2024-25 increase of 58,223 (2.1%) was the second fastest rate among capitals, behind only Perth.", source: ABS_REGPOP },
+      { stat: "11,077", text: "more people moved to Greater Brisbane from other parts of Australia than left in 2024-25. Only Brisbane and Perth gained residents this way.", source: ABS_REGPOP },
+      { stat: "145,916", text: "businesses were counted in the Brisbane City Council area in June 2025, about 1.7 times the City of Sydney figure of 85,193.", source: ABS_LGA_XLS },
+      { stat: "26,208", text: "Brisbane City businesses deliver professional, scientific and technical services, the top category. Rental, hiring and real estate (19,638) and construction (18,377) follow.", source: ABS_LGA_XLS },
+      { stat: "15,180", text: "Brisbane City businesses provide health care and social assistance.", source: ABS_LGA_XLS },
+    ],
+    industries: [
+      { slug: "real-estate-seo", why: "Almost twenty thousand Brisbane City businesses rent, hire or sell property. Agents win appraisal requests with a page per suburb showing recent sales commentary, not just a listings feed copied from the portals." },
+      { slug: "contractor-seo", why: "More than 18,000 Brisbane City businesses build or renovate. Homeowners in Chermside or Carindale ring whoever looks most credible in the map pack, so job photos, licence numbers and fresh reviews pay off." },
+      { slug: "law-firm-seo", why: "Brisbane's largest business category is professional services. Firms handling property, family or workplace matters do best with separate pages for each area of law and plain answers about cost and timing." },
+    ],
+    industriesNote: "matched to the largest business groups in the Brisbane City Council area",
+    searchNotes: [
+      { title: "North side, south side", body: "Brisbane searchers often look for providers on their side of the river. Covering both means separate pages and listings, because results for Chermside and Carindale rarely match." },
+      { title: "Interstate movers", body: "Brisbane gains residents from other states as well as from overseas. Arrivals compare providers online with no word of mouth to go on, so clear service pages and recent reviews carry extra weight." },
+      { title: "Tradies and the map pack", body: "With construction among the biggest business groups, the map pack for electrician, plumber or builder is crowded. A complete listing, real job photos and a review after each job decide who gets rung." },
+      { title: "Property searches are suburb first", body: "Buyers and landlords type the suburb before the word agent. Pages built around each suburb, with genuine local detail and recent results, beat generic agency pages for those searches." },
+    ],
+    offer: [
+      { title: "Suburb targeting", body: "Map positions measured across Newstead, Sunnybank, Indooroopilly or any suburb you work in, with landing pages where the work is.", href: "/services/local-seo" },
+      { title: "Listing optimisation", body: "Categories, service areas, photos and Q and A completed, and a simple way to ask every happy customer for a review.", href: "/services/google-business-profile-seo" },
+      { title: "Technical repairs", body: "Speed, indexing and structured data fixed first, so new pages are not held back by old problems.", href: "/services/technical-seo" },
+      { title: "Multi location SEO", body: "A clean setup for businesses with several Brisbane or South East Queensland sites, so each branch ranks for its own area.", href: "/services/multi-location-seo" },
+    ],
+    areas: ["Brisbane CBD", "Fortitude Valley", "South Brisbane", "West End", "Newstead", "Chermside", "Carindale", "Indooroopilly", "Sunnybank", "Wynnum"],
+    areasNote: "Our Brisbane work covers both sides of the river and the wider south east. Suburbs we often target:",
+    results: ["10"],
+    faqs: [
+      { q: "Is there a Brisbane office?", a: "There isn't, and we tell clients that up front. Our strategists work remotely, meetings happen on video and no Queensland address is ever made up for your listing or ours." },
+      { q: "What will SEO cost a Brisbane business?", a: "Starter is $1,500 USD a month and Growth is $3,500 USD a month; Scale is quoted per project. After an initial 90 days, plans roll on monthly." },
+      { q: "Can you help a Brisbane tradie get more calls?", a: "Yes. For trades the biggest wins usually come from the Google listing, reviews, job photos and a page for each main service and suburb you cover." },
+      { q: "When will rankings improve in Brisbane?", a: "Listing work can move map positions within weeks. Competitive Brisbane service terms tend to need one to two quarters of consistent pages and links." },
+      { q: "Do you cover the Gold Coast and Sunshine Coast too?", a: "Yes, remotely. Each coast gets its own pages and listing work, because Brisbane results rarely show businesses from either coast." },
+    ],
+    updated: "2026-12-15",
   },
 
   // ───────────────────────────── Germany

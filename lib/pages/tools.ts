@@ -72,6 +72,7 @@ export const tools: ToolPage[] = [
         heading: "What free tools can and can't tell you",
         paragraphs: [
           "Free tools are a good first check. They don't replace a full audit of every page, and third-party traffic data is always an estimate. For your own site, Google Search Console and GA4 are the source of truth.",
+          "Not sure which paid tool is worth it? Our guide to the [best SEO tool](/guides/best-seo-tools) for each job compares 12 free and paid options, from Search Console to Semrush and Ahrefs.",
           "If you want a deeper review, request our free 40-point audit. A person on our team looks at your whole site, your local presence, and your links.",
         ],
       },
@@ -176,6 +177,7 @@ export const tools: ToolPage[] = [
         heading: "When you need more than a single-page check",
         paragraphs: [
           "Sites with many pages, indexing gaps, or recent traffic drops need a full technical review. Our free 40-point audit covers your whole site, local presence, and links, reviewed by a person on our team.",
+          "If you plan to run the checks yourself, a site crawler does the whole-site part. See how the crawler and audit tools compare in our [best SEO tool comparison](/guides/best-seo-tools).",
         ],
       },
     ],
@@ -371,6 +373,7 @@ export const tools: ToolPage[] = [
         paragraphs: [
           "For your own site, use Google Search Console and Google Analytics 4. Search Console shows real clicks and impressions from Google. GA4 shows real visits and conversions.",
           "Use our traffic report to size up competitors and find keyword ideas. Use your own data to measure your results.",
+          "For ongoing competitor traffic estimates, you need a paid platform such as Semrush or Ahrefs. We compare them in our guide to the [best SEO tools](/guides/best-seo-tools).",
         ],
       },
     ],
@@ -468,6 +471,7 @@ export const tools: ToolPage[] = [
         paragraphs: [
           "Look at the ranking page for each keyword. If the wrong page ranks, Google may be confused about which page covers the topic.",
           "Check SERP features too. A keyword where you rank third below an AI Overview and a map pack may get fewer clicks than the position suggests. For your own average positions over time, Search Console's Performance report uses Google's data.",
+          "To track rankings every day, use a dedicated rank tracker. Our [best SEO tool guide](/guides/best-seo-tools) compares the rank tracking options in each paid suite and what each one is best for.",
         ],
       },
     ],
