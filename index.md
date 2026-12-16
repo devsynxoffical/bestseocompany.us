@@ -70,6 +70,8 @@ What you get with Best SEO Company, a typical agency, or doing SEO yourself.
 
 [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) to see what your site needs first.
 
+Not sure which service fits? Most owners start with [small business SEO](https://www.bestseocompany.us/services/small-business-seo), add [Google Business Profile optimization](https://www.bestseocompany.us/services/google-business-profile-seo) for more map calls, or book a one-off [SEO consultant](https://www.bestseocompany.us/services/seo-consultant) review before they commit to a plan.
+
 About us
 
 We don't sell rankings for vanity keywords. We find the searches that bring paying customers , fix what stops Google from trusting your site , and report on leads and revenue .

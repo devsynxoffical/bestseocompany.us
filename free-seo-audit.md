@@ -75,6 +75,50 @@ Forty checks across four areas. Each one is something we've seen hold sites back
 - Quick-win keywords
 - Content gaps
 
+## How the free audit works.
+
+- 1 ### Send your website Enter your website and email in the form below. Add the city or area you serve and your main competitors if you know them.
+- 2 ### A strategist reviews 40 points A senior strategist checks your technical health, content, local and AI search presence and links, and compares them with the competitors you face in Google.
+- 3 ### Get your top five fixes You receive a short written summary and a video walkthrough with your top five fixes ranked by impact and effort, usually within 48 hours.
+
+## Who the audit is for.
+
+Any business that wants more customers from Google. It is most useful for these four.
+
+### Local service businesses
+
+Trades, clinics, law firms and other businesses that need calls from Google Maps and local searches.
+
+[Local SEO](https://www.bestseocompany.us/services/local-seo)
+
+### Small businesses with a new or quiet site
+
+Sites that get few visitors from Google, or that nobody has checked since launch.
+
+[Small business SEO](https://www.bestseocompany.us/services/small-business-seo)
+
+### Online stores
+
+E-commerce sites with category and product pages that should rank but do not.
+
+[Ecommerce SEO](https://www.bestseocompany.us/services/ecommerce-seo)
+
+### Sites after a redesign or a drop
+
+Any site that lost traffic, moved platform or changed its URLs recently.
+
+[Technical SEO](https://www.bestseocompany.us/services/technical-seo)
+
+[Google Search Console performance report for a client website: 4.86K clicks, 32.2K impressions, 15.1% CTR, average position 7.5 in 28 days](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
+
+A real Search Console report from one of our [published case studies](https://www.bestseocompany.us/results).
+
+## After the audit
+
+The audit is yours to keep, whether or not you work with us. Many owners fix the top items themselves with the walkthrough.
+
+If you want us to do the work, plans start at $1,500 a month with a 90-day start and month to month after that. [Compare plans](https://www.bestseocompany.us/pricing) or [talk to a strategist](https://www.bestseocompany.us/contact).
+
 ## Request your free audit.
 
 Enter your website and email. We'll send your 40-point audit and video walkthrough.
