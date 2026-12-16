@@ -387,7 +387,7 @@ export const industriesC: IndustryPage[] = [
         a: "Reply briefly and professionally without confirming the reviewer was a patient. Invite them to contact the office directly. Then focus on earning more reviews from satisfied patients over time.",
       },
     ],
-    related: ["med-spa-seo", "dental-seo", "medical-seo"],
+    related: ["med-spa-seo", "dental-seo", "medical-seo", "orthodontist-seo"],
   },
   {
     slug: "orthodontist-seo",
@@ -1116,7 +1116,7 @@ export const industriesC: IndustryPage[] = [
         a: "Start building those pages a few months before the season. Couples and parents book early. Keep the pages live year-round so rankings carry over.",
       },
     ],
-    related: ["event-planner-seo", "private-jet-charter-seo", "car-rental-seo"],
+    related: ["event-planner-seo", "private-jet-charter-seo", "car-rental-seo", "yacht-charter-seo"],
   },
   {
     slug: "event-planner-seo",
@@ -1388,6 +1388,6 @@ export const industriesC: IndustryPage[] = [
         a: "Not always. A group site with strong individual hotel pages can work well. Each property still needs its own Google Business Profile and detailed location page.",
       },
     ],
-    related: ["event-planner-seo", "restaurant-seo", "car-rental-seo"],
+    related: ["event-planner-seo", "restaurant-seo", "car-rental-seo", "yacht-charter-seo"],
   },
 ];

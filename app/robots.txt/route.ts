@@ -19,7 +19,7 @@ const AI_AND_SEARCH_BOTS = [
 ];
 
 const group = (agents: string[]) =>
-  [...agents.map((a) => `User-Agent: ${a}`), `Content-Signal: ${CONTENT_SIGNAL}`, "Allow: /", "Disallow: /api/"].join("\n");
+  [...agents.map((a) => `User-Agent: ${a}`), "Allow: /", "Disallow: /api/"].join("\n");
 
 export const dynamic = "force-static";
 
@@ -29,12 +29,12 @@ export function GET() {
     "# search: building a search index and providing search results (links and short excerpts).",
     "# ai-input: inputting content into AI models for real-time answers (retrieval, grounding, citations).",
     "# ai-train: training or fine-tuning AI models.",
+    `# Content-Signal: ${CONTENT_SIGNAL}`,
     "",
     group(["*"]),
     "",
     group(AI_AND_SEARCH_BOTS),
     "",
-    `Host: ${site.url}`,
     `Sitemap: ${site.url}/sitemap.xml`,
     `Sitemap: ${site.url}/sitemap-locations.xml`,
     "",

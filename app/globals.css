@@ -150,7 +150,7 @@ section.block{padding-block:100px}
 /* STATEMENT */
 .statement .big{font-family:var(--font-display);font-weight:600;font-size:clamp(30px,4.4vw,62px);letter-spacing:-.04em;line-height:1.08;max-width:22ch}
 .statement .big .wd{transition:color .3s}
-.statement .big.js .wd{color:var(--mute)}
+.statement .big.js .wd{color:#737373}
 .statement .big.js .wd.lit{color:var(--ink)}
 .chip{display:inline-block;padding:0 .3em;border-radius:.3em;line-height:1.1;transition:transform .4s var(--ease)}
 .chip:hover{transform:rotate(-3deg) scale(1.05)}
@@ -338,7 +338,7 @@ section.block{padding-block:100px}
 .step.on{border-color:#555550}
 .step:hover{background:var(--lime);color:var(--ink);transform:translateY(-8px)}
 .step:hover .when,.step:hover p{color:#2C3A22}
-.step .num{font-family:var(--font-display);font-weight:700;font-size:64px;letter-spacing:-.06em;line-height:.9;color:#3A3A37;transition:color .5s}
+.step .num{font-family:var(--font-display);font-weight:700;font-size:64px;letter-spacing:-.06em;line-height:.9;color:#6A6A63;transition:color .5s}
 .step.on .num{color:var(--lime)}
 .step:hover .num{color:var(--ink)}
 .step h3{font-size:28px;letter-spacing:-.035em;line-height:1}
@@ -707,3 +707,5 @@ html.hero-build .hero.built .sticker{animation:none}
 .gsc-more{margin-top:26px;display:flex;justify-content:center}
 
 .hero h1 .tl{font-style:normal;display:inline-block}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

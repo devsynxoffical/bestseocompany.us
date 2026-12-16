@@ -1,4 +1,6 @@
 import Link from "next/link";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { rich } from "@/components/ui/Rich";
 import type { GuideSection } from "@/lib/pages/types";
 import { TocSpy } from "./TocSpy";
@@ -7,6 +9,13 @@ import { PreferredSourceCallout } from "@/components/ui/PreferredSource";
 import { logoForHeading } from "@/lib/tool-logos";
 import type { ReactNode } from "react";
 import { Fragment } from "react";
+
+/** Phones get a 700px copy of wide figures when one exists next to the original (name-700.webp). */
+const figSrcSet = (src: string, width?: number) => {
+  if (!width || width <= 900 || !src.endsWith(".webp")) return {};
+  const small = src.replace(/\.webp$/, "-700.webp");
+  return existsSync(join(process.cwd(), "public", small)) ? { srcSet: `${small} 700w, ${src} ${width}w`, sizes: "(max-width: 760px) 100vw, 760px" } : {};
+};
 
 export const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -63,9 +72,9 @@ export function ArticleBody({ takeaways, sections, followCta = true, midSlot, en
             {s.figure && (
               <figure className="g-fig">
                 {s.figure.href ? (
-                  <Link href={s.figure.href}><img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" /></Link>
+                  <Link href={s.figure.href}><img src={s.figure.src} {...figSrcSet(s.figure.src, s.figure.width)} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" /></Link>
                 ) : (
-                  <img src={s.figure.src} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
+                  <img src={s.figure.src} {...figSrcSet(s.figure.src, s.figure.width)} alt={s.figure.alt} width={s.figure.width} height={s.figure.height} loading="lazy" decoding="async" />
                 )}
                 <figcaption>{rich(s.figure.caption)}</figcaption>
               </figure>

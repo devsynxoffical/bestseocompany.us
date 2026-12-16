@@ -59,9 +59,8 @@ export function RankGrid({ business, query }: { business: string; query: string 
               onFocus={() => setHover([x, y])}
               onMouseLeave={() => setHover(null)}
               aria-label={`Point ${x + 1},${y + 1}: rank ${r >= 20 ? "20+" : r}`}
-            >
-              {r >= 20 ? "20+" : r}
-            </button>
+              data-rank={r >= 20 ? "20+" : r}
+            />
           )))}
         </div>
         <span className="rgrid-pin" aria-hidden="true">📍</span>

@@ -12,7 +12,7 @@ import Link from "next/link";
 
 export function Logo() {
   return (
-    <Link href="/" className="logo" aria-label="Best SEO Company home">
+    <Link href="/" className="logo" aria-label="bestseocompany.us home">
       <LogoMark />
       bestseocompany<span className="tld">.us</span>
     </Link>

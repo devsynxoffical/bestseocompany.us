@@ -28,12 +28,6 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   return buildMetadata({ title: c.title, description: c.metaDescription, path: `/results/${c.slug}`, type: "article", keywords: ["seo case study", c.r.own ? "new website seo" : `${c.r.client.toLowerCase()} seo`, "google search console results"] });
 }
 
-const METRICS = [
-  { k: "Clicks", d: "How many times someone clicked through to the site from Google Search." },
-  { k: "Impressions", d: "How many times the site appeared in a searcher's results, even if they didn't scroll to it." },
-  { k: "CTR", d: "Click-through rate: clicks divided by impressions. It shows how often people chose this site when they saw it." },
-  { k: "Avg. position", d: "The site's average ranking across every query it appeared for. 1 to 10 is roughly page one." },
-];
 
 export default async function CaseStudyPage({ params }: Params) {
   const c = getCaseStudy((await params).slug);
@@ -122,8 +116,8 @@ export default async function CaseStudyPage({ params }: Params) {
       <section className="block" style={{ paddingTop: 24 }}>
         <div className="wrap cs-two">
           <Reveal className="cs-read">
-            <h2>How to read this report</h2>
-            <dl>{METRICS.map((m) => <div key={m.k}><dt>{m.k}</dt><dd>{m.d}</dd></div>)}</dl>
+            <h2>Reading the numbers</h2>
+            <p>New to Search Console? <Link href="/results#how-to-read">See what clicks, impressions, CTR and average position mean</Link>, with every report side by side.</p>
           </Reveal>
           <Reveal className="cs-note">
             <h2>What we can share</h2>

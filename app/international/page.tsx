@@ -90,6 +90,20 @@ export default function InternationalHub() {
         </div>
       </section>
 
+      <section className="block" style={{ paddingTop: 8 }}>
+        <div className="wrap">
+          <div className="sec-head">
+            <SplitText parts={["City pages."]} />
+            <Reveal as="p">Local data, search notes and pricing for the cities where we take on work most often.</Reveal>
+          </div>
+          <ul className="loc-citylinks">
+            {countries.flatMap((c) => intlCities(c.slug).map((x) => (
+              <li key={intlPath(x)}><Link href={intlPath(x)}>SEO company in {x.name}</Link> <span>{c.short.replace(/^the /, "")}</span></li>
+            )))}
+          </ul>
+        </div>
+      </section>
+
       <section className="block" style={{ paddingTop: 24 }}>
         <div className="wrap">
           <div className="sec-head">

@@ -838,3 +838,15 @@ Owner request: country and city pages for international markets, with the US kep
 - **/international:** hero, meta description, FAQ and answer text now list the new countries; badge codes added. llms.txt country list updated.
 - **Held:** 10 city pages (Dubai, Abu Dhabi, Riyadh, Jeddah, Doha, Mumbai, Delhi, Bengaluru, Hyderabad, Chennai). Their official statistics sites are blocked from this workspace, so no city figure could be verified. Nothing was published with unverified numbers.
 - **Checks:** build passes. Uniqueness check passes on all 21 location pages (new pages 65.7% to 68.9%; Australia, Sydney and Germany kept above 60% by giving the new pages different case studies and wording). Titles 35 to 43 characters, descriptions 150 to 160, 0 dashes, no horizontal scroll at 390px.
+
+## 16 Dec 2026: fixes from the SEO audit (owner request: "fix all")
+- **Correction to the audit:** a real throttled Chromium run (4x CPU, 1.6 Mbps) measured mobile LCP at 1.1 to 1.7 s on /, /pricing, /services/local-seo and /industries/dental-seo, and 1.9 s on desktop home. The headline is visible at first paint; the lab test's simulated 2.9 to 3.5 s overstated it. No headline change was needed.
+- **robots.txt:** removed the non-standard Host line; the content signal is kept as a comment, so the file has only standard directives. AI and search crawlers stay allowed.
+- **Sitemaps:** location and international URLs are now listed only in sitemap-locations.xml (sitemap.xml 136 URLs, sitemap-locations.xml 23, no duplicates).
+- **/tools redirect:** the menu and tool breadcrumbs link straight to /tools/free-seo-tools; no page links to /tools any more.
+- **Industry pages:** the generic month-by-month timeline and the repeated service blurbs are removed from industry pages (the timeline stays on service pages); the example map grid numbers are drawn by CSS. Unique text per industry page rose from 43 to 44% to 49 to 51%. All lead forms and CTAs are unchanged.
+- **Case studies:** the shared "How to read this report" glossary moved to /results (#how-to-read); each case study links to it. Unique text rose from 31.6 to 36% to 35.5 to 41%.
+- **Internal links:** new "City pages" list on /international (each city page now has 2 links in); orthodontist SEO linked from plastic surgeon SEO; yacht charter SEO from limousine and hotel SEO; best SEO tools guide links to the homepage ("best SEO company") and to /blog/how-to-choose-an-seo-company.
+- **Accessibility:** logo and homepage slider accessible names now include their visible text; statement and process step numbers meet contrast. Lab accessibility and SEO now 100 on / and /pricing.
+- **Images:** 700 px copies of the four 1,400 px guide figures, served to phones with srcset.
+- **Checks:** build passes, crawl 159 pages all 200, 0 JSON-LD errors, one H1 per page, no horizontal scroll at 390 px and 1440 px, 0 dashes.

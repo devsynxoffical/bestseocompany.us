@@ -44,8 +44,8 @@ export default async function ToolPageView({ params }: Params) {
   const p = getTool((await params).slug);
   if (!p) notFound();
   const path = `/tools/${p.slug}`;
-  const crumbs = [{ name: "Home", path: "/" }, { name: "Free tools", path: "/tools" }, { name: p.name, path }];
   const isHub = p.slug === "free-seo-tools";
+  const crumbs = isHub ? [{ name: "Home", path: "/" }, { name: p.name, path }] : [{ name: "Home", path: "/" }, { name: "Free tools", path: "/tools/free-seo-tools" }, { name: p.name, path }];
   const report = reportType[p.slug];
   const related = p.related
     .map((r) => titleForPath(r.startsWith("services/") ? `/${r}` : `/tools/${r}`))

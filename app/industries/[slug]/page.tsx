@@ -17,7 +17,6 @@ import { SplitText } from "@/components/ui/SplitText";
 import { MagneticLink } from "@/components/ui/MagneticLink";
 import { RankGrid } from "@/components/pages/RankGrid";
 import { InlineAudit } from "@/components/pages/InlineAudit";
-import { Timeline } from "@/components/pages/Timeline";
 import { TrustStrip } from "@/components/pages/TrustStrip";
 import { AnswerFacts } from "@/components/pages/AnswerFacts";
 import { statePages } from "@/data/locations";
@@ -278,16 +277,9 @@ export default async function IndustryPageView({ params }: Params) {
         </section>
       )}
 
-      {/* Timeline + trust */}
+      {/* Trust (the generic month-by-month timeline lives on the service pages, not on every industry page) */}
       <section className="block" style={{ paddingTop: 24 }}>
-        <div className="wrap">
-          <div className="sec-head">
-            <SplitText parts={["What happens, month by month."]} />
-            <Reveal as="p">SEO compounds. Here&apos;s what we work on and what you should expect at each stage.</Reveal>
-          </div>
-          <Reveal><Timeline /></Reveal>
-          <div style={{ marginTop: 18 }}><TrustStrip /></div>
-        </div>
+        <div className="wrap"><TrustStrip /></div>
       </section>
 
       {/* Services used */}
@@ -302,7 +294,6 @@ export default async function IndustryPageView({ params }: Params) {
               <Reveal key={s.slug} delay={(i || undefined) as 1 | 2 | 3 | undefined}>
                 <Link href={`/services/${s.slug}`} className="svc-chip" style={{ ["--tc" as string]: `var(--${s.color})` }} data-cursor="Open">
                   <b>{s.name}</b>
-                  <span>{s.intro.split(". ")[0]}.</span>
                   <i aria-hidden="true">↗</i>
                 </Link>
               </Reveal>

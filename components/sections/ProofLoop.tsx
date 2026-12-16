@@ -35,7 +35,7 @@ function Card({ it, dup, on, toggle }: { it: Item; dup: boolean; on: boolean; to
       className={`pw ${it.tilt}${on ? " is-on" : ""}`}
       style={{ "--c": it.color } as CSSProperties}
       onClick={toggle}
-      {...(dup ? {} : { role: "button", tabIndex: 0, "aria-pressed": on, "aria-label": `${on ? "Resume" : "Pause"} the slider on: ${it.caption}`, onKeyDown: onKey })}
+      {...(dup ? {} : { role: "button", tabIndex: 0, "aria-pressed": on, onKeyDown: onKey })}
     >
       <div className="pw-c">
         <div className="pw-h">
@@ -46,7 +46,7 @@ function Card({ it, dup, on, toggle }: { it: Item; dup: boolean; on: boolean; to
           <img src={it.image} alt={dup ? "" : it.alt} width={SIZE[it.image]?.[0]} height={SIZE[it.image]?.[1]} loading="lazy" decoding="async" />
           <span className="pw-g" aria-hidden="true" />
         </div>
-        <div className="pw-f"><span>{it.caption}</span><b>Recorded call</b></div>
+        <div className="pw-f"><span>{it.caption}</span><b>Recorded call</b>{!dup && <span className="sr-only">{on ? ", resume the slider" : ", pause the slider"}</span>}</div>
       </div>
     </div>
   );

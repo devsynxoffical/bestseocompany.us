@@ -344,7 +344,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       {
         heading: "SEO tool compared with an SEO agency",
         paragraphs: [
-          "Tools find problems; people fix them. A suite can list hundreds of issues, but deciding which ones matter, writing the pages and earning the links still takes skilled time. Many small businesses use free tools to understand their site, then hire help for the work itself. Our [small business SEO service](/services/small-business-seo) includes the paid tools, so you do not pay for them separately.",
+          "Tools find problems; people fix them. A suite can list hundreds of issues, but deciding which ones matter, writing the pages and earning the links still takes skilled time. Many small businesses use free tools to understand their site, then hire help for the work itself. Our [small business SEO service](/services/small-business-seo) includes the paid tools, so you do not pay for them separately. Comparing agencies rather than software? Start with what makes the [best SEO company](/) for a small business, then read [how to choose an SEO company](/blog/how-to-choose-an-seo-company).",
         ],
       },
       PRICING,
