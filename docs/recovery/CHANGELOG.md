@@ -827,3 +827,8 @@ Owner request: country and city pages for international markets, with the US kep
 - **IndexNow:** 8 live URLs submitted (pricing, free audit, results, industries, contact and the three service pages).
 - **Plan:** docs/plans/SEO-and-Lead-Plan-bestseocompany-us-2026-12-16.pdf (90 days).
 - **Checks:** build passes, 0 dashes.
+
+## 16 Dec 2026: floating WhatsApp, call and email buttons (owner request)
+- **Contact dock:** the single "Contact us" toggle is replaced by four always-visible round buttons on every page, bottom right: WhatsApp (wa.me/918287782334), Call (tel:+918287782334, the same number, owner confirmed), Email (info@bestseocompany.us) and Send a message (the existing popup form). Desktop shows a label on hover; on phones the stack sits above the sticky CTA bar.
+- `site.phone` added to lib/content.ts. GA4 `contact_click` events kept, with a new method value "phone".
+- **Checks:** build passes, checked at 390px and 1440px, no overlap with the sticky CTA.
