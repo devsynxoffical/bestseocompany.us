@@ -48,6 +48,20 @@ The US stays the primary market. International pages are built alongside the US 
 
 Sources: ONS UK business 2026 workbook (Tables 1 and 10), ONS mid-2025 population (MYE2), ABS Counts of Australian Businesses data cube 10 (local government areas, June 2025) and ABS Regional population 2024-25. Birmingham's title and H1 say "UK" to separate it from Birmingham, Alabama, which is not in the US city plan.
 
+## Built 16 Dec 2026 (6 country pages, owner request: "Middle East and India")
+| Page | Words | Unique |
+|---|---|---|
+| /saudi-arabia | 1,249 | 68.7% |
+| /qatar | 1,178 | 68.9% |
+| /kuwait | 1,141 | 66.7% |
+| /oman | 1,128 | 68.2% |
+| /bahrain | 1,107 | 65.7% |
+| /india | 1,189 | 67.5% |
+
+Sources: World Bank World Development Indicators (population 2025, internet use 2024 or 2025, new businesses registered) read from the World Bank API on 16 Dec 2026, and Statcounter search engine share for November 2026. Arabic copy is described as planned by us and written by a native writer, since Arabic delivery is still an owner decision.
+
+**City pages held (facts could not be verified on 16 Dec):** Dubai, Abu Dhabi, Riyadh, Jeddah, Doha, Mumbai, Delhi, Bengaluru, Hyderabad, Chennai. The official sources (Dubai Statistics Center, Statistics Centre Abu Dhabi, GASTAT, Qatar PSA, Press Information Bureau and the MSME Udyam dashboard) are blocked by this workspace's network settings. Once the owner allows them, each city page can be built with verified local figures.
+
 ## Next runs (3 to 4 pages per run, after the facts are verified)
 1. **Dubai** (/uae/dubai). Blocked on facts: the Dubai Statistics Center and Dubai Economy sites did not return usable pages. It needs an official Dubai population and business licence source.
 2. **UK:** Scotland (region), Leeds. (Manchester and Birmingham built 15 Dec.)
@@ -55,7 +69,8 @@ Sources: ONS UK business 2026 workbook (Tables 1 and 10), ONS mid-2025 populatio
 4. **Canada:** Vancouver, Ontario (region), Calgary, Montreal (needs a French content decision).
 5. **Germany:** Munich, Hamburg, Frankfurt. German-language versions need an owner decision.
 6. **UAE:** Abu Dhabi.
-7. **Other markets to consider:** Ireland, New Zealand, Singapore and India, once the first five countries show impressions.
+7. **Gulf and India cities:** the ten held city pages above.
+8. **Other markets to consider:** Ireland, New Zealand and Singapore.
 
 ## Kill rule
 A city or region page with fewer than 10 impressions after 8 weeks indexed is merged into its country page with a 301, the same as the US rule.

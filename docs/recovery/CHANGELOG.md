@@ -832,3 +832,9 @@ Owner request: country and city pages for international markets, with the US kep
 - **Contact dock:** the single "Contact us" toggle is replaced by four always-visible round buttons on every page, bottom right: WhatsApp (wa.me/918287782334), Call (tel:+918287782334, the same number, owner confirmed), Email (info@bestseocompany.us) and Send a message (the existing popup form). Desktop shows a label on hover; on phones the stack sits above the sticky CTA bar.
 - `site.phone` added to lib/content.ts. GA4 `contact_click` events kept, with a new method value "phone".
 - **Checks:** build passes, checked at 390px and 1440px, no overlap with the sticky CTA.
+
+## 16 Dec 2026: Middle East and India country pages (owner request: "work on middle east ... and india cities")
+- **New pages:** /saudi-arabia, /qatar, /kuwait, /oman, /bahrain, /india. Each has an answer block, 3 or 4 sourced facts (World Bank population, internet use and new business registrations; Statcounter Google share, November 2026), 3 matched industries, 4 search notes, 4 services, 10 target areas, one Search Console case study and 5 FAQs. No offices, clients or reviews claimed; prices in US dollars only. They appear in the menu, /international, both sitemaps and llms.txt.
+- **/international:** hero, meta description, FAQ and answer text now list the new countries; badge codes added. llms.txt country list updated.
+- **Held:** 10 city pages (Dubai, Abu Dhabi, Riyadh, Jeddah, Doha, Mumbai, Delhi, Bengaluru, Hyderabad, Chennai). Their official statistics sites are blocked from this workspace, so no city figure could be verified. Nothing was published with unverified numbers.
+- **Checks:** build passes. Uniqueness check passes on all 21 location pages (new pages 65.7% to 68.9%; Australia, Sydney and Germany kept above 60% by giving the new pages different case studies and wording). Titles 35 to 43 characters, descriptions 150 to 160, 0 dashes, no horizontal scroll at 390px.

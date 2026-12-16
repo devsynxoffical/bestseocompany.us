@@ -55,7 +55,7 @@ export function buildLlmsTxt() {
   }
   lines.push("", "## Case studies (Google Search Console reports)", ...caseStudies.map((c) => `- [${c.h1}](${u(`/results/${c.slug}`)}): ${c.r.clicks} clicks, ${c.r.impressions} impressions, ${c.r.ctr} CTR, position ${c.r.position} (${c.r.period}).`));
   lines.push("", "## Locations", `- [SEO services by state](${u("/locations")}): local SEO across the US (served remotely, no local offices)`, ...locationPages.map((p) => `- [${p.h1}](${u(`/locations/${p.slug}`)}): ${p.answer.split(". ")[0]}.`),
-    `- [SEO services by country](${u("/international")}): the US is the main market; we also serve the UK, Australia, Canada, Germany and the UAE (remotely, no local offices, prices in US dollars)`,
+    `- [SEO services by country](${u("/international")}): the US is the main market; we also serve the UK, Germany, Australia, Canada, India, the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain (remotely, no local offices, prices in US dollars)`,
     ...intlPages.map((p) => `- [${p.h1}](${u(intlPath(p))}): ${p.answer.split(". ")[0]}.`));
   lines.push("", "## Free tools", ...toolPages.map((p) => `- [${p.name}](${u(`/tools/${p.slug}`)}): ${first(p.intro)}`), "");
   lines.push("## Guides", ...guidePages.map((p) => `- [${p.question}](${u(`/guides/${p.slug}`)}): ${p.answer}`), "");

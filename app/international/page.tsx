@@ -15,13 +15,13 @@ import { SplitText } from "@/components/ui/SplitText";
 
 export const metadata: Metadata = buildMetadata({
   title: "Global SEO Company: SEO Services by Country",
-  description: "SEO services for businesses in the UK, Australia, Canada, Germany and the UAE, with the US as our home market. Published plans from $1,500 a month. Free audit.",
+  description: "SEO services for businesses in the UK, Germany, Australia, Canada, the Gulf and India, with the US as our home market. Plans from $1,500 a month. Free audit.",
   path: "/international",
   keywords: ["global seo company", "seo services by country", "seo company outside the us"],
 });
 
 /** ISO 3166 country codes for the card badges (the UK keeps its common "UK"). */
-const CODES: Record<string, string> = { uk: "UK", australia: "AU", canada: "CA", germany: "DE", uae: "AE" };
+const CODES: Record<string, string> = { uk: "UK", australia: "AU", canada: "CA", germany: "DE", uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", oman: "OM", bahrain: "BH", india: "IN" };
 
 const HOW = [
   { t: "Each country is its own search market", b: "Google runs a separate index view for every country. A page that ranks in the US can sit on page five in the UK, so we research keywords, competitors and results pages in the country you sell to, not in ours." },
@@ -30,7 +30,7 @@ const HOW = [
 ];
 
 const FAQS = [
-  { q: "Do you work with businesses outside the United States?", a: "Yes. The US is our main market, and we also take on businesses in the United Kingdom, Australia, Canada, Germany and the United Arab Emirates. Everything happens online, from the audit to monthly reports." },
+  { q: "Do you work with businesses outside the United States?", a: "Yes. The US is our main market, and we also take on businesses in the United Kingdom, Germany, Australia, Canada, India and the Gulf: the United Arab Emirates, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. Everything happens online, from the audit to monthly reports." },
   { q: "Do you have offices in these countries?", a: "No. We work remotely and do not claim offices, addresses or local teams we do not have. What we bring is research into the search market you sell in, done from live search results in that country." },
   { q: "What currency are your prices in?", a: "Our published plans are priced in US dollars: Starter from $1,500 a month and Growth from $3,500 a month, with custom pricing for larger programs. Every plan is month to month after a 90-day start." },
   { q: "Can you help a US business rank in another country?", a: "Yes. Expanding into a new country usually needs its own country section or site, the right hreflang setup if you have several language or country versions, and content written for that market. Our enterprise SEO service covers this setup." },
@@ -48,14 +48,14 @@ export default function InternationalHub() {
   return (
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), service, faqSchema(FAQS)]} />
-      <PageHero crumbs={crumbs} eyebrow="International" h1="SEO services by country." intro="The US is our home market. We also help businesses in the UK, Australia, Canada, Germany and the UAE rank in their own country's search results. Pick a country to see how we work there." color="lime" wide
+      <PageHero crumbs={crumbs} eyebrow="International" h1="SEO services by country." intro="The US is our home market. We also help businesses in the UK, Germany, Australia, Canada, the Gulf and India rank in their own country's search results. Pick a country to see how we work there." color="lime" wide
         actions={<><Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link><Link href="/locations" className="btn ghost">SEO in the US</Link></>} />
 
       <section className="block" style={{ paddingTop: 8 }}>
         <div className="wrap">
           <Reveal className="loc-answer">
             <h2>What does a global SEO company do?</h2>
-            <p>A global SEO company helps a business rank in the search results of each country it sells to. That means researching keywords and competitors country by country, writing pages in the words local buyers use, fixing technical issues that block indexing, and earning links from sites that matter in that market. Best SEO Company does this remotely for businesses in the US and five other countries, with published plans from $1,500 a month.</p>
+            <p>A global SEO company helps a business rank in the search results of each country it sells to. That means researching keywords and competitors country by country, writing pages in the words local buyers use, fixing technical issues that block indexing, and earning links from sites that matter in that market. Best SEO Company does this remotely for businesses in the US and eleven other countries, with published plans from $1,500 a month.</p>
           </Reveal>
         </div>
       </section>
