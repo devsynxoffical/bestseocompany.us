@@ -5,7 +5,7 @@ url: https://www.bestseocompany.us/tools/serp-snippet-preview
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
+- [Free tools](https://www.bestseocompany.us/tools/free-seo-tools)
 - SERP Snippet Preview Tool
 
 Free tool · runs instantly

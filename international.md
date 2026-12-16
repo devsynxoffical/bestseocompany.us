@@ -36,6 +36,19 @@ Each page has public data on the market, how people there search, matched indust
 [BH **SEO Company Serving Bahrain** 97.76% Google's share of Bahraini searches in November 2026, leaving Bing just 1.67%. See Bahrain](https://www.bestseocompany.us/bahrain)
 [IN **SEO Company Serving India** 98.26% Google's share of Indian searches in November 2026; Bing managed only 0.96%. See India](https://www.bestseocompany.us/india)
 
+## City pages.
+
+Local data, search notes and pricing for the cities where we take on work most often.
+
+- [SEO company in London](https://www.bestseocompany.us/uk/london) UK
+- [SEO company in Manchester](https://www.bestseocompany.us/uk/manchester) UK
+- [SEO company in Birmingham](https://www.bestseocompany.us/uk/birmingham) UK
+- [SEO company in Sydney](https://www.bestseocompany.us/australia/sydney) Australia
+- [SEO company in Melbourne](https://www.bestseocompany.us/australia/melbourne) Australia
+- [SEO company in Brisbane](https://www.bestseocompany.us/australia/brisbane) Australia
+- [SEO company in Berlin](https://www.bestseocompany.us/germany/berlin) Germany
+- [SEO company in Toronto](https://www.bestseocompany.us/canada/toronto) Canada
+
 ## How we work across countries.
 
 What changes from one market to the next, and what stays the same.

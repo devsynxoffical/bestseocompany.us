@@ -135,19 +135,6 @@ Mass tort advertising falls under state bar rules based on ABA Model Rule 7.1, a
 - Redirect pages for closed torts to related active ones so their links keep working for you.
 - Track form fills and calls by tort in analytics so you know which pages produce signed cases.
 
-## What happens, month by month.
-
-SEO compounds. Here's what we work on and what you should expect at each stage.
-
-### Audit and foundations
-
-- Full technical and local audit
-- Fix indexing, speed and schema issues
-- Google Business Profile categories, services and photos
-- Keyword-to-page map agreed with you
-
-**Outcome:** A site Google can crawl and understand.
-
 **Month to month** After a 90-day start, cancel any time with 30 days' notice. [See plans and pricing](https://www.bestseocompany.us/pricing)
 **White-hat only** No paid links or tricks that risk a Google penalty.
 **Plain-English reports** One page a month on rankings, leads and next steps.
@@ -157,10 +144,10 @@ SEO compounds. Here's what we work on and what you should expect at each stage.
 
 Every plan is built from these services, weighted to what moves the needle in your market.
 
-[**Local SEO** When someone nearby searches for what you sell, you want to appear in the map pack and the results below it.](https://www.bestseocompany.us/services/local-seo)
-[**Technical SEO** Great content can't rank if search engines can't crawl, render, and index it.](https://www.bestseocompany.us/services/technical-seo)
-[**Link Building** Links from trusted, relevant sites still help pages rank.](https://www.bestseocompany.us/services/link-building)
-[**Answer Engine Optimization** More people now get answers from AI Overviews, chatbots, and voice assistants.](https://www.bestseocompany.us/services/answer-engine-optimization)
+[**Local SEO**](https://www.bestseocompany.us/services/local-seo)
+[**Technical SEO**](https://www.bestseocompany.us/services/technical-seo)
+[**Link Building**](https://www.bestseocompany.us/services/link-building)
+[**Answer Engine Optimization**](https://www.bestseocompany.us/services/answer-engine-optimization)
 
 FAQ
 

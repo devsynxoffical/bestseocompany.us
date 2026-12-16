@@ -157,19 +157,6 @@ Calls matched to booked jobs, so you see revenue from SEO, not just clicks.
 
 New reviews each month and your rating against the three plumbers above you in the map pack.
 
-## What happens, month by month.
-
-SEO compounds. Here's what we work on and what you should expect at each stage.
-
-### Audit and foundations
-
-- Full technical and local audit
-- Fix indexing, speed and schema issues
-- Google Business Profile categories, services and photos
-- Keyword-to-page map agreed with you
-
-**Outcome:** A site Google can crawl and understand.
-
 **Month to month** After a 90-day start, cancel any time with 30 days' notice. [See plans and pricing](https://www.bestseocompany.us/pricing)
 **White-hat only** No paid links or tricks that risk a Google penalty.
 **Plain-English reports** One page a month on rankings, leads and next steps.
@@ -179,10 +166,10 @@ SEO compounds. Here's what we work on and what you should expect at each stage.
 
 Plumbing keyword research, Google Business Profile management, service and area pages, technical fixes, citations in home service directories, review strategy and a monthly report on calls and rankings. Smaller shops can start with our [SEO services for small business](https://www.bestseocompany.us/services/small-business-seo).
 
-[**Local SEO** When someone nearby searches for what you sell, you want to appear in the map pack and the results below it.](https://www.bestseocompany.us/services/local-seo)
-[**Technical SEO** Great content can't rank if search engines can't crawl, render, and index it.](https://www.bestseocompany.us/services/technical-seo)
-[**Link Building** Links from trusted, relevant sites still help pages rank.](https://www.bestseocompany.us/services/link-building)
-[**Answer Engine Optimization** More people now get answers from AI Overviews, chatbots, and voice assistants.](https://www.bestseocompany.us/services/answer-engine-optimization)
+[**Local SEO**](https://www.bestseocompany.us/services/local-seo)
+[**Technical SEO**](https://www.bestseocompany.us/services/technical-seo)
+[**Link Building**](https://www.bestseocompany.us/services/link-building)
+[**Answer Engine Optimization**](https://www.bestseocompany.us/services/answer-engine-optimization)
 
 FAQ
 

@@ -59,23 +59,9 @@ Over the longer window from 9 August to 4 December the site had 171 clicks and 4
 
 An average position of 42 means most of its queries still rank beyond page one. Impressions usually rise before clicks do, as pages move up.
 
-## How to read this report
+## Reading the numbers
 
-**Clicks**
-
-How many times someone clicked through to the site from Google Search.
-
-**Impressions**
-
-How many times the site appeared in a searcher's results, even if they didn't scroll to it.
-
-**CTR**
-
-Click-through rate: clicks divided by impressions. It shows how often people chose this site when they saw it.
-
-**Avg. position**
-
-The site's average ranking across every query it appeared for. 1 to 10 is roughly page one.
+New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 

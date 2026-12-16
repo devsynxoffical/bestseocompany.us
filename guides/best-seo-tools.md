@@ -282,7 +282,7 @@ An education website, a client project delivered by our partner agency, earned 4
 
 ## SEO tool compared with an SEO agency
 
-Tools find problems; people fix them. A suite can list hundreds of issues, but deciding which ones matter, writing the pages and earning the links still takes skilled time. Many small businesses use free tools to understand their site, then hire help for the work itself. Our [small business SEO service](https://www.bestseocompany.us/services/small-business-seo) includes the paid tools, so you do not pay for them separately.
+Tools find problems; people fix them. A suite can list hundreds of issues, but deciding which ones matter, writing the pages and earning the links still takes skilled time. Many small businesses use free tools to understand their site, then hire help for the work itself. Our [small business SEO service](https://www.bestseocompany.us/services/small-business-seo) includes the paid tools, so you do not pay for them separately. Comparing agencies rather than software? Start with what makes the [best SEO company](https://www.bestseocompany.us/) for a small business, then read [how to choose an SEO company](https://www.bestseocompany.us/blog/how-to-choose-an-seo-company).
 
 ## What it costs to have us do it
 

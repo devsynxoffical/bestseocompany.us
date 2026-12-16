@@ -30,6 +30,24 @@ No mock-ups and no rounded-up claims. These are Google Search Console performanc
 [Case study **Client website: 159K Google impressions in 28 days** 14 clicks, 159K impressions, 0% CTR, position 74.9. 28 days, 8 Nov to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-159k-impressions)
 [Case study **Client website: 189K Google impressions and a 53K-impression day** 7 clicks, 189K impressions, 0% CTR, position 24.8. 28 days to 5 Dec 2026.](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days)
 
+## How to read these reports
+
+**Clicks**
+
+How many times someone clicked through to the site from Google Search.
+
+**Impressions**
+
+How many times the site appeared in a searcher's results, even if they didn't scroll to it.
+
+**CTR**
+
+Click-through rate: clicks divided by impressions. It shows how often people chose this site when they saw it.
+
+**Avg. position**
+
+The site's average ranking across every query it appeared for. 1 to 10 is roughly page one.
+
 ## All 17 reports.
 
 Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.

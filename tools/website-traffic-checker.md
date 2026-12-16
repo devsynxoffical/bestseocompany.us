@@ -5,7 +5,7 @@ url: https://www.bestseocompany.us/tools/website-traffic-checker
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
+- [Free tools](https://www.bestseocompany.us/tools/free-seo-tools)
 - Website Traffic Checker
 
 Free tool · report by email

@@ -55,23 +55,9 @@ An average position of 7.5 kept the site on page one across its queries for the 
 
 The chart shows a strong July, a gradual dip through August and early September, and a sharp spike in late September.
 
-## How to read this report
+## Reading the numbers
 
-**Clicks**
-
-How many times someone clicked through to the site from Google Search.
-
-**Impressions**
-
-How many times the site appeared in a searcher's results, even if they didn't scroll to it.
-
-**CTR**
-
-Click-through rate: clicks divided by impressions. It shows how often people chose this site when they saw it.
-
-**Avg. position**
-
-The site's average ranking across every query it appeared for. 1 to 10 is roughly page one.
+New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 

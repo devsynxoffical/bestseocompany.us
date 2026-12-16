@@ -157,19 +157,6 @@ Which practice area and city pages rank in the top 10, and which competitor firm
 
 New Google reviews each month, kept within bar rules on testimonials.
 
-## What happens, month by month.
-
-SEO compounds. Here's what we work on and what you should expect at each stage.
-
-### Audit and foundations
-
-- Full technical and local audit
-- Fix indexing, speed and schema issues
-- Google Business Profile categories, services and photos
-- Keyword-to-page map agreed with you
-
-**Outcome:** A site Google can crawl and understand.
-
 **Month to month** After a 90-day start, cancel any time with 30 days' notice. [See plans and pricing](https://www.bestseocompany.us/pricing)
 **White-hat only** No paid links or tricks that risk a Google penalty.
 **Plain-English reports** One page a month on rankings, leads and next steps.
@@ -179,10 +166,10 @@ SEO compounds. Here's what we work on and what you should expect at each stage.
 
 Practice area keyword research, technical fixes, Google Business Profile management, practice and location pages, legal content, legal directory citations, review strategy and a monthly report on rankings and case inquiries. All content respects state bar advertising rules. Injury firms should also see [SEO for personal injury lawyers](https://www.bestseocompany.us/industries/personal-injury-seo), and solo practices can start with our [SEO services for small business](https://www.bestseocompany.us/services/small-business-seo).
 
-[**Local SEO** When someone nearby searches for what you sell, you want to appear in the map pack and the results below it.](https://www.bestseocompany.us/services/local-seo)
-[**Technical SEO** Great content can't rank if search engines can't crawl, render, and index it.](https://www.bestseocompany.us/services/technical-seo)
-[**Link Building** Links from trusted, relevant sites still help pages rank.](https://www.bestseocompany.us/services/link-building)
-[**Answer Engine Optimization** More people now get answers from AI Overviews, chatbots, and voice assistants.](https://www.bestseocompany.us/services/answer-engine-optimization)
+[**Local SEO**](https://www.bestseocompany.us/services/local-seo)
+[**Technical SEO**](https://www.bestseocompany.us/services/technical-seo)
+[**Link Building**](https://www.bestseocompany.us/services/link-building)
+[**Answer Engine Optimization**](https://www.bestseocompany.us/services/answer-engine-optimization)
 
 FAQ
 

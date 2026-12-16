@@ -5,7 +5,7 @@ url: https://www.bestseocompany.us/tools/seo-audit-tool
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
+- [Free tools](https://www.bestseocompany.us/tools/free-seo-tools)
 - Free SEO Audit Tool
 
 Free tool · runs instantly

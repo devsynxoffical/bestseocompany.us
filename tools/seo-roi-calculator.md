@@ -5,7 +5,7 @@ url: https://www.bestseocompany.us/tools/seo-roi-calculator
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
+- [Free tools](https://www.bestseocompany.us/tools/free-seo-tools)
 - SEO ROI Calculator
 
 Free tool · runs instantly

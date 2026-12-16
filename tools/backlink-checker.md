@@ -5,7 +5,7 @@ url: https://www.bestseocompany.us/tools/backlink-checker
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
+- [Free tools](https://www.bestseocompany.us/tools/free-seo-tools)
 - Free Backlink Checker
 
 Free tool · report by email

@@ -5,7 +5,6 @@ url: https://www.bestseocompany.us/tools/free-seo-tools
 ---
 
 - [Home](https://www.bestseocompany.us/)
-- [Free tools](https://www.bestseocompany.us/tools)
 - Free SEO Tools
 
 Free SEO tools

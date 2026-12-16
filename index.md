@@ -434,39 +434,39 @@ Recorded calls from real client work by our partner team, published with permiss
 
 Website review
 Recorded client call reviewing a landing page on screen share
-Landing page walkthrough **Recorded call**
+Landing page walkthrough **Recorded call** , pause the slider
 
 Strategy session
 Recorded video call between a strategist and a client
-One-to-one strategy call **Recorded call**
+One-to-one strategy call **Recorded call** , pause the slider
 
 Report review
 Screen share of a performance report during a client call
-Performance report walkthrough **Recorded call**
+Performance report walkthrough **Recorded call** , pause the slider
 
 Group call
 Recorded group video call with a client team
-Client team planning call **Recorded call**
+Client team planning call **Recorded call** , pause the slider
 
 Client check-in
 Two clients on a recorded video call giving a thumbs up
-Monthly check-in **Recorded call**
+Monthly check-in **Recorded call** , pause the slider
 
 Onboarding call
 Recorded onboarding video call with a client
-New client onboarding **Recorded call**
+New client onboarding **Recorded call** , pause the slider
 
 Client call
 Client smiling on a recorded video call
-Progress update **Recorded call**
+Progress update **Recorded call** , pause the slider
 
 Audience review
 Screen share of an audience insights report during a group call
-Audience insights walkthrough **Recorded call**
+Audience insights walkthrough **Recorded call** , pause the slider
 
 Planning call
 Recorded planning call with two clients
-Next-month planning **Recorded call**
+Next-month planning **Recorded call** , pause the slider
 
 Website review
 
