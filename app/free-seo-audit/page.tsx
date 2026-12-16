@@ -10,6 +10,19 @@ import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import { MagneticLink } from "@/components/ui/MagneticLink";
 
+const STEPS = [
+  { title: "Send your website", body: "Enter your website and email in the form below. Add the city or area you serve and your main competitors if you know them." },
+  { title: "A strategist reviews 40 points", body: "A senior strategist checks your technical health, content, local and AI search presence and links, and compares them with the competitors you face in Google." },
+  { title: "Get your top five fixes", body: "You receive a short written summary and a video walkthrough with your top five fixes ranked by impact and effort, usually within 48 hours." },
+];
+
+const FOR_WHO = [
+  { title: "Local service businesses", body: "Trades, clinics, law firms and other businesses that need calls from Google Maps and local searches.", href: "/services/local-seo", link: "Local SEO" },
+  { title: "Small businesses with a new or quiet site", body: "Sites that get few visitors from Google, or that nobody has checked since launch.", href: "/services/small-business-seo", link: "Small business SEO" },
+  { title: "Online stores", body: "E-commerce sites with category and product pages that should rank but do not.", href: "/services/ecommerce-seo", link: "Ecommerce SEO" },
+  { title: "Sites after a redesign or a drop", body: "Any site that lost traffic, moved platform or changed its URLs recently.", href: "/services/technical-seo", link: "Technical SEO" },
+];
+
 export const metadata: Metadata = buildMetadata({
   title: "Free SEO Audit: 40-Point Website Review | Best SEO Company",
   description: "Get a free 40-point SEO audit from Best SEO Company. We review your technical health, content, local presence and links, then send your top five fixes.",
@@ -65,6 +78,49 @@ export default function FreeAuditPage() {
                 <ol className="audit-list">{g.items.map((it) => <li key={it}>{it}</li>)}</ol>
               </Reveal>
             ))}
+          </div>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <div className="sec-head"><SplitText parts={["How the free audit works."]} /></div>
+          <ol className="how3">
+            {STEPS.map((s, i) => (
+              <Reveal as="li" key={s.title} delay={(i || undefined) as 1 | 2 | undefined}>
+                <span className="how-n">{i + 1}</span>
+                <h3>{s.title}</h3>
+                <p>{s.body}</p>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <div className="sec-head"><SplitText parts={["Who the audit is for."]} /><Reveal as="p">Any business that wants more customers from Google. It is most useful for these four.</Reveal></div>
+          <div className="cards4">
+            {FOR_WHO.map((w, i) => (
+              <Reveal key={w.title} delay={(i || undefined) as 1 | 2 | 3 | undefined} className="icard">
+                <h3>{w.title}</h3>
+                <p>{w.body}</p>
+                <p><Link href={w.href}>{w.link}</Link></p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap contact-proof">
+          <figure className="g-fig">
+            <Link href="/results/client-website-28-days-15-percent-ctr">
+              <img src="/gsc/14-client-site-28-days.webp" alt="Google Search Console performance report for a client website: 4.86K clicks, 32.2K impressions, 15.1% CTR, average position 7.5 in 28 days" width={1400} height={579} loading="lazy" />
+            </Link>
+            <figcaption><span>A real Search Console report from one of our <Link href="/results">published case studies</Link>.</span></figcaption>
+          </figure>
+          <div>
+            <h2>After the audit</h2>
+            <p>The audit is yours to keep, whether or not you work with us. Many owners fix the top items themselves with the walkthrough.</p>
+            <p>If you want us to do the work, plans start at $1,500 a month with a 90-day start and month to month after that. <Link href="/pricing">Compare plans</Link> or <Link href="/contact">talk to a strategist</Link>.</p>
           </div>
         </div>
       </section>

@@ -45,6 +45,7 @@ export function HomeAnswer() {
             </table>
           </Reveal>
           <p className="loc-more"><Link href="/free-seo-audit">Start with a free 40-point audit</Link> to see what your site needs first.</p>
+          <p className="loc-more">Not sure which service fits? Most owners start with <Link href="/services/small-business-seo">small business SEO</Link>, add <Link href="/services/google-business-profile-seo">Google Business Profile optimization</Link> for more map calls, or book a one-off <Link href="/services/seo-consultant">SEO consultant</Link> review before they commit to a plan.</p>
         </div>
       </section>
     </>

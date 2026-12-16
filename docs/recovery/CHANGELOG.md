@@ -818,3 +818,12 @@ Owner request: country and city pages for international markets, with the US kep
 - **New pages:** /uk/manchester, /uk/birmingham, /australia/melbourne, /australia/brisbane. Facts from ONS and ABS files opened on 15 Dec 2026. No offices, clients or reviews claimed; prices in US dollars. Each uses a Search Console report not shown on any other page in the same country. They appear on their country hubs, /international, both sitemaps and llms.txt automatically.
 - **Bug fix:** links inside guide figure captions displayed as separate lines (`.g-fig a{display:block}`); caption links are now inline.
 - **Checks:** build passes. Uniqueness check passes on every US and international location page (new pages 69.5% to 71.9%; London 60.7%, Sydney 60.2% after rewording overlaps on the new pages). Crawl: 155 pages, 0 broken links, 0 orphans. JSON-LD valid. 0 dashes. No horizontal scroll at 390px.
+
+## 16 Dec 2026: lead safety, free audit page, indexing push (owner request: "no leads")
+- **Diagnosis (Search Console, 16 Nov to 13 Dec):** 28 clicks in 28 days. Homepage average position 22.6; ten buying searches sit at positions 5 to 11. URL Inspection: /pricing, /free-seo-audit, /services/small-business-seo and /services/seo-consultant are "Discovered, currently not indexed"; /results, /industries and /services/google-business-profile-seo are "unknown to Google". All are in the sitemap and linked from the homepage, so the cause is low crawl demand (new site, very few external links).
+- **Lead backup:** `LEAD_LOG_FILE` in hostinger/api/config.php is now on (public_html/../leads.csv). Every lead is saved even if the email to info@ bounces. Tested with PHP: the test lead was written and the API returned ok.
+- **/free-seo-audit:** 560 to 829 words. New sections: how the free audit works (3 steps), who it is for (4 cards linking local, small business, ecommerce and technical SEO), Search Console proof image and "After the audit" with published pricing. All facts already on the site. Last changed 30 Nov.
+- **Homepage:** one sentence under the comparison table links small business SEO, Google Business Profile optimization and SEO consultant (none had an in-body homepage link). Last changed 10 Dec.
+- **IndexNow:** 8 live URLs submitted (pricing, free audit, results, industries, contact and the three service pages).
+- **Plan:** docs/plans/SEO-and-Lead-Plan-bestseocompany-us-2026-12-16.pdf (90 days).
+- **Checks:** build passes, 0 dashes.

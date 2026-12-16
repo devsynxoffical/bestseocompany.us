@@ -14,6 +14,7 @@ const LEAD_FROM = 'noreply@bestseocompany.us';
 // Optional: also POST every lead as JSON to a webhook (Zapier, Make, Slack, CRM). Leave '' to skip.
 const LEAD_WEBHOOK_URL = '';
 
-// Optional: also append every lead to a private CSV file outside the web root as a backup.
-// Example: __DIR__ . '/../../leads.csv'  (public_html/../leads.csv). Leave '' to skip.
-const LEAD_LOG_FILE = '';
+// Backup: every lead is also appended to a private CSV file outside the web root
+// (public_html/../leads.csv), so no lead is lost if the email bounces. Read it in
+// Hostinger File Manager, one folder above public_html. Set to '' to switch off.
+const LEAD_LOG_FILE = __DIR__ . '/../../leads.csv';
