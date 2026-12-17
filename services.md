@@ -1,5 +1,5 @@
 ---
-title: "SEO Services in the US | Best SEO Company"
+title: "Professional SEO Services in the US | Best SEO Company"
 description: "SEO services in the US for local businesses and national brands: local, technical, ecommerce, links and AI search. Free audit, plans from $1,500/mo."
 url: https://www.bestseocompany.us/services
 ---
@@ -51,7 +51,7 @@ The same four steps for every client, from a single-location shop to a national 
 
 See what each plan includes on our [pricing page](https://www.bestseocompany.us/pricing), or read [how to pick the best SEO agency in the USA](https://www.bestseocompany.us/guides/best-seo-agency-usa).
 
-Have an in-house team that needs expert direction? See our [SEO consulting services](https://www.bestseocompany.us/services/seo-consultant). Selling online? Our [ecommerce SEO services](https://www.bestseocompany.us/services/ecommerce-seo) cover category pages, product pages and Shopify.
+Have an in-house team that needs expert direction? See our [SEO consulting services](https://www.bestseocompany.us/services/seo-consultant). Selling online? Our [ecommerce SEO services](https://www.bestseocompany.us/services/ecommerce-seo) cover category pages, product pages and Shopify. Want a fixed monthly scope? Compare our [monthly SEO packages](https://www.bestseocompany.us/services/seo-packages).
 
 FAQ
 

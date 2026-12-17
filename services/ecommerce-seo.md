@@ -1,5 +1,5 @@
 ---
-title: "SEO Services for Ecommerce Stores | Best SEO Company"
+title: "Ecommerce SEO Services for Online Stores | Best SEO Company"
 description: "E-commerce SEO for online stores: category page optimization, faceted navigation control, product schema, and free Merchant Center listings on Google."
 url: https://www.bestseocompany.us/services/ecommerce-seo
 ---

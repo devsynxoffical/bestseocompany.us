@@ -1,5 +1,5 @@
 ---
-title: "Hire an SEO Consultant | Audits & Strategy"
+title: "SEO Consulting Services: Hire an SEO Consultant"
 description: "Hire an SEO consultant for audits, strategy, and in-house team training. An advisory option for companies with people to do the work who need direction."
 url: https://www.bestseocompany.us/services/seo-consultant
 ---

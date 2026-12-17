@@ -8,7 +8,7 @@ Best SEO Company · US-based SEO agency
 
 # Rank #1 with Best SEO Company.
 
-Best SEO Company helps US businesses get found first on Google. We grow your rankings with technical fixes, content people actually read, and links that hold up. You get monthly reports in plain English.
+Best SEO Company is an SEO company in the USA that helps small businesses get found first on Google. We grow your rankings with technical fixes, content people actually read, and links that hold up. You get monthly reports in plain English.
 
 Free 40-point audit. Results in 48 hours.
 

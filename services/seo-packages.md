@@ -1,5 +1,5 @@
 ---
-title: "SEO Packages for US Businesses: What Each Includes"
+title: "Monthly SEO Packages: What Each Plan Includes"
 description: "Compare our SEO packages: Starter at $1,500/mo, Growth at $3,500/mo, and custom Scale plans. See what each includes and how to spot a weak SEO package."
 url: https://www.bestseocompany.us/services/seo-packages
 ---
