@@ -25,7 +25,7 @@ do i qualify for the hair relaxer lawsuit Research
 
 ## What is SEO for mass tort law firms?
 
-SEO for mass tort law firms is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "do i qualify for the hair relaxer lawsuit". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for mass tort law firms is the work that gets your business found on Google and in the map pack for searches like "do i qualify for the hair relaxer lawsuit", "camp lejeune lawsuit lawyer" and "how much is a mass tort settlement". Our first three steps for mass tort law firms: Build a tort hub structure; Monitor and publish early; Keep pages current. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Mass tort law firms
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build a tort hub structure; Monitor and publish early; Keep pages current
+
+**Searches we target**
+
+do i qualify for the hair relaxer lawsuit; camp lejeune lawsuit lawyer; how much is a mass tort settlement; zantac lawsuit update
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for mass tort law firms.
+The example below tracks “do i qualify for the hair relaxer lawsuit”. Toggle it to see what a stronger local presence looks like for mass tort law firms.
 
 Local rank grid · example **“do i qualify for the hair relaxer lawsuit”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the mass tort law firms who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "do i qualify for the hair relaxer lawsuit" today
+- Who wins "camp lejeune lawsuit lawyer" and why
+- Technical issues holding your mass tort pages back
+- Your top five fixes for mass tort law firms, ranked by impact
 
 Quick wins
 

@@ -25,7 +25,7 @@ wedding photographer near me Local
 
 ## What is SEO for wedding photographers?
 
-SEO for wedding photographers is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "wedding photographer near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for wedding photographers is the work that gets your business found on Google and in the map pack for searches like "wedding photographer near me", "best wedding photographers in charleston" and "how much does a wedding photographer cost". Our first three steps for wedding photographers: Venue and location pages; Fast, findable galleries; Pricing and process content. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Wedding photographers
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Venue and location pages; Fast, findable galleries; Pricing and process content
+
+**Searches we target**
+
+wedding photographer near me; best wedding photographers in charleston; how much does a wedding photographer cost; film wedding photographer
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for wedding photographers.
+The example below tracks “wedding photographer near me”. Toggle it to see what a stronger local presence looks like for wedding photographers.
 
 Local rank grid · example **“wedding photographer near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the wedding photographers who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "wedding photographer near me" today
+- Who wins "best wedding photographers in charleston" and why
+- Technical issues holding your wedding photographer pages back
+- Your top five fixes for wedding photographers, ranked by impact
 
 Quick wins
 

@@ -25,7 +25,7 @@ lawyer near me Local
 
 ## What is SEO for law firms and attorneys?
 
-SEO for law firms and attorneys is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "lawyer near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for law firms and attorneys is the work that gets your business found on Google and in the map pack for searches like "lawyer near me", "personal injury lawyer [city]" and "divorce attorney near me". Our first three steps for law firms and attorneys: Practice area pages; Attorney bios; Location pages. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Focused on Google Maps? Read [Local SEO for Law Firms: How to Win the Map Pack](https://www.bestseocompany.us/blog/law-firm-local-seo).
 
@@ -44,9 +44,13 @@ Law firms and attorneys
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Practice area pages; Attorney bios; Location pages
+
+**Searches we target**
+
+lawyer near me; personal injury lawyer [city]; divorce attorney near me; criminal defense lawyer
 
 **Where we work**
 
@@ -82,7 +86,7 @@ See it on the map
 
 People searching for a lawyer often pick from the map pack. We optimize your Google Business Profile for each practice area, add attorney photos and office details, and build pages for the cities and courts you serve, using the same [local SEO](https://www.bestseocompany.us/services/local-seo) system behind all our local work.
 
-Toggle the example to see what a stronger local presence looks like for law firms and attorneys.
+The example below tracks “lawyer near me”. Toggle it to see what a stronger local presence looks like for law firms and attorneys.
 
 Local rank grid · example **“lawyer near me”**
 
@@ -118,10 +122,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the law firms and attorneys who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "lawyer near me" today
+- Who wins "personal injury lawyer [city]" and why
+- Technical issues holding your law firms pages back
+- Your top five fixes for law firms and attorneys, ranked by impact
 
 Quick wins
 

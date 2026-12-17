@@ -55,13 +55,26 @@ The chart shows clicks holding in a steady band through the whole quarter, witho
 
 With an average position of 33.4, many queries rank beyond page one. Service and city pages that move those into the map pack and the top results are where more calls come from.
 
+## How this home services company compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 0.7% | 10th highest |
+| Average position | 33.4 | 12th best |
+| Clicks in the period | 5.85K (3 months, Aug to Oct 2022) | 7th highest |
+| Impressions for each click | about 141 (822K divided by 5.85K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [publisher network (0.8%, 3 months, Jul to Oct 2022)](https://www.bestseocompany.us/results/publisher-network) and [client website (0.4%, 9 Aug to 4 Dec 2026)](https://www.bestseocompany.us/results/client-website-impressions-growth) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

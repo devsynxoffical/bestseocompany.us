@@ -49,13 +49,26 @@ The site appeared in Google results millions of times across a long period, in o
 
 A 0.1 percent CTR at an average position of 34.5 shows most impressions come from rankings well below page one. Improving those positions is the clearest path to more clicks.
 
+## How this seo consultant site compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 0.1% | 14th highest |
+| Average position | 34.5 | 13th best |
+| Clicks in the period | 5.21K (16 months) | 8th highest |
+| Impressions for each click | about 1,415 (7.37M divided by 5.21K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [client website (0%, 28 days, 8 Nov to 5 Dec 2026)](https://www.bestseocompany.us/results/client-website-159k-impressions) and [client website (0%, 28 days to 5 Dec 2026)](https://www.bestseocompany.us/results/client-website-189k-impressions-28-days) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

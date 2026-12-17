@@ -25,7 +25,7 @@ solar companies near me Local
 
 ## What is SEO for solar installers and solar companies?
 
-SEO for solar installers and solar companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "solar companies near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for solar installers and solar companies is the work that gets your business found on Google and in the map pack for searches like "solar companies near me", "how much do solar panels cost in california" and "is solar worth it in texas". Our first three steps for solar installers and solar companies: State and utility content; Service and location pages; Proof of work. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Solar installers and solar companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+State and utility content; Service and location pages; Proof of work
+
+**Searches we target**
+
+solar companies near me; how much do solar panels cost in california; is solar worth it in texas; solar lease vs buy
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for solar installers and solar companies.
+The example below tracks “solar companies near me”. Toggle it to see what a stronger local presence looks like for solar installers and solar companies.
 
 Local rank grid · example **“solar companies near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the solar installers and solar companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "solar companies near me" today
+- Who wins "how much do solar panels cost in california" and why
+- Technical issues holding your solar pages back
+- Your top five fixes for solar installers and solar companies, ranked by impact
 
 Quick wins
 

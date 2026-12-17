@@ -25,7 +25,7 @@ plumber near me Local
 
 ## What is SEO for plumbing companies?
 
-SEO for plumbing companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "plumber near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for plumbing companies is the work that gets your business found on Google and in the map pack for searches like "plumber near me", "emergency plumber" and "water heater repair". Our first three steps for plumbing companies: Service pages; Emergency page; Service area pages. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Want a step-by-step version? Work through our [Plumber SEO Checklist: 21 fixes](https://www.bestseocompany.us/blog/plumber-seo-checklist).
 
@@ -44,9 +44,13 @@ Plumbing companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Service pages; Emergency page; Service area pages
+
+**Searches we target**
+
+plumber near me; emergency plumber; water heater repair; drain cleaning
 
 **Where we work**
 
@@ -82,7 +86,7 @@ See it on the map
 
 We optimize your Google Business Profile for every plumbing service you offer, add real job photos, publish weekly posts and build service area pages, so you appear for "plumber near me" across all the neighborhoods you serve. It is the same [local SEO](https://www.bestseocompany.us/services/local-seo) system we use for [contractors](https://www.bestseocompany.us/industries/contractor-seo).
 
-Toggle the example to see what a stronger local presence looks like for plumbing companies.
+The example below tracks “plumber near me”. Toggle it to see what a stronger local presence looks like for plumbing companies.
 
 Local rank grid · example **“plumber near me”**
 
@@ -118,10 +122,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the plumbing companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "plumber near me" today
+- Who wins "emergency plumber" and why
+- Technical issues holding your plumbers pages back
+- Your top five fixes for plumbing companies, ranked by impact
 
 Quick wins
 

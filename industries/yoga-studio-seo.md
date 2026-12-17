@@ -25,7 +25,7 @@ yoga studio near me Local
 
 ## What is SEO for yoga studios?
 
-SEO for yoga studios is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "yoga studio near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for yoga studios is the work that gets your business found on Google and in the map pack for searches like "yoga studio near me", "hot yoga near me" and "beginner yoga classes". Our first three steps for yoga studios: Build a page for each class style; Make a strong beginner page; Polish the Google profile. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Yoga studios
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build a page for each class style; Make a strong beginner page; Polish the Google profile
+
+**Searches we target**
+
+yoga studio near me; hot yoga near me; beginner yoga classes; yoga intro offer first week
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for yoga studios.
+The example below tracks “yoga studio near me”. Toggle it to see what a stronger local presence looks like for yoga studios.
 
 Local rank grid · example **“yoga studio near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the yoga studios who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "yoga studio near me" today
+- Who wins "hot yoga near me" and why
+- Technical issues holding your yoga studios pages back
+- Your top five fixes for yoga studios, ranked by impact
 
 Quick wins
 

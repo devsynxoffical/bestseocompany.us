@@ -368,7 +368,7 @@ For e-commerce, SaaS and multi-location brands with big targets.
 
 ## An SEO agency in the USA, for US search.
 
-We only work in US search markets. Our strategists know how Google ranks local businesses state by state, how the map pack works in big metros and small towns, and what US buyers type before they call.
+The US is our home market and most of our work. Our strategists know how Google ranks local businesses state by state, how the map pack works in big metros and small towns, and what US buyers type before they call.
 
 What's included
 
@@ -410,13 +410,15 @@ No honest agency can, because Google controls the results. We commit to clear ta
 
 There's a 90-day starting term so the work has time to show results. After that every plan is month to month.
 
-We focus on US businesses and US search markets, which is how we keep our local knowledge sharp.
+Yes. The US is our home market, and we also work with businesses in the UK, Germany, Australia, Canada, the Gulf and India. Each country has its own page with local search data and the same published prices in US dollars.
 
-Look for published prices, a written plan for your first 90 days, examples of pages they have ranked in your type of market, white-hat link building and plain reporting on leads, not just rankings. Ask who will actually run your account. With us it is a senior strategist, and we work only in US search markets.
+Look for published prices, a written plan for your first 90 days, examples of pages they have ranked in your type of market, white-hat link building and plain reporting on leads, not just rankings. Ask who will actually run your account. With us it is a senior strategist, and the US is our home market.
 
 Every plan covers technical SEO, on-page and content work, local SEO and Google Business Profile, and link building, weighted to what your market needs. Larger plans add digital PR, AI search visibility and multi-location work. You get one strategist and one monthly report.
 
 The best SEO company for a small business publishes its prices, shows real Search Console results, works month to month after a short starting term and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit and plain-English monthly reports.
+
+Many lists of the best SEO companies in the United States include paid or sponsored placements, so compare agencies on what you can check yourself: published prices, real Search Console reports, a month-by-month plan, who runs your account, the contract length and whether reports show calls and leads. Our prices, contract terms and Search Console results are on our pricing and results pages.
 
 We check 40 points across technical health, content and links, then send a short video walkthrough with your top five fixes. No sales pressure.
 

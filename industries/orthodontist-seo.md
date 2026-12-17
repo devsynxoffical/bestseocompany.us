@@ -25,7 +25,7 @@ orthodontist near me Local
 
 ## What is SEO for orthodontists?
 
-SEO for orthodontists is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "orthodontist near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for orthodontists is the work that gets your business found on Google and in the map pack for searches like "orthodontist near me", "how much do braces cost" and "invisalign vs braces for teens". Our first three steps for orthodontists: Set up each office locally; Write for parents and adults; Cover cost and comparisons. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Orthodontists
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Set up each office locally; Write for parents and adults; Cover cost and comparisons
+
+**Searches we target**
+
+orthodontist near me; how much do braces cost; invisalign vs braces for teens; what age should a child see an orthodontist
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for orthodontists.
+The example below tracks “orthodontist near me”. Toggle it to see what a stronger local presence looks like for orthodontists.
 
 Local rank grid · example **“orthodontist near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the orthodontists who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "orthodontist near me" today
+- Who wins "how much do braces cost" and why
+- Technical issues holding your orthodontists pages back
+- Your top five fixes for orthodontists, ranked by impact
 
 Quick wins
 

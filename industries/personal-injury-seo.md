@@ -25,7 +25,7 @@ personal injury lawyer near me Local
 
 ## What is SEO for personal injury law firms?
 
-SEO for personal injury law firms is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "personal injury lawyer near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for personal injury law firms is the work that gets your business found on Google and in the map pack for searches like "personal injury lawyer near me", "truck accident attorney" and "slip and fall lawyer free consultation". Our first three steps for personal injury law firms: Practice-area page architecture; Practice area by city where it fits; Google Business Profile for each office. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Personal injury law firms
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Practice-area page architecture; Practice area by city where it fits; Google Business Profile for each office
+
+**Searches we target**
+
+personal injury lawyer near me; truck accident attorney; slip and fall lawyer free consultation; how much is my personal injury case worth
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for personal injury law firms.
+The example below tracks “personal injury lawyer near me”. Toggle it to see what a stronger local presence looks like for personal injury law firms.
 
 Local rank grid · example **“personal injury lawyer near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the personal injury law firms who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "personal injury lawyer near me" today
+- Who wins "truck accident attorney" and why
+- Technical issues holding your personal injury pages back
+- Your top five fixes for personal injury law firms, ranked by impact
 
 Quick wins
 

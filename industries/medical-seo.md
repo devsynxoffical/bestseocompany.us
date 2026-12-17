@@ -25,7 +25,7 @@ primary care doctor near me accepting new patients Local
 
 ## What is SEO for medical practices and health professionals?
 
-SEO for medical practices and health professionals is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "primary care doctor near me accepting new patients". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for medical practices and health professionals is the work that gets your business found on Google and in the map pack for searches like "primary care doctor near me accepting new patients", "dermatologist for acne in chicago" and "urgent care open now". Our first three steps for medical practices and health professionals: Provider, service and location pages; Google Business Profiles for each location and provider; Clinician-reviewed content. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Medical practices and health professionals
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Provider, service and location pages; Google Business Profiles for each location and provider; Clinician-reviewed content
+
+**Searches we target**
+
+primary care doctor near me accepting new patients; dermatologist for acne in chicago; urgent care open now; how much is a doctor visit without insurance
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for medical practices and health professionals.
+The example below tracks “primary care doctor near me accepting new patients”. Toggle it to see what a stronger local presence looks like for medical practices and health professionals.
 
 Local rank grid · example **“primary care doctor near me accepting new patients”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the medical practices and health professionals who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "primary care doctor near me accepting new patients" today
+- Who wins "dermatologist for acne in chicago" and why
+- Technical issues holding your medical pages back
+- Your top five fixes for medical practices and health professionals, ranked by impact
 
 Quick wins
 

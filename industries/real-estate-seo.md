@@ -25,7 +25,7 @@ realtor near me Local
 
 ## What is SEO for real estate agents and brokerages?
 
-SEO for real estate agents and brokerages is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "realtor near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for real estate agents and brokerages is the work that gets your business found on Google and in the map pack for searches like "realtor near me", "what is my home worth" and "best neighborhoods in charlotte for families". Our first three steps for real estate agents and brokerages: Build real neighborhood guides; Target seller searches; Strengthen the agent profile. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Want quick wins? Read [Real Estate SEO: 12 Tips for Agents and Brokers](https://www.bestseocompany.us/blog/real-estate-seo-tips).
 
@@ -44,9 +44,13 @@ Real estate agents and brokerages
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build real neighborhood guides; Target seller searches; Strengthen the agent profile
+
+**Searches we target**
+
+realtor near me; what is my home worth; best neighborhoods in charlotte for families; moving to boise from california
 
 **Where we work**
 
@@ -82,7 +86,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for real estate agents and brokerages.
+The example below tracks “realtor near me”. Toggle it to see what a stronger local presence looks like for real estate agents and brokerages.
 
 Local rank grid · example **“realtor near me”**
 
@@ -118,10 +122,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the real estate agents and brokerages who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "realtor near me" today
+- Who wins "what is my home worth" and why
+- Technical issues holding your real estate pages back
+- Your top five fixes for real estate agents and brokerages, ranked by impact
 
 Quick wins
 

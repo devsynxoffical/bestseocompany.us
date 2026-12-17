@@ -25,7 +25,7 @@ carpet cleaning near me Local
 
 ## What is SEO for carpet cleaning companies?
 
-SEO for carpet cleaning companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "carpet cleaning near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for carpet cleaning companies is the work that gets your business found on Google and in the map pack for searches like "carpet cleaning near me", "pet urine carpet cleaning" and "how much does carpet cleaning cost per room". Our first three steps for carpet cleaning companies: Optimize the Maps listing; Give specialty services their own pages; Be upfront about pricing. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Carpet cleaning companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Optimize the Maps listing; Give specialty services their own pages; Be upfront about pricing
+
+**Searches we target**
+
+carpet cleaning near me; pet urine carpet cleaning; how much does carpet cleaning cost per room; steam cleaning vs dry carpet cleaning
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for carpet cleaning companies.
+The example below tracks “carpet cleaning near me”. Toggle it to see what a stronger local presence looks like for carpet cleaning companies.
 
 Local rank grid · example **“carpet cleaning near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the carpet cleaning companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "carpet cleaning near me" today
+- Who wins "pet urine carpet cleaning" and why
+- Technical issues holding your carpet cleaning pages back
+- Your top five fixes for carpet cleaning companies, ranked by impact
 
 Quick wins
 

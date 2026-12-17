@@ -49,13 +49,26 @@ Even with many rankings on page two or three, 3.7 percent of the people who saw 
 
 The chart shows clicks moving between roughly 75 and 150 a day for most of the period, then climbing to the period's highest level in the last days of May.
 
+## How this saas analytics blog compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 3.7% | 7th highest |
+| Average position | 23.2 | 8th best |
+| Clicks in the period | 11.5K (Mar to May 2022) | 5th highest |
+| Impressions for each click | about 27 (314K divided by 11.5K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [b2b saas tool (4.1%, Last 3 months vs previous 3 months)](https://www.bestseocompany.us/results/b2b-saas-tool) and [e-commerce store (1.7%, 24 hours, Dec 2024)](https://www.bestseocompany.us/results/ecommerce-store) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

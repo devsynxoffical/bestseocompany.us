@@ -61,7 +61,7 @@ Local SEO, Google Business Profile optimization, technical SEO, e-commerce and S
 
 Our plans start at $1,500 a month for single-location businesses and $3,500 a month for companies competing in several cities. National, e-commerce and multi-location programs are priced to scope. Most US agencies charge between $1,000 and $5,000 a month for ongoing SEO.
 
-Yes. We work only with businesses that sell in the US and only in US search markets, so our keyword research, local SEO and reporting are built around how Americans search.
+Yes. The US is our home market and most of our work, so our keyword research, local SEO and reporting are built around how Americans search. We also take on businesses in a few other countries, listed on our international page.
 
 No. Most clients start with two or three, usually technical fixes, local SEO and content, and add link building or AI search work once the basics are in place. The free audit tells you where to start.
 

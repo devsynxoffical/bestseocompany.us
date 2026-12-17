@@ -25,7 +25,7 @@ inground pool builders near me Local
 
 ## What is SEO for pool builders and installers?
 
-SEO for pool builders and installers is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "inground pool builders near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for pool builders and installers is the work that gets your business found on Google and in the map pack for searches like "inground pool builders near me", "how much does an inground pool cost" and "fiberglass vs concrete pool". Our first three steps for pool builders and installers: Cover each pool type in depth; Build a searchable portfolio; Answer budget and process questions. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Pool builders and installers
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Cover each pool type in depth; Build a searchable portfolio; Answer budget and process questions
+
+**Searches we target**
+
+inground pool builders near me; how much does an inground pool cost; fiberglass vs concrete pool; how long does it take to build a pool
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for pool builders and installers.
+The example below tracks “inground pool builders near me”. Toggle it to see what a stronger local presence looks like for pool builders and installers.
 
 Local rank grid · example **“inground pool builders near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the pool builders and installers who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "inground pool builders near me" today
+- Who wins "how much does an inground pool cost" and why
+- Technical issues holding your pool builders pages back
+- Your top five fixes for pool builders and installers, ranked by impact
 
 Quick wins
 

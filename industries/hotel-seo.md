@@ -25,7 +25,7 @@ hotels near [landmark] Local
 
 ## What is SEO for independent hotels and small hotel groups?
 
-SEO for independent hotels and small hotel groups is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "hotels near [landmark]". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for independent hotels and small hotel groups is the work that gets your business found on Google and in the map pack for searches like "hotels near [landmark]", "boutique hotel [city]" and "pet friendly hotel [city]". Our first three steps for independent hotels and small hotel groups: Set up Google Hotels and the profile; Fix the technical base; Build location and amenity pages. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Independent hotels and small hotel groups
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Set up Google Hotels and the profile; Fix the technical base; Build location and amenity pages
+
+**Searches we target**
+
+hotels near [landmark]; boutique hotel [city]; pet friendly hotel [city]; [hotel name] direct booking
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for independent hotels and small hotel groups.
+The example below tracks “hotels near [landmark]”. Toggle it to see what a stronger local presence looks like for independent hotels and small hotel groups.
 
 Local rank grid · example **“hotels near [landmark]”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the independent hotels and small hotel groups who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "hotels near [landmark]" today
+- Who wins "boutique hotel [city]" and why
+- Technical issues holding your hotels pages back
+- Your top five fixes for independent hotels and small hotel groups, ranked by impact
 
 Quick wins
 

@@ -59,13 +59,26 @@ An average position of 24.8 puts most queries on the third page of results, clos
 
 The 24-hour report for 6 December shows 11.9K impressions, 1 click and an average position of 28.8.
 
+## How this client website compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 0% | 15th highest |
+| Average position | 24.8 | 9th best |
+| Clicks in the period | 7 (28 days to 5 Dec 2026) | 16th highest |
+| Impressions for each click | about 27,000 (189K divided by 7) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [client website (0%, 28 days, 8 Nov to 5 Dec 2026)](https://www.bestseocompany.us/results/client-website-159k-impressions) and client website (0%, 24 hours, 6 Dec 2026) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

@@ -25,7 +25,7 @@ yacht charter [city] Local
 
 ## What is SEO for yacht charter companies?
 
-SEO for yacht charter companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "yacht charter [city]". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for yacht charter companies is the work that gets your business found on Google and in the map pack for searches like "yacht charter [city]", "private yacht rental for birthday" and "how much to rent a yacht for a day". Our first three steps for yacht charter companies: Build a page for each vessel; Target occasions and routes; Strengthen local and marina signals. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Yacht charter companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build a page for each vessel; Target occasions and routes; Strengthen local and marina signals
+
+**Searches we target**
+
+yacht charter [city]; private yacht rental for birthday; how much to rent a yacht for a day; crewed vs bareboat charter
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for yacht charter companies.
+The example below tracks “yacht charter [city]”. Toggle it to see what a stronger local presence looks like for yacht charter companies.
 
 Local rank grid · example **“yacht charter [city]”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the yacht charter companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "yacht charter [city]" today
+- Who wins "private yacht rental for birthday" and why
+- Technical issues holding your yacht charter pages back
+- Your top five fixes for yacht charter companies, ranked by impact
 
 Quick wins
 

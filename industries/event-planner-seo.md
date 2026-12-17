@@ -25,7 +25,7 @@ event venues near me Local
 
 ## What is SEO for event planners and event venues?
 
-SEO for event planners and event venues is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "event venues near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for event planners and event venues is the work that gets your business found on Google and in the map pack for searches like "event venues near me", "wedding venues [city] under 100 guests" and "corporate event planner". Our first three steps for event planners and event venues: Map your event types; Build event and space pages; Make galleries work in search. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Event planners and event venues
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Map your event types; Build event and space pages; Make galleries work in search
+
+**Searches we target**
+
+event venues near me; wedding venues [city] under 100 guests; corporate event planner; how much does a wedding planner cost
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for event planners and event venues.
+The example below tracks “event venues near me”. Toggle it to see what a stronger local presence looks like for event planners and event venues.
 
 Local rank grid · example **“event venues near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the event planners and event venues who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "event venues near me" today
+- Who wins "wedding venues [city] under 100 guests" and why
+- Technical issues holding your event planners & venues pages back
+- Your top five fixes for event planners and event venues, ranked by impact
 
 Quick wins
 

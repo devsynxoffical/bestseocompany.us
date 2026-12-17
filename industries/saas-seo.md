@@ -25,7 +25,7 @@ best project management software for agencies Comparison
 
 ## What is SEO for SaaS companies?
 
-SEO for SaaS companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "best project management software for agencies". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for SaaS companies is the work that gets your business found on Google and in the map pack for searches like "best project management software for agencies", "asana alternatives" and "hubspot vs salesforce for small business". Our first three steps for SaaS companies: Map keywords to the funnel; Ship comparison and alternatives pages; Scale integration and use-case pages. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ SaaS companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Map keywords to the funnel; Ship comparison and alternatives pages; Scale integration and use-case pages
+
+**Searches we target**
+
+best project management software for agencies; asana alternatives; hubspot vs salesforce for small business; how to automate invoice approvals
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for SaaS companies.
+The example below tracks “best project management software for agencies”. Toggle it to see what a stronger local presence looks like for SaaS companies.
 
 Local rank grid · example **“best project management software for agencies”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the SaaS companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "best project management software for agencies" today
+- Who wins "asana alternatives" and why
+- Technical issues holding your saas pages back
+- Your top five fixes for SaaS companies, ranked by impact
 
 Quick wins
 

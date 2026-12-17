@@ -25,7 +25,7 @@ ac repair near me Emergency
 
 ## What is SEO for HVAC contractors?
 
-SEO for HVAC contractors is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "ac repair near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for HVAC contractors is the work that gets your business found on Google and in the map pack for searches like "ac repair near me", "furnace not turning on" and "cost to replace hvac system". Our first three steps for HVAC contractors: Build service and location pages; Win the map pack; Content for each season. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Want a step-by-step version? Work through our [HVAC SEO Checklist: 15 fixes](https://www.bestseocompany.us/blog/hvac-seo-checklist).
 
@@ -44,9 +44,13 @@ HVAC contractors
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build service and location pages; Win the map pack; Content for each season
+
+**Searches we target**
+
+ac repair near me; furnace not turning on; cost to replace hvac system; heat pump vs furnace
 
 **Where we work**
 
@@ -82,7 +86,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for HVAC contractors.
+The example below tracks “hvac company in phoenix”. Toggle it to see what a stronger local presence looks like for HVAC contractors.
 
 Local rank grid · example **“hvac company in phoenix”**
 
@@ -118,10 +122,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the HVAC contractors who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "hvac company in phoenix" today
+- Who wins "furnace not turning on" and why
+- Technical issues holding your hvac pages back
+- Your top five fixes for HVAC contractors, ranked by impact
 
 Quick wins
 

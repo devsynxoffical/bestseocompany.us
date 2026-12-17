@@ -25,7 +25,7 @@ residential architect near me Local
 
 ## What is SEO for architecture firms?
 
-SEO for architecture firms is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "residential architect near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for architecture firms is the work that gets your business found on Google and in the map pack for searches like "residential architect near me", "custom home architect" and "how much does an architect cost for a house". Our first three steps for architecture firms: Project-type service pages; Portfolio pages with real substance; Local search and Google Business Profile. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Architecture firms
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Project-type service pages; Portfolio pages with real substance; Local search and Google Business Profile
+
+**Searches we target**
+
+residential architect near me; custom home architect; how much does an architect cost for a house; architect vs design build
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for architecture firms.
+The example below tracks “residential architect near me”. Toggle it to see what a stronger local presence looks like for architecture firms.
 
 Local rank grid · example **“residential architect near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the architecture firms who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "residential architect near me" today
+- Who wins "custom home architect" and why
+- Technical issues holding your architect pages back
+- Your top five fixes for architecture firms, ranked by impact
 
 Quick wins
 

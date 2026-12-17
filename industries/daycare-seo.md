@@ -25,7 +25,7 @@ daycare near me Local
 
 ## What is SEO for daycares and child care centers?
 
-SEO for daycares and child care centers is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "daycare near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for daycares and child care centers is the work that gets your business found on Google and in the map pack for searches like "daycare near me", "infant daycare openings" and "how much is daycare per month". Our first three steps for daycares and child care centers: Program and age group pages; Google Business Profile and local presence; Trust content. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Daycares and child care centers
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Program and age group pages; Google Business Profile and local presence; Trust content
+
+**Searches we target**
+
+daycare near me; infant daycare openings; how much is daycare per month; daycare vs preschool
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for daycares and child care centers.
+The example below tracks “daycare near me”. Toggle it to see what a stronger local presence looks like for daycares and child care centers.
 
 Local rank grid · example **“daycare near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the daycares and child care centers who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "daycare near me" today
+- Who wins "infant daycare openings" and why
+- Technical issues holding your daycare pages back
+- Your top five fixes for daycares and child care centers, ranked by impact
 
 Quick wins
 

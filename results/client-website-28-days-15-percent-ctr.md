@@ -65,13 +65,26 @@ The chart shows daily impressions rising from about 700 in early November to bet
 
 From 29 November to 5 December the site earned 1.17K clicks from 10K impressions, an 11.7 percent CTR at position 9.5. That is about 167 clicks a day, close to the 28-day average.
 
+## How this client website compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 15.1% | 4th highest |
+| Average position | 7.5 | 2nd best |
+| Clicks in the period | 4.86K (28 days, 8 Nov to 5 Dec 2026) | 9th highest |
+| Impressions for each click | about 6.6 (32.2K divided by 4.86K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [education website (17.6%, 6 months, Apr to Oct 2026)](https://www.bestseocompany.us/results/education-website-6-months) and client website (11.7%, 7 days, 29 Nov to 5 Dec 2026) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

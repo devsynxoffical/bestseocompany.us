@@ -49,13 +49,26 @@ The hourly chart shows clicks peaking at around 8 AM, then easing through the re
 
 The report covers 7 to 8 December 2024, in the busiest weeks of the year for online stores, when organic traffic does not cost anything per click.
 
+## How this e-commerce store compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 1.7% | 8th highest |
+| Average position | 30 | 11th best |
+| Clicks in the period | 2.26K (24 hours, Dec 2024) | 10th highest |
+| Impressions for each click | about 57 (129K divided by 2.26K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [publisher network (0.8%, 3 months, Jul to Oct 2022)](https://www.bestseocompany.us/results/publisher-network) and [home services company (0.7%, 3 months, Aug to Oct 2022)](https://www.bestseocompany.us/results/home-services-company) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

@@ -25,7 +25,7 @@ insurance agency near me Local
 
 ## What is SEO for insurance agencies and agents?
 
-SEO for insurance agencies and agents is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "insurance agency near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for insurance agencies and agents is the work that gets your business found on Google and in the map pack for searches like "insurance agency near me", "cheap car insurance quote in tampa" and "independent insurance agent vs captive". Our first three steps for insurance agencies and agents: Build line and location pages; Tune your Google Business Profile; Answer coverage questions. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Insurance agencies and agents
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Build line and location pages; Tune your Google Business Profile; Answer coverage questions
+
+**Searches we target**
+
+insurance agency near me; cheap car insurance quote in tampa; independent insurance agent vs captive; business insurance for contractors
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for insurance agencies and agents.
+The example below tracks “insurance agency near me”. Toggle it to see what a stronger local presence looks like for insurance agencies and agents.
 
 Local rank grid · example **“insurance agency near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the insurance agencies and agents who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "insurance agency near me" today
+- Who wins "cheap car insurance quote in tampa" and why
+- Technical issues holding your insurance agency pages back
+- Your top five fixes for insurance agencies and agents, ranked by impact
 
 Quick wins
 

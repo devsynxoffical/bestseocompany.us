@@ -25,7 +25,7 @@ general contractor near me Local
 
 ## What is SEO for general contractors and construction companies?
 
-SEO for general contractors and construction companies is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "general contractor near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for general contractors and construction companies is the work that gets your business found on Google and in the map pack for searches like "general contractor near me", "home remodeling contractor" and "commercial construction company". Our first three steps for general contractors and construction companies: Service pages; Project pages; Location pages. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links, written to the advertising rules of your profession. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Want a step-by-step version? Most of our [21-fix trades SEO checklist](https://www.bestseocompany.us/blog/plumber-seo-checklist) applies to contractors too.
 
@@ -44,9 +44,13 @@ General contractors and construction companies
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Service pages; Project pages; Location pages
+
+**Searches we target**
+
+general contractor near me; home remodeling contractor; commercial construction company; kitchen remodel contractor
 
 **Where we work**
 
@@ -82,7 +86,7 @@ See it on the map
 
 Most contractor inquiries start with "near me" searches. We optimize your Google Business Profile with the right categories, project photos and service areas, and build location pages for the towns you work in, so you appear in the map pack across your whole region. This is the same [local SEO](https://www.bestseocompany.us/services/local-seo) approach we use for trades like [roofers](https://www.bestseocompany.us/industries/roofing-seo) and [plumbers](https://www.bestseocompany.us/industries/plumber-seo).
 
-Toggle the example to see what a stronger local presence looks like for general contractors and construction companies.
+The example below tracks “general contractor near me”. Toggle it to see what a stronger local presence looks like for general contractors and construction companies.
 
 Local rank grid · example **“general contractor near me”**
 
@@ -118,10 +122,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the general contractors and construction companies who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "general contractor near me" today
+- Who wins "home remodeling contractor" and why
+- Technical issues holding your contractor pages back
+- Your top five fixes for general contractors and construction companies, ranked by impact
 
 Quick wins
 

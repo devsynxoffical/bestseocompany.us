@@ -59,13 +59,26 @@ Over the longer window from 9 August to 4 December the site had 171 clicks and 4
 
 An average position of 42 means most of its queries still rank beyond page one. Impressions usually rise before clicks do, as pages move up.
 
+## How this client website compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 0.3% | 12th highest |
+| Average position | 42 | 14th best |
+| Clicks in the period | 135 (3 months, 6 Sep to 5 Dec 2026) | 14th highest |
+| Impressions for each click | about 298 (40.2K divided by 135) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [digital agency, france (0.3%, 28 days, Aug 2025)](https://www.bestseocompany.us/results/digital-agency-france) and client website (0.4%, 9 Aug to 4 Dec 2026) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

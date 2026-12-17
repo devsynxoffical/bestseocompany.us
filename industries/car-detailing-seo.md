@@ -25,7 +25,7 @@ car detailing near me Local
 
 ## What is SEO for car detailing businesses?
 
-SEO for car detailing businesses is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "car detailing near me". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
+SEO for car detailing businesses is the work that gets your business found on Google and in the map pack for searches like "car detailing near me", "mobile car detailing" and "ceramic coating cost". Our first three steps for car detailing businesses: Set up the right local profile; Build service pages that sell; Show the work everywhere. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.
 
 Updated November 2026
 **Key facts**
@@ -42,9 +42,13 @@ Car detailing businesses
 
 Weeks for profile fixes, 3 to 6 months for new pages
 
-**What's included**
+**First steps**
 
-Google Business Profile, service and city pages, reviews, technical SEO, links
+Set up the right local profile; Build service pages that sell; Show the work everywhere
+
+**Searches we target**
+
+car detailing near me; mobile car detailing; ceramic coating cost; ceramic coating vs wax
 
 **Where we work**
 
@@ -80,7 +84,7 @@ See it on the map
 
 Ranking first next door to your office isn't enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you're invisible.
 
-Toggle the example to see what a stronger local presence looks like for car detailing businesses.
+The example below tracks “car detailing near me”. Toggle it to see what a stronger local presence looks like for car detailing businesses.
 
 Local rank grid · example **“car detailing near me”**
 
@@ -116,10 +120,10 @@ Free · no obligation
 
 We'll compare your site and Google Business Profile with the car detailing businesses who outrank you, and send the fixes that matter most.
 
-- Where you rank in the map pack today
-- Technical issues holding pages back
-- Keywords your competitors win and you don't
-- Your top five fixes, ranked by impact
+- Where you rank for "car detailing near me" today
+- Who wins "mobile car detailing" and why
+- Technical issues holding your car detailing pages back
+- Your top five fixes for car detailing businesses, ranked by impact
 
 Quick wins
 

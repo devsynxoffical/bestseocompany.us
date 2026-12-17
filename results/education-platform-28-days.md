@@ -55,13 +55,26 @@ The site's queries averaged position 6.1, on the first page of results.
 
 The chart shows a sharp jump in both clicks and impressions around 1 October 2026, before settling back to a steady level.
 
+## How this student education platform compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 26.9% | highest |
+| Average position | 6.1 | best |
+| Clicks in the period | 9.04K (28 days, Sep to Oct 2026) | 6th highest |
+| Impressions for each click | about 3.7 (33.6K divided by 9.04K) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [education website (19.5%, 3 months, Jul to Oct 2026)](https://www.bestseocompany.us/results/education-website-3-months) and [education website (17.6%, 6 months, Apr to Oct 2026)](https://www.bestseocompany.us/results/education-website-6-months) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 

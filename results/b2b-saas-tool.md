@@ -51,13 +51,26 @@ Click-through rate went from 2 percent to 4.1 percent, a 104 percent increase, a
 
 Average position moved from 43.7 to 45.6, so the gain came from relevance and click appeal, not from a jump in rankings.
 
+## How this b2b saas tool compares.
+
+Simple math against our other 16 published reports; periods differ.
+
+| Measure | This report | Place among 17 reports |
+| --- | --- | --- |
+| Click-through rate | 4.1% | 6th highest |
+| Average position | 45.6 | 16th best |
+| Clicks in the period | 693 (Last 3 months vs previous 3 months) | 12th highest |
+| Impressions for each click | about 25 (17.1K divided by 693) | Lower means searchers chose the site more often |
+
+Closest click-through rates: [saas analytics blog (3.7%, Mar to May 2022)](https://www.bestseocompany.us/results/saas-analytics-blog) and [e-commerce store (1.7%, 24 hours, Dec 2024)](https://www.bestseocompany.us/results/ecommerce-store) .
+
 ## Reading the numbers
 
 New to Search Console? [See what clicks, impressions, CTR and average position mean](https://www.bestseocompany.us/results#how-to-read), with every report side by side.
 
 ## What we can share
 
-This report comes from a client project delivered by our partner agency and is published with permission. The client's name and the specific work are kept private, so we show the result exactly as Google reports it and nothing we can't verify.
+Client name and work details stay private, as noted above.
 
 Want to know what a plan like this would look like for your site? [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) or [see our pricing](https://www.bestseocompany.us/pricing).
 
