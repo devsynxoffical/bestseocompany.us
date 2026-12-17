@@ -4,7 +4,7 @@ export const services: ServicePage[] = [
   {
     slug: "seo-packages",
     name: "SEO Packages",
-    title: "SEO Packages for US Businesses: What Each Includes",
+    title: "Monthly SEO Packages: What Each Plan Includes",
     metaDescription:
       "Compare our SEO packages: Starter at $1,500/mo, Growth at $3,500/mo, and custom Scale plans. See what each includes and how to spot a weak SEO package.",
     primaryKeyword: "seo packages",
@@ -368,7 +368,7 @@ export const services: ServicePage[] = [
   {
     slug: "ecommerce-seo",
     name: "E-commerce SEO",
-    title: "SEO Services for Ecommerce Stores | Best SEO Company",
+    title: "Ecommerce SEO Services for Online Stores | Best SEO Company",
     metaDescription:
       "E-commerce SEO for online stores: category page optimization, faceted navigation control, product schema, and free Merchant Center listings on Google.",
     primaryKeyword: "seo services for ecommerce",
@@ -987,7 +987,7 @@ export const services: ServicePage[] = [
   {
     slug: "seo-consultant",
     name: "SEO Consulting",
-    title: "Hire an SEO Consultant | Audits & Strategy",
+    title: "SEO Consulting Services: Hire an SEO Consultant",
     metaDescription:
       "Hire an SEO consultant for audits, strategy, and in-house team training. An advisory option for companies with people to do the work who need direction.",
     primaryKeyword: "seo consultant",

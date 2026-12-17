@@ -858,3 +858,15 @@ Owner request: country and city pages for international markets, with the US kep
 - **Consistency fix:** the homepage FAQ, the US agency section and the services FAQ said we work only in US search markets, which contradicted the 13 international country pages. They now say the US is our home market and name the other countries.
 - **Checks:** build passes, crawl 159 pages all 200, 0 JSON-LD errors, one H1 per page, sitemaps 159 unique URLs, no horizontal scroll at 390 px, 0 dashes.
 - **17 Dec, after the owner's deploy:** IndexNow accepted 84 URLs: home, /services, /results and the 14 case studies, all 52 industry pages, the 7 tool pages, /guides/best-seo-tools, /international and the six new country pages.
+
+## 17 Dec 2026: hreflang and Search Console query matching (owner request: full SEO engineering pass)
+- **hreflang:** country and city pages now declare their own market (en-GB, en-AU, en-DE, en-CA, en-AE, en-SA, en-QA, en-KW, en-OM, en-BH, en-IN) with a matching og:locale. Before, all 159 pages said en-US with x-default, which told Google the UK, Australia and Gulf pages were US pages. US pages keep en-US plus x-default.
+- **Titles matched to the searches Google already shows them for (Google Search Console, 17 Nov to 14 Dec):**
+  - /services: "Professional SEO Services in the US | Best SEO Company" ("search engine optimization services" 1,061 impressions, "professional seo services" 823).
+  - /services/seo-packages: "Monthly SEO Packages: What Each Plan Includes" ("monthly seo services" 385, "monthly seo packages" 115).
+  - /services/ecommerce-seo: "Ecommerce SEO Services for Online Stores | Best SEO Company" ("ecommerce seo services" 1,413).
+  - /services/seo-consultant: "SEO Consulting Services: Hire an SEO Consultant" ("seo consulting services" 902, "seo consulting" 441). These searches were landing on /services at positions 82 to 96.
+- **Internal link:** /services links "monthly SEO packages" to /services/seo-packages, so the hub stops competing with it.
+- **Homepage intro:** now opens "Best SEO Company is an SEO company in the USA..." ("seo companies in usa" position 10.7, "seo company usa").
+- **Keyword map:** secondary searches added for the five pages above; primaries unchanged and still unique.
+- **Checks:** build passes, crawl 159 pages all 200, sitemaps 159 unique URLs, hreflang verified on every country and city page, titles 45 to 59 characters, 0 dashes.

@@ -35,4 +35,8 @@ export type IntlPage = {
   updated: string;            // ISO date
 };
 
+/** Country slug to its ISO 3166 code, for hreflang (all pages are written in English). */
+const ISO: Record<string, string> = { uk: "GB", australia: "AU", germany: "DE", canada: "CA", uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", oman: "OM", bahrain: "BH", india: "IN" };
+export const intlHreflang = (p: IntlPage) => `en-${ISO[p.kind === "country" ? p.slug : p.parent ?? ""] ?? "US"}`;
+
 export const intlPath = (p: IntlPage) => (p.kind === "country" ? `/${p.slug}` : `/${p.parent}/${p.slug}`);

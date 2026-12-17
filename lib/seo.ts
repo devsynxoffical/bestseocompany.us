@@ -13,6 +13,8 @@ type Opts = {
   noindex?: boolean;
   /** Set false on routes that generate their own opengraph-image. */
   defaultImage?: boolean;
+  /** BCP-47 language-region the page is written for. Default en-US; international pages pass their own (en-GB, en-IN...). */
+  hreflang?: string;
 };
 
 /**
@@ -29,14 +31,15 @@ export function buildMetadata(o: Opts): Metadata {
     // The Markdown twin (built by scripts/md-export.mjs) is advertised so agents can fetch a lighter copy.
     alternates: {
       canonical: o.path,
-      languages: { "en-US": url, "x-default": url },
+      // US pages are the default version; an international page declares only its own market.
+      languages: o.hreflang && o.hreflang !== "en-US" ? { [o.hreflang]: url } : { "en-US": url, "x-default": url },
       ...(o.noindex ? {} : { types: { "text/markdown": `${site.url}${o.path === "/" ? "/index" : o.path}.md` } }),
     },
     openGraph: {
       type: o.type ?? "website",
       url,
       siteName: site.name,
-      locale: "en_US",
+      locale: (o.hreflang ?? "en-US").replace("-", "_"),
       title: o.title,
       description: o.description,
       ...(o.defaultImage === false ? {} : { images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: o.title }] }),

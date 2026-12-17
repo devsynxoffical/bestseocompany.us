@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { buildMetadata } from "@/lib/seo";
 import { intlPages, getIntl } from "@/data/international";
-import { intlPath } from "@/data/international-types";
+import { intlPath, intlHreflang } from "@/data/international-types";
 import { IntlView } from "@/components/pages/IntlView";
 
 type Params = { params: Promise<{ country: string; city: string }> };
@@ -22,7 +22,7 @@ async function load(params: Params["params"]) {
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const p = await load(params);
   if (!p) return {};
-  return buildMetadata({ title: p.title, description: p.metaDescription, path: intlPath(p), keywords: [p.keyword, `seo agency ${p.name.toLowerCase()}`, `${p.name.toLowerCase()} seo services`] });
+  return buildMetadata({ hreflang: intlHreflang(p), title: p.title, description: p.metaDescription, path: intlPath(p), keywords: [p.keyword, `seo agency ${p.name.toLowerCase()}`, `${p.name.toLowerCase()} seo services`] });
 }
 
 export default async function IntlCityPage({ params }: Params) {
