@@ -37,7 +37,7 @@ export function UsAgency() {
         <div className="sec-head">
           <SplitText parts={["An SEO agency in the USA, for US search."]} />
           <Reveal as="p">
-            We only work in US search markets. Our strategists know how Google ranks local businesses state by state, how the map pack works in big metros and small towns, and what US buyers type before they call.
+            The US is our home market and most of our work. Our strategists know how Google ranks local businesses state by state, how the map pack works in big metros and small towns, and what US buyers type before they call.
           </Reveal>
         </div>
         <div className="usa-grid">

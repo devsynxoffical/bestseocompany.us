@@ -272,11 +272,11 @@ export const faqs = [
   },
   {
     q: "Do you work with businesses outside the US?",
-    a: "We focus on US businesses and US search markets, which is how we keep our local knowledge sharp.",
+    a: "Yes. The US is our home market, and we also work with businesses in the UK, Germany, Australia, Canada, the Gulf and India. Each country has its own page with local search data and the same published prices in US dollars.",
   },
   {
     q: "What should I look for in an SEO agency in the USA?",
-    a: "Look for published prices, a written plan for your first 90 days, examples of pages they have ranked in your type of market, white-hat link building and plain reporting on leads, not just rankings. Ask who will actually run your account. With us it is a senior strategist, and we work only in US search markets.",
+    a: "Look for published prices, a written plan for your first 90 days, examples of pages they have ranked in your type of market, white-hat link building and plain reporting on leads, not just rankings. Ask who will actually run your account. With us it is a senior strategist, and the US is our home market.",
   },
   {
     q: "What does your SEO agency do for US businesses?",
@@ -285,6 +285,10 @@ export const faqs = [
   {
     q: "What is the best SEO company for small businesses in the USA?",
     a: "The best SEO company for a small business publishes its prices, shows real Search Console results, works month to month after a short starting term and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit and plain-English monthly reports.",
+  },
+  {
+    q: "How do you compare the best SEO agencies in the US?",
+    a: "Many lists of the best SEO companies in the United States include paid or sponsored placements, so compare agencies on what you can check yourself: published prices, real Search Console reports, a month-by-month plan, who runs your account, the contract length and whether reports show calls and leads. Our prices, contract terms and Search Console results are on our pricing and results pages.",
   },
   {
     q: "What happens in the free audit?",

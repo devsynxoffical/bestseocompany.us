@@ -850,3 +850,10 @@ Owner request: country and city pages for international markets, with the US kep
 - **Accessibility:** logo and homepage slider accessible names now include their visible text; statement and process step numbers meet contrast. Lab accessibility and SEO now 100 on / and /pricing.
 - **Images:** 700 px copies of the four 1,400 px guide figures, served to phones with srcset.
 - **Checks:** build passes, crawl 159 pages all 200, 0 JSON-LD errors, one H1 per page, no horizontal scroll at 390 px and 1440 px, 0 dashes.
+
+## 17 Dec 2026: second round of audit fixes (owner request: "yes fix it")
+- **Industry pages:** the answer block, key facts, map example line and mid-page audit points are now built from each page's own searches and playbook (first three steps, four target searches, its local search query). No new claims. Unique text per industry page: 53.5 to 55% (was 43 to 44% before the audit).
+- **Case studies:** new "How this report compares" table: click-through rate, average position and clicks ranked against the other 16 published Search Console reports, impressions per click (simple math, stated as such) and links to the two reports with the closest click-through rate. Repeated disclosure text shortened (the hero keeps the full disclosure). Unique text: 37% and up (was 31.6 to 36%); 512 to 638 words each.
+- **Homepage (near-win searches):** new visible FAQ "How do you compare the best SEO agencies in the US?" (FAQ schema built from the same text). Targets "best seo agencies in the us" (position 5.2), "best seo companies in the united states" (9.3) and "best seo companies ranking" (9.5).
+- **Consistency fix:** the homepage FAQ, the US agency section and the services FAQ said we work only in US search markets, which contradicted the 13 international country pages. They now say the US is our home market and name the other countries.
+- **Checks:** build passes, crawl 159 pages all 200, 0 JSON-LD errors, one H1 per page, sitemaps 159 unique URLs, no horizontal scroll at 390 px, 0 dashes.

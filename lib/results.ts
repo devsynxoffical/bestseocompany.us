@@ -45,3 +45,10 @@ export const gscResults: GscResult[] = [
   { id: "11", img: "/gsc/11-client-site-189k-impressions-28-days.webp", width: 1400, height: 754, client: "Client website", period: "28 days to 5 Dec 2026", clicks: "7", impressions: "189K", ctr: "0%", position: "24.8" },
   { id: "17", img: "/gsc/17-client-site-24-hours.webp", width: 1400, height: 686, client: "Client website", period: "24 hours, 6 Dec 2026", clicks: "1", impressions: "11.9K", ctr: "0%", position: "28.8", note: "The last 24 hours of the same site as the 189K report above." },
 ];
+
+/** "42.1K" -> 42100, "3.45M" -> 3450000, "17.6%" -> 17.6. Used only for simple comparisons between published reports. */
+export const gscNum = (v: string) => {
+  const m = v.replace(/,/g, "").match(/([\d.]+)\s*([KM]?)/i);
+  if (!m) return NaN;
+  return parseFloat(m[1]) * (m[2].toUpperCase() === "M" ? 1e6 : m[2].toUpperCase() === "K" ? 1e3 : 1);
+};

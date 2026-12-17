@@ -67,6 +67,9 @@ export default async function IndustryPageView({ params }: Params) {
     .map((s) => industryPages.find((x) => x.slug === s))
     .filter((x): x is NonNullable<typeof x> => !!x)
     .map((x) => ({ href: `/industries/${x.slug}`, label: `${x.name} SEO`, kind: "Industry", blurb: x.intro.split(". ")[0] + "." }));
+  const q = (i: number) => p.searches[Math.min(i, p.searches.length - 1)].query;
+  const localQuery = (p.searches.find((s) => /local/i.test(s.intent)) ?? p.searches[0]).query;
+  const steps = p.playbook.slice(0, 3).map((s) => s.title);
   const coreServices = ["local-seo", "technical-seo", "link-building", "answer-engine-optimization"]
     .map((s) => servicePages.find((x) => x.slug === s))
     .filter((x): x is NonNullable<typeof x> => !!x);
@@ -100,13 +103,14 @@ export default async function IndustryPageView({ params }: Params) {
       <AnswerFacts
         q={`What is SEO for ${p.audience}?`}
         updated={p.updated ? new Date(`${p.updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }) : undefined}
-        a={p.answer ?? `SEO for ${p.audience} is the work that gets your business found on Google and in the map pack when people search for what you offer, for example "${p.searches[0].query}". It covers your Google Business Profile, service and location pages, reviews, technical fixes and links${p.compliance ? ", written to the advertising rules of your profession" : ""}. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.`}
+        a={p.answer ?? `SEO for ${p.audience} is the work that gets your business found on Google and in the map pack for searches like "${q(0)}", "${q(1)}" and "${q(2)}". Our first three steps for ${p.audience}: ${steps.join("; ")}. It covers your Google Business Profile, service and location pages, reviews, technical fixes and links${p.compliance ? ", written to the advertising rules of your profession" : ""}. Best SEO Company plans start at $1,500 a month. Profile and review fixes often show in weeks; new pages usually take three to six months.`}
         extra={p.partnerNote ?? checklistFor(p.slug)}
         facts={[
           { k: "Who it's for", v: p.audience.charAt(0).toUpperCase() + p.audience.slice(1) },
           { k: "Starting price", v: "From $1,500 a month", href: "/pricing" },
           { k: "Timeline", v: "Weeks for profile fixes, 3 to 6 months for new pages" },
-          { k: "What's included", v: "Google Business Profile, service and city pages, reviews, technical SEO, links" },
+          { k: "First steps", v: steps.join("; ") },
+          { k: "Searches we target", v: p.searches.slice(0, 4).map((s) => s.query).join("; ") },
           { k: "Where we work", v: `All 50 states, including ${statePages().map((s) => s.name).join(" and ")}`, href: "/locations" },
           { k: "Proof", v: "Real Search Console case studies", href: "/results" },
         ]}
@@ -159,7 +163,7 @@ export default async function IndustryPageView({ params }: Params) {
             <Reveal as="p" className="lead-p">
               {p.mapPackCopy ? rich(p.mapPackCopy) : <>Ranking first next door to your office isn&apos;t enough. Customers search from every neighborhood you serve, and the map pack changes block by block. We track your position across a grid of points, then work on the areas where you&apos;re invisible.</>}
             </Reveal>
-            <Reveal as="p" className="lead-p">Toggle the example to see what a stronger local presence looks like for {p.audience}.</Reveal>
+            <Reveal as="p" className="lead-p">The example below tracks &ldquo;{localQuery}&rdquo;. Toggle it to see what a stronger local presence looks like for {p.audience}.</Reveal>
           </div>
           <Reveal variant="scale"><RankGrid business={`a ${p.name.toLowerCase()} business`} query={(p.searches.find((s) => /local/i.test(s.intent)) ?? p.searches[0]).query} /></Reveal>
         </div>
@@ -211,7 +215,7 @@ export default async function IndustryPageView({ params }: Params) {
               heading={`Get a free ${p.name.toLowerCase()} SEO audit.`}
               copy={`We'll compare your site and Google Business Profile with the ${p.audience} who outrank you, and send the fixes that matter most.`}
               color={p.color}
-              points={["Where you rank in the map pack today", "Technical issues holding pages back", "Keywords your competitors win and you don't", "Your top five fixes, ranked by impact"]}
+              points={[`Where you rank for "${localQuery}" today`, `Who wins "${q(1)}" and why`, `Technical issues holding your ${p.name.toLowerCase()} pages back`, `Your top five fixes for ${p.audience}, ranked by impact`]}
             />
           </Reveal>
         </div>

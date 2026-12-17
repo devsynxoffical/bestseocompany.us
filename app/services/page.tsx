@@ -34,7 +34,7 @@ const SERVICE_FAQS = [
   },
   {
     q: "Are you a US-based SEO agency?",
-    a: "Yes. We work only with businesses that sell in the US and only in US search markets, so our keyword research, local SEO and reporting are built around how Americans search.",
+    a: "Yes. The US is our home market and most of our work, so our keyword research, local SEO and reporting are built around how Americans search. We also take on businesses in a few other countries, listed on our international page.",
   },
   {
     q: "Do I need every service?",
