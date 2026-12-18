@@ -4,6 +4,7 @@ import { industryPages } from "@/lib/pages";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/lib/pages/schema";
 import { intlPath, type IntlPage } from "@/data/international-types";
 import { getIntl, intlCities } from "@/data/international";
+import { INTL_TABLES } from "@/data/intl-tables";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
@@ -45,6 +46,7 @@ export function IntlView({ p }: { p: IntlPage }) {
     ...(parent ? [{ name: parent.name, path: intlPath(parent) }] : []),
     { name: p.name, path },
   ];
+  const table = p.kind === "city" ? INTL_TABLES[p.slug] : undefined;
   const industries = p.industries.map((m) => ({ ...m, page: industryPages.find((x) => x.slug === m.slug) })).filter((m) => m.page);
   const cities = p.kind === "country" ? intlCities(p.slug) : [];
   const related: RelatedItem[] = [
@@ -102,6 +104,35 @@ export function IntlView({ p }: { p: IntlPage }) {
           </div>
         </div>
       </section>
+
+      {table && (
+        <section className="block" style={{ paddingTop: 8 }}>
+          <div className="wrap">
+            <Reveal className="loc-areas">
+              <h2>{table.title}</h2>
+              <p>{table.intro}</p>
+              <div className="loc-tablewrap">
+                <table className="loc-table">
+                  <thead><tr>{table.cols.map((c) => <th scope="col" key={c}>{c}</th>)}</tr></thead>
+                  <tbody>{table.rows.map(([n, ...v]) => <tr key={n}><th scope="row">{n}</th>{v.map((x, i) => <td key={i}>{typeof x === "number" ? x.toLocaleString("en-US") : x}</td>)}</tr>)}</tbody>
+                </table>
+              </div>
+              {table.sizes && (
+                <>
+                  <h3 style={{ marginTop: 24 }}>Enterprises by number of employees</h3>
+                  <div className="loc-tablewrap">
+                    <table className="loc-table">
+                      <thead><tr><th scope="col">Size band</th><th scope="col">Enterprises</th></tr></thead>
+                      <tbody>{table.sizes.map(([n, v]) => <tr key={n}><th scope="row">{n}</th><td>{v.toLocaleString("en-US")}</td></tr>)}</tbody>
+                    </table>
+                  </div>
+                </>
+              )}
+              <a href={table.source.url} target="_blank" rel="noopener noreferrer" className="loc-src">Source: {table.source.label}</a>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* Industries */}
       <section className="block" style={{ paddingTop: 24 }}>
@@ -179,11 +210,10 @@ export function IntlView({ p }: { p: IntlPage }) {
                 <b>{pl.name}</b>
                 <span className="loc-price">{pl.monthly ? `$${pl.monthly.toLocaleString("en-US")}` : "Custom"}{pl.monthly && <small>/month</small>}</span>
                 <p>{pl.blurb}</p>
-                <ul>{pl.features.map((f) => <li key={f}>{f}</li>)}</ul>
               </Reveal>
             ))}
           </div>
-          <p className="loc-more"><Link href="/pricing">Compare every plan</Link> or <Link href="/free-seo-audit">start with a free 40-point audit</Link>.</p>
+          <p className="loc-more"><Link href="/pricing">See everything each plan includes</Link> or <Link href="/free-seo-audit">start with a free 40-point audit</Link>.</p>
         </div>
       </section>
 

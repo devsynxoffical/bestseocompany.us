@@ -5,6 +5,8 @@
  */
 import type { Source } from "./locations";
 import type { IntlPage } from "./international-types";
+import { ukCityPages } from "./international-uk";
+import { deCityPages } from "./international-de";
 
 const WB = (code: string, ind: "SP.POP.TOTL" | "IT.NET.USER.ZS" | "IC.BUS.NREG", label: string): Source => ({
   label: `World Bank, World Development Indicators: ${label}`,
@@ -52,7 +54,7 @@ const TES_SUM: Source = { label: "City of Toronto, Toronto Employment Survey 202
 const TES_BUL: Source = { label: "City of Toronto, Toronto Employment Survey Bulletin 2025", url: "https://www.toronto.ca/wp-content/uploads/2025/11/89a7-CityPlanning-Toronto-Employment-Survey-Bulletin-2025.pdf" };
 const TORONTO_CENSUS: Source = { label: "City of Toronto, 2021 Census: Population and Dwelling Counts backgrounder", url: "https://www.toronto.ca/wp-content/uploads/2022/02/92e3-City-Planning-2021-Census-Backgrounder-Population-Dwellings-Backgrounder.pdf" };
 
-export const intlPages: IntlPage[] = [
+const basePages: IntlPage[] = [
   // ───────────────────────────── United Kingdom
   {
     slug: "uk",
@@ -1041,6 +1043,8 @@ export const intlPages: IntlPage[] = [
     updated: "2026-12-16",
   },
 ];
+
+export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages];
 
 export const getIntl = (slug: string, parent?: string) => intlPages.find((p) => p.slug === slug && (parent ? p.parent === parent : !p.parent));
 export const countryPages = () => intlPages.filter((p) => p.kind === "country");
