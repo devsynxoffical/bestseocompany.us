@@ -923,3 +923,7 @@ Owner request: country and city pages for international markets, with the US kep
 - **Network:** data.gov.in, www.data.gov.in and api.data.gov.in allowed by the owner for this research.
 - **Checks:** build passes; crawl 192 pages all 200, sitemap 192; tech checks clean; all 54 location pages at least 60% unique (London 60.1% after the case study ids were spread out); titles 35 to 40 characters, descriptions 143 to 158; no horizontal scroll at 390 px; 0 dashes.
 - **18 Dec 2026, after owner deploy:** the eight Indian city pages, /india, /international, /uk/london and the location sitemap submitted to IndexNow (12 URLs, accepted).
+
+## 18 Dec 2026: WhatsApp button in location page heroes (owner request)
+- Added a green "Chat on WhatsApp" button next to "Get a free audit" and "See pricing" on every US and international location page (state, city and country pages). It opens WhatsApp with the site's existing number and a prefilled message naming the page's place, and sends a contact_click event (method whatsapp, placement location_hero) to GA4.
+- Checks: build passes; button present with the correct link on desktop and at 390 px, no horizontal scroll; all 54 location pages still at least 60% unique.

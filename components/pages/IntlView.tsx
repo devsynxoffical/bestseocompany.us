@@ -7,6 +7,7 @@ import { getIntl, intlCities } from "@/data/international";
 import { INTL_TABLES } from "@/data/intl-tables";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks, type RelatedItem } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
@@ -71,6 +72,7 @@ export function IntlView({ p }: { p: IntlPage }) {
           <>
             <Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link>
             <Link href="/pricing" className="btn ghost">See pricing</Link>
+            <WhatsAppCta place={p.name} />
           </>
         }
       />

@@ -45,6 +45,8 @@ p{margin:0}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.red{background:var(--red);border-color:var(--red);color:var(--white)}
 .btn.red:hover{color:var(--ink)}
+.btn.wa{background:#1f8f4e;border-color:#1f8f4e;color:#fff}
+.btn.wa:hover{color:var(--ink)}
 .arrow{display:inline-block;transition:transform .3s var(--ease)}
 .btn:hover .arrow{transform:translate(3px,-3px) rotate(45deg)}
 :focus-visible{outline:3px solid var(--lav);outline-offset:3px;border-radius:8px}
