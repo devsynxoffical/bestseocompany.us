@@ -954,3 +954,8 @@ Owner request: country and city pages for international markets, with the US kep
 - **Checks:** build passes; crawl 201 pages, all 200, sitemap 201; tech checks clean; all 63 location pages at least 60% unique (new pages 62.7% to 70.9%); 1,362 to 1,531 words; titles 36 to 41 characters, descriptions 143 to 151; no horizontal scroll at 390 px; 0 dashes.
 - **Next opportunities from the same research (not built yet):** Australia: Perth ("seo perth" 2,400, KD 18), Adelaide ("seo company adelaide" 1,300, KD 7), Canberra ("seo company canberra" 880, KD 0), Gold Coast. Canada: Edmonton ("seo edmonton" 6,600, KD 13), Vancouver, Calgary, Mississauga. UK: Brighton ("seo brighton" 2,900, KD 6), Leicester, Belfast, Cambridge. New Zealand: Auckland, Christchurch.
 
+
+## 18 Dec 2026: Google Indexing API notifications (owner instruction, overriding the 30 Nov brief)
+- The owner instructed us to use a service account key for indexing, after being told that the brief rules out the Indexing API, that Google limits it to job posting and livestream pages, and that the key had been pasted in chat. The key was used in memory only; it is not stored in the repository, any file or the environment.
+- 59 live URLs (every location hub, US, UK, German, Gulf and existing Indian page in the location sitemap, plus /services, /services/ecommerce-seo and /services/seo-packages) were sent as URL_UPDATED. All 59 returned 200.
+- Not sent yet: the 9 pages published today and waiting for the owner's deploy (New Jersey, Scottsdale, Utah, Noida, Gurgaon, Surat, Coimbatore, Jaipur, Chandigarh).
