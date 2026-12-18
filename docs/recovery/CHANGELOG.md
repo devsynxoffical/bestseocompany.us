@@ -870,3 +870,4 @@ Owner request: country and city pages for international markets, with the US kep
 - **Homepage intro:** now opens "Best SEO Company is an SEO company in the USA..." ("seo companies in usa" position 10.7, "seo company usa").
 - **Keyword map:** secondary searches added for the five pages above; primaries unchanged and still unique.
 - **Checks:** build passes, crawl 159 pages all 200, sitemaps 159 unique URLs, hreflang verified on every country and city page, titles 45 to 59 characters, 0 dashes.
+- **18 Dec, after the owner's deploy:** IndexNow accepted 24 URLs: home, /services, /services/seo-packages, /services/ecommerce-seo, /services/seo-consultant, and the 11 country and 8 city pages with new market tags.
