@@ -32,6 +32,8 @@ export type IntlPage = {
   areasNote: string;
   results: string[];          // 1 or 2 Search Console report ids (lib/results.ts), different on every page
   faqs: FAQ[];                // 4 to 6
+  choose?: { title: string; body: string }[];       // optional "How to choose an SEO company in X"
+  firstNinety?: { when: string; body: string }[];   // optional "Your first 90 days with us in X"
   updated: string;            // ISO date
 };
 
