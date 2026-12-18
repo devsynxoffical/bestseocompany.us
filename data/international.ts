@@ -142,6 +142,7 @@ const basePages: IntlPage[] = [
       { title: "New competitors every year", body: "With the highest business birth rate in the UK, London sees tens of thousands of new businesses a year. Rankings that held last year need fresh content, reviews and links to hold this year." },
       { title: "Professional buyers compare carefully", body: "People hiring a solicitor, an accountant or an agency in London read several sites before they get in touch. Specific service pages, named people, clear process and real examples of work turn that research into enquiries." },
       { title: "AI answers and the City", body: "London buyers increasingly start with AI Overviews or ChatGPT for business questions. Clear answers near the top of your pages and consistent details across the web help those tools describe you correctly." },
+      { title: "Commuters search on the move", body: "Many Londoners look for a service on the Tube, the bus or the walk from the station, then call later from home or the office. Fast mobile pages, a tap to call number and opening hours that match your Google profile keep you on their shortlist." },
     ],
     offer: [
       { title: "Borough-level local SEO", body: "Map pack tracking on a grid across the boroughs you serve, plus pages for the areas that bring the most work.", href: "/services/local-seo" },
@@ -351,6 +352,7 @@ const basePages: IntlPage[] = [
       { title: "Growth from overseas", body: "Net overseas migration drives most of Greater Sydney's growth, so every year brings customers who are new to the city and search for providers from scratch. If you serve them in another language, pages in that language can win searches that English-only competitors never see." },
       { title: "Professional and finance buyers research first", body: "With so many professional and financial firms in the city, buyers compare several sites before they call. Named people, specific services and clear next steps decide who gets the enquiry." },
       { title: "Property searches start local", body: "People search for an agent, a strata manager or a property manager by suburb. Suburb pages with real market detail and recent reviews compete where the portals do not." },
+      { title: "Trades booked from the harbour to the hills", body: "Plumbers, electricians and builders across Sydney get most calls from people who need someone today. Showing exactly which suburbs you cover, your licence details as they appear on your licence, and photos of recent jobs helps you win those urgent searches." },
     ],
     offer: [
       { title: "Local SEO by area", body: "Map pack tracking on a grid across the Sydney areas you serve, and suburb pages for the ones that bring work.", href: "/services/local-seo" },
