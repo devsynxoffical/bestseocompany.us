@@ -34,7 +34,7 @@ Each page has public data on the market, how people there search, matched indust
 [KW **SEO Company Serving Kuwait** 96.09% Google's portion of searches made in Kuwait during November 2026; Bing took 2.84%. See Kuwait](https://www.bestseocompany.us/kuwait)
 [OM **SEO Company Serving Oman** 95.63% Google's Omani search share in November 2026. Bing reached 3.69%, its highest share among the Gulf states we cover. See Oman](https://www.bestseocompany.us/oman)
 [BH **SEO Company Serving Bahrain** 97.76% Google's share of Bahraini searches in November 2026, leaving Bing just 1.67%. See Bahrain](https://www.bestseocompany.us/bahrain)
-[IN **SEO Company Serving India** 98.26% Google's share of Indian searches in November 2026; Bing managed only 0.96%. See India](https://www.bestseocompany.us/india)
+[IN **SEO Company Serving India** 98.26% Google's share of Indian searches in November 2026; Bing managed only 0.96%. Also: Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad See India](https://www.bestseocompany.us/india)
 
 ## City pages.
 
@@ -62,6 +62,14 @@ Local data, search notes and pricing for the cities where we take on work most o
 - [SEO company in Abu Dhabi](https://www.bestseocompany.us/uae/abu-dhabi) UAE
 - [SEO company in Riyadh](https://www.bestseocompany.us/saudi-arabia/riyadh) Saudi Arabia
 - [SEO company in Jeddah](https://www.bestseocompany.us/saudi-arabia/jeddah) Saudi Arabia
+- [SEO company in Delhi](https://www.bestseocompany.us/india/delhi) India
+- [SEO company in Mumbai](https://www.bestseocompany.us/india/mumbai) India
+- [SEO company in Bengaluru](https://www.bestseocompany.us/india/bangalore) India
+- [SEO company in Hyderabad](https://www.bestseocompany.us/india/hyderabad) India
+- [SEO company in Chennai](https://www.bestseocompany.us/india/chennai) India
+- [SEO company in Pune](https://www.bestseocompany.us/india/pune) India
+- [SEO company in Kolkata](https://www.bestseocompany.us/india/kolkata) India
+- [SEO company in Ahmedabad](https://www.bestseocompany.us/india/ahmedabad) India
 
 ## How we work across countries.
 
