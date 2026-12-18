@@ -14,7 +14,7 @@ SEO service
 
 Great content can't rank if search engines can't crawl, render, and index it. Our technical SEO services find the problems holding your site back and help your developers fix them.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Technical%20SEO%20for%20my%20business.)
 
 What we report on
 - Indexed pages versus pages meant to be indexed

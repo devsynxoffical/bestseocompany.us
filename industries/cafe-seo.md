@@ -14,7 +14,7 @@ SEO for cafes and coffee shops
 
 People look for coffee on their phones, often while walking or driving nearby. Cafe SEO makes sure your shop appears in the map results with the right hours, photos and details. That turns quick searches into customers walking through the door.
 
-[Get a free cafe SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free cafe SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20cafes%20and%20coffee%20shops.)
 
 coffee shop near me Local
 #1 yourwebsite.com **Your Cafe business** Top-rated · Open now · Free quote

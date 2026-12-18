@@ -14,7 +14,7 @@ SEO service
 
 Shoppers search Google for products and categories every day. Our SEO services for ecommerce help your category and product pages earn those clicks without paying for every visit.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20E-commerce%20SEO%20for%20my%20business.)
 
 What we report on
 - Organic revenue and transactions in GA4

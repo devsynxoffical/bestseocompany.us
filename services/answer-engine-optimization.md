@@ -14,7 +14,7 @@ SEO service
 
 More people now get answers from AI Overviews, chatbots, and voice assistants. AEO is the work of making your content easy for those systems to find, understand, and cite.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Answer%20Engine%20Optimization%20for%20my%20business.)
 
 What we report on
 - Brand mentions and citations across tracked AI questions

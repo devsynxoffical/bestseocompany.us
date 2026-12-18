@@ -14,7 +14,7 @@ SEO for painting contractors
 
 Homeowners pick a painter from the map pack, a few photos and a handful of reviews. We help painting contractors show up for the jobs they want, in the towns they actually drive to. The goal is steady estimate requests without paying per lead.
 
-[Get a free painting contractors SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free painting contractors SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20painting%20contractors.)
 
 house painters near me Local
 #1 yourwebsite.com **Your Painting Contractors business** Top-rated · Open now · Free quote

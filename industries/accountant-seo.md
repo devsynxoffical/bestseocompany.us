@@ -14,7 +14,7 @@ SEO for CPAs and accounting firms
 
 Business owners and individuals search for accountants by service, niche and location, especially as deadlines approach. SEO for accountants helps your firm show up for the work you want, from tax planning to monthly bookkeeping. We focus on clients who fit your practice and stay year-round.
 
-[Get a free accountant SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free accountant SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20CPAs%20and%20accounting%20firms.)
 
 cpa near me Local
 #1 yourwebsite.com **Your Accountant business** Top-rated · Open now · Free quote

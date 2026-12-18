@@ -14,7 +14,7 @@ SEO for medical practices and health professionals
 
 Patients search for care by condition, specialty and location, and they read closely before booking. SEO for doctors, also called medical SEO, helps your practice show up with accurate, credentialed content and a strong local presence. We handle it with care for patient privacy and medical accuracy.
 
-[Get a free medical SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free medical SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20medical%20practices%20and%20health%20professionals.)
 
 primary care doctor near me accepting new patients Local
 #1 yourwebsite.com **Your Medical business** Top-rated · Open now · Free quote

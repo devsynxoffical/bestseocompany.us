@@ -14,7 +14,7 @@ SEO for car accident and MVA law firms
 
 Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see. Car accident lawyer SEO puts your firm in that short list for the cities and crash types you actually handle. We build the pages, profiles and reviews that turn MVA searches into consultations.
 
-[Get a free car accident lawyer SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free car accident lawyer SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20car%20accident%20and%20MVA%20law%20firms.)
 
 car accident lawyer near me Local
 #1 yourwebsite.com **Your Car Accident Lawyer business** Top-rated · Open now · Free quote

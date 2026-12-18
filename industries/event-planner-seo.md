@@ -14,7 +14,7 @@ SEO for event planners and event venues
 
 Clients compare planners and venues for weeks before they sign. They look at photos, capacity, pricing and reviews. We help event planners and venues rank for the events they want and get more inquiries for open dates.
 
-[Get a free event planners & venues SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free event planners & venues SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20event%20planners%20and%20event%20venues.)
 
 event venues near me Local
 #1 yourwebsite.com **Your Event Planners & Venues business** Top-rated · Open now · Free quote

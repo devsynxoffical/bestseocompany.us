@@ -14,7 +14,7 @@ SEO for orthodontists
 
 Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners. We help orthodontists rank for braces, Invisalign and free consult searches near their offices. The goal is more consults and more starts.
 
-[Get a free orthodontists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free orthodontists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20orthodontists.)
 
 orthodontist near me Local
 #1 yourwebsite.com **Your Orthodontists business** Top-rated · Open now · Free quote

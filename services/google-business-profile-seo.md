@@ -14,7 +14,7 @@ SEO service
 
 Your Google Business Profile is often the first thing local customers see. We set it up fully, keep it current, and help it compete in the map pack.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Google%20Business%20Profile%20SEO%20for%20my%20business.)
 
 What we report on
 - Calls from your Google Business Profile

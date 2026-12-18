@@ -14,7 +14,7 @@ SEO for fence contractors
 
 Homeowners shopping for a fence usually compare materials, prices and photos before they ask for quotes. We help fence contractors rank for those material and project searches and showcase real installs that win the estimate. That includes residential, commercial and farm fencing.
 
-[Get a free fence companies SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free fence companies SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20fence%20contractors.)
 
 fence companies near me Local
 #1 yourwebsite.com **Your Fence Companies business** Top-rated · Open now · Free quote

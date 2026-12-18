@@ -14,7 +14,7 @@ SEO service
 
 Each of your locations competes in its own local market. We build the pages, profiles, and listings that help every location show up when nearby customers search.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Multi-Location%20SEO%20for%20my%20business.)
 
 What we report on
 - Map pack visibility per location

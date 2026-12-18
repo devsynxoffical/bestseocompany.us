@@ -14,7 +14,7 @@ SEO service
 
 Shopify makes selling easy, but its defaults leave SEO gaps. We fix the platform quirks and build collection and product pages that can rank.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Shopify%20SEO%20for%20my%20business.)
 
 What we report on
 - Organic revenue and orders in GA4 or Shopify analytics

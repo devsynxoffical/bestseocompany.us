@@ -14,7 +14,7 @@ SEO for independent car rental companies
 
 Travelers and locals compare rental options in a few quick searches. The big brands and travel sites take most of those clicks. We help independent car rental companies rank for the searches where they can win and book more rentals direct.
 
-[Get a free car rental SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free car rental SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20independent%20car%20rental%20companies.)
 
 car rental near me Local
 #1 yourwebsite.com **Your Car Rental business** Top-rated · Open now · Free quote

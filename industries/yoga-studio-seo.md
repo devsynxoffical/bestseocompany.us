@@ -14,7 +14,7 @@ SEO for yoga studios
 
 New students usually find a yoga studio by searching for a style or a beginner class nearby. They want to know what to expect, what to bring and how much the first visit costs. We help studios rank for those searches and make the first class an easy yes.
 
-[Get a free yoga studios SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free yoga studios SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20yoga%20studios.)
 
 yoga studio near me Local
 #1 yourwebsite.com **Your Yoga Studios business** Top-rated · Open now · Free quote

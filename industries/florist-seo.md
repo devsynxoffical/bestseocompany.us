@@ -14,7 +14,7 @@ SEO for florists
 
 Most flower orders start with a search for delivery in a specific town. Wire services and order gatherers often take that sale and pass you a smaller cut. We help local florists rank on their own and keep the full order.
 
-[Get a free florists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free florists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20florists.)
 
 flower delivery near me Local
 #1 yourwebsite.com **Your Florists business** Top-rated · Open now · Free quote

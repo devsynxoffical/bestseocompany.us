@@ -14,7 +14,7 @@ SEO for auto repair shops
 
 Drivers look for a shop when a warning light comes on or they hear a new noise. They pick someone nearby they can trust. We help independent repair shops rank for those searches and earn the call over dealers and chains.
 
-[Get a free auto repair SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free auto repair SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20auto%20repair%20shops.)
 
 auto repair near me Local
 #1 yourwebsite.com **Your Auto Repair business** Top-rated · Open now · Free quote

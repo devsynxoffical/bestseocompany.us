@@ -14,7 +14,7 @@ SEO for plastic surgeons
 
 Plastic surgery patients research for months before they book a consult. They compare surgeons, galleries, prices and reviews in detail. We help practices rank for the procedures they want more of and give patients the depth they need to choose you.
 
-[Get a free plastic surgeons SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free plastic surgeons SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20plastic%20surgeons.)
 
 board certified plastic surgeon near me Local
 #1 yourwebsite.com **Your Plastic Surgeons business** Top-rated · Open now · Free quote

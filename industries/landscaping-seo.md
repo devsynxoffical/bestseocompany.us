@@ -14,7 +14,7 @@ SEO for landscaping companies
 
 Homeowners and property managers search Google when they need a new patio, weekly mowing or a cleanup before spring. Landscaping SEO puts your company in the map pack and organic results for those searches in your service area. We focus on the services and neighborhoods that keep your crews busy and profitable.
 
-[Get a free landscaping SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free landscaping SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20landscaping%20companies.)
 
 landscaping companies near me Local
 #1 yourwebsite.com **Your Landscaping business** Top-rated · Open now · Free quote

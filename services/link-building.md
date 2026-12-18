@@ -14,7 +14,7 @@ SEO service
 
 Links from trusted, relevant sites still help pages rank. We earn them the slow, safe way, with content worth citing and outreach to real editors.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Link%20Building%20for%20my%20business.)
 
 What we report on
 - New referring domains earned

@@ -14,7 +14,7 @@ SEO for personal injury law firms
 
 Injured people search Google for a lawyer within days of an accident, often from a phone. SEO for personal injury lawyers puts your firm in front of them across every practice area you handle, from car and truck crashes to wrongful death. We build the page structure, local presence and authority that a competitive PI market demands.
 
-[Get a free personal injury SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free personal injury SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20personal%20injury%20law%20firms.)
 
 personal injury lawyer near me Local
 #1 yourwebsite.com **Your Personal Injury business** Top-rated · Open now · Free quote
