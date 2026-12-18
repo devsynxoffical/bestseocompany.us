@@ -9,6 +9,7 @@ import { ukCityPages } from "./international-uk";
 import { deCityPages } from "./international-de";
 import { gulfCityPages } from "./international-gulf";
 import { indiaCityPages } from "./international-india";
+import { auCityPagesMore, caCityPagesMore, ukCityPagesMore } from "./international-more";
 
 const WB = (code: string, ind: "SP.POP.TOTL" | "IT.NET.USER.ZS" | "IC.BUS.NREG", label: string): Source => ({
   label: `World Bank, World Development Indicators: ${label}`,
@@ -143,6 +144,7 @@ const basePages: IntlPage[] = [
       { title: "Professional buyers compare carefully", body: "People hiring a solicitor, an accountant or an agency in London read several sites before they get in touch. Specific service pages, named people, clear process and real examples of work turn that research into enquiries." },
       { title: "AI answers and the City", body: "London buyers increasingly start with AI Overviews or ChatGPT for business questions. Clear answers near the top of your pages and consistent details across the web help those tools describe you correctly." },
       { title: "Commuters search on the move", body: "Many Londoners look for a service on the Tube, the bus or the walk from the station, then call later from home or the office. Fast mobile pages, a tap to call number and opening hours that match your Google profile keep you on their shortlist." },
+      { title: "Postcodes as search terms", body: "Londoners often add a postcode district such as EC2, SW11 or N1 to a search, especially for trades, clinics and estate agents. Listing the postcode districts you cover on the right pages helps you match those queries." },
     ],
     offer: [
       { title: "Borough-level local SEO", body: "Map pack tracking on a grid across the boroughs you serve, plus pages for the areas that bring the most work.", href: "/services/local-seo" },
@@ -1048,7 +1050,7 @@ const basePages: IntlPage[] = [
   },
 ];
 
-export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages, ...gulfCityPages, ...indiaCityPages];
+export const intlPages: IntlPage[] = [...basePages, ...auCityPagesMore, ...caCityPagesMore, ...ukCityPages, ...ukCityPagesMore, ...deCityPages, ...gulfCityPages, ...indiaCityPages];
 
 export const getIntl = (slug: string, parent?: string) => intlPages.find((p) => p.slug === slug && (parent ? p.parent === parent : !p.parent));
 export const countryPages = () => intlPages.filter((p) => p.kind === "country");
