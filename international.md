@@ -34,7 +34,7 @@ Each page has public data on the market, how people there search, matched indust
 [KW **SEO Company Serving Kuwait** 96.09% Google's portion of searches made in Kuwait during November 2026; Bing took 2.84%. See Kuwait](https://www.bestseocompany.us/kuwait)
 [OM **SEO Company Serving Oman** 95.63% Google's Omani search share in November 2026. Bing reached 3.69%, its highest share among the Gulf states we cover. See Oman](https://www.bestseocompany.us/oman)
 [BH **SEO Company Serving Bahrain** 97.76% Google's share of Bahraini searches in November 2026, leaving Bing just 1.67%. See Bahrain](https://www.bestseocompany.us/bahrain)
-[IN **SEO Company Serving India** 98.26% Google's share of Indian searches in November 2026; Bing managed only 0.96%. Also: Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad See India](https://www.bestseocompany.us/india)
+[IN **SEO Company Serving India** 98.26% Google's share of Indian searches in November 2026; Bing managed only 0.96%. Also: Delhi, Mumbai, Bengaluru, Hyderabad, Chennai, Pune, Kolkata, Ahmedabad, Noida, Gurgaon, Surat, Coimbatore, Jaipur, Chandigarh See India](https://www.bestseocompany.us/india)
 
 ## City pages.
 
@@ -70,6 +70,12 @@ Local data, search notes and pricing for the cities where we take on work most o
 - [SEO company in Pune](https://www.bestseocompany.us/india/pune) India
 - [SEO company in Kolkata](https://www.bestseocompany.us/india/kolkata) India
 - [SEO company in Ahmedabad](https://www.bestseocompany.us/india/ahmedabad) India
+- [SEO company in Noida](https://www.bestseocompany.us/india/noida) India
+- [SEO company in Gurgaon](https://www.bestseocompany.us/india/gurgaon) India
+- [SEO company in Surat](https://www.bestseocompany.us/india/surat) India
+- [SEO company in Coimbatore](https://www.bestseocompany.us/india/coimbatore) India
+- [SEO company in Jaipur](https://www.bestseocompany.us/india/jaipur) India
+- [SEO company in Chandigarh](https://www.bestseocompany.us/india/chandigarh) India
 
 ## How we work across countries.
 

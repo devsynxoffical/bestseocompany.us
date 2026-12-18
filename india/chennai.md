@@ -118,6 +118,12 @@ Freight forwarders, customs agents and logistics firms around the port and the a
 
 Many Chennai manufacturers sell abroad. Pages written for overseas buyers, with correct country targeting, open a second market from the same site.
 
+06
+
+### OMR, GST Road and the western suburbs
+
+A customer in Velachery, Tambaram or Ambattur sees a different set of map results from someone in T. Nagar. We track your position in each part of Chennai you serve and add area pages only where real demand shows up.
+
 ## What you get.
 
 Every plan is built from these services, weighted to what your market needs.

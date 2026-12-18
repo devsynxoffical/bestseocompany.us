@@ -55,7 +55,7 @@ startups were recognised by DPIIT in Gujarat in 2024, up from 881 in 2020. State
 
 ## Ahmedabad MSMEs by activity and size, December 2026
 
-Udyam registered enterprises in Ahmedabad district (Ahmadabad in the source), split by manufacturing and services. At 30.0% of the total, manufacturing has a bigger share here than in any of the other seven Indian cities we cover.
+Udyam registered enterprises in Ahmedabad district (Ahmadabad in the source), split by manufacturing and services. At 30.0% of the total, manufacturing has a bigger share here than in Delhi, Mumbai, Bangalore, Hyderabad, Chennai, Pune or Kolkata.
 
 | Enterprise size | Manufacturing | Services |
 | --- | --- | --- |
@@ -117,6 +117,12 @@ Ahmedabad has long been known for textile mills and chemical plants. Buyers in t
 ### Exporters and global buyers
 
 Many Ahmedabad firms export. English pages written for overseas buyers, with proper country targeting, can open new markets from the same website.
+
+06
+
+### Walled city, SG Highway and the new west
+
+Traders in the old city markets, offices along SG Highway and families in Bopal or Shela each see their own map results. We match pages and profile details to the parts of Ahmedabad where your buyers actually are.
 
 ## What you get.
 
