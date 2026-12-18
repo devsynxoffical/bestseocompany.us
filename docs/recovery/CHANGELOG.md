@@ -906,3 +906,10 @@ Owner request: country and city pages for international markets, with the US kep
   - /services/seo-packages: what monthly SEO services include, how to compare SEO packages table, SEO plans and pricing by business size. 1,281 to 1,558 words.
 - **Checks:** build passes, crawl 181 pages all 200, 0 JSON-LD errors, tech checks clean, no horizontal scroll at 390 px, 0 dashes.
 - **Note:** positions 60 to 95 on /services pages are mostly an authority gap. Content helps; links from the directory profiles waiting on owner approval are the bigger lever.
+
+## 18 Dec 2026: Abu Dhabi, Riyadh and Jeddah city pages (owner request: Middle East city pages)
+- **New pages:** /uae/abu-dhabi, /saudi-arabia/riyadh, /saudi-arabia/jeddah, linked from their country pages and /international.
+- **Sources:** Statistics Centre Abu Dhabi (Establishments Statistics 2022, Hotel Statistics December 2025), the UAE Government portal citing Abu Dhabi Census 2024, and GASTAT (2010 census city populations, Register-based Labour Market Statistics Q2 2026, Tourism Establishments Statistics Q2 2026). Emirate-wide and region-wide figures are labelled as such on the page.
+- **Not built:** Dubai (Dubai Statistics Center refuses automated requests and no other official source had enough figures), Doha, and all Indian cities (official data hosts unreachable or not allowed).
+- **Also:** the UAE country page FAQ "How long does SEO take in the UAE?" was reworded so the page stays above 60% unique text after Abu Dhabi was added (bug-level fix, no new claims).
+- **Checks:** build passes, crawl 184 pages all 200, 0 JSON-LD errors, en-AE and en-SA hreflang, unique text at or above 60% on all 46 location pages, no horizontal scroll at 390 px, 0 dashes.

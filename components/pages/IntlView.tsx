@@ -119,7 +119,7 @@ export function IntlView({ p }: { p: IntlPage }) {
               </div>
               {table.sizes && (
                 <>
-                  <h3 style={{ marginTop: 24 }}>Enterprises by number of employees</h3>
+                  <h3 style={{ marginTop: 24 }}>{table.sizesTitle ?? "Enterprises by number of employees"}</h3>
                   <div className="loc-tablewrap">
                     <table className="loc-table">
                       <thead><tr><th scope="col">Size band</th><th scope="col">Enterprises</th></tr></thead>

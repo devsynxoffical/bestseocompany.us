@@ -7,6 +7,7 @@ import type { Source } from "./locations";
 import type { IntlPage } from "./international-types";
 import { ukCityPages } from "./international-uk";
 import { deCityPages } from "./international-de";
+import { gulfCityPages } from "./international-gulf";
 
 const WB = (code: string, ind: "SP.POP.TOTL" | "IT.NET.USER.ZS" | "IC.BUS.NREG", label: string): Source => ({
   label: `World Bank, World Development Indicators: ${label}`,
@@ -729,7 +730,7 @@ const basePages: IntlPage[] = [
       { q: "Is there a Dubai office I can visit?", a: "No. We have no premises in the UAE and list none. Research is done on Google results as UAE searchers see them, for the areas you serve." },
       { q: "What are your prices for UAE businesses?", a: "The same as everywhere: Starter at $1,500 USD a month, Growth at $3,500 USD a month and quoted programs for larger brands. Since the dirham is pegged to the dollar, the cost in AED stays steady. Month to month after 90 days." },
       { q: "Do I need an Arabic version of my website?", a: "If a large share of your customers search in Arabic, yes. An Arabic version set up with hreflang can win searches that English-only competitors miss. If most of your buyers search in English, start there." },
-      { q: "How long does SEO take in the UAE?", a: "Profile and technical fixes can show movement within weeks. New pages usually take three to six months to rank steadily, and crowded Dubai niches can take longer." },
+      { q: "How long does SEO take in the UAE?", a: "Expect the first map pack gains a few weeks after your Business Profile and site errors are fixed. Fresh service and area pages tend to settle after a quarter or two, while crowded Dubai sectors such as property or cosmetic clinics often need longer." },
     ],
     updated: "2026-12-08",
   },
@@ -1044,7 +1045,7 @@ const basePages: IntlPage[] = [
   },
 ];
 
-export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages];
+export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages, ...gulfCityPages];
 
 export const getIntl = (slug: string, parent?: string) => intlPages.find((p) => p.slug === slug && (parent ? p.parent === parent : !p.parent));
 export const countryPages = () => intlPages.filter((p) => p.kind === "country");
