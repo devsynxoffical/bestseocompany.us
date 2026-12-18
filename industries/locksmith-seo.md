@@ -52,7 +52,7 @@ locksmith near me; locked out of car help; 24 hour locksmith; cost to rekey a ho
 
 **Where we work**
 
-[All 50 states, including Texas and California](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
 
 **Proof**
 

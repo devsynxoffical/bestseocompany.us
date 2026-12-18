@@ -52,7 +52,7 @@ event venues near me; wedding venues [city] under 100 guests; corporate event pl
 
 **Where we work**
 
-[All 50 states, including Texas and California](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
 
 **Proof**
 

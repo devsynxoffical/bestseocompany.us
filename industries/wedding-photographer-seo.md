@@ -52,7 +52,7 @@ wedding photographer near me; best wedding photographers in charleston; how much
 
 **Where we work**
 
-[All 50 states, including Texas and California](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
 
 **Proof**
 

@@ -25,11 +25,27 @@ Detailed pages with local data, matched industries and pricing. More states and 
 
 [TX **SEO company in Texas** 3.5 million small businesses operate in Texas, 99.8 percent of all businesses in the state. See Texas](https://www.bestseocompany.us/locations/texas)
 [CA **SEO company in California** 4.3 million small businesses operate in California, 99.8 percent of all businesses in the state. See California](https://www.bestseocompany.us/locations/california)
+[FL **SEO company in Florida** 23,462,518 people lived in Florida on July 1, 2025, up from 21,538,207 at the 2020 census base, a gain of 1,924,311 residents. See Florida](https://www.bestseocompany.us/locations/florida)
 + **Coming next**
 
-Florida, New Jersey, North Carolina and Utah, then city pages. We already serve businesses in all 50 states.
+New Jersey, North Carolina and Utah, then more cities. We already serve businesses in all 50 states.
 
 [Ask about your area](https://www.bestseocompany.us/contact)
+
+## City pages.
+
+Cities with their own page: official Census figures, how customers there search, and the industries that compete hardest.
+
+- [SEO company in Albuquerque](https://www.bestseocompany.us/locations/albuquerque-nm) NM
+- [SEO company in Boca Raton](https://www.bestseocompany.us/locations/boca-raton-fl) FL
+- [SEO company in Boise](https://www.bestseocompany.us/locations/boise-id) ID
+- [SEO company in Fort Myers](https://www.bestseocompany.us/locations/fort-myers-fl) FL
+- [SEO company in Frisco](https://www.bestseocompany.us/locations/frisco-tx) TX
+- [SEO company in Grand Rapids](https://www.bestseocompany.us/locations/grand-rapids-mi) MI
+- [SEO company in Naperville](https://www.bestseocompany.us/locations/naperville-il) IL
+- [SEO company in New Orleans](https://www.bestseocompany.us/locations/new-orleans-la) LA
+- [SEO company in Plano](https://www.bestseocompany.us/locations/plano-tx) TX
+- [SEO company in The Woodlands](https://www.bestseocompany.us/locations/the-woodlands-tx) TX
 
 ## How local search actually works.
 
@@ -83,7 +99,7 @@ Usually because of distance, an incomplete or miscategorized Google Business Pro
 
 Local SEO in the US commonly runs about $1,000 to $2,500 a month for one location. Our plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several cities.
 
-All 50. We are adding detailed pages for each state and major city, starting with Texas and California, but we already work with businesses anywhere in the US.
+All 50. We are adding detailed pages for each state and city, starting with Texas, California and Florida and cities such as New Orleans, Boise and Plano, but we already work with businesses anywhere in the US.
 
 ## Keep exploring
 

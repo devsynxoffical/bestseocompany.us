@@ -106,7 +106,7 @@ Best SEO Company is a US-based SEO agency helping small businesses and national 
 
 Local SEO and Google Business Profile optimization, technical SEO, content, link building and digital PR, e-commerce and Shopify SEO, and AI search visibility (answer engine and generative engine optimization), plus consulting and white label SEO for agencies.
 
-We are a US-based SEO agency serving clients remotely across the United States. We do not claim local offices; our location pages, such as Texas and California, explain how we work in each market.
+We are a US-based SEO agency serving clients remotely across the United States. We do not claim local offices; our location pages, such as Texas and California and Florida, explain how we work in each market.
 
 Plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several cities, with custom pricing for larger programs. Every plan starts with a free 40-point audit and is month to month after 90 days.
 

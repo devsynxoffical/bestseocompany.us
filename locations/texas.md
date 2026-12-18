@@ -24,7 +24,7 @@ Updated November 2026
 
 ## The Texas market in numbers.
 
-Public data on the businesses competing for the same searches as you. Each figure links to its source.
+Official figures on Texas and the businesses you compete with there. Each figure links to the file it comes from.
 
 **3.5 million**
 
@@ -52,9 +52,25 @@ people lived in Texas on July 1, 2024, up from 29,145,505 at the 2020 census.
 
 [Source: U.S. Census Bureau QuickFacts: California; Texas](https://www.census.gov/quickfacts/fact/table/CA,TX/)
 
+## Business mix in Texas, 2023
+
+Employer business locations by sector across the state. Most of your competitors are in the small business column.
+
+| Sector | Business locations | Under 20 employees | Employees |
+| --- | --- | --- | --- |
+| Construction | 56,287 | 49,351 | 791,588 |
+| Retail trade | 84,369 | 70,467 | 1,382,827 |
+| Real estate, rental and leasing | 38,872 | 37,102 | 233,313 |
+| Professional, scientific and technical services | 83,842 | 76,861 | 871,344 |
+| Health care and social assistance | 80,576 | 67,265 | 1,718,907 |
+| Restaurants and bars | 60,248 | 39,089 | 1,231,785 |
+| Other services (repair, personal care and more) | 59,218 | 54,357 | 485,701 |
+
+[Source: U.S. Census Bureau, County Business Patterns 2023](https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23st.zip)
+
 ## Industries we serve in Texas.
 
-Matched to the sectors with the most small businesses and employees in Texas.
+Picked for Texas from the sectors with the most small businesses and employees in Texas.
 
 [Industry **Contractor SEO** Construction is one of the two biggest small business sectors in Texas by number of firms, so contractors compete hard for every "near me" search. See contractor SEO](https://www.bestseocompany.us/industries/contractor-seo)
 [Industry **Medical SEO** Health care employs more small business workers than any other Texas sector. Clinics and practices win new patients through Maps and reviews. See medical SEO](https://www.bestseocompany.us/industries/medical-seo)
@@ -62,7 +78,7 @@ Matched to the sectors with the most small businesses and employees in Texas.
 
 ## How Texas customers search.
 
-What we plan around when we build an SEO program for a business in Texas.
+What we plan around when we build an SEO program for a Texas business.
 
 01
 
@@ -90,7 +106,7 @@ New neighborhoods bring new businesses as well as new customers. Rankings that w
 
 ## What you get.
 
-Every plan is built from these services, weighted to what your market needs.
+The services we would lead with for Texas, based on how its customers search.
 
 [**Local SEO across your service area** Map pack tracking on a grid of your Texas service area, location pages for the towns that matter and citations in trusted directories.](https://www.bestseocompany.us/services/local-seo)
 [**Google Business Profile** Categories, services, photos, weekly posts and a review process that keeps new reviews coming in from every town you serve.](https://www.bestseocompany.us/services/google-business-profile-seo)
@@ -99,36 +115,21 @@ Every plan is built from these services, weighted to what your market needs.
 
 ## SEO pricing for Texas businesses.
 
-The same published plans as everywhere else. Month to month after a 90-day start.
+Texas pays the same published prices as every other market. Month to month after a 90-day start.
 
 Local **Starter** $1,500 /month
 
 For single-location businesses that want to own their area.
 
-- Google Business Profile management
-- Technical audit and fixes
-- 2 optimized pages per month
-- Monthly report
-
 Growth **Growth** $3,500 /month
 
 For companies competing in several cities or a busy niche.
-
-- Everything in Starter
-- 6 content pieces per month
-- Digital PR and link building
-- Bi-weekly strategy calls
 
 National **Scale** Custom
 
 For e-commerce, SaaS and multi-location brands with big targets.
 
-- Dedicated SEO team
-- Unlimited technical work
-- AI search visibility tracking
-- Quarterly roadmap reviews
-
-[Compare every plan](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
+[See everything each plan includes](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
 
 ## Results from our network (not Texas-specific).
 
@@ -143,6 +144,14 @@ Google Search Console performance report, education website: 42.1K clicks, 240K 
 Result 02 **Education website** 6 months, Apr to Oct 2026 **Clicks** 42.1K **Impressions** 240K **CTR** 17.6% **Avg. position** 7.5 [Read the case study](https://www.bestseocompany.us/results/education-website-6-months)
 
 [See all 14 case studies](https://www.bestseocompany.us/results)
+
+## City pages in Texas
+
+Local data and search notes for the Texas cities we have written up in detail.
+
+- [SEO company in The Woodlands](https://www.bestseocompany.us/locations/the-woodlands-tx)
+- [SEO company in Frisco](https://www.bestseocompany.us/locations/frisco-tx)
+- [SEO company in Plano](https://www.bestseocompany.us/locations/plano-tx)
 
 ## Areas we cover in Texas
 
@@ -177,6 +186,7 @@ Mostly local service businesses such as contractors, HVAC companies, plumbers, c
 
 [Locations **SEO services in every US state**](https://www.bestseocompany.us/locations)
 [State **SEO company in California**](https://www.bestseocompany.us/locations/california)
+[State **SEO company in Florida**](https://www.bestseocompany.us/locations/florida)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)
 [Industry **Medical SEO**](https://www.bestseocompany.us/industries/medical-seo)
 

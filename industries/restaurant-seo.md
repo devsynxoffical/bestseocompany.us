@@ -54,7 +54,7 @@ restaurants near me; best tacos near me; italian restaurant open now; restaurant
 
 **Where we work**
 
-[All 50 states, including Texas and California](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
 
 **Proof**
 

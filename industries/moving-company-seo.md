@@ -52,7 +52,7 @@ movers near me; local movers in phoenix; how much do movers cost; long distance 
 
 **Where we work**
 
-[All 50 states, including Texas and California](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
 
 **Proof**
 

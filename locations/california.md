@@ -24,7 +24,7 @@ Updated November 2026
 
 ## The California market in numbers.
 
-Public data on the businesses competing for the same searches as you. Each figure links to its source.
+Official figures on California and the businesses you compete with there. Each figure links to the file it comes from.
 
 **4.3 million**
 
@@ -52,9 +52,25 @@ people lived in California on July 1, 2024, the largest state population in the 
 
 [Source: U.S. Census Bureau QuickFacts: California; Texas](https://www.census.gov/quickfacts/fact/table/CA,TX/)
 
+## Business mix in California, 2023
+
+Employer business locations by sector across the state. Most of your competitors are in the small business column.
+
+| Sector | Business locations | Under 20 employees | Employees |
+| --- | --- | --- | --- |
+| Construction | 86,763 | 78,313 | 870,789 |
+| Retail trade | 106,675 | 88,541 | 1,702,044 |
+| Real estate, rental and leasing | 65,036 | 62,600 | 322,016 |
+| Professional, scientific and technical services | 143,863 | 133,021 | 1,430,821 |
+| Health care and social assistance | 132,345 | 115,477 | 2,347,305 |
+| Restaurants and bars | 88,778 | 62,821 | 1,529,684 |
+| Other services (repair, personal care and more) | 83,407 | 77,957 | 603,824 |
+
+[Source: U.S. Census Bureau, County Business Patterns 2023](https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23st.zip)
+
 ## Industries we serve in California.
 
-Matched to the sectors with the most small businesses and employees in California.
+Picked for California from the sectors with the most small businesses and employees in California.
 
 [Industry **Law Firms SEO** Legal services sit in California's largest small business sector, professional, scientific and technical services, and legal searches are among the most competitive on Google. See law firms SEO](https://www.bestseocompany.us/industries/law-firm-seo)
 [Industry **Accountant SEO** Accounting and tax firms are part of the same professional services sector. Clients compare firms on trust signals such as reviews, credentials and clear answers to tax questions. See accountant SEO](https://www.bestseocompany.us/industries/accountant-seo)
@@ -62,7 +78,7 @@ Matched to the sectors with the most small businesses and employees in Californi
 
 ## How California customers search.
 
-What we plan around when we build an SEO program for a business in California.
+What we plan around when we build an SEO program for a California business.
 
 01
 
@@ -90,7 +106,7 @@ Northern California, the Central Valley and Southern California behave like diff
 
 ## What you get.
 
-Every plan is built from these services, weighted to what your market needs.
+The services we would lead with for California, based on how its customers search.
 
 [**Local SEO for your region** Map pack tracking, Google Business Profile work and location pages for the cities and regions where your clients are.](https://www.bestseocompany.us/services/local-seo)
 [**Technical SEO** Fast, crawlable pages with clean structured data, so search engines and AI tools understand every service you offer.](https://www.bestseocompany.us/services/technical-seo)
@@ -99,36 +115,21 @@ Every plan is built from these services, weighted to what your market needs.
 
 ## SEO pricing for California businesses.
 
-The same published plans as everywhere else. Month to month after a 90-day start.
+California pays the same published prices as every other market. Month to month after a 90-day start.
 
 Local **Starter** $1,500 /month
 
 For single-location businesses that want to own their area.
 
-- Google Business Profile management
-- Technical audit and fixes
-- 2 optimized pages per month
-- Monthly report
-
 Growth **Growth** $3,500 /month
 
 For companies competing in several cities or a busy niche.
-
-- Everything in Starter
-- 6 content pieces per month
-- Digital PR and link building
-- Bi-weekly strategy calls
 
 National **Scale** Custom
 
 For e-commerce, SaaS and multi-location brands with big targets.
 
-- Dedicated SEO team
-- Unlimited technical work
-- AI search visibility tracking
-- Quarterly roadmap reviews
-
-[Compare every plan](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
+[See everything each plan includes](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
 
 ## Results from our network (not California-specific).
 
