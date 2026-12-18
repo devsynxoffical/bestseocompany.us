@@ -52,7 +52,7 @@ personal injury lawyer near me; truck accident attorney; slip and fall lawyer fr
 
 **Where we work**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

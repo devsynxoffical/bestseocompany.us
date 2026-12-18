@@ -52,7 +52,7 @@ toyota dealer near me; used trucks for sale [city]; 2025 rav4 vs cr-v; honda lea
 
 **Where we work**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

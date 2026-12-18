@@ -52,7 +52,7 @@ daycare near me; infant daycare openings; how much is daycare per month; daycare
 
 **Where we work**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

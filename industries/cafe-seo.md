@@ -52,7 +52,7 @@ coffee shop near me; cafe open now; best latte in portland; coffee shop with wif
 
 **Where we work**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

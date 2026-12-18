@@ -49,7 +49,7 @@ US small businesses and national brands
 
 **Where**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

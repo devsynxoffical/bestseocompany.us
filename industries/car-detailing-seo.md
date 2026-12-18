@@ -52,7 +52,7 @@ car detailing near me; mobile car detailing; ceramic coating cost; ceramic coati
 
 **Where we work**
 
-[All 50 states, including Texas and California and Florida](https://www.bestseocompany.us/locations)
+[All 50 states, including Texas and California and Florida and New Jersey and Utah](https://www.bestseocompany.us/locations)
 
 **Proof**
 

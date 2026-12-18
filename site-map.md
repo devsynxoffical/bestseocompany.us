@@ -143,6 +143,9 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 - [SEO company in Plano](https://www.bestseocompany.us/locations/plano-tx)
 - [SEO company in Grand Rapids](https://www.bestseocompany.us/locations/grand-rapids-mi)
 - [SEO company in Naperville](https://www.bestseocompany.us/locations/naperville-il)
+- [SEO company in New Jersey](https://www.bestseocompany.us/locations/new-jersey)
+- [SEO company in Scottsdale](https://www.bestseocompany.us/locations/scottsdale-az)
+- [SEO company in Utah](https://www.bestseocompany.us/locations/utah)
 
 ## Case studies
 

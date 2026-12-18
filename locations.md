@@ -26,6 +26,8 @@ Detailed pages with local data, matched industries and pricing. More states and 
 [TX **SEO company in Texas** 3.5 million small businesses operate in Texas, 99.8 percent of all businesses in the state. See Texas](https://www.bestseocompany.us/locations/texas)
 [CA **SEO company in California** 4.3 million small businesses operate in California, 99.8 percent of all businesses in the state. See California](https://www.bestseocompany.us/locations/california)
 [FL **SEO company in Florida** 23,462,518 people lived in Florida on July 1, 2025, up from 21,538,207 at the 2020 census base, a gain of 1,924,311 residents. See Florida](https://www.bestseocompany.us/locations/florida)
+[NJ **SEO company in New Jersey** 9,548,215 people lived in New Jersey on July 1, 2025, up from 9,289,024 at the 2020 census base, a gain of 259,191 residents. See New Jersey](https://www.bestseocompany.us/locations/new-jersey)
+[UT **SEO company in Utah** 3,538,904 people lived in Utah on July 1, 2025, up from 3,271,601 at the 2020 census base, a gain of 8.2 percent. See Utah](https://www.bestseocompany.us/locations/utah)
 + **Coming next**
 
 New Jersey, North Carolina and Utah, then more cities. We already serve businesses in all 50 states.
@@ -45,6 +47,7 @@ Cities with their own page: official Census figures, how customers there search,
 - [SEO company in Naperville](https://www.bestseocompany.us/locations/naperville-il) IL
 - [SEO company in New Orleans](https://www.bestseocompany.us/locations/new-orleans-la) LA
 - [SEO company in Plano](https://www.bestseocompany.us/locations/plano-tx) TX
+- [SEO company in Scottsdale](https://www.bestseocompany.us/locations/scottsdale-az) AZ
 - [SEO company in The Woodlands](https://www.bestseocompany.us/locations/the-woodlands-tx) TX
 
 ## How local search actually works.
