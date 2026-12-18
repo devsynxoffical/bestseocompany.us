@@ -871,3 +871,11 @@ Owner request: country and city pages for international markets, with the US kep
 - **Keyword map:** secondary searches added for the five pages above; primaries unchanged and still unique.
 - **Checks:** build passes, crawl 159 pages all 200, sitemaps 159 unique URLs, hreflang verified on every country and city page, titles 45 to 59 characters, 0 dashes.
 - **18 Dec, after the owner's deploy:** IndexNow accepted 24 URLs: home, /services, /services/seo-packages, /services/ecommerce-seo, /services/seo-consultant, and the 11 country and 8 city pages with new market tags.
+
+## 18 Dec 2026: Florida and 10 US city pages (owner request: "work on more seo pages ... cities page")
+- **New pages:** /locations/florida and /locations/new-orleans-la, fort-myers-fl, boca-raton-fl, the-woodlands-tx, boise-id, albuquerque-nm, frisco-tx, plano-tx, grand-rapids-mi, naperville-il. Picked from the 25 Nov page map (Semrush volumes 390 to 720, KD 3 to 25). None of the cities is on the sister site's list.
+- **Skipped:** Birmingham, AL ("seo company birmingham" is already the main keyword of /uk/birmingham).
+- **Sources (real figures only):** U.S. Census Bureau population estimates, Vintage 2025 (city and county files) and County Business Patterns 2023 (county and state files), downloaded from www2.census.gov. Every fact, growth claim and table cell is taken from those files. Claims that could not be verified were rewritten with the Census number instead.
+- **Template changes (all location pages):** new "Business mix in [area], 2023" table (business locations, locations under 20 employees, employees, with the Census source linked); a "City pages in [state]" link list on state pages; a "City pages" list on /locations; compact pricing cards that link to the full plan page (prices unchanged); the site menu lists state pages only. Texas and California now show the business table and their city links.
+- **Keyword map:** 13 rows added (Texas and California were missing). Each page has its own "seo company [place]" primary.
+- **Checks:** build passes, crawl 170 pages all 200, 0 JSON-LD errors, tech checks clean, titles 39 to 51 characters, descriptions 140 to 157, unique text 61 to 71% on every location page (32 of 32 pass the 800 word and 60% rule), no horizontal scroll at 390 px, 0 dashes.

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { buildMetadata } from "@/lib/seo";
 import { site, plans } from "@/lib/content";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/lib/pages/schema";
-import { statePages } from "@/data/locations";
+import { statePages, locationPages } from "@/data/locations";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
@@ -30,12 +30,13 @@ const FAQS = [
   { q: "Do you need to be local to do SEO for my business?", a: "No. We work remotely with businesses across the US and do not claim offices we do not have. We research your area, your competitors and how your customers search, then track your rankings across your real service area." },
   { q: "Why don't I show up when people search near me?", a: "Usually because of distance, an incomplete or miscategorized Google Business Profile, too few recent reviews, or a website without pages for your services and towns. A free audit shows which of these is holding you back." },
   { q: "How much do local SEO services cost?", a: "Local SEO in the US commonly runs about $1,000 to $2,500 a month for one location. Our plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several cities." },
-  { q: "Which states do you serve?", a: "All 50. We are adding detailed pages for each state and major city, starting with Texas and California, but we already work with businesses anywhere in the US." },
+  { q: "Which states do you serve?", a: "All 50. We are adding detailed pages for each state and city, starting with Texas, California and Florida and cities such as New Orleans, Boise and Plano, but we already work with businesses anywhere in the US." },
 ];
 
 export default function LocationsHub() {
   const crumbs = [{ name: "Home", path: "/" }, { name: "Locations", path: "/locations" }];
   const states = statePages();
+  const cities = locationPages.filter((c) => c.kind === "city").sort((a, b) => a.name.localeCompare(b.name));
   const service = {
     "@context": "https://schema.org", "@type": "Service", name: "Local SEO services across the United States", serviceType: "Search engine optimization",
     url: `${site.url}/locations`, provider: { "@type": "Organization", "@id": ORG_ID, name: site.name, url: site.url },
@@ -76,12 +77,24 @@ export default function LocationsHub() {
             <Reveal className="loc-state soon">
               <span className="loc-abbr">+</span>
               <b>Coming next</b>
-              <p>Florida, New Jersey, North Carolina and Utah, then city pages. We already serve businesses in all 50 states.</p>
+              <p>New Jersey, North Carolina and Utah, then more cities. We already serve businesses in all 50 states.</p>
               <Link href="/contact" className="loc-ind-go">Ask about your area <span aria-hidden="true">→</span></Link>
             </Reveal>
           </div>
         </div>
       </section>
+
+      {cities.length > 0 && (
+        <section className="block" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="sec-head">
+              <SplitText parts={["City pages."]} />
+              <Reveal as="p">Cities with their own page: official Census figures, how customers there search, and the industries that compete hardest.</Reveal>
+            </div>
+            <ul className="loc-citylinks">{cities.map((c) => <li key={c.slug}><Link href={`/locations/${c.slug}`}>SEO company in {c.name}</Link><span>{c.abbr}</span></li>)}</ul>
+          </div>
+        </section>
+      )}
 
       <section className="block" style={{ paddingTop: 24 }}>
         <div className="wrap">

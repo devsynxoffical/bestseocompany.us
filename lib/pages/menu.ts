@@ -129,7 +129,7 @@ export function buildMenu(): MenuItem[] {
       columns: [
         { title: "United States", tone: "var(--lime)", links: [
           { href: "/locations", label: "All locations", desc: "SEO services near you, by state", icon: "pin" },
-          ...locationPages.map((l) => ({ href: `/locations/${l.slug}`, label: `SEO in ${l.name}`, desc: `${l.facts[0].stat} small businesses`, icon: "pin" as MenuIconName })),
+          ...locationPages.filter((l) => l.kind === "state").map((l) => ({ href: `/locations/${l.slug}`, label: `SEO in ${l.name}`, desc: `${l.facts[0].stat} small businesses`, icon: "pin" as MenuIconName })),
         ] },
         { title: "International", tone: "var(--lav)", links: [
           { href: "/international", label: "All countries", desc: "SEO services by country", icon: "pin" as MenuIconName },

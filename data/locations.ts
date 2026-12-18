@@ -9,6 +9,8 @@
  * - Copy must stay at least 60 percent unique against sibling pages (npm run seo:uniq).
  */
 
+import { morePages } from "./locations-more";
+
 export type Source = { label: string; url: string };
 export type Fact = { stat: string; text: string; source: Source };
 export type IndustryMatch = { slug: string; why: string };
@@ -35,6 +37,7 @@ export type LocationPage = {
   cities: string[];           // slugs of live city pages in this state (none yet)
   neighbors: string[];        // slugs of neighboring live location pages
   faqs: FAQ[];                // 4 to 6
+  results?: string[];         // Search Console case study ids shown on the page (default 07, 01)
   updated: string;            // ISO date
 };
 
@@ -49,7 +52,7 @@ const SBA_TX: Source = { label: "U.S. SBA Office of Advocacy, 2025 Small Busines
 const SBA_CA: Source = { label: "U.S. SBA Office of Advocacy, 2025 Small Business Profile: California", url: "https://advocacy.sba.gov/wp-content/uploads/2025/06/California_2025-State-Profile.pdf" };
 const CENSUS_TX_CA: Source = { label: "U.S. Census Bureau QuickFacts: California; Texas", url: "https://www.census.gov/quickfacts/fact/table/CA,TX/" };
 
-export const locationPages: LocationPage[] = [
+const basePages: LocationPage[] = [
   {
     slug: "texas",
     kind: "state",
@@ -91,7 +94,7 @@ export const locationPages: LocationPage[] = [
     areas: ["The Woodlands", "Frisco", "Plano", "Round Rock", "Sugar Land", "McKinney", "El Paso", "Lubbock", "Corpus Christi", "Waco"],
     areasNote: "We work with businesses anywhere in Texas. These are some of the areas we can target for you:",
     cities: [],
-    neighbors: ["california"],
+    neighbors: ["california", "florida"],
     faqs: [
       { q: "How much does SEO cost for a Texas business?", a: "Our plans start at $1,500 a month for one location and $3,500 a month for businesses competing in several Texas cities. Larger and multi-location programs are priced to scope. After a 90-day start, every plan is month to month." },
       { q: "Do you have an office in Texas?", a: "No. We work remotely with Texas businesses, the same way we work with clients in other states. Strategy calls, reports and audits all happen online, and we never list a fake address on your profile or ours." },
@@ -153,6 +156,8 @@ export const locationPages: LocationPage[] = [
     updated: "2026-11-25",
   },
 ];
+
+export const locationPages: LocationPage[] = [...basePages, ...morePages];
 
 export const getLocation = (slug: string) => locationPages.find((p) => p.slug === slug);
 export const statePages = () => locationPages.filter((p) => p.kind === "state");

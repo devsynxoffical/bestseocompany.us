@@ -2,7 +2,8 @@ import Link from "next/link";
 import { site, plans } from "@/lib/content";
 import { industryPages } from "@/lib/pages";
 import { breadcrumbSchema, faqSchema, ORG_ID } from "@/lib/pages/schema";
-import { getLocation, type LocationPage } from "@/data/locations";
+import { getLocation, locationPages, type LocationPage } from "@/data/locations";
+import { SECTORS } from "@/data/location-sectors";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
@@ -39,6 +40,8 @@ export function LocationView({ p }: { p: LocationPage }) {
   const path = `/locations/${p.slug}`;
   const crumbs = [{ name: "Home", path: "/" }, { name: "Locations", path: "/locations" }, { name: p.name, path }];
   const industries = p.industries.map((m) => ({ ...m, page: industryPages.find((x) => x.slug === m.slug) })).filter((m) => m.page);
+  const sectors = SECTORS[p.slug];
+  const cityPages = p.kind === "state" ? locationPages.filter((c) => c.kind === "city" && c.state === p.state) : [];
   const related: RelatedItem[] = [
     { href: "/locations", label: "SEO services in every US state", kind: "Locations" },
     ...p.neighbors.map((s) => getLocation(s)).filter((x): x is LocationPage => !!x).map((n) => ({ href: `/locations/${n.slug}`, label: `SEO company in ${n.name}`, kind: n.kind === "state" ? "State" : "City" })),
@@ -79,7 +82,7 @@ export function LocationView({ p }: { p: LocationPage }) {
         <div className="wrap">
           <div className="sec-head">
             <SplitText parts={[`The ${p.name} market in numbers.`]} />
-            <Reveal as="p">Public data on the businesses competing for the same searches as you. Each figure links to its source.</Reveal>
+            <Reveal as="p">Official figures on {p.name} and the businesses you compete with there. Each figure links to the file it comes from.</Reveal>
           </div>
           <div className="loc-facts">
             {p.facts.map((f, i) => (
@@ -93,12 +96,30 @@ export function LocationView({ p }: { p: LocationPage }) {
         </div>
       </section>
 
+      {sectors && (
+        <section className="block" style={{ paddingTop: 8 }}>
+          <div className="wrap">
+            <Reveal className="loc-areas">
+              <h2>Business mix in {sectors.area}, 2023</h2>
+              <p>Employer business locations by sector{sectors.state ? " across the state" : `, for the county that includes ${p.name}`}. Most of your competitors are in the small business column.</p>
+              <div className="loc-tablewrap">
+                <table className="loc-table">
+                  <thead><tr><th scope="col">Sector</th><th scope="col">Business locations</th><th scope="col">Under 20 employees</th><th scope="col">Employees</th></tr></thead>
+                  <tbody>{sectors.rows.map(([n, e, s20, emp]) => <tr key={n}><th scope="row">{n}</th><td>{e.toLocaleString("en-US")}</td><td>{s20.toLocaleString("en-US")}</td><td>{emp.toLocaleString("en-US")}</td></tr>)}</tbody>
+                </table>
+              </div>
+              <a href={sectors.state ? "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23st.zip" : "https://www2.census.gov/programs-surveys/cbp/datasets/2023/cbp23co.zip"} target="_blank" rel="noopener noreferrer" className="loc-src">Source: U.S. Census Bureau, County Business Patterns 2023</a>
+            </Reveal>
+          </div>
+        </section>
+      )}
+
       {/* Industries */}
       <section className="block" style={{ paddingTop: 24 }}>
         <div className="wrap">
           <div className="sec-head">
             <SplitText parts={[`Industries we serve in ${p.name}.`]} />
-            <Reveal as="p">Matched to the sectors with the most small businesses and employees in {p.state}.</Reveal>
+            <Reveal as="p">Picked for {p.name} from the sectors with the most small businesses and employees{sectors ? ` in ${sectors.area}` : ""}.</Reveal>
           </div>
           <div className="loc-inds">
             {industries.map((m, i) => (
@@ -120,7 +141,7 @@ export function LocationView({ p }: { p: LocationPage }) {
         <div className="wrap">
           <div className="sec-head">
             <SplitText parts={[`How ${p.name} customers search.`]} />
-            <Reveal as="p">What we plan around when we build an SEO program for a business in {p.state}.</Reveal>
+            <Reveal as="p">What we plan around when we build an SEO program for a {p.name} business.</Reveal>
           </div>
           <div className="loc-notes">
             {p.searchNotes.map((n, i) => (
@@ -139,7 +160,7 @@ export function LocationView({ p }: { p: LocationPage }) {
         <div className="wrap">
           <div className="sec-head">
             <SplitText parts={["What you get."]} />
-            <Reveal as="p">Every plan is built from these services, weighted to what your market needs.</Reveal>
+            <Reveal as="p">The services we would lead with for {p.name}, based on how its customers search.</Reveal>
           </div>
           <div className="loc-offer">
             {p.offer.map((o, i) => (
@@ -160,7 +181,7 @@ export function LocationView({ p }: { p: LocationPage }) {
         <div className="wrap">
           <div className="sec-head">
             <SplitText parts={[`SEO pricing for ${p.name} businesses.`]} />
-            <Reveal as="p">The same published plans as everywhere else. Month to month after a 90-day start.</Reveal>
+            <Reveal as="p">{p.name} pays the same published prices as every other market. Month to month after a 90-day start.</Reveal>
           </div>
           <div className="loc-plans">
             {plans.map((pl) => (
@@ -169,16 +190,27 @@ export function LocationView({ p }: { p: LocationPage }) {
                 <b>{pl.name}</b>
                 <span className="loc-price">{pl.monthly ? `$${pl.monthly.toLocaleString("en-US")}` : "Custom"}{pl.monthly && <small>/month</small>}</span>
                 <p>{pl.blurb}</p>
-                <ul>{pl.features.map((f) => <li key={f}>{f}</li>)}</ul>
               </Reveal>
             ))}
           </div>
-          <p className="loc-more"><Link href="/pricing">Compare every plan</Link> or <Link href="/free-seo-audit">start with a free 40-point audit</Link>.</p>
+          <p className="loc-more"><Link href="/pricing">See everything each plan includes</Link> or <Link href="/free-seo-audit">start with a free 40-point audit</Link>.</p>
         </div>
       </section>
 
       {/* Proof: national results, labeled as such */}
-      <GscResults ids={["07", "01"]} heading={`Results from our network (not ${p.name}-specific).`} id="results" />
+      <GscResults ids={p.results ?? ["07", "01"]} heading={`Results from our network (not ${p.name}-specific).`} id="results" />
+
+      {cityPages.length > 0 && (
+        <section className="block" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <Reveal className="loc-areas">
+              <h2>City pages in {p.name}</h2>
+              <p>Local data and search notes for the {p.state} cities we have written up in detail.</p>
+              <ul className="loc-citylinks">{cityPages.map((c) => <li key={c.slug}><Link href={`/locations/${c.slug}`}>SEO company in {c.name}</Link></li>)}</ul>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* Areas, text only */}
       <section className="block" style={{ paddingTop: 24 }}>
