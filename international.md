@@ -28,8 +28,8 @@ Each page has public data on the market, how people there search, matched indust
 [AU **SEO Company for Australian Businesses** 2,814,778 actively trading businesses operated in Australia at 30 June 2026, 996,203 of them employing staff. Also: Sydney, Melbourne, Brisbane See Australia](https://www.bestseocompany.us/australia)
 [DE **SEO Company for Businesses in Germany** 3.2 million small and medium-sized enterprises operated in Germany in 2024, 99.3% of all enterprises. Also: Berlin, Hamburg, Munich, Cologne, Frankfurt See Germany](https://www.bestseocompany.us/germany)
 [CA **SEO Company for Canadian Businesses** 1.10 million employer businesses operated in Canada in December 2024, and 98.2% of them (1.08 million) were small businesses with 1 to 99 employees. Also: Toronto See Canada](https://www.bestseocompany.us/canada)
-[AE **SEO Company for UAE Businesses** 96.26% of searches in the UAE went through Google in November 2026. Bing was second at 2.35%. See the UAE](https://www.bestseocompany.us/uae)
-[SA **SEO Company Serving Saudi Arabia** 96.32% was Google's share of Saudi search traffic in November 2026, against 2.22% for Bing. See Saudi Arabia](https://www.bestseocompany.us/saudi-arabia)
+[AE **SEO Company for UAE Businesses** 96.26% of searches in the UAE went through Google in November 2026. Bing was second at 2.35%. Also: Abu Dhabi See the UAE](https://www.bestseocompany.us/uae)
+[SA **SEO Company Serving Saudi Arabia** 96.32% was Google's share of Saudi search traffic in November 2026, against 2.22% for Bing. Also: Riyadh, Jeddah See Saudi Arabia](https://www.bestseocompany.us/saudi-arabia)
 [QA **SEO Company Serving Qatar** 96.16% Google's slice of Qatari searches in November 2026. Bing trailed on 3.04%. See Qatar](https://www.bestseocompany.us/qatar)
 [KW **SEO Company Serving Kuwait** 96.09% Google's portion of searches made in Kuwait during November 2026; Bing took 2.84%. See Kuwait](https://www.bestseocompany.us/kuwait)
 [OM **SEO Company Serving Oman** 95.63% Google's Omani search share in November 2026. Bing reached 3.69%, its highest share among the Gulf states we cover. See Oman](https://www.bestseocompany.us/oman)
@@ -59,6 +59,9 @@ Local data, search notes and pricing for the cities where we take on work most o
 - [SEO company in Cologne](https://www.bestseocompany.us/germany/cologne) Germany
 - [SEO company in Frankfurt](https://www.bestseocompany.us/germany/frankfurt) Germany
 - [SEO company in Toronto](https://www.bestseocompany.us/canada/toronto) Canada
+- [SEO company in Abu Dhabi](https://www.bestseocompany.us/uae/abu-dhabi) UAE
+- [SEO company in Riyadh](https://www.bestseocompany.us/saudi-arabia/riyadh) Saudi Arabia
+- [SEO company in Jeddah](https://www.bestseocompany.us/saudi-arabia/jeddah) Saudi Arabia
 
 ## How we work across countries.
 
