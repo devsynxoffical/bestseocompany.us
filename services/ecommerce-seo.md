@@ -111,6 +111,34 @@ Send your website. A strategist will audit it and show you exactly where this se
 - Your top five fixes, ranked by impact
 - A video walkthrough, not a sales pitch
 
+## SEO services for ecommerce websites: what we fix first.
+
+Most stores we audit lose traffic to the same handful of problems. We fix them in this order because each one blocks the next. The free audit shows which apply to your store.
+
+| Store problem | What our ecommerce SEO services do | Where you see it |
+| --- | --- | --- |
+| Thin category pages | Keyword-mapped titles, headings and short buying-guide copy on every main category | Category rankings and organic revenue by category |
+| Filter and sort URLs flooding the index | Index, canonical and crawl rules for each filter type | Indexed pages close to the pages you want indexed |
+| Copied manufacturer descriptions | Unique product copy, specs and answers, starting with best sellers | Product page rankings for model and long-tail searches |
+| Missing or broken product markup | Product and Offer structured data that matches the page | Eligibility for price and availability in results |
+| Out-of-stock and discontinued pages | Rules to keep, redirect or retire each page without losing links | Fewer 404 errors and kept rankings |
+| No product feed or a messy one | Merchant Center feed setup or cleanup for free listings | Free listing clicks in Merchant Center |
+
+## Ecommerce SEO packages and prices.
+
+Store SEO is priced by catalog size and platform, not by a fixed list of tasks. Smaller stores with a short catalog usually fit our Growth plan at $3,500 a month. Larger catalogs, several storefronts or a replatform need a custom Scale plan. Every plan starts with a 90-day term and then runs month to month. Compare every plan on our [monthly SEO packages](https://www.bestseocompany.us/services/seo-packages) page, or see [Shopify SEO](https://www.bestseocompany.us/services/shopify-seo) if your store runs on Shopify.
+
+## Our ecommerce SEO checklist.
+
+The order we follow for a new online store:
+
+- Crawl the whole store and compare indexed pages with the pages you want in Google.
+- Map one main keyword to each category and subcategory, so no two pages compete.
+- Set rules for filters, sorting, pagination and internal search pages.
+- Rewrite category titles and intros, then the product pages that earn the most revenue.
+- Add and validate product structured data, then fix the Merchant Center feed.
+- Earn links to categories through digital PR, partners and useful buying guides.
+
 ## How we deliver it.
 
 Four steps, in order. You'll know what's happening and why at every stage.

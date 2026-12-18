@@ -40,6 +40,49 @@ Most US businesses need two or three of these, not all of them. Start from the p
 [You want to show up in AI answers **Answer engine optimization**](https://www.bestseocompany.us/services/answer-engine-optimization)
 [You're an agency reselling SEO **White label SEO**](https://www.bestseocompany.us/services/white-label-seo)
 
+## What professional SEO services include.
+
+Search engine optimization services are a set of jobs that work together. Here is what each one does and where to read more.
+
+[**Keyword research and mapping** We find the searches your buyers use, group them by intent and give each group one page, so two of your pages never compete for the same term.](https://www.bestseocompany.us/guides/seo-keyword-research)
+[**Technical SEO** Crawling, indexing, site speed, mobile layout, redirects and structured data. If Google cannot read a page, nothing else on this list helps.](https://www.bestseocompany.us/services/technical-seo)
+[**On-page optimization** Titles, headings, internal links and answer-first copy on the pages that sell, written for people first and checked against what already ranks.](https://www.bestseocompany.us/services/google-seo)
+[**Local SEO and Google Business Profile** Categories, services, photos, reviews and city or service area pages for businesses that want calls from the map pack.](https://www.bestseocompany.us/services/local-seo)
+[**Content** Service pages, guides and comparisons that answer the questions buyers ask before they contact you. Every piece is tied to a keyword and a page.](https://www.bestseocompany.us/services/seo-packages)
+[**Link building** Links earned from relevant sites through useful content and outreach. We do not buy links in bulk or use private networks.](https://www.bestseocompany.us/services/link-building)
+[**AI search visibility** Clear answers, consistent business details and structured data so AI Overviews and assistants can understand and cite you.](https://www.bestseocompany.us/services/answer-engine-optimization)
+[**Reporting** One plain-English report a month built on Google Search Console and analytics data: rankings, traffic, calls, leads and the next steps.](https://www.bestseocompany.us/results)
+
+## Which SEO services fit your business?
+
+A starting point by business type. The free audit confirms it for your site. Prices are our published plans in US dollars.
+
+| Your business | Main SEO services | Usual plan |
+| --- | --- | --- |
+| Single-location service business | Local SEO and Google Business Profile | Starter, $1,500 a month |
+| Business competing in several cities or a busy niche | Local SEO, content and link building | Growth, $3,500 a month |
+| Online store | Ecommerce or Shopify SEO | Growth or Scale |
+| Brand with many locations | Multi-location SEO | Scale, priced to scope |
+| Large or complex website | Enterprise and technical SEO | Scale, priced to scope |
+| In-house marketing team | SEO consulting | Priced to scope |
+| Agency reselling SEO | White label SEO | Priced to scope |
+
+## How to choose an SEO services company.
+
+Six checks that separate the best SEO services from the rest. Use them on us and on anyone else you are comparing.
+
+**Published prices** A good SEO services company tells you what it costs before the first call. Ours are on the pricing page.
+
+**Real results you can check** Ask for Google Search Console screenshots, not only testimonials. We publish client Search Console reports on our results page.
+
+**No ranking guarantees** Nobody controls Google. A company that guarantees the number one spot is guessing or using tactics that can get a site penalized.
+
+**A fair contract** Look for a short starting term and then month to month. Ours is a 90-day start, then you can cancel any month.
+
+**Reports tied to leads** Rankings matter only if they bring calls, forms and sales. Your report should show those, not just a list of keywords.
+
+**A plan for your site** The best SEO services start from an audit of your site and your competitors, not a fixed list of tasks sold to everyone.
+
 ## How our SEO services work.
 
 The same four steps for every client, from a single-location shop to a national brand.
@@ -62,6 +105,12 @@ Local SEO, Google Business Profile optimization, technical SEO, e-commerce and S
 Our plans start at $1,500 a month for single-location businesses and $3,500 a month for companies competing in several cities. National, e-commerce and multi-location programs are priced to scope. Most US agencies charge between $1,000 and $5,000 a month for ongoing SEO.
 
 Yes. The US is our home market and most of our work, so our keyword research, local SEO and reporting are built around how Americans search. We also take on businesses in a few other countries, listed on our international page.
+
+Professional SEO services cover keyword research, technical SEO, on-page optimization, local SEO and Google Business Profile work, content, link building, AI search visibility and monthly reporting. A good provider weights these to your market instead of selling the same list to every client.
+
+Published prices, real Search Console results you can check, no ranking guarantees, a short starting term and reports that show calls and leads. Those are the standards we hold ourselves to.
+
+Yes. We work remotely with businesses in every US state, and we have location pages for states such as Texas, California and Florida and for cities such as New Orleans, Boise and Plano.
 
 No. Most clients start with two or three, usually technical fixes, local SEO and content, and add link building or AI search work once the basics are in place. The free audit tells you where to start.
 

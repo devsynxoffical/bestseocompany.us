@@ -111,6 +111,32 @@ Send your website. A strategist will audit it and show you exactly where this se
 - Your top five fixes, ranked by impact
 - A video walkthrough, not a sales pitch
 
+## What our monthly SEO services include.
+
+Monthly SEO services work best as a steady routine. This is what a typical month looks like on every plan, scaled to the plan you choose.
+
+- Fix: technical issues found in the audit or in the month's crawl go live first.
+- Build: new or improved pages ship, 2 a month on Starter and 6 content pieces a month on Growth.
+- Local: Google Business Profile posts, photos and review follow-up on every plan.
+- Links: digital PR and link building on Growth and Scale.
+- Report: one plain-English report on rankings, traffic, calls and leads, with next month's plan.
+
+## How to compare SEO packages.
+
+SEO package prices only mean something next to what they include. Ask these questions of any provider, including us.
+
+| Question | Weak SEO package | Strong SEO package |
+| --- | --- | --- |
+| What do I get each month? | "Ongoing optimization" with no numbers | A written list of pages, fixes and links per month |
+| How is success measured? | Rankings for terms nobody searches | Search Console clicks, calls, forms and sales |
+| What is the contract? | 12 months locked in | A short starting term, then month to month |
+| Who does the work? | Unknown, often outsourced in bulk | One strategist you can talk to |
+| What about links? | Hundreds of directory links | A few real links from relevant sites |
+
+## SEO plans and pricing by business size.
+
+Starter at $1,500 a month suits a single-location small business. Growth at $3,500 a month suits companies in several cities or a busy niche. Scale is priced to scope for online stores, SaaS and multi-location brands. Paying yearly takes 15% off. See the full [SEO pricing page](https://www.bestseocompany.us/pricing) or start with a [free SEO audit](https://www.bestseocompany.us/free-seo-audit).
+
 ## How we deliver it.
 
 Four steps, in order. You'll know what's happening and why at every stage.
