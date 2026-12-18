@@ -8,6 +8,7 @@ import type { IntlPage } from "./international-types";
 import { ukCityPages } from "./international-uk";
 import { deCityPages } from "./international-de";
 import { gulfCityPages } from "./international-gulf";
+import { indiaCityPages } from "./international-india";
 
 const WB = (code: string, ind: "SP.POP.TOTL" | "IT.NET.USER.ZS" | "IC.BUS.NREG", label: string): Source => ({
   label: `World Bank, World Development Indicators: ${label}`,
@@ -1045,7 +1046,7 @@ const basePages: IntlPage[] = [
   },
 ];
 
-export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages, ...gulfCityPages];
+export const intlPages: IntlPage[] = [...basePages, ...ukCityPages, ...deCityPages, ...gulfCityPages, ...indiaCityPages];
 
 export const getIntl = (slug: string, parent?: string) => intlPages.find((p) => p.slug === slug && (parent ? p.parent === parent : !p.parent));
 export const countryPages = () => intlPages.filter((p) => p.kind === "country");

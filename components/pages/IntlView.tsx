@@ -122,13 +122,17 @@ export function IntlView({ p }: { p: IntlPage }) {
                   <h3 style={{ marginTop: 24 }}>{table.sizesTitle ?? "Enterprises by number of employees"}</h3>
                   <div className="loc-tablewrap">
                     <table className="loc-table">
-                      <thead><tr><th scope="col">Size band</th><th scope="col">Enterprises</th></tr></thead>
+                      <thead><tr><th scope="col">{table.sizesCols?.[0] ?? "Size band"}</th><th scope="col">{table.sizesCols?.[1] ?? "Enterprises"}</th></tr></thead>
                       <tbody>{table.sizes.map(([n, v]) => <tr key={n}><th scope="row">{n}</th><td>{v.toLocaleString("en-US")}</td></tr>)}</tbody>
                     </table>
                   </div>
                 </>
               )}
+              <div style={{ display: "grid", gap: 6, justifyItems: "start" }}>
               <a href={table.source.url} target="_blank" rel="noopener noreferrer" className="loc-src">Source: {table.source.label}</a>
+              {table.source2 && <a href={table.source2.url} target="_blank" rel="noopener noreferrer" className="loc-src">Source: {table.source2.label}</a>}
+              {table.sizesSource && <a href={table.sizesSource.url} target="_blank" rel="noopener noreferrer" className="loc-src">Source for the second table: {table.sizesSource.label}</a>}
+              </div>
             </Reveal>
           </div>
         </section>

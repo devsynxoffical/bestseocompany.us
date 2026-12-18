@@ -914,3 +914,11 @@ Owner request: country and city pages for international markets, with the US kep
 - **Also:** the UAE country page FAQ "How long does SEO take in the UAE?" was reworded so the page stays above 60% unique text after Abu Dhabi was added (bug-level fix, no new claims).
 - **Checks:** build passes, crawl 184 pages all 200, 0 JSON-LD errors, en-AE and en-SA hreflang, unique text at or above 60% on all 46 location pages, no horizontal scroll at 390 px, 0 dashes.
 - **18 Dec 2026, after owner deploy:** 36 new or updated pages plus both sitemaps submitted to IndexNow (38 URLs, accepted).
+
+## 18 Dec 2026: eight Indian city pages (owner request: city pages in India)
+- **New pages:** /india/delhi, /india/mumbai, /india/bangalore, /india/hyderabad, /india/chennai, /india/pune, /india/kolkata, /india/ahmedabad. Linked from /india, /international, the location sitemap and llms.txt; hreflang en-IN; Service schema with areaServed only.
+- **Sources (all on data.gov.in, checked 18 Dec 2026):** Ministry of MSME Udyam registrations by district (total, manufacturing, services; live datasets, labelled as December 2026), Census 2011 city and district populations, state active companies 2018-19 to 2022-23, companies registered in 2024-25, Annual Survey of Industries factories, DPIIT recognised startups, foreign tourist visits 2023, Telangana active companies by sector (30 Nov 2024). State and district figures are labelled on the page.
+- **Not used:** Census 2011 urban agglomeration totals (no national table available), Sixth Economic Census establishment counts (no clearly dated dataset), city level literacy and GST registration counts.
+- **Template:** city tables can now carry their own second table headings and a second source link (sizesCols, sizesSource, source2); the source links are stacked. Existing pages render the same.
+- **Network:** data.gov.in, www.data.gov.in and api.data.gov.in allowed by the owner for this research.
+- **Checks:** build passes; crawl 192 pages all 200, sitemap 192; tech checks clean; all 54 location pages at least 60% unique (London 60.1% after the case study ids were spread out); titles 35 to 40 characters, descriptions 143 to 158; no horizontal scroll at 390 px; 0 dashes.
