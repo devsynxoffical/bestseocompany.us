@@ -94,6 +94,12 @@ People hiring a solicitor, an accountant or an agency in London read several sit
 
 London buyers increasingly start with AI Overviews or ChatGPT for business questions. Clear answers near the top of your pages and consistent details across the web help those tools describe you correctly.
 
+05
+
+### Commuters search on the move
+
+Many Londoners look for a service on the Tube, the bus or the walk from the station, then call later from home or the office. Fast mobile pages, a tap to call number and opening hours that match your Google profile keep you on their shortlist.
+
 ## What you get.
 
 Every plan is built from these services, weighted to what your market needs.

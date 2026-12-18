@@ -89,6 +89,12 @@ With so many professional and financial firms in the city, buyers compare severa
 
 People search for an agent, a strata manager or a property manager by suburb. Suburb pages with real market detail and recent reviews compete where the portals do not.
 
+05
+
+### Trades booked from the harbour to the hills
+
+Plumbers, electricians and builders across Sydney get most calls from people who need someone today. Showing exactly which suburbs you cover, your licence details as they appear on your licence, and photos of recent jobs helps you win those urgent searches.
+
 ## What you get.
 
 Every plan is built from these services, weighted to what your market needs.
