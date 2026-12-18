@@ -886,3 +886,23 @@ Owner request: country and city pages for international markets, with the US kep
 - **Template:** international city pages can now show a business table (UK: enterprises by industry group and by size band; Germany: jobs by sector group). Pricing cards on international pages are compact like the US pages, with a link to the full plan page; prices unchanged.
 - **Not built:** Indian cities (the census site was unreachable and the other official Indian data hosts are blocked), Gulf cities (official figures still being checked).
 - **Checks:** build passes, crawl 181 pages all 200, 0 JSON-LD errors, tech checks clean, en-GB and en-DE hreflang on the new pages, titles 36 to 40 characters, descriptions 149 to 158, unique text at or above 60% on all 43 location pages, no horizontal scroll at 390 px, 0 dashes.
+
+## 18 Dec 2026: service keyword push (owner request: "work on top 10 keywards and make it increase")
+- **Data:** Google Search Console, 15 Sep to 15 Dec 2026, queries on /services pages and all queries at position 30 or better.
+- **Top 10 service keywords chosen** (impressions, average position, page):
+  1. seo services in usa / seo services in us (87, 10.2 to 12.6, home; the only service searches with clicks, 4)
+  2. top seo services (49 at 13.4 on home; 180 at 77 on /services)
+  3. seo services usa (121 at 26.4 on home; 179 at 72.3 on /services)
+  4. best seo services (862 at 59.2, /services)
+  5. professional seo services (850 at 74.3, /services; "in usa" 15.8 on home)
+  6. search engine optimization services (1,096 at 73.6, /services)
+  7. seo services company (446 at 65.6, /services)
+  8. ecommerce seo services (1,474 at 82.7, /services/ecommerce-seo)
+  9. seo packages / monthly seo services (786 at 88.9 and 393 at 95.7, /services/seo-packages)
+  10. seo services (1,849 at 88.0, /services)
+- **Changes (made the day after the 17 Dec title changes, at the owner's request; titles and URLs not touched again):**
+  - /services: three new sections ("What professional SEO services include" with links to each service, "Which SEO services fit your business?" table with published plan prices, "How to choose an SEO services company" six checks) and three new visible FAQs, mirrored in FAQ schema. 843 to 1,492 words.
+  - /services/ecommerce-seo: "SEO services for ecommerce websites: what we fix first" table, ecommerce SEO packages and prices (published plans only), ecommerce SEO checklist. 1,243 to 1,598 words.
+  - /services/seo-packages: what monthly SEO services include, how to compare SEO packages table, SEO plans and pricing by business size. 1,281 to 1,558 words.
+- **Checks:** build passes, crawl 181 pages all 200, 0 JSON-LD errors, tech checks clean, no horizontal scroll at 390 px, 0 dashes.
+- **Note:** positions 60 to 95 on /services pages are mostly an authority gap. Content helps; links from the directory profiles waiting on owner approval are the bigger lever.

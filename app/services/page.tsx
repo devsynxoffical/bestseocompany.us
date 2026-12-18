@@ -23,6 +23,36 @@ const HOW = [
   { t: "Report and repeat", b: "One plain-English report a month on rankings, leads and what we do next. Month to month after 90 days." },
 ];
 
+const INCLUDED = [
+  { t: "Keyword research and mapping", b: "We find the searches your buyers use, group them by intent and give each group one page, so two of your pages never compete for the same term.", href: "/guides/seo-keyword-research" },
+  { t: "Technical SEO", b: "Crawling, indexing, site speed, mobile layout, redirects and structured data. If Google cannot read a page, nothing else on this list helps.", href: "/services/technical-seo" },
+  { t: "On-page optimization", b: "Titles, headings, internal links and answer-first copy on the pages that sell, written for people first and checked against what already ranks.", href: "/services/google-seo" },
+  { t: "Local SEO and Google Business Profile", b: "Categories, services, photos, reviews and city or service area pages for businesses that want calls from the map pack.", href: "/services/local-seo" },
+  { t: "Content", b: "Service pages, guides and comparisons that answer the questions buyers ask before they contact you. Every piece is tied to a keyword and a page.", href: "/services/seo-packages" },
+  { t: "Link building", b: "Links earned from relevant sites through useful content and outreach. We do not buy links in bulk or use private networks.", href: "/services/link-building" },
+  { t: "AI search visibility", b: "Clear answers, consistent business details and structured data so AI Overviews and assistants can understand and cite you.", href: "/services/answer-engine-optimization" },
+  { t: "Reporting", b: "One plain-English report a month built on Google Search Console and analytics data: rankings, traffic, calls, leads and the next steps.", href: "/results" },
+];
+
+const FIT = [
+  ["Single-location service business", "Local SEO and Google Business Profile", "Starter, $1,500 a month"],
+  ["Business competing in several cities or a busy niche", "Local SEO, content and link building", "Growth, $3,500 a month"],
+  ["Online store", "Ecommerce or Shopify SEO", "Growth or Scale"],
+  ["Brand with many locations", "Multi-location SEO", "Scale, priced to scope"],
+  ["Large or complex website", "Enterprise and technical SEO", "Scale, priced to scope"],
+  ["In-house marketing team", "SEO consulting", "Priced to scope"],
+  ["Agency reselling SEO", "White label SEO", "Priced to scope"],
+];
+
+const CHOOSE = [
+  { t: "Published prices", b: "A good SEO services company tells you what it costs before the first call. Ours are on the pricing page." },
+  { t: "Real results you can check", b: "Ask for Google Search Console screenshots, not only testimonials. We publish client Search Console reports on our results page." },
+  { t: "No ranking guarantees", b: "Nobody controls Google. A company that guarantees the number one spot is guessing or using tactics that can get a site penalized." },
+  { t: "A fair contract", b: "Look for a short starting term and then month to month. Ours is a 90-day start, then you can cancel any month." },
+  { t: "Reports tied to leads", b: "Rankings matter only if they bring calls, forms and sales. Your report should show those, not just a list of keywords." },
+  { t: "A plan for your site", b: "The best SEO services start from an audit of your site and your competitors, not a fixed list of tasks sold to everyone." },
+];
+
 const SERVICE_FAQS = [
   {
     q: "What SEO services in the US do you offer?",
@@ -35,6 +65,18 @@ const SERVICE_FAQS = [
   {
     q: "Are you a US-based SEO agency?",
     a: "Yes. The US is our home market and most of our work, so our keyword research, local SEO and reporting are built around how Americans search. We also take on businesses in a few other countries, listed on our international page.",
+  },
+  {
+    q: "What do professional SEO services include?",
+    a: "Professional SEO services cover keyword research, technical SEO, on-page optimization, local SEO and Google Business Profile work, content, link building, AI search visibility and monthly reporting. A good provider weights these to your market instead of selling the same list to every client.",
+  },
+  {
+    q: "What makes the best SEO services company?",
+    a: "Published prices, real Search Console results you can check, no ranking guarantees, a short starting term and reports that show calls and leads. Those are the standards we hold ourselves to.",
+  },
+  {
+    q: "Do you offer SEO services across the USA?",
+    a: "Yes. We work remotely with businesses in every US state, and we have location pages for states such as Texas, California and Florida and for cities such as New Orleans, Boise and Plano.",
   },
   {
     q: "Do I need every service?",
@@ -87,6 +129,56 @@ export default function ServicesHub() {
                   <span>{x.need}</span>
                   <b>{x.answer} <span aria-hidden="true">→</span></b>
                 </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <div className="sec-head">
+            <SplitText parts={["What professional SEO services include."]} />
+            <Reveal as="p">Search engine optimization services are a set of jobs that work together. Here is what each one does and where to read more.</Reveal>
+          </div>
+          <div className="pick-list">
+            {INCLUDED.map((x, i) => (
+              <Reveal key={x.t} delay={((i % 3) || undefined) as 1 | 2 | undefined}>
+                <Link href={x.href} className="pick-row" data-cursor="Open">
+                  <b>{x.t}</b>
+                  <span>{x.b}</span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <Reveal className="loc-areas">
+            <h2>Which SEO services fit your business?</h2>
+            <p>A starting point by business type. The free audit confirms it for your site. Prices are our published plans in US dollars.</p>
+            <div className="loc-tablewrap">
+              <table className="loc-table">
+                <thead><tr><th scope="col">Your business</th><th scope="col">Main SEO services</th><th scope="col">Usual plan</th></tr></thead>
+                <tbody>{FIT.map(([a, b, c]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>)}</tbody>
+              </table>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+      <section className="block" style={{ paddingTop: 24 }}>
+        <div className="wrap">
+          <div className="sec-head">
+            <SplitText parts={["How to choose an SEO services company."]} />
+            <Reveal as="p">Six checks that separate the best SEO services from the rest. Use them on us and on anyone else you are comparing.</Reveal>
+          </div>
+          <div className="pick-list">
+            {CHOOSE.map((x, i) => (
+              <Reveal key={x.t} delay={((i % 3) || undefined) as 1 | 2 | undefined}>
+                <div className="pick-row">
+                  <b>{x.t}</b>
+                  <span>{x.b}</span>
+                </div>
               </Reveal>
             ))}
           </div>

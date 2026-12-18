@@ -101,6 +101,37 @@ export const services: ServicePage[] = [
       },
     ],
     related: ["small-business-seo", "local-seo", "enterprise-seo", "white-label-seo"],
+    extraSections: [
+      {
+        heading: "What our monthly SEO services include.",
+        body: "Monthly SEO services work best as a steady routine. This is what a typical month looks like on every plan, scaled to the plan you choose.",
+        steps: [
+          "Fix: technical issues found in the audit or in the month's crawl go live first.",
+          "Build: new or improved pages ship, 2 a month on Starter and 6 content pieces a month on Growth.",
+          "Local: Google Business Profile posts, photos and review follow-up on every plan.",
+          "Links: digital PR and link building on Growth and Scale.",
+          "Report: one plain-English report on rankings, traffic, calls and leads, with next month's plan.",
+        ],
+      },
+      {
+        heading: "How to compare SEO packages.",
+        body: "SEO package prices only mean something next to what they include. Ask these questions of any provider, including us.",
+        table: {
+          head: ["Question", "Weak SEO package", "Strong SEO package"],
+          rows: [
+            ["What do I get each month?", "\"Ongoing optimization\" with no numbers", "A written list of pages, fixes and links per month"],
+            ["How is success measured?", "Rankings for terms nobody searches", "Search Console clicks, calls, forms and sales"],
+            ["What is the contract?", "12 months locked in", "A short starting term, then month to month"],
+            ["Who does the work?", "Unknown, often outsourced in bulk", "One strategist you can talk to"],
+            ["What about links?", "Hundreds of directory links", "A few real links from relevant sites"],
+          ],
+        },
+      },
+      {
+        heading: "SEO plans and pricing by business size.",
+        body: "Starter at $1,500 a month suits a single-location small business. Growth at $3,500 a month suits companies in several cities or a busy niche. Scale is priced to scope for online stores, SaaS and multi-location brands. Paying yearly takes 15% off. See the full [SEO pricing page](/pricing) or start with a [free SEO audit](/free-seo-audit).",
+      },
+    ],
   },
   {
     slug: "multi-location-seo",
@@ -466,6 +497,39 @@ export const services: ServicePage[] = [
       },
     ],
     related: ["shopify-seo", "technical-seo", "link-building", "enterprise-seo"],
+    extraSections: [
+      {
+        heading: "SEO services for ecommerce websites: what we fix first.",
+        body: "Most stores we audit lose traffic to the same handful of problems. We fix them in this order because each one blocks the next. The free audit shows which apply to your store.",
+        table: {
+          head: ["Store problem", "What our ecommerce SEO services do", "Where you see it"],
+          rows: [
+            ["Thin category pages", "Keyword-mapped titles, headings and short buying-guide copy on every main category", "Category rankings and organic revenue by category"],
+            ["Filter and sort URLs flooding the index", "Index, canonical and crawl rules for each filter type", "Indexed pages close to the pages you want indexed"],
+            ["Copied manufacturer descriptions", "Unique product copy, specs and answers, starting with best sellers", "Product page rankings for model and long-tail searches"],
+            ["Missing or broken product markup", "Product and Offer structured data that matches the page", "Eligibility for price and availability in results"],
+            ["Out-of-stock and discontinued pages", "Rules to keep, redirect or retire each page without losing links", "Fewer 404 errors and kept rankings"],
+            ["No product feed or a messy one", "Merchant Center feed setup or cleanup for free listings", "Free listing clicks in Merchant Center"],
+          ],
+        },
+      },
+      {
+        heading: "Ecommerce SEO packages and prices.",
+        body: "Store SEO is priced by catalog size and platform, not by a fixed list of tasks. Smaller stores with a short catalog usually fit our Growth plan at $3,500 a month. Larger catalogs, several storefronts or a replatform need a custom Scale plan. Every plan starts with a 90-day term and then runs month to month. Compare every plan on our [monthly SEO packages](/services/seo-packages) page, or see [Shopify SEO](/services/shopify-seo) if your store runs on Shopify.",
+      },
+      {
+        heading: "Our ecommerce SEO checklist.",
+        body: "The order we follow for a new online store:",
+        steps: [
+          "Crawl the whole store and compare indexed pages with the pages you want in Google.",
+          "Map one main keyword to each category and subcategory, so no two pages compete.",
+          "Set rules for filters, sorting, pagination and internal search pages.",
+          "Rewrite category titles and intros, then the product pages that earn the most revenue.",
+          "Add and validate product structured data, then fix the Merchant Center feed.",
+          "Earn links to categories through digital PR, partners and useful buying guides.",
+        ],
+      },
+    ],
     localProof: [
       { title: "Organic revenue and orders", body: "Revenue and orders from organic search in your analytics, split by category so you see which pages sell." },
       { title: "Category and product rankings", body: "Top 10 rankings for your category and best-selling product pages, the searches closest to a purchase." },
