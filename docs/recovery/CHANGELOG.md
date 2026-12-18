@@ -928,3 +928,7 @@ Owner request: country and city pages for international markets, with the US kep
 - Added a green "Chat on WhatsApp" button next to "Get a free audit" and "See pricing" on every US and international location page (state, city and country pages). It opens WhatsApp with the site's existing number and a prefilled message naming the page's place, and sends a contact_click event (method whatsapp, placement location_hero) to GA4.
 - Checks: build passes; button present with the correct link on desktop and at 390 px, no horizontal scroll; all 54 location pages still at least 60% unique.
 - Fix the same day: the hero button text dipped /uk/london (59.9%) and /australia/sydney (59.8%) just under the 60% unique rule. Each got one new search note (London: commuters searching on the move; Sydney: trades booked for urgent jobs). No new figures or claims. All 54 location pages pass again (London 61.6%, Sydney 61.4%).
+
+## 18 Dec 2026: WhatsApp button on service and industry pages (owner request)
+- The same green "Chat on WhatsApp" hero button now also appears on the /services hub, every service page and every industry page. The prefilled message names the service ("Local SEO for my business") or the audience ("SEO for roofing contractors"). Clicks send contact_click with placement service_hero, industry_hero or services_hub_hero.
+- Checks: build passes; correct links on desktop and at 390 px, no horizontal scroll.

@@ -6,6 +6,7 @@ import { getService, servicePages } from "@/lib/pages";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/pages/schema";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
@@ -94,6 +95,7 @@ export default async function ServicePageView({ params }: Params) {
           <>
             <MagneticLink href="#audit" arrow>Get a free audit</MagneticLink>
             <Link href="/pricing" className="btn ghost">See pricing</Link>
+            <WhatsAppCta about={`${p.name} for my business`} placement="service_hero" />
           </>
         }
         aside={

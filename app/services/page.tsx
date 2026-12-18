@@ -7,6 +7,7 @@ import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { SplitText } from "@/components/ui/SplitText";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 
@@ -101,7 +102,7 @@ export default function ServicesHub() {
   return (
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), faqSchema(SERVICE_FAQS)]} />
-      <PageHero crumbs={crumbs} eyebrow={`${servicePages.length} services`} h1="SEO services in the US that grow your search traffic." intro="We're a US SEO agency. Pick one service or combine them into a plan. Every engagement starts with a free audit, so we only recommend what your site actually needs." color="pink" wide />
+      <PageHero crumbs={crumbs} eyebrow={`${servicePages.length} services`} h1="SEO services in the US that grow your search traffic." intro="We're a US SEO agency. Pick one service or combine them into a plan. Every engagement starts with a free audit, so we only recommend what your site actually needs." color="pink" wide actions={<WhatsAppCta about="SEO services for my business" placement="services_hub_hero" />} />
       <section className="block" style={{ paddingTop: 20 }}>
         <div className="wrap dir-grid">
           {servicePages.map((s, i) => (

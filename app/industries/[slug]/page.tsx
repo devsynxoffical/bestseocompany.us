@@ -7,6 +7,7 @@ import { breadcrumbSchema, faqSchema, serviceSchema, ORG_ID } from "@/lib/pages/
 import { site } from "@/lib/content";
 import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 import { SerpVisual } from "@/components/pages/SerpVisual";
 import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
@@ -94,6 +95,7 @@ export default async function IndustryPageView({ params }: Params) {
           <>
             <MagneticLink href="#audit" arrow>Get a free {p.name.toLowerCase()} SEO audit</MagneticLink>
             <Link href="/pricing" className="btn ghost">See pricing</Link>
+            <WhatsAppCta about={`SEO for ${p.audience}`} placement="industry_hero" />
           </>
         }
         aside={<SerpVisual searches={p.searches} business={`Your ${p.name} business`} />}

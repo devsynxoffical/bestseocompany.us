@@ -63,7 +63,7 @@ export function LocationView({ p }: { p: LocationPage }) {
           <>
             <Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link>
             <Link href="/pricing" className="btn ghost">See pricing</Link>
-            <WhatsAppCta place={p.name} />
+            <WhatsAppCta about={`SEO for my business in ${p.name}`} placement="location_hero" />
           </>
         }
       />
