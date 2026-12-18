@@ -913,3 +913,4 @@ Owner request: country and city pages for international markets, with the US kep
 - **Not built:** Dubai (Dubai Statistics Center refuses automated requests and no other official source had enough figures), Doha, and all Indian cities (official data hosts unreachable or not allowed).
 - **Also:** the UAE country page FAQ "How long does SEO take in the UAE?" was reworded so the page stays above 60% unique text after Abu Dhabi was added (bug-level fix, no new claims).
 - **Checks:** build passes, crawl 184 pages all 200, 0 JSON-LD errors, en-AE and en-SA hreflang, unique text at or above 60% on all 46 location pages, no horizontal scroll at 390 px, 0 dashes.
+- **18 Dec 2026, after owner deploy:** 36 new or updated pages plus both sitemaps submitted to IndexNow (38 URLs, accepted).
