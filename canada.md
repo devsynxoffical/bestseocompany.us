@@ -162,6 +162,7 @@ Profile and review improvements can lift map pack visibility within a few weeks.
 ## Keep exploring
 
 [City **SEO company in Toronto**](https://www.bestseocompany.us/canada/toronto)
+[City **SEO company in Edmonton**](https://www.bestseocompany.us/canada/edmonton)
 [International **SEO services by country**](https://www.bestseocompany.us/international)
 [USA **SEO services in the United States**](https://www.bestseocompany.us/locations)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)

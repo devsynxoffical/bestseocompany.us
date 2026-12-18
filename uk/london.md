@@ -100,6 +100,12 @@ London buyers increasingly start with AI Overviews or ChatGPT for business quest
 
 Many Londoners look for a service on the Tube, the bus or the walk from the station, then call later from home or the office. Fast mobile pages, a tap to call number and opening hours that match your Google profile keep you on their shortlist.
 
+06
+
+### Postcodes as search terms
+
+Londoners often add a postcode district such as EC2, SW11 or N1 to a search, especially for trades, clinics and estate agents. Listing the postcode districts you cover on the right pages helps you match those queries.
+
 ## What you get.
 
 Every plan is built from these services, weighted to what your market needs.

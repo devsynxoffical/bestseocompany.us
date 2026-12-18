@@ -175,6 +175,7 @@ Profile, review and technical fixes can show movement within weeks. New service 
 [City **SEO company in Bristol**](https://www.bestseocompany.us/uk/bristol)
 [City **SEO company in Sheffield**](https://www.bestseocompany.us/uk/sheffield)
 [City **SEO company in Cardiff**](https://www.bestseocompany.us/uk/cardiff)
+[City **SEO company in Brighton**](https://www.bestseocompany.us/uk/brighton)
 [International **SEO services by country**](https://www.bestseocompany.us/international)
 [USA **SEO services in the United States**](https://www.bestseocompany.us/locations)
 [Industry **Contractor SEO**](https://www.bestseocompany.us/industries/contractor-seo)

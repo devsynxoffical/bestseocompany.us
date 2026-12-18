@@ -24,10 +24,10 @@ A global SEO company helps a business rank in the search results of each country
 Each page has public data on the market, how people there search, matched industries and pricing. City and region pages follow.
 
 [US **SEO company in the United States** Our home market. State and city pages with local data, matched industries and pricing. See the US](https://www.bestseocompany.us/locations)
-[UK **SEO Company for UK Businesses** 5.6 million private sector businesses operated in the UK at the start of 2026. Also: London, Manchester, Birmingham, Leeds, Glasgow, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff See the UK](https://www.bestseocompany.us/uk)
-[AU **SEO Company for Australian Businesses** 2,814,778 actively trading businesses operated in Australia at 30 June 2026, 996,203 of them employing staff. Also: Sydney, Melbourne, Brisbane See Australia](https://www.bestseocompany.us/australia)
+[UK **SEO Company for UK Businesses** 5.6 million private sector businesses operated in the UK at the start of 2026. Also: London, Manchester, Birmingham, Leeds, Glasgow, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff, Brighton See the UK](https://www.bestseocompany.us/uk)
+[AU **SEO Company for Australian Businesses** 2,814,778 actively trading businesses operated in Australia at 30 June 2026, 996,203 of them employing staff. Also: Sydney, Melbourne, Brisbane, Perth, Adelaide, Canberra See Australia](https://www.bestseocompany.us/australia)
 [DE **SEO Company for Businesses in Germany** 3.2 million small and medium-sized enterprises operated in Germany in 2024, 99.3% of all enterprises. Also: Berlin, Hamburg, Munich, Cologne, Frankfurt See Germany](https://www.bestseocompany.us/germany)
-[CA **SEO Company for Canadian Businesses** 1.10 million employer businesses operated in Canada in December 2024, and 98.2% of them (1.08 million) were small businesses with 1 to 99 employees. Also: Toronto See Canada](https://www.bestseocompany.us/canada)
+[CA **SEO Company for Canadian Businesses** 1.10 million employer businesses operated in Canada in December 2024, and 98.2% of them (1.08 million) were small businesses with 1 to 99 employees. Also: Toronto, Edmonton See Canada](https://www.bestseocompany.us/canada)
 [AE **SEO Company for UAE Businesses** 96.26% of searches in the UAE went through Google in November 2026. Bing was second at 2.35%. Also: Abu Dhabi See the UAE](https://www.bestseocompany.us/uae)
 [SA **SEO Company Serving Saudi Arabia** 96.32% was Google's share of Saudi search traffic in November 2026, against 2.22% for Bing. Also: Riyadh, Jeddah See Saudi Arabia](https://www.bestseocompany.us/saudi-arabia)
 [QA **SEO Company Serving Qatar** 96.16% Google's slice of Qatari searches in November 2026. Bing trailed on 3.04%. See Qatar](https://www.bestseocompany.us/qatar)
@@ -50,15 +50,20 @@ Local data, search notes and pricing for the cities where we take on work most o
 - [SEO company in Bristol](https://www.bestseocompany.us/uk/bristol) UK
 - [SEO company in Sheffield](https://www.bestseocompany.us/uk/sheffield) UK
 - [SEO company in Cardiff](https://www.bestseocompany.us/uk/cardiff) UK
+- [SEO company in Brighton](https://www.bestseocompany.us/uk/brighton) UK
 - [SEO company in Sydney](https://www.bestseocompany.us/australia/sydney) Australia
 - [SEO company in Melbourne](https://www.bestseocompany.us/australia/melbourne) Australia
 - [SEO company in Brisbane](https://www.bestseocompany.us/australia/brisbane) Australia
+- [SEO company in Perth](https://www.bestseocompany.us/australia/perth) Australia
+- [SEO company in Adelaide](https://www.bestseocompany.us/australia/adelaide) Australia
+- [SEO company in Canberra](https://www.bestseocompany.us/australia/canberra) Australia
 - [SEO company in Berlin](https://www.bestseocompany.us/germany/berlin) Germany
 - [SEO company in Hamburg](https://www.bestseocompany.us/germany/hamburg) Germany
 - [SEO company in Munich](https://www.bestseocompany.us/germany/munich) Germany
 - [SEO company in Cologne](https://www.bestseocompany.us/germany/cologne) Germany
 - [SEO company in Frankfurt](https://www.bestseocompany.us/germany/frankfurt) Germany
 - [SEO company in Toronto](https://www.bestseocompany.us/canada/toronto) Canada
+- [SEO company in Edmonton](https://www.bestseocompany.us/canada/edmonton) Canada
 - [SEO company in Abu Dhabi](https://www.bestseocompany.us/uae/abu-dhabi) UAE
 - [SEO company in Riyadh](https://www.bestseocompany.us/saudi-arabia/riyadh) Saudi Arabia
 - [SEO company in Jeddah](https://www.bestseocompany.us/saudi-arabia/jeddah) Saudi Arabia
