@@ -106,30 +106,15 @@ Local **Starter** $1,500 /month
 
 For single-location businesses that want to own their area.
 
-- Google Business Profile management
-- Technical audit and fixes
-- 2 optimized pages per month
-- Monthly report
-
 Growth **Growth** $3,500 /month
 
 For companies competing in several cities or a busy niche.
-
-- Everything in Starter
-- 6 content pieces per month
-- Digital PR and link building
-- Bi-weekly strategy calls
 
 National **Scale** Custom
 
 For e-commerce, SaaS and multi-location brands with big targets.
 
-- Dedicated SEO team
-- Unlimited technical work
-- AI search visibility tracking
-- Quarterly roadmap reviews
-
-[Compare every plan](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
+[See everything each plan includes](https://www.bestseocompany.us/pricing) or [start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit).
 
 ## Results from our network (not Brisbane-specific).
 
