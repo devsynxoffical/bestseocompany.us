@@ -932,3 +932,9 @@ Owner request: country and city pages for international markets, with the US kep
 ## 18 Dec 2026: WhatsApp button on service and industry pages (owner request)
 - The same green "Chat on WhatsApp" hero button now also appears on the /services hub, every service page and every industry page. The prefilled message names the service ("Local SEO for my business") or the audience ("SEO for roofing contractors"). Clicks send contact_click with placement service_hero, industry_hero or services_hub_hero.
 - Checks: build passes; correct links on desktop and at 390 px, no horizontal scroll.
+
+## 18 Dec 2026: Texas and California pages deepened for the searches they already get (owner request: one strong page per service and place, real depth)
+- Evidence: Google Search Console, 15 Sep to 15 Dec 2026. /locations/california shows for "seo company california" (75 impressions, position 70), "best seo company california" (46, position 47), "seo expert california", "seo consultant california" and "affordable seo california". /locations/texas shows for "seo company texas" (59, position 74), "best seo company texas" (45, position 45) and "best seo company in texas" (39, position 48).
+- Keyword volume and difficulty could not be checked: the connected OpenSEO account has 0 credits and Semrush has no API units left. No new pages were built for that reason; these queries are served by strengthening the existing pages instead of splitting them.
+- Added to both pages: "How to choose an SEO company in [state]" (five checks), "Your first 90 days with us in [state]" (the published month by month process), and one FAQ each (Texas: affordable SEO with published prices; California: hiring us as an SEO consultant). Template: optional choose and firstNinety sections in LocationView.
+- Results: Texas 1,348 to 1,824 words (68.6% unique), California 1,267 to 1,720 words (69.8% unique). All 54 location pages pass. Build passes, no horizontal scroll at 390 px, 0 dashes.

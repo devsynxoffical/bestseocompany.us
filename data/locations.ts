@@ -38,6 +38,8 @@ export type LocationPage = {
   neighbors: string[];        // slugs of neighboring live location pages
   faqs: FAQ[];                // 4 to 6
   results?: string[];         // Search Console case study ids shown on the page (default 07, 01)
+  choose?: { title: string; body: string }[];   // "How to choose an SEO company in {name}": checks a buyer can run, specific to this market
+  firstNinety?: { when: string; body: string }[]; // "Your first 90 days": the published process, applied to this market
   updated: string;            // ISO date
 };
 
@@ -101,8 +103,22 @@ const basePages: LocationPage[] = [
       { q: "Can you help me rank in several Texas cities?", a: "Yes. Map pack rankings change from one suburb to the next, so we track your position in each town you serve and build a location page with real local detail for the main ones. The Growth plan is built for this." },
       { q: "How long does SEO take for a business in Texas?", a: "Google Business Profile and review improvements can lift map pack visibility within a few weeks. New city and service pages usually take three to six months to rank steadily, and busy metros take longer than smaller towns." },
       { q: "Which Texas businesses do you work with?", a: "Mostly local service businesses such as contractors, HVAC companies, plumbers, clinics, law firms and restaurants, plus online stores and SaaS companies selling to Texas customers." },
+      { q: "Are you an affordable SEO company for Texas businesses?", a: "Our prices are published, so you can judge for yourself: Starter is $1,500 a month and Growth is $3,500 a month, with 15% off if you pay yearly. That is not the cheapest option in Texas. What you get for it is written down: the pages we build, the fixes we make and a monthly report on calls and leads." },
     ],
-    updated: "2026-11-25",
+    choose: [
+      { title: "Ask where you rank today, town by town", body: "A good Texas agency starts by showing where your business appears in the map pack across the towns you serve, not with a generic slide deck. If they cannot show you that before you sign, they will struggle to show progress after." },
+      { title: "Compare published prices and deliverables", body: "Searches for an affordable SEO company in Texas return everything from $200 offers to five figure retainers. Ask each agency what work happens every month and who does it. A low price with no named deliverables usually means very little gets done." },
+      { title: "Insist on a written 90-day plan", body: "You should know which keywords map to which pages, which towns come first and what counts as success before any work starts. We put this in writing in the first month, and you approve it." },
+      { title: "Check that city pages are real", body: "Pages for Frisco, Plano or The Woodlands only rank when each has local detail, real service information and reviews from that area. Ask to see examples. A page that only swaps the city name rarely ranks and can hold the rest of your site back." },
+      { title: "Read the exit terms", body: "Long contracts protect the agency, not you. Ours runs month to month after the first 90 days, and you keep every page, profile and report we create." },
+    ],
+    firstNinety: [
+      { when: "Month 1", body: "Full technical and local audit, fixes for indexing, speed and schema, and your Google Business Profile categories, services and photos set up for each Texas location. We agree the keyword-to-page map with you, city by city." },
+      { when: "Months 2 to 3", body: "New or rewritten service pages and pages for the Texas towns that bring you the most work, answer-first FAQs, a review request routine your staff can keep up, and internal links that point to the pages that make you money." },
+      { when: "Every month", body: "One plain English report on map pack positions by town, organic traffic, calls and leads, with what we will do next." },
+      { when: "Day 90", body: "We review results against the targets in your plan. You decide whether to continue month to month, change the focus or stop." },
+    ],
+    updated: "2026-12-18",
   },
   {
     slug: "california",
@@ -152,8 +168,22 @@ const basePages: LocationPage[] = [
       { q: "Is SEO worth it for professional services firms in California?", a: "For most firms, yes. Clients research online before they call, and a page that ranks keeps bringing inquiries without paying for every click. In crowded markets it takes longer, so it works best as a steady monthly program." },
       { q: "How long does SEO take in a competitive California market?", a: "Technical and profile fixes can show movement within weeks. Ranking new pages in dense metros usually takes four to six months or more, depending on how established the competitors are." },
       { q: "Can you help us show up in AI search results?", a: "Yes. We write clear answers near the top of your pages, add structured data and keep your business details consistent across the web, which helps AI tools describe your business accurately." },
+      { q: "Can we hire you as an SEO consultant instead of a full plan?", a: "Yes. If you already have people to write and build pages, our SEO consulting covers audits, strategy and training for your team, and they do the work. If you need the work done for you, a monthly plan is usually the better fit." },
     ],
-    updated: "2026-11-25",
+    choose: [
+      { title: "Agency, consultant or specialist", body: "People in California search for an SEO agency, an SEO consultant and an SEO expert, and these are different things. An agency does the work, a consultant advises the team you already have, and a specialist often covers one area such as technical or local SEO. Decide which you need before you compare quotes." },
+      { title: "Affordable should still mean specific", body: "Affordable SEO in California is only good value if you know what you get. Our prices are published at $1,500 and $3,500 a month. Whoever you hire, ask for the monthly deliverables in writing and compare like with like." },
+      { title: "Make sure they know your region", body: "A firm that wins in Fresno may know little about the Bay Area or Orange County, where competitors have published for years. Ask which California regions they have planned keywords for and how they would handle yours." },
+      { title: "Ask for work on pages like yours", body: "Law firms, accountants and architects need different pages from restaurants or contractors. Ask for examples of pages ranked in your type of market, and for the reporting you will actually receive." },
+      { title: "Ask how they handle AI search", body: "Many California buyers start with AI Overviews or ChatGPT. An agency should explain how it keeps your business details consistent and your answers clear enough for those tools to quote." },
+    ],
+    firstNinety: [
+      { when: "Month 1", body: "We audit your site, your Google Business Profile and the California competitors who outrank you, fix technical problems, and agree a keyword-to-page map for the regions and services you care about most." },
+      { when: "Months 2 to 3", body: "Service and practice area pages are written or rebuilt with clear answers, credentials and pricing guidance where you publish it. Structured data and internal links go in, and the first link building and citation work starts." },
+      { when: "Every month", body: "You receive one report on rankings, inquiries, AI search visibility where it can be measured, and the plan for the following month." },
+      { when: "Day 90", body: "We compare progress with your written targets and agree what to focus on next. After that the plan runs month to month." },
+    ],
+    updated: "2026-12-18",
   },
 ];
 

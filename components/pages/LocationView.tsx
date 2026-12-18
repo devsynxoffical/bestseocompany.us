@@ -178,6 +178,45 @@ export function LocationView({ p }: { p: LocationPage }) {
         </div>
       </section>
 
+      {p.choose && (
+        <section className="block" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="sec-head">
+              <SplitText parts={[`How to choose an SEO company in ${p.name}.`]} />
+              <Reveal as="p">Checks you can run on any agency, us included, before you sign.</Reveal>
+            </div>
+            <div className="loc-notes">
+              {p.choose.map((n, i) => (
+                <Reveal key={n.title} delay={((i % 2) || undefined) as 1 | undefined} className="loc-note">
+                  <span className="loc-n">0{i + 1}</span>
+                  <h3>{n.title}</h3>
+                  <p>{n.body}</p>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {p.firstNinety && (
+        <section className="block" style={{ paddingTop: 24 }}>
+          <div className="wrap">
+            <div className="sec-head">
+              <SplitText parts={[`Your first 90 days with us in ${p.name}.`]} />
+              <Reveal as="p">What happens after you sign, in order. Month to month once these 90 days are done.</Reveal>
+            </div>
+            <div className="loc-notes">
+              {p.firstNinety.map((n) => (
+                <Reveal key={n.when} className="loc-note">
+                  <span className="loc-n">{n.when}</span>
+                  <p>{n.body}</p>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Pricing (same packages as /pricing) */}
       <section className="block" style={{ paddingTop: 24 }}>
         <div className="wrap">
