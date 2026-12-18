@@ -922,3 +922,4 @@ Owner request: country and city pages for international markets, with the US kep
 - **Template:** city tables can now carry their own second table headings and a second source link (sizesCols, sizesSource, source2); the source links are stacked. Existing pages render the same.
 - **Network:** data.gov.in, www.data.gov.in and api.data.gov.in allowed by the owner for this research.
 - **Checks:** build passes; crawl 192 pages all 200, sitemap 192; tech checks clean; all 54 location pages at least 60% unique (London 60.1% after the case study ids were spread out); titles 35 to 40 characters, descriptions 143 to 158; no horizontal scroll at 390 px; 0 dashes.
+- **18 Dec 2026, after owner deploy:** the eight Indian city pages, /india, /international, /uk/london and the location sitemap submitted to IndexNow (12 URLs, accepted).
