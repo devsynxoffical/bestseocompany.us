@@ -14,7 +14,7 @@ SEO in Fort Myers
 
 Fort Myers grew 17.5 percent between 2020 and 2025, and Lee County added more than 114,000 residents in the same years. More homeowners means more searches for builders, AC repair and real estate agents, and more local competitors chasing the same three spots in Google Maps.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Fort%20Myers.)
 
 ## What does an SEO company in Fort Myers do for your business?
 

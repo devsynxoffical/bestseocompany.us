@@ -14,7 +14,7 @@ SEO in Saudi Arabia
 
 Saudi Arabia is a large and fast growing online market. The World Bank counts close to 37 million residents in 2025 and reports that the whole population uses the internet. New company formation is strong too, which means more competitors appear in search every year.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Saudi%20Arabia.)
 
 ## What does an SEO company in Saudi Arabia do for your business?
 

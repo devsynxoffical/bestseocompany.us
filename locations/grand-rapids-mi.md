@@ -14,7 +14,7 @@ SEO in Grand Rapids
 
 Grand Rapids is the center of West Michigan, and Kent County's economy leans heavily on health care. Long winters and a strong local food scene shape what people search for, and when they search for it.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Grand%20Rapids.)
 
 ## What does an SEO company in Grand Rapids do for your business?
 

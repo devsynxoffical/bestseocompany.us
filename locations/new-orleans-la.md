@@ -14,7 +14,7 @@ SEO in New Orleans
 
 New Orleans runs on two audiences at once: residents who need a plumber or a lawyer, and visitors deciding where to eat and stay tonight. Ranking for both takes different pages, different keywords and a profile that explains your street to someone who has never seen it.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20New%20Orleans.)
 
 ## What does an SEO company in New Orleans do for your business?
 

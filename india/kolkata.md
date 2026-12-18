@@ -15,7 +15,7 @@ SEO in Kolkata, India
 
 Kolkata is the capital of West Bengal, which ranks behind only Maharashtra and Delhi for active companies, and the state recorded more than 2.7 million foreign tourist visits in 2023.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Kolkata.)
 
 ## What does an SEO company in Kolkata do for your business?
 

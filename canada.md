@@ -14,7 +14,7 @@ SEO in Canada
 
 Canada has about 1.1 million employer businesses, and 98.2% of them are small. Search share is more spread out than in most countries, with Bing above 10%, so a complete plan covers more than one engine.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Canada.)
 
 ## What does an SEO company in Canada do for your business?
 

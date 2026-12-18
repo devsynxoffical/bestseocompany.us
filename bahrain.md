@@ -14,7 +14,7 @@ SEO in Bahrain
 
 Bahrain is the smallest Gulf market on this site, with about 1.6 million residents, and the one where Google's share is highest. The World Bank reports full internet use, so almost every buyer checks Google before choosing a provider.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Bahrain.)
 
 ## What does an SEO company in Bahrain do for your business?
 

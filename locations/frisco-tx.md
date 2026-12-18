@@ -14,7 +14,7 @@ SEO in Frisco
 
 Frisco grew by more than 36,000 residents in five years, and the towns north of it grew even faster: Celina's population nearly quadrupled and Prosper's grew by half. Every new family needs a dentist, a real estate agent and someone to fix the AC, and most of them start with Google.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Frisco.)
 
 ## What does an SEO company in Frisco do for your business?
 

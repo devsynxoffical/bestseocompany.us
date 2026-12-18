@@ -14,7 +14,7 @@ SEO in Qatar
 
 Qatar is a compact, highly connected market of close to three million people. Nearly everyone is online, and most of the population lives in and around Doha, so the fight for the top map and search results is concentrated in a small area.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Qatar.)
 
 ## What does an SEO company in Qatar do for your business?
 
