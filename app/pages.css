@@ -730,3 +730,9 @@ main{overflow-x:clip}
 
 .loc-tablewrap{overflow-x:auto;margin:14px 0 10px}.loc-table{width:100%;border-collapse:collapse;font-size:15px;min-width:520px}.loc-table th,.loc-table td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}.loc-table th[scope=row],.loc-table thead th:first-child{text-align:left}.loc-table thead th{font-weight:700;font-size:13px}
 @media (max-width:640px){.loc-table{min-width:0;font-size:13px}.loc-table th,.loc-table td{padding:8px 6px}.loc-table thead th{font-size:11px}}
+
+.home-cities{list-style:none;margin:0;padding:0;display:grid;align-items:start;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.home-cities li{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.home-cities-country{font-weight:700}
+.home-cities-list{font-size:14px;line-height:1.6;color:#5f5d58}
+.home-cities-list a{color:inherit;text-decoration:underline;text-underline-offset:2px}
