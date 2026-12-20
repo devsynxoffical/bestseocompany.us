@@ -4,7 +4,7 @@ export const guides3: GuidePage[] = [
   {
     slug: "track-seo-rankings",
     question: "How to track SEO rankings",
-    title: "How to Track SEO Rankings: Tools, Methods and Reports",
+    title: "How to Track SEO Rankings: SEO Tracker Tools and Reports",
     metaDescription:
       "Learn how to track SEO rankings with Search Console, rank trackers and local grid tools, plus how to measure AI visibility and what to report each month.",
     primaryKeyword: "how to track seo rankings",

@@ -20,8 +20,8 @@ export function HomeAnswer() {
   return (
     <>
       <AnswerFacts
-        q="What is the best SEO company for small businesses?"
-        a={`The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. ${site.name} is built around those points: plans from $1,500 a month, a free 40-point audit, ${caseStudies.length} published Search Console case studies and service in every US state.`}
+        q="Which is the best SEO company in the USA for a small business?"
+        a={`The best SEO company in the USA for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. ${site.name} is built around those points: plans from $1,500 a month, a free 40-point audit, ${caseStudies.length} published Search Console case studies and service in every US state.`}
         extra={`See our [case studies](/results), compare [pricing](/pricing), or find your area on our [locations page](/locations).`}
         facts={[
           { k: "What we do", v: "SEO, local SEO, technical SEO, content, links, AEO and GEO" },

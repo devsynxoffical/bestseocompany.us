@@ -979,3 +979,13 @@ Owner request: country and city pages for international markets, with the US kep
 - **Change:** new "Cities we cover" section on the homepage, after the US agency section. One box per country with a link to the country hub and every city page under it; the US box lists every state and city page. Built from the page data, so new location pages are linked automatically.
 - **Checks:** build passes; every URL in the location sitemap is linked from the homepage (69 links); crawl 206 pages, all 200; tech checks clean; no horizontal scroll at 390 px; 0 dashes.
 - **20 Dec 2026, after owner deploy:** homepage live with the "Cities we cover" section (200, 69 location links). The homepage, /locations and /international were sent to the Google Indexing API (3 of 3 returned 200) and to IndexNow (accepted).
+
+## 2026-12-20: Click-through work on pages already near page 1 (owner request, overrides 7-day rule)
+
+Search Console by country, last 3 months: the US is the only market where the site sits near page 1. The homepage ranks 5 to 15 in the US for many "best/top SEO company USA" queries. Other countries have under 1,000 impressions at average positions of 40 or lower. The 162K "best seo tool" US impressions with 0 clicks look automated (desktop only, real monthly volume about 3,600), so they were not the target.
+
+- Homepage title: "Best SEO Company in the USA: Small Business SEO Services" (was "Best SEO Company for Small Businesses in the USA"). The answer block question now reads "Which is the best SEO company in the USA for a small business?", matching queries at positions 5 to 6.
+- /guides/best-seo-tools: plural title "Best SEO Tools in 2026: 12 Free and Paid Tools Compared"; new meta; new "Best SEO ranking tools" section and table (facts already in the guide); updated date 20 Dec.
+- /tools/seo-rank-checker title: "Free SEO Ranking Checker: Check Your Website Rank on Google".
+- /guides/track-seo-rankings: title "How to Track SEO Rankings: SEO Tracker Tools and Reports" and new meta.
+- Checks: build OK, crawl 206/206, tech clean, 390px OK, no dashes.

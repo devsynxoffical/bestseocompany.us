@@ -36,7 +36,7 @@ const BEST_TOOLS_REST: GuideSection[] = (guides2.find((g) => g.slug === "best-se
 
 export const guideUpgrades: Record<string, Upgrade> = {
   "track-seo-rankings": {
-    metaDescription: "How to track SEO rankings step by step: Search Console, rank trackers, local grids and AI answers, plus a monthly report template that ties ranks to leads.",
+    metaDescription: "How to track SEO rankings: Search Console, an SEO tracker for fixed keywords, local grids and AI answers, plus a monthly report tied to leads.",
     updated: "2026-12-11",
     before: [
       {
@@ -93,9 +93,9 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "best-seo-tools": {
-    title: "Best SEO Tool in 2026: 12 Free and Paid Tools Compared",
+    title: "Best SEO Tools in 2026: 12 Free and Paid Tools Compared",
     question: "What is the best SEO tool in 2026?",
-    metaDescription: "The best SEO tool for each job: 12 free and paid tools compared, from Google Search Console to Semrush, Ahrefs and Screaming Frog.",
+    metaDescription: "The best SEO tools for each job: 12 free and paid tools compared, including the best rank tracking tools, from Search Console to Semrush and Ahrefs.",
     answer:
       "There is no single best SEO tool for every job. Google Search Console is the best free SEO tool because it shows real Google data for your own site. Add Google Analytics 4 for conversions, Screaming Frog for technical audits, and one paid suite such as Semrush or Ahrefs for keyword and backlink research.",
     keyTakeaways: [
@@ -105,7 +105,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       "Pick one tool per job and keep only the ones your team opens every week.",
     ],
     readMinutes: 12,
-    updated: "2026-12-11",
+    updated: "2026-12-20",
     hero: {
       picksHeading: "Our picks at a glance",
       picks: [
@@ -323,6 +323,25 @@ export const guideUpgrades: Record<string, Upgrade> = {
       ...BEST_TOOLS_REST,
     ],
     after: [
+      {
+        heading: "Best SEO ranking tools",
+        paragraphs: [
+          "If the job is rank tracking, three tools from this list and our free checker cover it. Use Search Console for your real Google positions, then add a tracker when you need fixed keywords checked on a schedule.",
+        ],
+        table: {
+          head: ["Ranking tool", "What it shows", "Cost"],
+          rows: [
+            ["Google Search Console", "Average position for every query your site appears for, from real searches", "Free"],
+            ["Semrush", "Scheduled rank tracking for chosen keywords, devices and locations", "Paid, limited free account"],
+            ["Moz Pro", "Rank tracking next to keyword research and site crawls", "Paid"],
+            ["Our free SEO ranking checker", "A one-off report of your Google US positions, national or by city", "Free"],
+          ],
+        },
+        bullets: [
+          "Run a quick check with our [free SEO ranking checker](/tools/seo-rank-checker).",
+          "Learn how to set up reporting in our guide to [tracking SEO rankings](/guides/track-seo-rankings).",
+        ],
+      },
       {
         heading: "How to choose an SEO tool in 4 steps",
         paragraphs: ["Pick the job first, then the tool."],

@@ -402,7 +402,7 @@ export const tools: ToolPage[] = [
   {
     slug: "seo-rank-checker",
     name: "Free SEO Rank Checker",
-    title: "Free SEO Ranking Tool: Keyword Rank Checker",
+    title: "Free SEO Ranking Checker: Check Your Website Rank on Google",
     metaDescription:
       "Free SEO ranking tool: check keyword positions in Google US, nationally or by city, plus map pack positions and SERP features. Our team emails your report.",
     primaryKeyword: "free seo ranking tool",
