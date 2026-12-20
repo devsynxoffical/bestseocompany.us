@@ -989,3 +989,4 @@ Search Console by country, last 3 months: the US is the only market where the si
 - /tools/seo-rank-checker title: "Free SEO Ranking Checker: Check Your Website Rank on Google".
 - /guides/track-seo-rankings: title "How to Track SEO Rankings: SEO Tracker Tools and Reports" and new meta.
 - Checks: build OK, crawl 206/206, tech clean, 390px OK, no dashes.
+- Deployed by owner on 20 Dec. Live titles confirmed on all 4 pages. Sent the 4 URLs to the Google Indexing API (4/4 returned 200) and to IndexNow (4 submitted).
