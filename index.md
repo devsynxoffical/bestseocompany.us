@@ -1,5 +1,5 @@
 ---
-title: "Best SEO Company for Small Businesses in the USA"
+title: "Best SEO Company in the USA: Small Business SEO Services"
 description: "US SEO agency for local, technical and AI search. Free 40-point audit in 48 hours, plans from $1,500/mo, month to month after 90 days. Get your audit."
 url: https://www.bestseocompany.us/
 ---
@@ -22,9 +22,9 @@ Google Search Google Maps AI Overviews ChatGPT Search Bing Perplexity YouTube
 
 Technical SEO Local SEO Content strategy Link building Digital PR E-commerce SEO
 
-## What is the best SEO company for small businesses?
+## Which is the best SEO company in the USA for a small business?
 
-The best SEO company for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit, 14 published Search Console case studies and service in every US state.
+The best SEO company in the USA for a small business publishes its prices, shows real results, works month to month after a short start and reports on calls and leads, not just rankings. Best SEO Company is built around those points: plans from $1,500 a month, a free 40-point audit, 14 published Search Console case studies and service in every US state.
 
 See our [case studies](https://www.bestseocompany.us/results), compare [pricing](https://www.bestseocompany.us/pricing), or find your area on our [locations page](https://www.bestseocompany.us/locations).
 

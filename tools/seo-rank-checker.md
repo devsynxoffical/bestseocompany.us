@@ -1,5 +1,5 @@
 ---
-title: "Free SEO Ranking Tool: Keyword Rank Checker"
+title: "Free SEO Ranking Checker: Check Your Website Rank on Google"
 description: "Free SEO ranking tool: check keyword positions in Google US, nationally or by city, plus map pack positions and SERP features. Our team emails your report."
 url: https://www.bestseocompany.us/tools/seo-rank-checker
 ---

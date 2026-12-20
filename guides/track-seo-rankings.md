@@ -1,6 +1,6 @@
 ---
-title: "How to Track SEO Rankings: Tools, Methods and Reports"
-description: "How to track SEO rankings step by step: Search Console, rank trackers, local grids and AI answers, plus a monthly report template that ties ranks to leads."
+title: "How to Track SEO Rankings: SEO Tracker Tools and Reports"
+description: "How to track SEO rankings: Search Console, an SEO tracker for fixed keywords, local grids and AI answers, plus a monthly report tied to leads."
 url: https://www.bestseocompany.us/guides/track-seo-rankings
 ---
 
