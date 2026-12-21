@@ -291,6 +291,14 @@ export const faqs = [
     a: "Many lists of the best SEO companies in the United States include paid or sponsored placements, so compare agencies on what you can check yourself: published prices, real Search Console reports, a month-by-month plan, who runs your account, the contract length and whether reports show calls and leads. Our prices, contract terms and Search Console results are on our pricing and results pages.",
   },
   {
+    q: "How much does SEO cost in the USA?",
+    a: "Our plans are published: Starter is $1,500 a month for single-location businesses, Growth is $3,500 a month for companies competing in several cities or a busy niche, and Scale is quoted for e-commerce, SaaS and multi-location brands. Every plan starts with a 90-day term and then runs month to month.",
+  },
+  {
+    q: "Is SEO still worth it in 2026?",
+    a: "Yes, when the work is measured in leads, not just rankings. People still search Google before they call or buy, and AI answers often cite pages that already rank well. One client website earned 4.86K clicks from 32.2K Google impressions in 28 days, according to its Google Search Console report, which you can read on our results page.",
+  },
+  {
     q: "What happens in the free audit?",
     a: "We check 40 points across technical health, content and links, then send a short video walkthrough with your top five fixes. No sales pressure.",
   },

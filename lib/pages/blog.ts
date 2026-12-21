@@ -25,7 +25,7 @@ export const allBlogPosts: BlogPost[] = [
       {
         heading: "Why the choice matters",
         paragraphs: [
-          "SEO takes months to pay off, so a poor choice costs more than the fees. You lose time you cannot get back, and bad link building can leave your site worse off than before. A short checklist of questions protects you from most of those risks.",
+          "SEO takes months to pay off, so a poor choice costs more than the fees. You lose time you cannot get back, and bad link building can leave your site worse off than before. A short checklist of questions protects you from most of those risks. You can test the checklist on us: our [SEO company in the USA](/) publishes its prices, contract terms and Search Console results.",
         ],
       },
       {

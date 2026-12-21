@@ -999,3 +999,11 @@ Inspected the homepage and all 70 URLs in the location sitemap.
 - Newly indexed since 20 Dec: Manchester, Melbourne, Hamburg, Jeddah, Hyderabad, Jaipur. Google crawled all six on 20 Dec and lists the homepage as the referring page, so the homepage links are working.
 - Still unknown: Boca Raton, Albuquerque, Birmingham, Brisbane, Oman, Bahrain, India hub, Perth, Adelaide, Canberra, Edmonton, Leeds, Glasgow, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff, Brighton, Munich, Cologne, Frankfurt, Abu Dhabi, Riyadh, Chennai, Pune, Kolkata, Ahmedabad, Noida, Surat, Coimbatore, Chandigarh.
 - Owner asked to push the unknown pages. Sent 33 URLs (the 32 unknown plus Plano) to the Google Indexing API (33/33 returned 200) and IndexNow (33 submitted).
+
+## 2026-12-21: Homepage push for page 1 (owner request, overrides 7-day rule)
+
+Google US results for "best seo company in usa" (Semrush-style SERP check): positions 1 to 5 are directories and listicles (Clutch, GoodFirms, SE Ranking, Semrush Agencies, WebFX). People also ask: "Which company is best for SEO?", "Is SEO still worth it in 2026?", "How much does SEO cost in the USA?".
+- Homepage FAQ (visible and in FAQ schema, same text): added "How much does SEO cost in the USA?" (published plan prices) and "Is SEO still worth it in 2026?" (published case study figures).
+- Contextual links to the homepage: /guides/best-seo-agency-usa ("Best SEO Company homepage"), /blog/how-to-choose-an-seo-company ("SEO company in the USA"), /guides/what-is-seo ("US SEO company"). Before this, only one guide linked to the homepage from body text.
+- Checks: build OK, crawl 206/206, tech clean, 390px OK, no dashes.
+- Off-site step that needs owner approval: agency profiles on the directories that hold the top results.

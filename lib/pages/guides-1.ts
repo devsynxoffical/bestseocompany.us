@@ -25,7 +25,7 @@ export const guides1: GuidePage[] = [
         paragraphs: [
           "Search engine optimization is the practice of improving a website so it earns more visits from unpaid search results. When someone types or speaks a question into Google, Bing or an AI assistant, the engine picks the pages it believes answer that question best. SEO is the work of making your pages the ones it picks. That work spans your site's code, your content, your reputation across the web and your business listings.",
           "SEO differs from paid search. With ads, you pay for each click and the traffic stops when the budget stops. With SEO, you invest in pages and signals that keep earning visits over time. Most US businesses that rely on search use both, with SEO doing the steady, compounding work underneath.",
-          "Good SEO is also good for people. Fast pages, clear answers, honest information and easy navigation help visitors and search engines in the same way. Google's public guidance says it aims to reward helpful, reliable content made for people, and that is a sound target for any site.",
+          "Good SEO is also good for people. Fast pages, clear answers, honest information and easy navigation help visitors and search engines in the same way. Google's public guidance says it aims to reward helpful, reliable content made for people, and that is a sound target for any site. If you would rather hand the work to a team, see how our [US SEO company](/) works with small businesses.",
         ],
       },
       {
@@ -162,7 +162,7 @@ export const guides1: GuidePage[] = [
         paragraphs: [
           "Search for \"best SEO agency\" and you will find many lists, and most of them are paid placements or self-promotion. The honest answer is that the best agency depends on who you are. A two-location dental practice, a national ecommerce brand and a B2B software company need different skills, team sizes and budgets.",
           "An agency that excels at local map rankings for home service businesses may have little experience with large ecommerce catalogs. An enterprise firm built for global brands may be too slow and too expensive for a regional company. Fit matters more than reputation in the abstract.",
-          "So instead of hunting for a winner, define what you need. Write down your goals, your markets, your internal resources and your budget. Then use the criteria below to find agencies that match, and test their claims before you sign.",
+          "So instead of hunting for a winner, define what you need. Write down your goals, your markets, your internal resources and your budget. Then use the criteria below to find agencies that match, and test their claims before you sign. To see how one agency answers each point, compare our own prices, terms and results on the [Best SEO Company homepage](/), a US SEO company for small businesses.",
         ],
       },
       {
