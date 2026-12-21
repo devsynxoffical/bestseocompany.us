@@ -45,7 +45,7 @@ Search for "best SEO agency" and you will find many lists, and most of them are 
 
 An agency that excels at local map rankings for home service businesses may have little experience with large ecommerce catalogs. An enterprise firm built for global brands may be too slow and too expensive for a regional company. Fit matters more than reputation in the abstract.
 
-So instead of hunting for a winner, define what you need. Write down your goals, your markets, your internal resources and your budget. Then use the criteria below to find agencies that match, and test their claims before you sign.
+So instead of hunting for a winner, define what you need. Write down your goals, your markets, your internal resources and your budget. Then use the criteria below to find agencies that match, and test their claims before you sign. To see how one agency answers each point, compare our own prices, terms and results on the [Best SEO Company homepage](https://www.bestseocompany.us/), a US SEO company for small businesses.
 
 ## What to look for in a US SEO agency
 

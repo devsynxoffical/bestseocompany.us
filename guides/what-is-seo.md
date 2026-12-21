@@ -54,7 +54,7 @@ Search engine optimization is the practice of improving a website so it earns mo
 
 SEO differs from paid search. With ads, you pay for each click and the traffic stops when the budget stops. With SEO, you invest in pages and signals that keep earning visits over time. Most US businesses that rely on search use both, with SEO doing the steady, compounding work underneath.
 
-Good SEO is also good for people. Fast pages, clear answers, honest information and easy navigation help visitors and search engines in the same way. Google's public guidance says it aims to reward helpful, reliable content made for people, and that is a sound target for any site.
+Good SEO is also good for people. Fast pages, clear answers, honest information and easy navigation help visitors and search engines in the same way. Google's public guidance says it aims to reward helpful, reliable content made for people, and that is a sound target for any site. If you would rather hand the work to a team, see how our [US SEO company](https://www.bestseocompany.us/) works with small businesses.
 
 ## How search engines crawl, index and rank pages
 
