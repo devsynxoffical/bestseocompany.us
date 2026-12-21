@@ -10,6 +10,7 @@ import { FaqAccordion } from "@/components/pages/FaqAccordion";
 import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "Affordable SEO Services and Pricing: From $1,500 a Month",
@@ -51,7 +52,7 @@ export default function PricingPage() {
           priceSpecification: { "@type": "UnitPriceSpecification", price: p.monthly, priceCurrency: "USD", unitText: "MONTH" },
         })),
       }]} />
-      <PageHero crumbs={crumbs} eyebrow="Pricing" h1="Simple, transparent SEO pricing." intro="Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days." color="lime" wide />
+      <PageHero crumbs={crumbs} eyebrow="Pricing" h1="Simple, transparent SEO pricing." intro="Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days." color="lime" wide actions={<WhatsAppCta placement="pricing_hero" about="your SEO plans and pricing" />} />
       <section className="block" style={{ paddingTop: 8, paddingBottom: 0 }}>
         <div className="wrap">
           <Reveal className="loc-answer">

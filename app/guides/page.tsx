@@ -7,6 +7,7 @@ import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "SEO Guides: Straight Answers | Best SEO Company",
@@ -22,7 +23,7 @@ export default function GuidesHub() {
   return (
     <main>
       <JsonLd data={breadcrumbSchema(crumbs)} />
-      <PageHero crumbs={crumbs} eyebrow={`${guidePages.length} guides`} h1="Straight answers to SEO questions." intro="No jargon and no hype. Each guide starts with a short answer, then goes as deep as you need." color="lime" wide />
+      <PageHero crumbs={crumbs} eyebrow={`${guidePages.length} guides`} h1="Straight answers to SEO questions." intro="No jargon and no hype. Each guide starts with a short answer, then goes as deep as you need." color="lime" wide actions={<WhatsAppCta placement="guides_hub_hero" about="SEO help for my website" />} />
       {cats.map((c) => (
         <section key={c} className="block" style={{ paddingTop: 10, paddingBottom: 40 }}>
           <div className="wrap">

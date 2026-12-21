@@ -736,3 +736,7 @@ main{overflow-x:clip}
 .home-cities-country{font-weight:700}
 .home-cities-list{font-size:14px;line-height:1.6;color:#5f5d58}
 .home-cities-list a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+/* WhatsApp text link (counted): used inside sentences and contact details */
+.wa-link{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
+.wa-link svg{width:18px;height:18px;color:#25D366;flex:none}
+.g-contact-mail .btn,.g-promo-cta .btn.wa{text-decoration:none}

@@ -27,6 +27,9 @@ RewriteRule ^industries/car-dealership-seo/?$ /industries/car-dealer-seo [R=301,
 # 3) API endpoints -> PHP (keeps the URLs the site's JavaScript calls)
 RewriteRule ^api/lead/?$ api/lead.php [L]
 RewriteRule ^api/audit/?$ api/audit.php [L]
+# WhatsApp click counter (POST from the buttons) and its totals page
+RewriteRule ^api/wa/?$ api/wa.php [L]
+RewriteRule ^api/wa-stats/?$ api/wa.php?stats=1 [L,QSA]
 # MCP server for AI agents (card: /.well-known/mcp/server-card.json)
 RewriteRule ^mcp/?$ api/mcp.php [L]
 

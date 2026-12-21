@@ -18,6 +18,7 @@ import { rich } from "@/components/ui/Rich";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import type { LeadType } from "@/lib/lead";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -89,7 +90,7 @@ export default async function ToolPageView({ params }: Params) {
           },
         ]}
       />
-      <PageHero crumbs={crumbs} eyebrow={isHub ? "Free SEO tools" : p.mode === "report" ? "Free tool · report by email" : "Free tool · runs instantly"} h1={p.h1} intro={p.intro} color={p.color} wide actions={p.mode === "calc" ? <MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink> : undefined} />
+      <PageHero crumbs={crumbs} eyebrow={isHub ? "Free SEO tools" : p.mode === "report" ? "Free tool · report by email" : "Free tool · runs instantly"} h1={p.h1} intro={p.intro} color={p.color} wide actions={p.mode === "calc" ? <><MagneticLink href="/free-seo-audit" arrow>Get a free SEO audit</MagneticLink><WhatsAppCta placement="tool_hero" about="SEO help for my website" /></> : <WhatsAppCta placement="tool_hero" about="SEO help for my website" />} />
       <section className="tool-stage">
         <div className="wrap">
           <Reveal className="tool-box" style={{ ["--pc" as string]: `var(--${p.color})` }}>{toolUi}</Reveal>

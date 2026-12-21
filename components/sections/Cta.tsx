@@ -1,6 +1,7 @@
 import { SplitText } from "@/components/ui/SplitText";
 import { Reveal } from "@/components/ui/Reveal";
 import { MagneticLink } from "@/components/ui/MagneticLink";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 /** Closing call to action with a spinning badge and drifting colour blobs. */
 export function Cta() {
@@ -24,6 +25,7 @@ export function Cta() {
           <div className="cta-row">
             <p>Book a 20-minute call. We&apos;ll look at your site live and tell you what&apos;s holding it back.</p>
             <MagneticLink href="#audit" arrow>Book my free call</MagneticLink>
+            <WhatsAppCta placement="home_cta" />
           </div>
         </Reveal>
       </div>

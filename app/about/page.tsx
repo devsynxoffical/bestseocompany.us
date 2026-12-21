@@ -13,6 +13,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "About Us: A US-Based SEO Agency | Best SEO Company",
@@ -45,7 +46,7 @@ export default function AboutPage() {
   return (
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), faqSchema(faqs), { "@context": "https://schema.org", "@type": "AboutPage", name: "About Best SEO Company", url: `${site.url}/about`, mainEntity: { "@id": ORG_ID } }]} />
-      <PageHero crumbs={crumbs} eyebrow="About us" h1="An SEO team that reports in plain English." intro={`${site.name} helps US businesses get found on Google and in AI search. We focus on the searches that bring paying customers, and we show you exactly what we did and what it earned you.`} color="pink" wide />
+      <PageHero crumbs={crumbs} eyebrow="About us" h1="An SEO team that reports in plain English." intro={`${site.name} helps US businesses get found on Google and in AI search. We focus on the searches that bring paying customers, and we show you exactly what we did and what it earned you.`} color="pink" wide actions={<WhatsAppCta placement="about_hero" about="SEO for my business" />} />
 
       <section className="block" style={{ paddingTop: 8 }}>
         <div className="wrap">

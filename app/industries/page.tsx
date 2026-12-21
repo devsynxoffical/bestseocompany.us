@@ -8,6 +8,7 @@ import { PageHero } from "@/components/pages/PageHero";
 import { IndustryDirectory } from "@/components/pages/IndustryDirectory";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { site } from "@/lib/content";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "SEO by Industry: 50 Industries We Rank | Best SEO Company",
@@ -28,7 +29,7 @@ export default function IndustriesHub() {
         "@context": "https://schema.org", "@type": "CollectionPage", name: "SEO by industry", url: `${site.url}/industries`,
         hasPart: industryPages.map((p) => ({ "@type": "WebPage", name: `${p.name} SEO`, url: `${site.url}/industries/${p.slug}` })),
       }]} />
-      <PageHero crumbs={crumbs} eyebrow={`${industryPages.length} industries`} h1="SEO built for your industry." intro="Roofers, law firms and dentists don't win customers the same way, so we don't optimize them the same way. Find your industry to see the searches, problems and playbook we work from." color="lav" wide />
+      <PageHero crumbs={crumbs} eyebrow={`${industryPages.length} industries`} h1="SEO built for your industry." intro="Roofers, law firms and dentists don't win customers the same way, so we don't optimize them the same way. Find your industry to see the searches, problems and playbook we work from." color="lav" wide actions={<WhatsAppCta placement="industries_hub_hero" about="SEO for my industry" />} />
       <section className="block" style={{ paddingTop: 20 }}>
         <div className="wrap"><IndustryDirectory items={items} categories={industryCategories.map((c) => c.name)} /></div>
       </section>

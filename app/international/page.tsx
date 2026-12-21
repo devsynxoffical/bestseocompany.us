@@ -12,6 +12,7 @@ import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "Global SEO Company: SEO Services by Country",
@@ -49,7 +50,7 @@ export default function InternationalHub() {
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), service, faqSchema(FAQS)]} />
       <PageHero crumbs={crumbs} eyebrow="International" h1="SEO services by country." intro="The US is our home market. We also help businesses in the UK, Germany, Australia, Canada, the Gulf and India rank in their own country's search results. Pick a country to see how we work there." color="lime" wide
-        actions={<><Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link><Link href="/locations" className="btn ghost">SEO in the US</Link></>} />
+        actions={<><Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link><Link href="/locations" className="btn ghost">SEO in the US</Link><WhatsAppCta placement="international_hub_hero" about="SEO for my business outside the US" /></>} />
 
       <section className="block" style={{ paddingTop: 8 }}>
         <div className="wrap">

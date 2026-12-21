@@ -11,6 +11,7 @@ import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = buildMetadata({
   title: "SEO Services Near Me: Local SEO by State | Best SEO Company",
@@ -46,7 +47,7 @@ export default function LocationsHub() {
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), service, faqSchema(FAQS)]} />
       <PageHero crumbs={crumbs} eyebrow="Locations" h1="SEO services near you, in every US state." intro="Local SEO for businesses that want more calls and visits from the people searching nearby. Pick your state to see how we work there, or start with a free audit." color="lime" wide
-        actions={<><Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link><Link href="/pricing" className="btn ghost">See pricing</Link></>} />
+        actions={<><Link href="/free-seo-audit" className="btn">Get a free audit <span className="arrow" aria-hidden="true">↗</span></Link><Link href="/pricing" className="btn ghost">See pricing</Link><WhatsAppCta placement="locations_hub_hero" about="local SEO for my business" /></>} />
 
       <section className="block" style={{ paddingTop: 8 }}>
         <div className="wrap">

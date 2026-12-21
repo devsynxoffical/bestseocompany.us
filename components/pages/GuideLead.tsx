@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { site } from "@/lib/content";
 import { ContactForm } from "./ContactForm";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 type Svc = { href: string; name: string; line: string };
 const S: Record<string, Svc> = {
@@ -49,6 +50,7 @@ export function ServicePromo({ topic }: { topic: string }) {
         </ul>
         <div className="g-promo-cta">
           <Link href="/contact" className="btn">Book a free consultation <span className="arrow" aria-hidden="true">↗</span></Link>
+          <WhatsAppCta placement="article_promo" about="SEO help for my website" />
           <Link href="/pricing" className="g-cta-2">See pricing</Link>
         </div>
       </div>
@@ -76,6 +78,7 @@ export function InlineContact() {
           <li>One plain-English report every month</li>
         </ul>
         <p className="g-contact-mail">Prefer email? <a href={`mailto:${site.email}`}>{site.email}</a></p>
+        <p className="g-contact-mail"><WhatsAppCta placement="article_contact" about="SEO help for my website" /></p>
       </div>
       <div className="g-contact-form"><ContactForm idp="g" /></div>
     </section>

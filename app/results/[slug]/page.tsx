@@ -15,6 +15,7 @@ import { RelatedLinks } from "@/components/pages/RelatedLinks";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 type Params = { params: Promise<{ slug: string }> };
 
@@ -61,7 +62,7 @@ export default async function CaseStudyPage({ params }: Params) {
   return (
     <main>
       <JsonLd data={[breadcrumbSchema(crumbs), article]} />
-      <PageHero crumbs={crumbs} eyebrow={`Case study · ${r.period}`} h1={c.h1} intro={r.own ? OWN_DISCLOSURE : RESULTS_DISCLOSURE} color="lime" wide />
+      <PageHero crumbs={crumbs} eyebrow={`Case study · ${r.period}`} h1={c.h1} intro={r.own ? OWN_DISCLOSURE : RESULTS_DISCLOSURE} color="lime" wide actions={<WhatsAppCta placement="case_study_hero" about="getting results like this for my business" />} />
 
       {/* Key numbers + report */}
       <section className="block" style={{ paddingTop: 8 }}>

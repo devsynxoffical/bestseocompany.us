@@ -5,6 +5,7 @@ import { useState } from "react";
 import { submitLead } from "@/lib/lead";
 import { Reveal } from "@/components/ui/Reveal";
 import type { Color } from "@/lib/pages/types";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 /** Closing call to action with a free-audit form (website + email). */
 export function LeadBand({ heading, copy, color = "lime" }: { heading: string; copy: string; color?: Color }) {
@@ -45,7 +46,7 @@ export function LeadBand({ heading, copy, color = "lime" }: { heading: string; c
             <input className="hp" tabIndex={-1} autoComplete="off" aria-hidden="true" value={trap} onChange={(e) => setTrap(e.target.value)} name="company_url" />
             <button className="btn" type="submit" disabled={busy || done}>{done ? "Request sent ✓" : busy ? "Sending…" : "Get my free audit"} {!done && <span className="arrow" aria-hidden="true">↗</span>}</button>
             <p className="lead-note" role="status">{note}</p>
-            {!done && <p className="lead-alt">Prefer to talk first? <Link href="/contact">Contact our team</Link></p>}
+            {!done && <p className="lead-alt">Prefer to talk first? <WhatsAppCta placement="lead_band" label="Chat on WhatsApp" className="wa-link" /> or <Link href="/contact">contact our team</Link></p>}
           </form>
         </Reveal>
       </div>

@@ -8,6 +8,7 @@ import { JsonLd } from "@/components/pages/JsonLd";
 import { PageHero } from "@/components/pages/PageHero";
 import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 export const metadata: Metadata = {
   ...buildMetadata({ title: "SEO Blog: Practical Tactics | Best SEO Company", description: "Practical SEO tactics from Best SEO Company: Google Business Profile, reviews, Core Web Vitals, local citations, schema, site migrations and AI search.", path: "/blog" }),
@@ -25,7 +26,7 @@ export default function BlogHub() {
         "@context": "https://schema.org", "@type": "Blog", name: "Best SEO Company Blog", url: `${site.url}/blog`, publisher: { "@id": ORG_ID },
         blogPost: blogPosts.map((p) => ({ "@type": "BlogPosting", headline: p.title, url: `${site.url}/blog/${p.slug}`, datePublished: p.date })),
       }]} />
-      <PageHero crumbs={crumbs} eyebrow="Blog" h1="Practical SEO you can use this week." intro="Short, specific posts on the tactics that move local and national rankings. Written by practitioners, reviewed for accuracy." color="lav" wide />
+      <PageHero crumbs={crumbs} eyebrow="Blog" h1="Practical SEO you can use this week." intro="Short, specific posts on the tactics that move local and national rankings. Written by practitioners, reviewed for accuracy." color="lav" wide actions={<WhatsAppCta placement="blog_hub_hero" about="SEO help for my website" />} />
       <section className="block" style={{ paddingTop: 10 }}>
         <div className="wrap">
           <Reveal>

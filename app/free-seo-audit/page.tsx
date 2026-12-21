@@ -9,6 +9,7 @@ import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 import { SplitText } from "@/components/ui/SplitText";
 import { MagneticLink } from "@/components/ui/MagneticLink";
+import { WhatsAppCta } from "@/components/pages/WhatsAppCta";
 
 const STEPS = [
   { title: "Send your website", body: "Enter your website and email in the form below. Add the city or area you serve and your main competitors if you know them." },
@@ -58,7 +59,7 @@ export default function FreeAuditPage() {
         intro="We review your technical health, content, local presence and links against your real competitors, then send you the five fixes that matter most."
         color="lime"
         wide
-        actions={<><MagneticLink href="#audit" arrow>Request my audit</MagneticLink><Link href="/tools/seo-audit-tool" className="btn ghost">Try the instant tool</Link></>}
+        actions={<><MagneticLink href="#audit" arrow>Request my audit</MagneticLink><Link href="/tools/seo-audit-tool" className="btn ghost">Try the instant tool</Link><WhatsAppCta placement="audit_page_hero" about="a free SEO audit" /></>}
       />
       <section className="block" style={{ paddingTop: 8 }}>
         <div className="wrap">
