@@ -998,3 +998,4 @@ Inspected the homepage and all 70 URLs in the location sitemap.
 - 37 location URLs indexed, 32 "URL is unknown to Google", 1 could not be read (Plano, Search Console returned an internal error; it was unknown at the last check).
 - Newly indexed since 20 Dec: Manchester, Melbourne, Hamburg, Jeddah, Hyderabad, Jaipur. Google crawled all six on 20 Dec and lists the homepage as the referring page, so the homepage links are working.
 - Still unknown: Boca Raton, Albuquerque, Birmingham, Brisbane, Oman, Bahrain, India hub, Perth, Adelaide, Canberra, Edmonton, Leeds, Glasgow, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff, Brighton, Munich, Cologne, Frankfurt, Abu Dhabi, Riyadh, Chennai, Pune, Kolkata, Ahmedabad, Noida, Surat, Coimbatore, Chandigarh.
+- Owner asked to push the unknown pages. Sent 33 URLs (the 32 unknown plus Plano) to the Google Indexing API (33/33 returned 200) and IndexNow (33 submitted).
