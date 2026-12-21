@@ -19,7 +19,7 @@ Email
 
 WhatsApp
 
-[Chat with us on WhatsApp](https://wa.me/918287782334)
+[Chat with us on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business.)
 
 Hours
 

@@ -18,3 +18,8 @@ const LEAD_WEBHOOK_URL = '';
 // (public_html/../leads.csv), so no lead is lost if the email bounces. Read it in
 // Hostinger File Manager, one folder above public_html. Set to '' to switch off.
 const LEAD_LOG_FILE = __DIR__ . '/../../leads.csv';
+
+// WhatsApp click counter: one line per click (UTC time, page, button placement), no IP or
+// personal data, kept outside the web root (public_html/../whatsapp-clicks.csv).
+// Totals: https://www.bestseocompany.us/api/wa-stats . Set to '' to switch the counter off.
+const WA_LOG_FILE = __DIR__ . '/../../whatsapp-clicks.csv';

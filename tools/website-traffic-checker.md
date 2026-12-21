@@ -14,6 +14,8 @@ Free tool · report by email
 
 See how much organic search traffic a site may get and where it comes from. Enter a domain, add competitors if you like, and our team emails your report.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+
 ## How does the website traffic checker work?
 
 Enter any website and the traffic checker sends a report that estimates its organic search traffic, the keywords it ranks for and its top pages. Figures for sites you don't own are estimates from third-party data, so use them to compare competitors, and use Google Search Console for your own exact numbers.

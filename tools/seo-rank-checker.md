@@ -14,6 +14,8 @@ Free tool · report by email
 
 Find out where your site ranks on Google for the keywords that matter to you. Choose national US results or a specific city, and our team emails your report.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+
 ## How do I check where my site ranks on Google?
 
 Enter your website and the keywords you care about, and the free rank checker sends a report on where your pages rank in Google for each one. For ongoing tracking of your own site, Google Search Console shows average position for every query you appear for.

@@ -447,7 +447,7 @@ We check 40 points across technical health, content and links, then send a short
 
 Book a 20-minute call. We'll look at your site live and tell you what's holding it back.
 
-[Book my free call](#audit)
+[Book my free call](#audit)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business.)
 
 Proof loop
 

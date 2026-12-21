@@ -14,6 +14,8 @@ Free tool · runs instantly
 
 Enter a URL and get an instant check of that page's technical and on-page SEO basics. The tool runs live through our API and shows results on screen in seconds.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+
 ## What does the free SEO audit tool check?
 
 The free SEO audit tool checks a single page in seconds: title tag, meta description, headings, canonical tag, indexing signals, structured data, image alt text, mobile settings and other on-page basics. Enter any URL to see what passes, what fails and what to fix first. It runs instantly, with no sign-up.

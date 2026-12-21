@@ -13,6 +13,8 @@ url: https://www.bestseocompany.us/guides
 
 No jargon and no hype. Each guide starts with a short answer, then goes as deep as you need.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+
 ## SEO basics
 
 [8 min read **What is SEO?** SEO (search engine optimization) is the work of making a website easier for search engines to crawl, understand and trust, so its pages show up for the searches your customers make.](https://www.bestseocompany.us/guides/what-is-seo)

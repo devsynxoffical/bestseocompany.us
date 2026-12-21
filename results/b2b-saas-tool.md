@@ -14,6 +14,8 @@ Case study · Last 3 months vs previous 3 months
 
 Google Search Console reports from client projects delivered by our partner agency, shared with permission. Client names are hidden. Every figure is shown exactly as Google reports it.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20getting%20results%20like%20this%20for%20my%20business.)
+
 Clicks **693**
 Impressions **17.1K**
 CTR **4.1%**

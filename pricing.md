@@ -13,6 +13,8 @@ Pricing
 
 Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20your%20SEO%20plans%20and%20pricing.)
+
 ## How much does SEO cost?
 
 Most US businesses pay for SEO as a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month, growing regional or online businesses about $2,500 to $5,000, and multi-location or highly competitive programs $5,000 and up. Our plans are $1,500 a month (Starter), $3,500 a month (Growth) and custom pricing for Scale, all month to month after a 90-day start.

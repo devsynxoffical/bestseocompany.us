@@ -14,6 +14,8 @@ Free tool · report by email
 
 Find out who links to your website. Enter your domain and email, and our team emails your report with referring domains, anchor text, top linked pages, and a review of risky patterns.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+
 ## What does the free backlink checker show?
 
 The free backlink checker sends a report on the sites linking to a domain: the main referring domains, the pages they link to and signs of low-quality or spam links. Use it on your own site to spot risks or on a competitor to find link opportunities. The report is sent by email.

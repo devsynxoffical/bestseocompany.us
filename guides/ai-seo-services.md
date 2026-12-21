@@ -76,7 +76,7 @@ Best SEO Company plans and does the work: technical fixes, content, local SEO an
 - [**Generative engine optimization** Visibility in ChatGPT, Gemini, Perplexity and AI Overviews.](https://www.bestseocompany.us/services/generative-engine-optimization)
 - [**Google SEO services** Pages built to rank on Google for the searches that pay.](https://www.bestseocompany.us/services/google-seo)
 
-[Book a free consultation](https://www.bestseocompany.us/contact)[See pricing](https://www.bestseocompany.us/pricing)
+[Book a free consultation](https://www.bestseocompany.us/contact)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)[See pricing](https://www.bestseocompany.us/pricing)
 
 [Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
 
@@ -129,6 +129,8 @@ Tell us about your website and goals. A strategist replies by email within one b
 - One plain-English report every month
 
 Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
+
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 **Found this useful?**
 

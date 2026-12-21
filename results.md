@@ -13,6 +13,8 @@ Results
 
 No mock-ups and no rounded-up claims. These are Google Search Console performance reports from real client projects, with the period each one covers.
 
+[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20getting%20results%20like%20these%20for%20my%20business.)
+
 ## 14 case studies.
 
 [Case study **Education website: 42.1K clicks from Google in 6 months** 42.1K clicks, 240K impressions, 17.6% CTR, position 7.5. 6 months, Apr to Oct 2026.](https://www.bestseocompany.us/results/education-website-6-months)

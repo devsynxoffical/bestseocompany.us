@@ -13,7 +13,7 @@ Free · 40 points · no obligation
 
 We review your technical health, content, local presence and links against your real competitors, then send you the five fixes that matter most.
 
-[Request my audit](#audit)[Try the instant tool](https://www.bestseocompany.us/tools/seo-audit-tool)
+[Request my audit](#audit)[Try the instant tool](https://www.bestseocompany.us/tools/seo-audit-tool)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20a%20free%20SEO%20audit.)
 
 ## What is a free SEO audit?
 
