@@ -990,3 +990,11 @@ Search Console by country, last 3 months: the US is the only market where the si
 - /guides/track-seo-rankings: title "How to Track SEO Rankings: SEO Tracker Tools and Reports" and new meta.
 - Checks: build OK, crawl 206/206, tech clean, 390px OK, no dashes.
 - Deployed by owner on 20 Dec. Live titles confirmed on all 4 pages. Sent the 4 URLs to the Google Indexing API (4/4 returned 200) and to IndexNow (4 submitted).
+
+## 2026-12-21 07:00 UTC: Scheduled index check after homepage city links
+
+Inspected the homepage and all 70 URLs in the location sitemap.
+- Homepage: indexed, last crawled 20 Dec 07:53 UTC (after the city links went live). The new title deployed later on 20 Dec has not been recrawled yet.
+- 37 location URLs indexed, 32 "URL is unknown to Google", 1 could not be read (Plano, Search Console returned an internal error; it was unknown at the last check).
+- Newly indexed since 20 Dec: Manchester, Melbourne, Hamburg, Jeddah, Hyderabad, Jaipur. Google crawled all six on 20 Dec and lists the homepage as the referring page, so the homepage links are working.
+- Still unknown: Boca Raton, Albuquerque, Birmingham, Brisbane, Oman, Bahrain, India hub, Perth, Adelaide, Canberra, Edmonton, Leeds, Glasgow, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff, Brighton, Munich, Cologne, Frankfurt, Abu Dhabi, Riyadh, Chennai, Pune, Kolkata, Ahmedabad, Noida, Surat, Coimbatore, Chandigarh.
