@@ -1023,3 +1023,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Homepage: still last crawled 20 Dec 07:53 UTC, so the 20 Dec title is not in Google yet.
 - Search Console now has 19 Dec: 0 clicks, 3,075 impressions, average position 79.2. Nothing after the title changes yet.
 - WhatsApp counter: 0 clicks recorded since the 21 Dec deploy.
+
+## 2026-12-22: Full index check of all 206 pages, and weekly report for 14 to 18 Dec
+- Main sitemap (136 URLs): 99 indexed, 11 "Discovered, currently not indexed", 26 unknown to Google. Location sitemap (70 URLs): 41 indexed, 29 unknown. Site total: 140 of 206 indexed, 66 waiting.
+- Weekly client report for 14 to 18 Dec written and dated Friday 18 Dec: docs/reports/SEO-Work-Report-bestseocompany-us-2026-12-18.pdf (owner request). Search Console figures from 20 Nov to 18 Dec.
