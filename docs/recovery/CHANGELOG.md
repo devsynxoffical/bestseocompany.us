@@ -1015,3 +1015,11 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - New WhatsApp buttons: headers of the industries, guides, blog, pricing, about, results, case study, locations, international, free audit and all tool pages; the closing audit band (industry, service, location, city, country, hub and article pages); the article "done for you" and contact blocks; the homepage closing call section; the contact page details. These join the existing ones on industry, service, US location and international pages, and the floating button on every page.
 - Checks: build OK, type check OK, crawl 206/206, tech clean, 390px OK on 6 page types, no dashes. Local test: clicks on 3 page types sent 3 counter hits; the totals page and JSON showed them.
 - Deployed by owner on 21 Dec. Live check: /api/wa-stats returns 200 with noindex, totals 0; /api/wa rejects GET (405) as designed; new WhatsApp buttons present on /pricing, /industries, /uk and /guides/what-is-seo. No test click was sent, so the live count stays clean.
+
+## 2026-12-22 07:00 UTC: Index check of the 33 pages pushed on 21 Dec
+
+- Newly indexed (crawled 22 Dec 01:00 to 04:50 UTC, homepage listed as referring page): Glasgow, Edmonton, Chennai, Ahmedabad. Location sitemap now 41 of 70 indexed, 29 unknown.
+- Still unknown: Boca Raton, Albuquerque, Plano, Birmingham, Leeds, Edinburgh, Liverpool, Bristol, Sheffield, Cardiff, Brighton, Brisbane, Perth, Adelaide, Canberra, Munich, Cologne, Frankfurt, Oman, Bahrain, Abu Dhabi, Riyadh, India hub, Pune, Kolkata, Noida, Surat, Coimbatore, Chandigarh.
+- Homepage: still last crawled 20 Dec 07:53 UTC, so the 20 Dec title is not in Google yet.
+- Search Console now has 19 Dec: 0 clicks, 3,075 impressions, average position 79.2. Nothing after the title changes yet.
+- WhatsApp counter: 0 clicks recorded since the 21 Dec deploy.
