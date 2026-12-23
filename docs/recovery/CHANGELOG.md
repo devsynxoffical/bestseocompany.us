@@ -1032,3 +1032,11 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - New US number +1 (331) 284-3670 (owner supplied). The floating Call button on every page now dials it. The footer and contact page list both numbers: +1 (331) 284-3670 (US) and +91 82877 82334 (also on WhatsApp). WhatsApp stays on the +91 number.
 - Organization schema now has telephone +13312843670 (also on the sales contactPoint).
 - Checks: tsc passes, build passes, crawl 206 of 206, tech checks clean, no horizontal scroll at 390 px, 0 dashes.
+
+## 23 Dec 2026: daily SEO run 1 (owner's daily task, scheduled 18:05 Asia/Karachi)
+- /guides/what-is-seo (last content change 30 Nov): title "What Is SEO? Search Engine Optimization for Businesses", new description, two FAQs with schema matching visible text ("What does SEO include?", "What is SEO in business?"), updated 23 Dec. Search Console 23 Nov to 22 Dec: "seo" 2,829 impressions at 47.1, plus business variants ("seo of a company", "seo for business", "business seo").
+- Internal links to /guides/what-is-seo from /guides/how-to-improve-seo, /guides/seo-cost and /blog/how-long-does-seo-take ("Read next").
+- /tools/seo-rank-checker and /tools/website-traffic-checker: CTA box under the tool linking /services and /free-seo-audit (published $1,500 plan only).
+- Held by the 7-day rule: /guides/best-seo-tools (changed 20 Dec, earliest 27 Dec) and homepage title and answer (changed 20 and 21 Dec, earliest 28 Dec).
+- New seo-ops/plan.md, seo-ops/log.md and seo-ops/daily/2026-12-23.md.
+- Checks: tsc passes, build passes, crawl 206 of 206, tech checks clean, 390 px OK, 0 dashes.

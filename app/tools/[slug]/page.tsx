@@ -41,6 +41,18 @@ const reportType: Record<string, { type: LeadType; cta: string; keywords?: boole
 
 const tones = ["var(--lav)", "var(--pink)", "var(--lime)", "var(--taupe)"];
 
+/** Clear next step from the free tools to paid SEO services (owner request, 23 Dec 2026). Prices are the published plans. */
+const SERVICE_CTA: Record<string, { h: string; p: string }> = {
+  "seo-rank-checker": {
+    h: "Want these rankings to move up?",
+    p: "A rank check shows where you stand today. Our SEO services do the work that moves it: technical fixes, better pages for the searches you want, links and reviews, with plans from $1,500 a month.",
+  },
+  "website-traffic-checker": {
+    h: "Want more search traffic for your own site?",
+    p: "A traffic check shows what a site earns from search. Our SEO services build that traffic for your business: technical fixes, pages that match what customers search for, links and local listings, with plans from $1,500 a month.",
+  },
+};
+
 export default async function ToolPageView({ params }: Params) {
   const p = getTool((await params).slug);
   if (!p) notFound();
@@ -97,6 +109,21 @@ export default async function ToolPageView({ params }: Params) {
           {p.updated && <span className="tool-updated">Updated <time dateTime={p.updated}>{new Date(`${p.updated}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time></span>}
         </div>
       </section>
+
+      {SERVICE_CTA[p.slug] && (
+        <section className="block" style={{ paddingTop: 32, paddingBottom: 0 }}>
+          <div className="wrap">
+            <Reveal className="loc-answer tool-svc-cta">
+              <h2>{SERVICE_CTA[p.slug].h}</h2>
+              <p>{SERVICE_CTA[p.slug].p}</p>
+              <div className="tool-svc-actions">
+                <MagneticLink href="/services" arrow>See our SEO services</MagneticLink>
+                <a href="/free-seo-audit" className="tool-svc-link">Or get a free SEO audit first</a>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {p.answer && (
         <section className="block" style={{ paddingTop: 40, paddingBottom: 0 }}>

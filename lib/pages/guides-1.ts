@@ -5,7 +5,7 @@ export const guides1: GuidePage[] = [
   {
     slug: "what-is-seo",
     question: "What is SEO?",
-    title: "What Is SEO? A Plain-English Guide for US Businesses",
+    title: "What Is SEO? Search Engine Optimization for Businesses",
     metaDescription:
       "What is SEO? Learn how search engines crawl, index and rank pages, the difference between on-page, off-page and technical SEO, and how long results take.",
     primaryKeyword: "what is seo",

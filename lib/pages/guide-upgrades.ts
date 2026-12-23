@@ -483,8 +483,8 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "what-is-seo": {
-    metaDescription: "What is SEO? How search engines crawl, index and rank pages, the three types of SEO, how long it takes and how to start on your own site.",
-    updated: "2026-11-30",
+    metaDescription: "What is SEO? A plain answer: what search engine optimization includes, how Google ranks pages, what SEO means for a business and how long it takes.",
+    updated: "2026-12-23",
     before: [
       {
         heading: "Who this guide is for",
@@ -526,6 +526,8 @@ export const guideUpgrades: Record<string, Upgrade> = {
       { q: "Does SEO guarantee first-page rankings?", a: "No. Search engines control their own results, and no honest agency can guarantee a position. What good SEO can do is remove technical barriers, improve relevance and quality and raise your odds of ranking for the searches that bring customers." },
       { q: "How much does SEO cost?", a: "Most US businesses pay a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month and growing regional or online businesses about $2,500 to $5,000. Our plans are published and start at $1,500 a month. See our guide to SEO costs for what each budget buys." },
       { q: "What are the three types of SEO?", a: "On-page SEO covers the content and HTML of each page, such as titles, headings and copy. Off-page SEO covers signals from other sites, mainly links, mentions and reviews. Technical SEO covers how search engines crawl, render and index your site, including speed and structured data." },
+      { q: "What does SEO include?", a: "SEO includes technical work (crawling, indexing, speed and mobile fixes), on-page work (the right topic, titles, headings, content and internal links), off-page work (links, reviews and mentions from other sites) and, for local businesses, Google Business Profile and listings. Most programs also include tracking and reporting." },
+      { q: "What is SEO in business?", a: "For a business, SEO is a way to win customers from unpaid search results. It means making sure the pages that sell your products or services show up when people search for them, then turning those visits into calls, forms and sales. Unlike ads, the visits do not stop when spending stops." },
     ],
     related: ["/services", "/guides/seo-cost", "/guides/how-to-improve-seo", "/guides/seo-vs-ppc"],
   },

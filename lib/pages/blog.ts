@@ -870,7 +870,7 @@ export const allBlogPosts: BlogPost[] = [
         a: "A brand-new domain usually takes longer: often six to twelve months to rank for competitive terms. Getting pages indexed, earning first links and publishing helpful pages early shortens that time.",
       }
     ],
-    related: ["/services/small-business-seo", "/guides/seo-cost", "/industries/contractor-seo"],
+    related: ["/guides/what-is-seo", "/services/small-business-seo", "/guides/seo-cost", "/industries/contractor-seo"],
   },
   {
     slug: "google-business-profile-checklist",

@@ -740,3 +740,5 @@ main{overflow-x:clip}
 .wa-link{display:inline-flex;align-items:center;gap:6px;vertical-align:middle}
 .wa-link svg{width:18px;height:18px;color:#25D366;flex:none}
 .g-contact-mail .btn,.g-promo-cta .btn.wa{text-decoration:none}
+.tool-svc-actions{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:16px}
+.tool-svc-link{font-weight:600;text-decoration:underline;text-underline-offset:3px}

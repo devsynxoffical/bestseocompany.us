@@ -123,7 +123,7 @@ export const guides2: GuidePage[] = [
         a: "Providers scope work differently, and they use different mixes of senior and junior staff. One quote may include content and link building while another covers only reporting. Compare deliverables line by line, not just the monthly number.",
       },
     ],
-    related: ["/services/seo-packages", "/services/small-business-seo", "/guides/best-seo-agency-usa", "/tools/seo-audit-tool"],
+    related: ["/guides/what-is-seo", "/services/seo-packages", "/services/small-business-seo", "/guides/best-seo-agency-usa", "/tools/seo-audit-tool"],
   },
   {
     slug: "best-seo-strategy",
@@ -482,6 +482,6 @@ export const guides2: GuidePage[] = [
         a: "You can handle a lot without code, including titles, content updates, internal links, reviews and your Google Business Profile. For crawl issues, site speed and structured data, you may need a developer or a technical SEO specialist.",
       },
     ],
-    related: ["/guides/best-seo-strategy", "/services/technical-seo", "/blog/core-web-vitals-inp", "/tools/seo-audit-tool", "/tools/serp-snippet-preview"],
+    related: ["/guides/what-is-seo", "/guides/best-seo-strategy", "/services/technical-seo", "/blog/core-web-vitals-inp", "/tools/seo-audit-tool", "/tools/serp-snippet-preview"],
   },
 ];
