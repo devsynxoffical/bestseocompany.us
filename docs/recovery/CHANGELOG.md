@@ -1027,3 +1027,8 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 ## 2026-12-22: Full index check of all 206 pages, and weekly report for 14 to 18 Dec
 - Main sitemap (136 URLs): 99 indexed, 11 "Discovered, currently not indexed", 26 unknown to Google. Location sitemap (70 URLs): 41 indexed, 29 unknown. Site total: 140 of 206 indexed, 66 waiting.
 - Weekly client report for 14 to 18 Dec written and dated Friday 18 Dec: docs/reports/SEO-Work-Report-bestseocompany-us-2026-12-18.pdf (owner request). Search Console figures from 20 Nov to 18 Dec.
+
+## 23 Dec 2026: US phone number added (owner request)
+- New US number +1 (331) 284-3670 (owner supplied). The floating Call button on every page now dials it. The footer and contact page list both numbers: +1 (331) 284-3670 (US) and +91 82877 82334 (also on WhatsApp). WhatsApp stays on the +91 number.
+- Organization schema now has telephone +13312843670 (also on the sales contactPoint).
+- Checks: tsc passes, build passes, crawl 206 of 206, tech checks clean, no horizontal scroll at 390 px, 0 dashes.

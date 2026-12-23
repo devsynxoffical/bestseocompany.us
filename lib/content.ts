@@ -11,8 +11,12 @@ export const site = {
   email: "info@bestseocompany.us",
   /** WhatsApp number in international format, digits only (for example 15551234567). The WhatsApp button stays hidden while this is empty. */
   whatsapp: "918287782334",
-  /** Phone for click-to-call: the same number as WhatsApp. */
-  phone: "+918287782334",
+  /** US phone for click-to-call (floating Call button, footer, contact page, schema). */
+  phone: "+13312843670",
+  phoneDisplay: "+1 (331) 284-3670",
+  /** Second phone: the WhatsApp number, also callable. */
+  phoneIntl: "+918287782334",
+  phoneIntlDisplay: "+91 82877 82334",
   hours: "Mon to Fri, 9am to 6pm ET",
   tagline: "SEO for US businesses that want more customers from search.",
   /** The one brand sentence. Reuse it word for word on Google Business Profile, Clutch, LinkedIn and every directory. */

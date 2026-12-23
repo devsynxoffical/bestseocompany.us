@@ -141,6 +141,7 @@ export function Footer({ columns }: { columns: FooterColumn[] }) {
           <p className="ft-tag">{site.tagline}</p>
           <dl className="ft-contact">
             <div><dt>Email</dt><dd><a href={`mailto:${site.email}`} className="ft-ul">{site.email}</a></dd></div>
+            <div><dt>Phone</dt><dd><a href={`tel:${site.phone}`} className="ft-ul">{site.phoneDisplay}</a> (US) and <a href={`tel:${site.phoneIntl}`} className="ft-ul">{site.phoneIntlDisplay}</a></dd></div>
             <div><dt>Hours</dt><dd><span className="ft-live" aria-hidden="true" />{site.hours}</dd></div>
           </dl>
           {site.sameAs.length > 0 && (
