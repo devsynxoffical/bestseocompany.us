@@ -1044,3 +1044,10 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 ## 23 Dec 2026: daily run schedule and daily Google indexing step (owner request)
 - The daily SEO run now fires at 10:20 Asia/Karachi from 24 Dec. Each run first checks yesterday's changes live, writes seo-ops/daily/YYYY-MM-DD-prompt.md, then does the work, live checks and report.
 - Owner approved a daily Google Indexing API step: up to 10 URLs a day (URL_UPDATED), live and indexable pages only, no repeats within 7 days. Key read only from the GOOGLE_INDEXER_KEY environment variable; the key pasted in chat is never used. The step is skipped while the variable is missing (missing on 23 Dec).
+
+## 23 Dec 2026: evening SEO run
+- Morning run checked live: 8 pages live and checked (200, canonical, schema, links, console, 390 and 1440 px). IndexNow: 8 submitted. Google Indexing API skipped (GOOGLE_INDEXER_KEY not set).
+- /guides/best-seo-strategy (last content change 30 Nov): search intent fix. Title "Best SEO Strategy and SEO Plan: A Prioritized 90-Day Roadmap", new description, section "What a good SEO plan includes", FAQs "What should an SEO plan include?" and "How do you prioritize SEO work?" with schema. Search Console 23 Nov to 22 Dec: "best seo plan" 155 impressions at 56, "best seo strategy" 137 at 39.5, "seo planning" 83 at 80.9, "seo plan" 72 at 90.3, "seo prioritization" 55 at 85.6.
+- Internal links to /guides/best-seo-strategy from /guides/what-is-seo, /guides/seo-cost and /blog/how-long-does-seo-take.
+- New seo-ops/tools/live-check.cjs for live checks.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

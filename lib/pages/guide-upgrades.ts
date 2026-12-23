@@ -433,10 +433,10 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "best-seo-strategy": {
-    title: "Best SEO Strategy: A Prioritized Plan and 90-Day Roadmap",
+    title: "Best SEO Strategy and SEO Plan: A Prioritized 90-Day Roadmap",
     question: "What is the best SEO strategy?",
-    metaDescription: "The best SEO strategy for your business, in priority order: technical basics, keywords, content, links, local and AI search, plus a 90-day plan.",
-    updated: "2026-11-30",
+    metaDescription: "The best SEO strategy in priority order, plus an SEO plan you can use: what it should include, how to prioritize SEO work and a 90-day roadmap.",
+    updated: "2026-12-23",
     before: [
       {
         heading: "Who this guide is for",
@@ -446,6 +446,19 @@ export const guideUpgrades: Record<string, Upgrade> = {
       },
     ],
     after: [
+      {
+        heading: "What a good SEO plan includes",
+        paragraphs: ["An SEO strategy says what matters most. An SEO plan turns it into dated tasks. Use this list to check any plan, whether you write it yourself or an agency sends it."],
+        bullets: [
+          "Goals tied to calls, forms or sales, not only rankings.",
+          "A baseline from [Google Search Console](/guides/track-seo-rankings): clicks, impressions and positions before work starts.",
+          "One target search per page, with no two pages chasing the same one. See [SEO keyword research](/guides/seo-keyword-research).",
+          "A technical fix list ordered by impact: crawling, indexing, speed and mobile first.",
+          "A content calendar for new and improved pages.",
+          "A plan for links and reviews from real customers and partners.",
+          "A monthly report that shows what changed, what it did and what comes next.",
+        ],
+      },
       {
         heading: "How to turn the strategy into a plan in 5 steps",
         paragraphs: ["Use these steps to go from framework to a written plan."],
@@ -478,6 +491,8 @@ export const guideUpgrades: Record<string, Upgrade> = {
       { q: "What is the best SEO strategy for a small local business?", a: "Start with your Google Business Profile, reviews and a page for each core service, then add pages for the main towns you serve. Fix technical basics and earn local links from suppliers, sponsorships and associations. This order brings calls fastest for most local businesses." },
       { q: "How long does an SEO strategy take to work?", a: "Technical fixes and profile improvements can show results within weeks once Google recrawls them. New pages and links usually take three to six months to rank steadily, and longer in competitive markets. Plan in 90-day phases and judge results over six to twelve months." },
       { q: "Can I build an SEO strategy without paid tools?", a: "Yes. Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed Insights give you real data about your site for free. Paid tools mainly help with competitor and keyword research. Many small businesses plan well with free tools and a clear list of services and locations." },
+      { q: "What should an SEO plan include?", a: "A good SEO plan includes goals tied to leads or sales, a baseline from Google Search Console, a map of target searches to pages, a technical fix list, a content calendar, a plan for links and reviews, local listings if you serve an area, and a monthly report that shows what changed and what is next." },
+      { q: "How do you prioritize SEO work?", a: "Fix anything that stops pages being crawled or indexed first. Then improve pages that already rank on page 2 or 3, because they are closest to clicks. After that, build new pages for buying searches you do not cover, and earn links to the pages that matter most to revenue." },
     ],
     related: ["/services/small-business-seo", "/guides/how-to-improve-seo", "/guides/seo-keyword-research", "/guides/seo-vs-ppc"],
   },
@@ -529,7 +544,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       { q: "What does SEO include?", a: "SEO includes technical work (crawling, indexing, speed and mobile fixes), on-page work (the right topic, titles, headings, content and internal links), off-page work (links, reviews and mentions from other sites) and, for local businesses, Google Business Profile and listings. Most programs also include tracking and reporting." },
       { q: "What is SEO in business?", a: "For a business, SEO is a way to win customers from unpaid search results. It means making sure the pages that sell your products or services show up when people search for them, then turning those visits into calls, forms and sales. Unlike ads, the visits do not stop when spending stops." },
     ],
-    related: ["/services", "/guides/seo-cost", "/guides/how-to-improve-seo", "/guides/seo-vs-ppc"],
+    related: ["/services", "/guides/best-seo-strategy", "/guides/seo-cost", "/guides/how-to-improve-seo", "/guides/seo-vs-ppc"],
   },
 
   "seo-cost": {

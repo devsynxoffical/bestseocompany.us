@@ -123,7 +123,7 @@ export const guides2: GuidePage[] = [
         a: "Providers scope work differently, and they use different mixes of senior and junior staff. One quote may include content and link building while another covers only reporting. Compare deliverables line by line, not just the monthly number.",
       },
     ],
-    related: ["/guides/what-is-seo", "/services/seo-packages", "/services/small-business-seo", "/guides/best-seo-agency-usa", "/tools/seo-audit-tool"],
+    related: ["/guides/best-seo-strategy", "/guides/what-is-seo", "/services/seo-packages", "/services/small-business-seo", "/guides/best-seo-agency-usa", "/tools/seo-audit-tool"],
   },
   {
     slug: "best-seo-strategy",
