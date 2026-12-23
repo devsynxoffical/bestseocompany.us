@@ -17,6 +17,10 @@ Email
 
 [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
+Phone
+
+[+1 (331) 284-3670](tel:+13312843670) (US) [+91 82877 82334](tel:+918287782334) (also on WhatsApp)
+
 WhatsApp
 
 [Chat with us on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business.)
