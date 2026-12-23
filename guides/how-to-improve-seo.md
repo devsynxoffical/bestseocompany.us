@@ -171,6 +171,7 @@ You can handle a lot without code, including titles, content updates, internal l
 
 ## Read next
 
+[Guide **What is SEO?**](https://www.bestseocompany.us/guides/what-is-seo)
 [Guide **What is the best SEO strategy?**](https://www.bestseocompany.us/guides/best-seo-strategy)
 [Service **Technical SEO**](https://www.bestseocompany.us/services/technical-seo)
 [Blog **Core Web Vitals in Plain English, With a Focus on INP**](https://www.bestseocompany.us/blog/core-web-vitals-inp)

@@ -1,6 +1,6 @@
 ---
-title: "What Is SEO? A Plain-English Guide for US Businesses"
-description: "What is SEO? How search engines crawl, index and rank pages, the three types of SEO, how long it takes and how to start on your own site."
+title: "What Is SEO? Search Engine Optimization for Businesses"
+description: "What is SEO? A plain answer: what search engine optimization includes, how Google ranks pages, what SEO means for a business and how long it takes."
 url: https://www.bestseocompany.us/guides/what-is-seo
 ---
 
@@ -8,7 +8,7 @@ url: https://www.bestseocompany.us/guides/what-is-seo
 - [Guides](https://www.bestseocompany.us/guides)
 - What is SEO?
 
-SEO basics 8 min read Updated Nov 30, 2026
+SEO basics 8 min read Updated Dec 23, 2026
 
 # What is SEO?
 
@@ -190,6 +190,10 @@ No. Search engines control their own results, and no honest agency can guarantee
 Most US businesses pay a monthly retainer. Single-location local SEO commonly costs about $1,000 to $2,500 a month and growing regional or online businesses about $2,500 to $5,000. Our plans are published and start at $1,500 a month. See our guide to SEO costs for what each budget buys.
 
 On-page SEO covers the content and HTML of each page, such as titles, headings and copy. Off-page SEO covers signals from other sites, mainly links, mentions and reviews. Technical SEO covers how search engines crawl, render and index your site, including speed and structured data.
+
+SEO includes technical work (crawling, indexing, speed and mobile fixes), on-page work (the right topic, titles, headings, content and internal links), off-page work (links, reviews and mentions from other sites) and, for local businesses, Google Business Profile and listings. Most programs also include tracking and reporting.
+
+For a business, SEO is a way to win customers from unpaid search results. It means making sure the pages that sell your products or services show up when people search for them, then turning those visits into calls, forms and sales. Unlike ads, the visits do not stop when spending stops.
 
 ## Read next
 

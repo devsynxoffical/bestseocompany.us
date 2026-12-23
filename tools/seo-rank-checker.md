@@ -16,6 +16,12 @@ Find out where your site ranks on Google for the keywords that matter to you. Ch
 
 [Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
+## Want these rankings to move up?
+
+A rank check shows where you stand today. Our SEO services do the work that moves it: technical fixes, better pages for the searches you want, links and reviews, with plans from $1,500 a month.
+
+[See our SEO services](https://www.bestseocompany.us/services)[Or get a free SEO audit first](https://www.bestseocompany.us/free-seo-audit)
+
 ## How do I check where my site ranks on Google?
 
 Enter your website and the keywords you care about, and the free rank checker sends a report on where your pages rank in Google for each one. For ongoing tracking of your own site, Google Search Console shows average position for every query you appear for.
