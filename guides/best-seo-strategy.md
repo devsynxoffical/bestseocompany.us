@@ -1,6 +1,6 @@
 ---
-title: "Best SEO Strategy: A Prioritized Plan and 90-Day Roadmap"
-description: "The best SEO strategy for your business, in priority order: technical basics, keywords, content, links, local and AI search, plus a 90-day plan."
+title: "Best SEO Strategy and SEO Plan: A Prioritized 90-Day Roadmap"
+description: "The best SEO strategy in priority order, plus an SEO plan you can use: what it should include, how to prioritize SEO work and a 90-day roadmap."
 url: https://www.bestseocompany.us/guides/best-seo-strategy
 ---
 
@@ -8,7 +8,7 @@ url: https://www.bestseocompany.us/guides/best-seo-strategy
 - [Guides](https://www.bestseocompany.us/guides)
 - What is the best SEO strategy?
 
-Strategy 8 min read Updated Nov 30, 2026
+Strategy 8 min read Updated Dec 23, 2026
 
 # What is the best SEO strategy?
 
@@ -27,6 +27,7 @@ On this page
 - [How to prioritize by business type](#how-to-prioritize-by-business-type)
 - [A 90-day SEO plan](#a-90-day-seo-plan)
 - [Common SEO strategy mistakes](#common-seo-strategy-mistakes)
+- [What a good SEO plan includes](#what-a-good-seo-plan-includes)
 - [How to turn the strategy into a plan in 5 steps](#how-to-turn-the-strategy-into-a-plan-in-5-steps)
 - [SEO strategy compared with paid ads](#seo-strategy-compared-with-paid-ads)
 - [Proof that the framework works](#proof-that-the-framework-works)
@@ -143,6 +144,18 @@ Many teams also stop too early or change direction every month. SEO builds on it
 - Ignoring Google Business Profile when you serve a local area.
 - Judging success on rankings alone instead of leads and sales.
 
+## What a good SEO plan includes
+
+An SEO strategy says what matters most. An SEO plan turns it into dated tasks. Use this list to check any plan, whether you write it yourself or an agency sends it.
+
+- Goals tied to calls, forms or sales, not only rankings.
+- A baseline from [Google Search Console](https://www.bestseocompany.us/guides/track-seo-rankings): clicks, impressions and positions before work starts.
+- One target search per page, with no two pages chasing the same one. See [SEO keyword research](https://www.bestseocompany.us/guides/seo-keyword-research).
+- A technical fix list ordered by impact: crawling, indexing, speed and mobile first.
+- A content calendar for new and improved pages.
+- A plan for links and reviews from real customers and partners.
+- A monthly report that shows what changed, what it did and what comes next.
+
 ## How to turn the strategy into a plan in 5 steps
 
 Use these steps to go from framework to a written plan.
@@ -200,6 +213,10 @@ Start with your Google Business Profile, reviews and a page for each core servic
 Technical fixes and profile improvements can show results within weeks once Google recrawls them. New pages and links usually take three to six months to rank steadily, and longer in competitive markets. Plan in 90-day phases and judge results over six to twelve months.
 
 Yes. Google Search Console, Google Analytics 4, Bing Webmaster Tools and PageSpeed Insights give you real data about your site for free. Paid tools mainly help with competitor and keyword research. Many small businesses plan well with free tools and a clear list of services and locations.
+
+A good SEO plan includes goals tied to leads or sales, a baseline from Google Search Console, a map of target searches to pages, a technical fix list, a content calendar, a plan for links and reviews, local listings if you serve an area, and a monthly report that shows what changed and what is next.
+
+Fix anything that stops pages being crawled or indexed first. Then improve pages that already rank on page 2 or 3, because they are closest to clicks. After that, build new pages for buying searches you do not cover, and earn links to the pages that matter most to revenue.
 
 ## Read next
 
