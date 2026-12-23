@@ -4,8 +4,8 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
-| 2026-12-23 evening | /guides/best-seo-strategy | Title "Best SEO Strategy and SEO Plan: A Prioritized 90-Day Roadmap", new description, section "What a good SEO plan includes", 2 FAQs with schema, updated date (shipped, waiting for Deploy) |
-| 2026-12-23 evening | /guides/what-is-seo, /guides/seo-cost, /blog/how-long-does-seo-take | Internal link to /guides/best-seo-strategy in "Read next" (shipped, waiting for Deploy) |
+| 2026-12-23 evening | /guides/best-seo-strategy | Title "Best SEO Strategy and SEO Plan: A Prioritized 90-Day Roadmap", new description, section "What a good SEO plan includes", 2 FAQs with schema, updated date. Live and checked (auto deploy). IndexNow submitted |
+| 2026-12-23 evening | /guides/what-is-seo, /guides/seo-cost, /blog/how-long-does-seo-take | Internal link to /guides/best-seo-strategy in "Read next". Live and checked |
 | 2026-12-23 evening | Morning pages (/, /guides/what-is-seo, 2 tools, /contact, 3 linking guides) | Live and checked: 200, canonical, schema, 0 broken links, 0 console errors, 390 and 1440 px. IndexNow: 8 submitted. Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
 | 2026-12-23 morning | /guides/what-is-seo | New title "What Is SEO? Search Engine Optimization for Businesses", new description, 2 FAQs with schema ("What does SEO include?", "What is SEO in business?"), updated date |
 | 2026-12-23 | /guides/how-to-improve-seo, /guides/seo-cost, /blog/how-long-does-seo-take | Internal link to /guides/what-is-seo in "Read next" |

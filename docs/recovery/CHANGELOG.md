@@ -1051,3 +1051,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Internal links to /guides/best-seo-strategy from /guides/what-is-seo, /guides/seo-cost and /blog/how-long-does-seo-take.
 - New seo-ops/tools/live-check.cjs for live checks.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Live check after auto deploy: all 5 pages OK. IndexNow: /guides/best-seo-strategy submitted. Auto Deployment confirmed working (live within 90 seconds of publish).
