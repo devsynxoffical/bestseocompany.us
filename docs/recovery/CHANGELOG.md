@@ -1040,3 +1040,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Held by the 7-day rule: /guides/best-seo-tools (changed 20 Dec, earliest 27 Dec) and homepage title and answer (changed 20 and 21 Dec, earliest 28 Dec).
 - New seo-ops/plan.md, seo-ops/log.md and seo-ops/daily/2026-12-23.md.
 - Checks: tsc passes, build passes, crawl 206 of 206, tech checks clean, 390 px OK, 0 dashes.
+
+## 23 Dec 2026: daily run schedule and daily Google indexing step (owner request)
+- The daily SEO run now fires at 10:20 Asia/Karachi from 24 Dec. Each run first checks yesterday's changes live, writes seo-ops/daily/YYYY-MM-DD-prompt.md, then does the work, live checks and report.
+- Owner approved a daily Google Indexing API step: up to 10 URLs a day (URL_UPDATED), live and indexable pages only, no repeats within 7 days. Key read only from the GOOGLE_INDEXER_KEY environment variable; the key pasted in chat is never used. The step is skipped while the variable is missing (missing on 23 Dec).
