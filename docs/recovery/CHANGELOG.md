@@ -1083,3 +1083,8 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Homepage: new internal link to /guides/best-seo-tools ("best SEO tools") and /tools/free-seo-tools, so the most crawled page points Google at the page with the most page 1 impressions.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 0 dashes.
 - Owner requested indexing in Search Console (24 Dec, after 11:00 UTC) for /guides/best-seo-tools, /, /guides/what-is-seo, /tools/seo-rank-checker, /industries/home-services-seo and /guides/best-seo-strategy. Next run checks their last crawl with URL Inspection.
+
+## 24 Dec 2026: evening SEO run
+- URL Inspection after the owner's indexing requests: /, /guides/best-seo-tools, /guides/what-is-seo, /tools/seo-rank-checker and /guides/best-seo-strategy recrawled 24 Dec 13:01 to 13:23 UTC. /industries/home-services-seo still 17 Dec.
+- /guides/track-seo-rankings: title "How to Track SEO Rankings and Build an SEO Ranking Report", description, section "What an SEO ranking report should include" (template table), FAQs "What is an SEO ranking report?" and "How do I check my SEO ranking?". Search Console 24 Nov to 23 Dec: "seo rank report" 574 impressions, "seo ranking report" 403, "seo rank reporting" 326, "seo ranking reports" 311, "seo rank reports" 219.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

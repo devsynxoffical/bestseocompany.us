@@ -4,6 +4,8 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2026-12-24 evening | /guides/track-seo-rankings | Title "How to Track SEO Rankings and Build an SEO Ranking Report", description, section "What an SEO ranking report should include" with template table, FAQs "What is an SEO ranking report?" and "How do I check my SEO ranking?" with schema, updated date |
+| 2026-12-24 evening | 6 owner-requested pages | URL Inspection: recrawled 24 Dec 13:01 to 13:23 UTC: /, /guides/best-seo-tools, /guides/what-is-seo, /tools/seo-rank-checker, /guides/best-seo-strategy. /industries/home-services-seo not yet (17 Dec). Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
 | 2026-12-24 owner | /guides/best-seo-tools, /, /guides/what-is-seo, /tools/seo-rank-checker, /industries/home-services-seo, /guides/best-seo-strategy | Owner clicked Request indexing in Search Console. Check last crawl in the next run (before: 24 Nov, 20 Dec, 19 Dec, 14 Dec, 17 Dec, 18 Dec) |
 | 2026-12-24 owner request | / | Internal link to /guides/best-seo-tools and /tools/free-seo-tools (Google crawls the homepage most) |
 | 2026-12-24 owner request | /guides/best-seo-tools | Title "Best SEO Tools in 2026: 12 Free and Paid SEO Analysis Tools", new description, top table now Tool / Best for / Price / Free plan, new section "Best SEO analysis tools" with table, FAQ "Which SEO tools have a free plan?" with schema. Google last crawled this page 24 Nov. Live and checked, IndexNow submitted |
