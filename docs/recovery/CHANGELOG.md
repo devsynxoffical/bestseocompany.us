@@ -1058,3 +1058,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /industries/home-services-seo (last content change 30 Nov): title "Home Services SEO Company: SEO for Home Service Businesses", description, answer, sections "Who this is for", "SEO guide for home services companies: how it works", "SEO compared with lead sites", "Pricing and proof", FAQ "What does a home services SEO company do?". Search Console 24 Nov to 23 Dec: "home services seo" 1,182 impressions at 91.6, "seo for home services" 554, "seo guide for home services companies" 291, "home service seo" 187, "home services seo services" 160, "home services seo company" 112.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check after auto deploy: /industries/home-services-seo and / OK. IndexNow submitted.
+
+## 24 Dec 2026: 7-day rule removed
+- Owner instruction: "dont follow 7 days rule". Removed from the twice-daily SEO run and from seo-ops/plan.md. Pages may be edited again at any time; each run still reads seo-ops/log.md so it builds on the last change.
+- /guides/best-seo-tools (owner's table and FAQ request) and the homepage title and answer are now queued for the next run.
