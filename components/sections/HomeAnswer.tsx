@@ -64,6 +64,7 @@ export function HomeAnswer() {
           <p className="loc-more">For a longer checklist, read <Link href="/blog/how-to-choose-an-seo-company">how to choose an SEO company</Link> or our guide to the <Link href="/guides/best-seo-agency-usa">best SEO agency in the USA</Link>.</p>
           <p className="loc-more"><Link href="/free-seo-audit">Start with a free 40-point audit</Link> to see what your site needs first.</p>
           <p className="loc-more">Not sure which service fits? Most owners start with <Link href="/services/small-business-seo">small business SEO</Link>, add <Link href="/services/google-business-profile-seo">Google Business Profile optimization</Link> for more map calls, or book a one-off <Link href="/services/seo-consultant">SEO consultant</Link> review before they commit to a plan.</p>
+          <p className="loc-more">Prefer to start on your own? Try our <Link href="/tools/free-seo-tools">free SEO tools</Link>, or see the <Link href="/guides/best-seo-tools">best SEO tools</Link> we use, free and paid, compared by job and price.</p>
         </div>
       </section>
     </>

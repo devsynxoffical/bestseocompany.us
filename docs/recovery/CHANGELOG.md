@@ -1076,3 +1076,9 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Contact page and footer: US number marked "call or WhatsApp". The +91 number stays as a second phone line only.
 - WhatsApp click counter unchanged.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes, 0 links to the old WhatsApp number.
+
+## 24 Dec 2026: push for clicks (owner request "do more work to get clicks today")
+- Search Console 10 to 23 Dec, searches at position 20 or better: /guides/best-seo-tools "best seo tool" 7,661 impressions at 9.8 and "best seo tools" 363 at 15.5; homepage "best seo" 143 at 13.5, "best seo company" 170 at 16.1, "best seo companies" 41 at 15.6.
+- URL Inspection last crawl: /guides/best-seo-tools 24 Nov, /tools/seo-rank-checker 14 Dec, /industries/home-services-seo 17 Dec, /guides/best-seo-strategy 18 Dec, /guides/what-is-seo 19 Dec, / 20 Dec. None of the 23 and 24 Dec changes are in Google yet.
+- Homepage: new internal link to /guides/best-seo-tools ("best SEO tools") and /tools/free-seo-tools, so the most crawled page points Google at the page with the most page 1 impressions.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 0 dashes.

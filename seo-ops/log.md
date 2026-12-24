@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2026-12-24 owner request | / | Internal link to /guides/best-seo-tools and /tools/free-seo-tools (Google crawls the homepage most) |
 | 2026-12-24 owner request | /guides/best-seo-tools | Title "Best SEO Tools in 2026: 12 Free and Paid SEO Analysis Tools", new description, top table now Tool / Best for / Price / Free plan, new section "Best SEO analysis tools" with table, FAQ "Which SEO tools have a free plan?" with schema. Google last crawled this page 24 Nov. Live and checked, IndexNow submitted |
 | 2026-12-24 owner request | / | New description ("Looking for the best SEO company in the USA? ..."), new section "How to compare the best SEO companies" (5-point checklist) with links to /blog/how-to-choose-an-seo-company and /guides/best-seo-agency-usa. Title kept: Google last crawled the homepage 20 Dec 07:53 UTC. Live and checked, IndexNow submitted |
 | 2026-12-24 morning | /industries/home-services-seo | Title "Home Services SEO Company: SEO for Home Service Businesses", new description, answer, 4 sections (who it is for, 6-step guide, SEO vs lead sites table, pricing and proof), 1 FAQ with schema, updated date. Live and checked (200, canonical, schema, 0 broken links, 0 console errors, 390 and 1440 px), homepage OK. IndexNow submitted. Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
