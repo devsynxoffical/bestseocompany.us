@@ -1068,3 +1068,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Homepage: new description; new section "How to compare the best SEO companies" with a 5-point checklist and links to /blog/how-to-choose-an-seo-company and /guides/best-seo-agency-usa. Title unchanged.
 - URL Inspection: /guides/best-seo-tools last crawled 24 Nov, homepage 20 Dec 07:53 UTC.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Live check after auto deploy: /guides/best-seo-tools and / OK (200, canonical, schema, 0 broken links, 0 console errors, 390 and 1440 px). IndexNow: both submitted.
