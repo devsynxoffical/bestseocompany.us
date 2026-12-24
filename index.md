@@ -84,6 +84,8 @@ For a longer checklist, read [how to choose an SEO company](https://www.bestseoc
 
 Not sure which service fits? Most owners start with [small business SEO](https://www.bestseocompany.us/services/small-business-seo), add [Google Business Profile optimization](https://www.bestseocompany.us/services/google-business-profile-seo) for more map calls, or book a one-off [SEO consultant](https://www.bestseocompany.us/services/seo-consultant) review before they commit to a plan.
 
+Prefer to start on your own? Try our [free SEO tools](https://www.bestseocompany.us/tools/free-seo-tools), or see the [best SEO tools](https://www.bestseocompany.us/guides/best-seo-tools) we use, free and paid, compared by job and price.
+
 About us
 
 We don't sell rankings for vanity keywords. We find the searches that bring paying customers , fix what stops Google from trusting your site , and report on leads and revenue .
