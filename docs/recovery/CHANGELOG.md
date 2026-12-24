@@ -1088,3 +1088,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - URL Inspection after the owner's indexing requests: /, /guides/best-seo-tools, /guides/what-is-seo, /tools/seo-rank-checker and /guides/best-seo-strategy recrawled 24 Dec 13:01 to 13:23 UTC. /industries/home-services-seo still 17 Dec.
 - /guides/track-seo-rankings: title "How to Track SEO Rankings and Build an SEO Ranking Report", description, section "What an SEO ranking report should include" (template table), FAQs "What is an SEO ranking report?" and "How do I check my SEO ranking?". Search Console 24 Nov to 23 Dec: "seo rank report" 574 impressions, "seo ranking report" 403, "seo rank reporting" 326, "seo ranking reports" 311, "seo rank reports" 219.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Live check after auto deploy: /guides/track-seo-rankings and / OK. IndexNow submitted.
