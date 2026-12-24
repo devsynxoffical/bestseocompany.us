@@ -1069,3 +1069,10 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - URL Inspection: /guides/best-seo-tools last crawled 24 Nov, homepage 20 Dec 07:53 UTC.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check after auto deploy: /guides/best-seo-tools and / OK (200, canonical, schema, 0 broken links, 0 console errors, 390 and 1440 px). IndexNow: both submitted.
+
+## 24 Dec 2026: WhatsApp moved to the US number
+- Owner request: WhatsApp number is now +1 (331) 284-3670 (wa.me/13312843670) on every WhatsApp button: floating dock, page heroes, lead blocks, contact page, footer note and llms.txt.
+- Every chat now opens with "Hello Best SEO Company (bestseocompany.us), I'd like to talk about ..." with the page topic (for example "SEO for home service businesses"). One shared link builder (waLink) for all buttons.
+- Contact page and footer: US number marked "call or WhatsApp". The +91 number stays as a second phone line only.
+- WhatsApp click counter unchanged.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes, 0 links to the old WhatsApp number.

@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { site } from "@/lib/content";
 import { track, countWhatsApp } from "@/lib/analytics";
+import { waLink } from "@/components/pages/WhatsAppCta";
 import { ContactForm } from "@/components/pages/ContactForm";
 
 /** Floating contact buttons on every page, always visible: WhatsApp, call, email and a quick message form. */
@@ -21,9 +22,7 @@ export function ContactDock() {
     return () => document.removeEventListener("keydown", onKey);
   }, [form]);
 
-  const wa = site.whatsapp
-    ? `https://wa.me/${site.whatsapp}?text=${encodeURIComponent("Hi Best SEO Company, I'd like to talk about SEO for my business.")}`
-    : "";
+  const wa = waLink();
   const tel = site.phone ? `tel:${site.phone}` : "";
   const mail = `mailto:${site.email}?subject=${encodeURIComponent("SEO enquiry from bestseocompany.us")}`;
 

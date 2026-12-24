@@ -10,11 +10,11 @@ export const site = {
   url: "https://www.bestseocompany.us",
   email: "info@bestseocompany.us",
   /** WhatsApp number in international format, digits only (for example 15551234567). The WhatsApp button stays hidden while this is empty. */
-  whatsapp: "918287782334",
+  whatsapp: "13312843670",
   /** US phone for click-to-call (floating Call button, footer, contact page, schema). */
   phone: "+13312843670",
   phoneDisplay: "+1 (331) 284-3670",
-  /** Second phone: the WhatsApp number, also callable. */
+  /** Second phone (India office line). WhatsApp now uses the US number above. */
   phoneIntl: "+918287782334",
   phoneIntlDisplay: "+91 82877 82334",
   hours: "Mon to Fri, 9am to 6pm ET",
