@@ -1,6 +1,6 @@
 ---
 title: "Best SEO Company in the USA: Small Business SEO Services"
-description: "US SEO agency for local, technical and AI search. Free 40-point audit in 48 hours, plans from $1,500/mo, month to month after 90 days. Get your audit."
+description: "Looking for the best SEO company in the USA? Published prices from $1,500 a month, real Search Console case studies and a free 40-point audit in 48 hours."
 url: https://www.bestseocompany.us/
 ---
 
@@ -67,6 +67,18 @@ What you get with Best SEO Company, a typical agency, or doing SEO yourself.
 | Who does the work | **Senior strategists** | Varies by agency | You or your team |
 | Reporting | **One plain-English report a month: rankings, calls and leads** | Varies; often ranking-only dashboards | Whatever you set up |
 | AI search (AEO and GEO) | **Answer-first pages, schema and entity work included** | Not always included | Possible, but time-consuming |
+
+## How to compare the best SEO companies.
+
+Lists of the best SEO companies rarely show how they were ranked. Check these five things before you sign with any agency, including us.
+
+- Prices: are they published, or only given after a sales call?
+- Proof: can they show Google Search Console results for real clients, with dates?
+- Contract: how long is the minimum term, and what happens after it?
+- Reporting: will you see calls, forms and leads, or only rankings?
+- Reviews: what do real clients say on Google and independent review sites?
+
+For a longer checklist, read [how to choose an SEO company](https://www.bestseocompany.us/blog/how-to-choose-an-seo-company) or our guide to the [best SEO agency in the USA](https://www.bestseocompany.us/guides/best-seo-agency-usa).
 
 [Start with a free 40-point audit](https://www.bestseocompany.us/free-seo-audit) to see what your site needs first.
 
