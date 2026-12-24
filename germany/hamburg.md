@@ -15,7 +15,7 @@ SEO in Hamburg, Germany
 
 Hamburg's economy is built on trade. More jobs sit in trade, transport, hotels and restaurants than in any other sector group, and the city also counts over seven thousand business locations in information and communication.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Hamburg.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Hamburg.)
 
 ## What does an SEO company in Hamburg do for your business?
 

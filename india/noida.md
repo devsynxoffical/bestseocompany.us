@@ -15,7 +15,7 @@ SEO in Noida, India
 
 Noida sits in Gautam Buddha Nagar, the third largest district in Uttar Pradesh by registered small businesses, after Lucknow and Ghaziabad. Uttar Pradesh itself registered more new companies in 2024-25 than any state except Maharashtra, so the field of competitors is growing every year.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Noida.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Noida.)
 
 ## What does an SEO company in Noida do for your business?
 

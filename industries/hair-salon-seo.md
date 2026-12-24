@@ -14,7 +14,7 @@ SEO for hair salons
 
 People choose a salon by looking at photos, reviews and whether someone nearby does the exact service they want. We help hair salons rank for those specific searches and show the work that convinces a new client to book. That includes salon owners and suite-based stylists.
 
-[Get a free hair salons SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20hair%20salons.)
+[Get a free hair salons SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20hair%20salons.)
 
 hair salon near me Local
 #1 yourwebsite.com **Your Hair Salons business** Top-rated · Open now · Free quote

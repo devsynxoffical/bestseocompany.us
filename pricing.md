@@ -13,7 +13,7 @@ Pricing
 
 Affordable SEO services in three plans, with published prices and no setup fees. Month to month after your first 90 days.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20your%20SEO%20plans%20and%20pricing.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20your%20SEO%20plans%20and%20pricing.)
 
 ## How much does SEO cost?
 

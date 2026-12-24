@@ -14,7 +14,7 @@ SEO service
 
 Most US searches happen on Google. We focus on what Google says it rewards and avoid the shortcuts that put sites at risk.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Google%20SEO%20for%20my%20business.)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20Google%20SEO%20for%20my%20business.)
 
 What we report on
 - Clicks, impressions, and average position in Search Console

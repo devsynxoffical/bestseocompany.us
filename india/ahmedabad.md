@@ -15,7 +15,7 @@ SEO in Ahmedabad, India
 
 Ahmedabad is the commercial centre of Gujarat, which has the second most factories of any Indian state. The district's small business register leans more towards manufacturing than any other big city district we cover.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Ahmedabad.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Ahmedabad.)
 
 ## What does an SEO company in Ahmedabad do for your business?
 

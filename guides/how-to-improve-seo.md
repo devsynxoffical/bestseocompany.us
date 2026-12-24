@@ -90,7 +90,7 @@ Best SEO Company plans and does the work: technical fixes, content, local SEO an
 - [**Local SEO** Rank in Google Maps and the local pack for the towns you serve.](https://www.bestseocompany.us/services/local-seo)
 - [**Technical SEO** Crawling, indexing, speed and schema fixed at the source.](https://www.bestseocompany.us/services/technical-seo)
 
-[Book a free consultation](https://www.bestseocompany.us/contact)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)[See pricing](https://www.bestseocompany.us/pricing)
+[Book a free consultation](https://www.bestseocompany.us/contact)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)[See pricing](https://www.bestseocompany.us/pricing)
 
 [Google Search Console performance report: 4.86K clicks and 32.2K impressions in 28 days, 15.1% CTR, average position 7.5](https://www.bestseocompany.us/results/client-website-28-days-15-percent-ctr)
 
@@ -149,7 +149,7 @@ Tell us about your website and goals. A strategist replies by email within one b
 
 Prefer email? [info@bestseocompany.us](mailto:info@bestseocompany.us)
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 **Found this useful?**
 

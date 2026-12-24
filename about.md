@@ -13,7 +13,7 @@ About us
 
 Best SEO Company helps US businesses get found on Google and in AI search. We focus on the searches that bring paying customers, and we show you exactly what we did and what it earned you.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business.)
 
 ## Who is Best SEO Company?
 

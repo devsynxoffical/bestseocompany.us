@@ -14,7 +14,7 @@ SEO for locksmiths
 
 Locksmith search results are full of fake listings and call centers posing as local shops. That makes it harder for real locksmiths to rank and harder for customers to trust anyone. We help legitimate locksmiths build a profile and website that prove they're real, local and licensed.
 
-[Get a free locksmiths SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20locksmiths.)
+[Get a free locksmiths SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20locksmiths.)
 
 locksmith near me Local
 #1 yourwebsite.com **Your Locksmiths business** Top-rated · Open now · Free quote

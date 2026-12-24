@@ -14,7 +14,7 @@ SEO for mass tort law firms
 
 Mass tort case acquisition is a race. When a drug, device or product starts drawing lawsuits, claimants go to Google to ask whether they qualify. Mass tort SEO gets your firm's pages indexed and trusted early, so those searches lead to your intake team instead of a lead broker.
 
-[Get a free mass tort SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20mass%20tort%20law%20firms.)
+[Get a free mass tort SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20mass%20tort%20law%20firms.)
 
 do i qualify for the hair relaxer lawsuit Research
 #1 yourwebsite.com **Your Mass Tort business** Top-rated · Open now · Free quote

@@ -15,7 +15,7 @@ SEO in Surat, India
 
 Surat is known for textiles and diamond processing, and the numbers show a manufacturing city: 274,477 of the district's registered enterprises are manufacturers, a larger share than in Ahmedabad. Only Ahmadabad has more registered small businesses in Gujarat, and the gap between the two districts is under 15,000.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Surat.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Surat.)
 
 ## What does an SEO company in Surat do for your business?
 

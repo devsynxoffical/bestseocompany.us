@@ -14,7 +14,7 @@ SEO for independent hotels and small hotel groups
 
 Most guests find a hotel through Google or an online travel agency. Every OTA booking costs you a commission. Our SEO for hotels helps independent hotels and small groups rank on their own, show up in Google Hotels and move more guests to book direct.
 
-[Get a free hotels SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20independent%20hotels%20and%20small%20hotel%20groups.)
+[Get a free hotels SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20independent%20hotels%20and%20small%20hotel%20groups.)
 
 hotels near [landmark] Local
 #1 yourwebsite.com **Your Hotels business** Top-rated · Open now · Free quote

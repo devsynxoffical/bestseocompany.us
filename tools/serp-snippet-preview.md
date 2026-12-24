@@ -14,7 +14,7 @@ Free tool · runs instantly
 
 See how a page will look in Google before you publish it. Type your title tag and meta description and the preview updates as you go, with character counts and estimated pixel widths that show when Google will cut the text off.
 
-[Get a free SEO audit](https://www.bestseocompany.us/free-seo-audit)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Get a free SEO audit](https://www.bestseocompany.us/free-seo-audit)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 Page URL Title tag Meta descriptionLicensed Austin plumbers for leaks, clogs and water heaters. Upfront pricing and same-day service. Call now or book online in two minutes.
 Desktop preview www.example.com › services › plumbing

@@ -14,7 +14,7 @@ SEO for law firms and attorneys
 
 People looking for a lawyer usually have an urgent problem and a short list of firms. Our SEO services for lawyers help attorneys earn a spot on that list through strong practice area pages, local rankings and content that answers the questions clients ask first. All of it is written to respect state bar advertising rules.
 
-[Get a free law firms SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20law%20firms%20and%20attorneys.)
+[Get a free law firms SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20law%20firms%20and%20attorneys.)
 
 lawyer near me Local
 #1 yourwebsite.com **Your Law Firms business** Top-rated · Open now · Free quote

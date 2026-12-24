@@ -15,7 +15,7 @@ SEO in Berlin, Germany
 
 Berlin has nearly 190,000 businesses and more than 11,000 new business registrations in a single quarter. A city with that many new firms is also a city where search results change fast.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Berlin.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Berlin.)
 
 ## What does an SEO company in Berlin do for your business?
 

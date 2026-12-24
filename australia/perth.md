@@ -15,7 +15,7 @@ SEO in Perth, Australia
 
 Greater Perth grew by 2.4% in 2024-25, a faster rate than Sydney, Melbourne or Brisbane, and it gained residents from other states as well as from overseas. In the City of Perth council area, more than one in five businesses sells professional, scientific or technical services, and the council area holds 1,257 mining businesses, more than the Sydney, Melbourne and Brisbane city councils combined.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Perth.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Perth.)
 
 ## What does an SEO company in Perth do for your business?
 

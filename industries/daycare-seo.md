@@ -14,7 +14,7 @@ SEO for daycares and child care centers
 
 Parents searching for child care read reviews closely, check licensing and compare programs before they schedule a tour. Daycare SEO helps your center show up for those searches with the details parents care about. That means more tour requests and fewer empty spots.
 
-[Get a free daycare SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20daycares%20and%20child%20care%20centers.)
+[Get a free daycare SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20daycares%20and%20child%20care%20centers.)
 
 daycare near me Local
 #1 yourwebsite.com **Your Daycare business** Top-rated · Open now · Free quote

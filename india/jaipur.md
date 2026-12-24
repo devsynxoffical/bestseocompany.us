@@ -15,7 +15,7 @@ SEO in Jaipur, India
 
 Jaipur is Rajasthan's capital and its largest business centre. The state recorded 1,699,869 foreign tourist visits in 2023, and Jaipur's hotels, restaurants, jewellers and craft sellers compete for those visitors online as well as for buyers across India.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Jaipur.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Jaipur.)
 
 ## What does an SEO company in Jaipur do for your business?
 

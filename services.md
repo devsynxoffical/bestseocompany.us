@@ -13,7 +13,7 @@ url: https://www.bestseocompany.us/services
 
 We're a US SEO agency. Pick one service or combine them into a plan. Every engagement starts with a free audit, so we only recommend what your site actually needs.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20services%20for%20my%20business.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20services%20for%20my%20business.)
 
 [Service **SEO Packages** We publish our prices so you can judge fit before a sales call.](https://www.bestseocompany.us/services/seo-packages)
 [Service **Multi-Location SEO** Each of your locations competes in its own local market.](https://www.bestseocompany.us/services/multi-location-seo)

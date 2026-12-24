@@ -14,7 +14,7 @@ Free tool · report by email
 
 See how much organic search traffic a site may get and where it comes from. Enter a domain, add competitors if you like, and our team emails your report.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 ## Want more search traffic for your own site?
 

@@ -14,7 +14,7 @@ SEO service
 
 Some teams don't need an agency to do everything. They need an experienced advisor to set direction, review work, and train their people. That is what our consulting engagements cover.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20Consulting%20for%20my%20business.)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20Consulting%20for%20my%20business.)
 
 What we report on
 - Roadmap tasks completed on schedule

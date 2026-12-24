@@ -14,7 +14,7 @@ SEO in Oman
 
 Oman has about five and a half million residents, and the World Bank puts internet use at around 95 percent. Its cities are spread out along the coast, so a business in Muscat and one in Salalah face very different local competition.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Oman.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Oman.)
 
 ## What does an SEO company in Oman do for your business?
 

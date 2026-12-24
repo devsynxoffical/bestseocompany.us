@@ -14,7 +14,7 @@ SEO service
 
 Small businesses can't do everything at once. Our SEO services for small business focus your budget on the few things that bring in customers first, then build from there.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20Small%20Business%20SEO%20for%20my%20business.)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20Small%20Business%20SEO%20for%20my%20business.)
 
 What we report on
 - Phone calls and form leads from search

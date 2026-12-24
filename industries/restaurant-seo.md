@@ -14,7 +14,7 @@ SEO for restaurants
 
 Diners decide fast, usually from a phone and usually from the Google Maps results. Our SEO for restaurants helps you show up there with accurate menus, hours, photos and reviews that make the choice easy. Then we make sure your own website backs it up and captures direct orders and reservations.
 
-[Get a free restaurants SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20restaurants.)
+[Get a free restaurants SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20restaurants.)
 
 restaurants near me Local
 #1 yourwebsite.com **Your Restaurants business** Top-rated · Open now · Free quote

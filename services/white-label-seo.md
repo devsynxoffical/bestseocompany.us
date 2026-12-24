@@ -14,7 +14,7 @@ SEO service
 
 Our white label SEO lets agencies, web designers and consultants sell SEO under their own brand while our team does the work. You own the client relationship, set your own prices and send reports with your logo. We stay behind the scenes and handle audits, content, local SEO, links and technical fixes.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20White%20Label%20SEO%20for%20my%20business.)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20White%20Label%20SEO%20for%20my%20business.)
 
 What we report on
 - Keyword rankings and map pack positions for each client

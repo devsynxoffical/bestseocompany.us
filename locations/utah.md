@@ -14,7 +14,7 @@ SEO in Utah
 
 Utah grew by 267,303 residents, or 8.2 percent, between 2020 and 2025. New households need builders, plumbers, dentists and schools, and they find them on Google. Of Utah's 95,494 employer business locations in 2023, 86 percent had fewer than 20 employees, so most of your search competition is another small business.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Utah.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Utah.)
 
 ## What does an SEO company in Utah do for your business?
 

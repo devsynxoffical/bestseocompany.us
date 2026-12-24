@@ -14,7 +14,7 @@ SEO in New Jersey
 
 New Jersey had 237,968 employer business locations in 2023, and 86 percent of them had fewer than 20 employees. Most of the businesses you compete with online are small, local and close by, so the winner is usually the one with the better profile, the better pages and the steadier stream of reviews.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20New%20Jersey.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20New%20Jersey.)
 
 ## What does an SEO company in New Jersey do for your business?
 

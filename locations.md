@@ -13,7 +13,7 @@ Locations
 
 Local SEO for businesses that want more calls and visits from the people searching nearby. Pick your state to see how we work there, or start with a free audit.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20local%20SEO%20for%20my%20business.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20local%20SEO%20for%20my%20business.)
 
 ## What do SEO services near me include?
 

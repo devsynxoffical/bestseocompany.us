@@ -14,7 +14,7 @@ SEO for dentists and dental practices
 
 Patients choose a dentist by location, insurance and reviews, usually in a single search. Our SEO for dentists, including local SEO for dentists, helps practices rank in the map pack and on the pages patients read before booking. The focus is new patient appointments, especially for high-value treatment.
 
-[Get a free dental SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20dentists%20and%20dental%20practices.)
+[Get a free dental SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20dentists%20and%20dental%20practices.)
 
 dentist near me accepting new patients Local
 #1 yourwebsite.com **Your Dental business** Top-rated · Open now · Free quote

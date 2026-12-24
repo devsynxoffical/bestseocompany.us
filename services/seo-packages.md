@@ -14,7 +14,7 @@ SEO service
 
 We publish our prices so you can judge fit before a sales call. Every plan starts with a free 40-point audit, runs on a 90-day start term, and then goes month-to-month. You get a plain-English report every month.
 
-[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20Packages%20for%20my%20business.)
+[Get a free audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20Packages%20for%20my%20business.)
 
 What we report on
 - Organic sessions and conversions from Google Analytics 4

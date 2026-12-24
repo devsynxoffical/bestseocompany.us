@@ -14,7 +14,7 @@ Free tool · report by email
 
 Find out who links to your website. Enter your domain and email, and our team emails your report with referring domains, anchor text, top linked pages, and a review of risky patterns.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 ## What does the free backlink checker show?
 

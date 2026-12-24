@@ -14,7 +14,7 @@ SEO for med spas
 
 Med spa clients research treatments carefully before they book. They want to know what a procedure involves, who performs it and what it costs. Our med spa SEO helps you rank for those treatment searches and build pages that answer the questions that lead to a consultation.
 
-[Get a free med spas SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20med%20spas.)
+[Get a free med spas SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20med%20spas.)
 
 botox near me Local
 #1 yourwebsite.com **Your Med Spas business** Top-rated · Open now · Free quote

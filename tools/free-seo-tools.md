@@ -13,7 +13,7 @@ Free SEO tools
 
 Six free tools to check how your site is doing in search. The SEO Audit Tool, SEO ROI Calculator and SERP Snippet Preview Tool run right in your browser. The Backlink Checker, Website Traffic Checker and free SEO ranking tool are reports our team runs and emails to you.
 
-[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 [● Live tool **Free SEO Audit Tool** Enter a URL and get an instant check of that page's technical and on-page SEO basics.](https://www.bestseocompany.us/tools/seo-audit-tool)[✉ Free report **Free Backlink Checker** Find out who links to your website.](https://www.bestseocompany.us/tools/backlink-checker)[✉ Free report **Website Traffic Checker** See how much organic search traffic a site may get and where it comes from.](https://www.bestseocompany.us/tools/website-traffic-checker)[✉ Free report **Free SEO Rank Checker** Find out where your site ranks on Google for the keywords that matter to you.](https://www.bestseocompany.us/tools/seo-rank-checker)[● Live tool **SEO ROI Calculator** Work out whether SEO pays for itself with your own numbers.](https://www.bestseocompany.us/tools/seo-roi-calculator)[● Live tool **SERP Snippet Preview Tool** See how a page will look in Google before you publish it.](https://www.bestseocompany.us/tools/serp-snippet-preview)
 

@@ -14,7 +14,7 @@ Free tool · runs instantly
 
 Work out whether SEO pays for itself with your own numbers. Enter your monthly organic visits, conversion rate, close rate, customer value, margin and SEO cost. The calculator shows leads, customers, revenue, ROI and how many customers you need to break even.
 
-[Get a free SEO audit](https://www.bestseocompany.us/free-seo-audit)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
+[Get a free SEO audit](https://www.bestseocompany.us/free-seo-audit)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20help%20for%20my%20website.)
 
 Monthly organic visits from SEO Visit to lead conversion rate (%) Lead to customer close rate (%) Average revenue per customer ($) Gross margin (%) Monthly SEO cost ($)
 Your monthly SEO ROI 150%

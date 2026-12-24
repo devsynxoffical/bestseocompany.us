@@ -14,7 +14,7 @@ SEO for gyms and fitness studios
 
 Most people pick a gym within a few miles of home or work, and they start that search on Google Maps. We help independent gyms and boutique studios show up for those searches and turn the visit into a booked trial. Our work covers your Google Business Profile, class and program pages, reviews and the technical basics.
 
-[Get a free gyms & fitness studios SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20gyms%20and%20fitness%20studios.)
+[Get a free gyms & fitness studios SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20gyms%20and%20fitness%20studios.)
 
 gym near me Local
 #1 yourwebsite.com **Your Gyms & Fitness Studios business** Top-rated · Open now · Free quote

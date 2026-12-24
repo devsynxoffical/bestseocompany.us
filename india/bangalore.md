@@ -15,7 +15,7 @@ SEO in Bengaluru, India
 
 Bengaluru is India's best known startup city, and the official numbers show why: startup recognitions in Karnataka rose by almost 80% between 2020 and 2024, and the number of active companies in the state rose 40% from 2018-19 to 2022-23.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Bengaluru.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Bengaluru.)
 
 ## What does an SEO company in Bengaluru do for your business?
 

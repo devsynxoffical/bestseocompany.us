@@ -14,7 +14,7 @@ SEO for therapists and counseling practices
 
 Most people looking for a therapist start with a search: a specialty, an insurance plan or simply "therapist near me." We help private practices and group practices show up for those searches on their own website and Google Business Profile, so new clients find you directly instead of only through paid directories.
 
-[Get a free therapists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20therapists%20and%20counseling%20practices.)
+[Get a free therapists SEO audit](#audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20therapists%20and%20counseling%20practices.)
 
 therapist near me Local
 #1 yourwebsite.com **Your Therapists business** Top-rated · Open now · Free quote

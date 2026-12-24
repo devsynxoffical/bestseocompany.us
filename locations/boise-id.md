@@ -14,7 +14,7 @@ SEO in Boise
 
 Ada County added more than 50,000 residents between 2020 and 2025, and most of that growth landed outside Boise: Meridian alone added over 25,000 people while Boise added about 2,700. If your business serves the whole Treasure Valley, your search visibility has to cover the whole valley too.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Boise.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Boise.)
 
 ## What does an SEO company in Boise do for your business?
 

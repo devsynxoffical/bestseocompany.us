@@ -14,7 +14,7 @@ SEO in Scottsdale
 
 Maricopa County added more than 264,000 residents between 2020 and 2025, and it had 109,863 employer business locations in 2023. Scottsdale itself is a city of about 243,000 people, but customers here also search across Paradise Valley, Fountain Hills, Tempe and Mesa, so your visibility has to reach past the city line.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Scottsdale.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Scottsdale.)
 
 ## What does an SEO company in Scottsdale do for your business?
 

@@ -15,7 +15,7 @@ SEO in Canberra, Australia
 
 Canberra had 36,927 businesses in June 2025, counted by the ABS as one area for the whole territory. Professional services lead, as you would expect in the national capital, but construction is close behind with 6,787 businesses, so both consultants and trades face crowded search results.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Canberra.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Canberra.)
 
 ## What does an SEO company in Canberra do for your business?
 

@@ -15,7 +15,7 @@ SEO in Birmingham, United Kingdom
 
 Birmingham is the biggest local authority in the UK by population and home to almost forty thousand registered businesses. Demand is large, yet most rivals are small local firms that rarely invest in SEO properly, which leaves room for a business that does.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Birmingham.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Birmingham.)
 
 ## What does an SEO company in Birmingham do for your business?
 

@@ -15,7 +15,7 @@ SEO in Glasgow, United Kingdom
 
 Glasgow packs more than 3,700 people into every square kilometre of the council area, so most customers live within a short trip of several competitors. Retail and hospitality are unusually large here: together they account for more than one in five Glasgow enterprises.
 
-[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/918287782334?text=Hi%20Best%20SEO%20Company%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Glasgow.)
+[Get a free audit](https://www.bestseocompany.us/free-seo-audit)[See pricing](https://www.bestseocompany.us/pricing)[Chat on WhatsApp](https://wa.me/13312843670?text=Hello%20Best%20SEO%20Company%20(bestseocompany.us)%2C%20I'd%20like%20to%20talk%20about%20SEO%20for%20my%20business%20in%20Glasgow.)
 
 ## What does an SEO company in Glasgow do for your business?
 
