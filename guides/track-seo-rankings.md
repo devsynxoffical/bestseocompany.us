@@ -1,6 +1,6 @@
 ---
-title: "How to Track SEO Rankings: SEO Tracker Tools and Reports"
-description: "How to track SEO rankings: Search Console, an SEO tracker for fixed keywords, local grids and AI answers, plus a monthly report tied to leads."
+title: "How to Track SEO Rankings and Build an SEO Ranking Report"
+description: "How to track SEO rankings with Search Console and a rank tracker, and what an SEO ranking report should include, with a simple template to copy."
 url: https://www.bestseocompany.us/guides/track-seo-rankings
 ---
 
@@ -8,7 +8,7 @@ url: https://www.bestseocompany.us/guides/track-seo-rankings
 - [Guides](https://www.bestseocompany.us/guides)
 - How to track SEO rankings
 
-Measurement 8 min read Updated Dec 11, 2026
+Measurement 8 min read Updated Dec 24, 2026
 
 # How to track SEO rankings
 
@@ -28,6 +28,7 @@ On this page
 - [Track visibility in AI answers](#track-visibility-in-ai-answers)
 - [Compare the main tracking methods](#compare-the-main-tracking-methods)
 - [What to report and how often](#what-to-report-and-how-often)
+- [What an SEO ranking report should include](#what-an-seo-ranking-report-should-include)
 - [Rank tracking compared with traffic tracking](#rank-tracking-compared-with-traffic-tracking)
 - [What our clients see in their reports](#what-our-clients-see-in-their-reports)
 - [What it costs to have us do it](#what-it-costs-to-have-us-do-it)
@@ -150,6 +151,25 @@ Keep the report simple and consistent. Use the same keyword groups, locations an
 - AI answer mentions and citations for a fixed prompt set
 - Pages gaining and losing traffic, with notes on cause
 
+## What an SEO ranking report should include
+
+An SEO ranking report shows where your pages appear on Google for the searches that matter, how that changed since the last report and what it brought in. A good report fits on one or two pages and answers three questions: where do we rank, what moved and why, and what happens next.
+
+Use this template for a monthly SEO rank report. Pull rankings and clicks from Google Search Console, exact positions for chosen keywords from a rank tracker, and leads from GA4 or call tracking.
+
+- Check where you rank today with our [free SEO ranking checker](https://www.bestseocompany.us/tools/seo-rank-checker).
+- Compare rank tracking software in our guide to the [best SEO tools](https://www.bestseocompany.us/guides/best-seo-tools).
+
+| Report section | What it shows | Where the data comes from |
+| --- | --- | --- |
+| Summary | Three lines: what improved, what dropped, what is next | Your notes |
+| Keyword rankings | Position for 20 to 50 chosen keywords, this month and last month | Rank tracker |
+| Search Console trend | Clicks, impressions, click-through rate and average position by page | Google Search Console |
+| Pages close to page 1 | Pages at positions 11 to 20 to improve next | Google Search Console |
+| Local rankings | Map pack positions across your service area | Grid rank tracker and Google Business Profile |
+| Leads | Calls, forms and sales from organic search | GA4 and call tracking |
+| Work done and next steps | Pages changed, links earned and next month's plan | Your task list |
+
 ## Rank tracking compared with traffic tracking
 
 Rankings tell you where you appear. Traffic and leads tell you whether it pays. A page can rise from position 40 to 15 and still get almost no clicks, because most clicks go to the top results. Use rankings as an early signal and clicks and leads as the result.
@@ -194,6 +214,10 @@ FAQ
 ## Follow-up questions.
 
 A rank tracker records one check from one location and device at one moment. Search Console averages your top position across every real impression, from many locations and devices. Both are valid. Use the tracker for controlled trends on chosen keywords and Search Console for how your site performs with real searchers.
+
+An SEO ranking report shows where your pages rank on Google for chosen searches, how those positions changed since the last report and what they brought in. A useful one puts rankings next to clicks from Search Console and calls or form leads, and ends with the work planned for next month.
+
+Open Google Search Console, go to the Performance report and look at the average position for each query and page. For a quick check of a few keywords without an account, use a free ranking checker. Searching Google yourself is less reliable, because results are personalized to your location and history.
 
 Let a tool check daily or weekly so you catch sudden drops, but review and report monthly. Day-to-day movement is mostly noise from testing and personalization. Judge the effect of a strategy change over a quarter or longer, and always next to clicks and leads.
 
