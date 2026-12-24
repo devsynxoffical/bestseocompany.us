@@ -1082,3 +1082,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - URL Inspection last crawl: /guides/best-seo-tools 24 Nov, /tools/seo-rank-checker 14 Dec, /industries/home-services-seo 17 Dec, /guides/best-seo-strategy 18 Dec, /guides/what-is-seo 19 Dec, / 20 Dec. None of the 23 and 24 Dec changes are in Google yet.
 - Homepage: new internal link to /guides/best-seo-tools ("best SEO tools") and /tools/free-seo-tools, so the most crawled page points Google at the page with the most page 1 impressions.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 0 dashes.
+- Owner requested indexing in Search Console (24 Dec, after 11:00 UTC) for /guides/best-seo-tools, /, /guides/what-is-seo, /tools/seo-rank-checker, /industries/home-services-seo and /guides/best-seo-strategy. Next run checks their last crawl with URL Inspection.
