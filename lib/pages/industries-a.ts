@@ -859,9 +859,9 @@ export const industriesA: IndustryPage[] = [
     slug: "home-services-seo",
     name: "Home Services",
     audience: "home service businesses",
-    title: "Home Services SEO for Contractors | Best SEO Company",
+    title: "Home Services SEO Company: SEO for Home Service Businesses",
     metaDescription:
-      "SEO for home service businesses. Plumbers, roofers, HVAC, pest control and more can win local searches, cut lead-site fees and book more jobs online.",
+      "Home services SEO company for plumbers, HVAC, roofers, cleaners and other trades. How SEO for home services works, step by step, with published pricing.",
     primaryKeyword: "home services seo",
     secondaryKeywords: [
       "seo for home service businesses",
@@ -875,6 +875,44 @@ export const industriesA: IndustryPage[] = [
       "Plumbers, roofers, HVAC techs, painters, pest control companies and other home service pros all win jobs the same way. Homeowners search, check the map pack, read reviews and call. Home services SEO puts your business at the top of that process in the towns you serve.",
     color: "pink",
     schemaType: "HomeAndConstructionBusiness",
+    updated: "2026-12-24",
+    answer:
+      "Home services SEO is the work that gets plumbers, HVAC techs, roofers, cleaners and other trades found on Google and in the map pack when homeowners search for a service near them. It covers your Google Business Profile, a page for each service and town you cover, reviews, local links and tracking of calls and booked jobs.",
+    extraSections: [
+      {
+        heading: "Who this is for.",
+        body: "Home service companies that send crews or technicians to customers: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, painting and similar trades. It suits owners who pay lead sites for jobs and want more calls coming straight from Google, and companies adding a new service or town.",
+      },
+      {
+        heading: "SEO guide for home services companies: how it works.",
+        body: "This is the order we work in for home service businesses. You can follow the same steps yourself.",
+        steps: [
+          "Audit your Google Business Profile, website and directory listings for wrong details and gaps.",
+          "Set the right primary category and a service area that matches the towns where you take jobs.",
+          "Build one page per service and per main town, with real job photos and local detail.",
+          "Ask for a review after every job and reply to each one.",
+          "Earn local links from suppliers, trade groups and community sponsorships.",
+          "Track calls, forms and booked jobs by page, and report them every month.",
+        ],
+      },
+      {
+        heading: "SEO compared with lead sites.",
+        body: "Lead sites send jobs quickly, but the same lead often goes to several companies and you pay for each one. SEO leads come only to you and cost nothing per lead once pages rank. Many home service companies keep some paid leads while SEO builds, then cut back. Read [SEO vs PPC](/guides/seo-vs-ppc) for the same trade-off with paid ads.",
+        table: {
+          head: ["", "SEO", "Lead sites"],
+          rows: [
+            ["Who gets the lead", "Only you", "Often several companies"],
+            ["Cost", "Monthly work, no fee per lead", "Pay per lead"],
+            ["Speed", "Weeks for profile fixes, months for pages", "Immediate"],
+            ["Builds your brand", "Yes", "Mostly the lead site's"],
+          ],
+        },
+      },
+      {
+        heading: "Pricing and proof.",
+        body: "Our prices are published. Starter is $1,500 a month for single-location companies and Growth is $3,500 a month for companies competing in several cities. Every plan starts with a 90-day term, then runs month to month. See [pricing](/pricing). A home services company, a client project delivered by our partner agency, earned 5.85K clicks from 822K impressions over 3 months, August to October 2022, according to Google Search Console. Read the [home services case study](/results/home-services-company).",
+      },
+    ],
     challenges: [
       {
         title: "Lead aggregators take a cut",
@@ -944,6 +982,10 @@ export const industriesA: IndustryPage[] = [
       {
         q: "How long does home services SEO take?",
         a: "Map pack and long-tail improvements often show within a few months. More competitive terms in larger cities take longer. We report calls and booked jobs monthly.",
+      },
+      {
+        q: "What does a home services SEO company do?",
+        a: "It sets up and maintains your Google Business Profile, builds service and town pages, grows reviews, earns local links, fixes technical problems on your site and reports calls and booked jobs each month.",
       },
     ],
     related: ["plumber-seo", "hvac-seo", "roofing-seo", "electrician-seo", "moving-company-seo"],

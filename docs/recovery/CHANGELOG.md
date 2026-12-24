@@ -1052,3 +1052,8 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - New seo-ops/tools/live-check.cjs for live checks.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check after auto deploy: all 5 pages OK. IndexNow: /guides/best-seo-strategy submitted. Auto Deployment confirmed working (live within 90 seconds of publish).
+
+## 24 Dec 2026: morning SEO run
+- Deploy check: /guides/best-seo-strategy live.
+- /industries/home-services-seo (last content change 30 Nov): title "Home Services SEO Company: SEO for Home Service Businesses", description, answer, sections "Who this is for", "SEO guide for home services companies: how it works", "SEO compared with lead sites", "Pricing and proof", FAQ "What does a home services SEO company do?". Search Console 24 Nov to 23 Dec: "home services seo" 1,182 impressions at 91.6, "seo for home services" 554, "seo guide for home services companies" 291, "home service seo" 187, "home services seo services" 160, "home services seo company" 112.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
