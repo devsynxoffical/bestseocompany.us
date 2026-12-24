@@ -1062,3 +1062,9 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 ## 24 Dec 2026: 7-day rule removed
 - Owner instruction: "dont follow 7 days rule". Removed from the twice-daily SEO run and from seo-ops/plan.md. Pages may be edited again at any time; each run still reads seo-ops/log.md so it builds on the last change.
 - /guides/best-seo-tools (owner's table and FAQ request) and the homepage title and answer are now queued for the next run.
+
+## 24 Dec 2026: best SEO tools and homepage (owner request, 7-day rule removed)
+- /guides/best-seo-tools: title "Best SEO Tools in 2026: 12 Free and Paid SEO Analysis Tools", new description, top table columns Tool, Best for, Price, Free plan; new section "Best SEO analysis tools"; FAQ "Which SEO tools have a free plan?" with schema. No dollar prices (not verified).
+- Homepage: new description; new section "How to compare the best SEO companies" with a 5-point checklist and links to /blog/how-to-choose-an-seo-company and /guides/best-seo-agency-usa. Title unchanged.
+- URL Inspection: /guides/best-seo-tools last crawled 24 Nov, homepage 20 Dec 07:53 UTC.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

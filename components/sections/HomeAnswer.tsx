@@ -16,6 +16,14 @@ const ROWS: Array<[string, string, string, string]> = [
   ["AI search (AEO and GEO)", "Answer-first pages, schema and entity work included", "Not always included", "Possible, but time-consuming"],
 ];
 
+const CHECKS = [
+  "Prices: are they published, or only given after a sales call?",
+  "Proof: can they show Google Search Console results for real clients, with dates?",
+  "Contract: how long is the minimum term, and what happens after it?",
+  "Reporting: will you see calls, forms and leads, or only rankings?",
+  "Reviews: what do real clients say on Google and independent review sites?",
+];
+
 export function HomeAnswer() {
   return (
     <>
@@ -44,6 +52,16 @@ export function HomeAnswer() {
               <tbody>{ROWS.map((r) => <tr key={r[0]}><th scope="row">{r[0]}</th><td><b>{r[1]}</b></td><td>{r[2]}</td><td>{r[3]}</td></tr>)}</tbody>
             </table>
           </Reveal>
+          <div className="sec-head" style={{ marginTop: 48 }}>
+            <SplitText parts={["How to compare the best SEO companies."]} />
+            <Reveal as="p">Lists of the best SEO companies rarely show how they were ranked. Check these five things before you sign with any agency, including us.</Reveal>
+          </div>
+          <Reveal className="ix-sec">
+            <ol className="ix-steps">
+              {CHECKS.map((c) => <li key={c.slice(0, 30)}>{c}</li>)}
+            </ol>
+          </Reveal>
+          <p className="loc-more">For a longer checklist, read <Link href="/blog/how-to-choose-an-seo-company">how to choose an SEO company</Link> or our guide to the <Link href="/guides/best-seo-agency-usa">best SEO agency in the USA</Link>.</p>
           <p className="loc-more"><Link href="/free-seo-audit">Start with a free 40-point audit</Link> to see what your site needs first.</p>
           <p className="loc-more">Not sure which service fits? Most owners start with <Link href="/services/small-business-seo">small business SEO</Link>, add <Link href="/services/google-business-profile-seo">Google Business Profile optimization</Link> for more map calls, or book a one-off <Link href="/services/seo-consultant">SEO consultant</Link> review before they commit to a plan.</p>
         </div>

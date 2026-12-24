@@ -47,7 +47,7 @@ The owner's Search Console report shows 39 "Crawled, currently not indexed" and 
 - Internal links from indexed pages to the not-indexed pages above (no URL, noindex or redirect changes).
 - IndexNow for pages after they change and go live.
 
-## Next up (7-day rule removed by the owner on 24 Dec)
+## Done 24 Dec (7-day rule removed by the owner)
 - /guides/best-seo-tools: last changed 20 Dec (title, description, new section). Owner asked for a new title and description, a comparison table at the top (tool, best for, price, free plan) and FAQ schema. Can be done in the next run. Note: the 174,710 impressions at position 10.7 are almost all from late November; in 19 to 21 Dec the page had 5 impressions at position 62.8.
 - Homepage /: title changed 20 Dec and FAQs added 21 Dec. Title and direct-answer work can be done in the next run if the data supports it.
 

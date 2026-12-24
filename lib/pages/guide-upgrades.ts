@@ -93,9 +93,9 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "best-seo-tools": {
-    title: "Best SEO Tools in 2026: 12 Free and Paid Tools Compared",
+    title: "Best SEO Tools in 2026: 12 Free and Paid SEO Analysis Tools",
     question: "What is the best SEO tool in 2026?",
-    metaDescription: "The best SEO tools for each job: 12 free and paid tools compared, including the best rank tracking tools, from Search Console to Semrush and Ahrefs.",
+    metaDescription: "The best SEO tools and SEO analysis tools for each job: 12 compared by price and free plan, from Search Console to Semrush, Ahrefs and Screaming Frog.",
     answer:
       "There is no single best SEO tool for every job. Google Search Console is the best free SEO tool because it shows real Google data for your own site. Add Google Analytics 4 for conversions, Screaming Frog for technical audits, and one paid suite such as Semrush or Ahrefs for keyword and backlink research.",
     keyTakeaways: [
@@ -105,7 +105,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       "Pick one tool per job and keep only the ones your team opens every week.",
     ],
     readMinutes: 12,
-    updated: "2026-12-20",
+    updated: "2026-12-24",
     hero: {
       picksHeading: "Our picks at a glance",
       picks: [
@@ -144,20 +144,20 @@ export const guideUpgrades: Record<string, Upgrade> = {
           "Each tool below is the best pick for one job, not for every job. Costs change often, so check each vendor's own pricing page before you buy.",
         ],
         table: {
-          head: ["Tool", "Best for", "Cost"],
+          head: ["Tool", "Best for", "Price", "Free plan"],
           rows: [
-            ["1. Google Search Console", "Your real Google rankings, clicks and indexing", "Free"],
-            ["2. Google Analytics 4", "Leads and sales from organic search", "Free"],
-            ["3. Bing Webmaster Tools", "Bing visibility and site scans", "Free"],
-            ["4. PageSpeed Insights", "Page speed and Core Web Vitals", "Free"],
-            ["5. Google Business Profile", "Local SEO and Maps", "Free"],
-            ["6. Screaming Frog SEO Spider", "Technical crawls and audits", "Free up to 500 URLs, paid licence above"],
-            ["7. Rich Results Test", "Checking schema markup", "Free"],
-            ["8. Semrush", "All-in-one research, audits and rank tracking", "Paid, limited free account"],
-            ["9. Ahrefs", "Backlink and content research", "Paid, free Webmaster Tools for your own site"],
-            ["10. Moz Pro", "Beginner friendly research and Domain Authority", "Paid, some free tools"],
-            ["11. Google Keyword Planner", "Keyword ideas from Google Ads data", "Free with a Google Ads account"],
-            ["12. Our free SEO audit tool", "A quick on-page check of any URL", "Free, no account"],
+            ["1. Google Search Console", "Your real Google rankings, clicks and indexing", "Free", "Yes, full tool"],
+            ["2. Google Analytics 4", "Leads and sales from organic search", "Free", "Yes, full tool"],
+            ["3. Bing Webmaster Tools", "Bing visibility and site scans", "Free", "Yes, full tool"],
+            ["4. PageSpeed Insights", "Page speed and Core Web Vitals", "Free", "Yes, full tool"],
+            ["5. Google Business Profile", "Local SEO and Maps", "Free", "Yes, full tool"],
+            ["6. Screaming Frog SEO Spider", "Technical crawls and audits", "Paid licence for larger sites", "Yes, up to 500 URLs"],
+            ["7. Rich Results Test", "Checking schema markup", "Free", "Yes, full tool"],
+            ["8. Semrush", "All-in-one research, audits and rank tracking", "Paid plans", "Limited free account"],
+            ["9. Ahrefs", "Backlink and content research", "Paid plans", "Free Webmaster Tools for your own site"],
+            ["10. Moz Pro", "Beginner friendly research and Domain Authority", "Paid plans", "Some free tools, such as MozBar"],
+            ["11. Google Keyword Planner", "Keyword ideas from Google Ads data", "Free", "Yes, with a Google Ads account"],
+            ["12. Our free SEO audit tool", "A quick on-page check of any URL", "Free", "Yes, no account needed"],
           ],
         },
       },
@@ -343,6 +343,26 @@ export const guideUpgrades: Record<string, Upgrade> = {
         ],
       },
       {
+        heading: "Best SEO analysis tools",
+        paragraphs: [
+          "An SEO analysis tool checks a site or page and tells you what to fix. Which one is best depends on what you want analyzed: your real Google data, the whole site, one page or your competitors.",
+        ],
+        table: {
+          head: ["What you want analyzed", "Best analysis tool", "Free plan"],
+          rows: [
+            ["How Google sees your site", "Google Search Console", "Yes, full tool"],
+            ["Every page on the site", "Screaming Frog SEO Spider", "Yes, up to 500 URLs"],
+            ["One page, in seconds", "Our free SEO audit tool", "Yes, no account needed"],
+            ["Competitors and keywords", "Semrush or Ahrefs", "Limited free account or free Webmaster Tools"],
+            ["Page speed", "PageSpeed Insights", "Yes, full tool"],
+          ],
+        },
+        bullets: [
+          "Run a free page check with our [SEO audit tool](/tools/seo-audit-tool).",
+          "Check a whole site's issues with our [free SEO tools](/tools/free-seo-tools).",
+        ],
+      },
+      {
         heading: "How to choose an SEO tool in 4 steps",
         paragraphs: ["Pick the job first, then the tool."],
         bullets: [
@@ -376,6 +396,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       { q: "What is the best free SEO analysis tool?", a: "Google Search Console, because it uses Google's own data about your site: impressions, clicks, positions, indexing and errors. For a quick check of one page's titles, headings, schema and technical basics, use a page auditor such as our free SEO audit tool, which runs in your browser in seconds." },
       { q: "Are keyword volumes in SEO tools accurate?", a: "They are estimates built from each tool's own data, so they often differ between tools for the same keyword. Use them to compare keywords against each other rather than as exact numbers. Search Console shows real impressions for searches your site already appears for, which is the most reliable data you have." },
       { q: "Do I need a crawler like Screaming Frog?", a: "For sites with more than a few dozen pages, yes. A crawler finds broken links, redirect chains, duplicate titles and pages blocked from indexing across the whole site at once. The free version handles up to 500 URLs, which covers most small business websites." },
+      { q: "Which SEO tools have a free plan?", a: "Google Search Console, Google Analytics 4, Bing Webmaster Tools, PageSpeed Insights, Google Business Profile and the Rich Results Test are free in full. Screaming Frog is free up to 500 URLs, Semrush has a limited free account, Ahrefs offers free Webmaster Tools for your own site and Moz has some free tools." },
       { q: "How much do paid SEO tools cost?", a: "Prices change often, so check each vendor's pricing page. As a rule, all-in-one suites cost more than single-purpose tools, and prices rise with the number of users, projects and keywords tracked. Many businesses spend less by combining free Google tools with one paid suite." },
     ],
     related: ["/tools/seo-audit-tool", "/tools/free-seo-tools", "/guides/seo-tools-for-aeo", "/guides/track-seo-rankings"],
