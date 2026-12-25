@@ -135,13 +135,13 @@ SEO package prices only mean something next to what they include. Ask these ques
 
 ## SEO packages by business type.
 
-Which SEO package fits depends on how many places you sell to and how big your site is. Ecommerce SEO packages and enterprise SEO packages are custom Scale plans, because a store with thousands of products needs different work from a single-location service business.
+Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business.
 
 | Business type | Package | Price | What it adds |
 | --- | --- | --- | --- |
 | Local business, one location | Starter | $1,500 a month | Google Business Profile management, technical fixes, 2 optimized pages a month |
 | Company in several cities or a busy niche | Growth | $3,500 a month | 6 content pieces a month, digital PR and link building, bi-weekly calls |
-| Ecommerce store | Scale | Custom | Product and category page work, unlimited technical work. See [ecommerce SEO services](https://www.bestseocompany.us/services/ecommerce-seo) |
+| Ecommerce store | Growth or Scale | $3,500 a month or custom | Product and category page work, unlimited technical work. See [ecommerce SEO services](https://www.bestseocompany.us/services/ecommerce-seo) |
 | Enterprise or multi-location brand | Scale | Custom | Dedicated SEO team, AI search visibility tracking. See [enterprise SEO](https://www.bestseocompany.us/services/enterprise-seo) |
 
 ## How to buy SEO services.
