@@ -1,6 +1,6 @@
 ---
-title: "Free SEO Audit Tool: Check Any Page Instantly"
-description: "Free SEO audit tool that checks a page in seconds: status codes, HTTPS, titles, meta tags, headings, canonical, schema, alt text, robots.txt, and sitemap."
+title: "Free SEO Audit Tool and On-Page SEO Checker"
+description: "Free SEO audit tool and on-page SEO checker. Check any page in seconds: titles, meta tags, headings, canonical, schema, alt text and more. No sign-up."
 url: https://www.bestseocompany.us/tools/seo-audit-tool
 ---
 
@@ -81,6 +81,8 @@ No. It checks one URL per run, plus robots.txt and sitemap.xml at the site level
 Many SEO issues live in the code. A missing canonical, a noindex tag, or empty alt text won't show up visually but still affects search.
 
 No. These checks cover basics that help Google read your page. Rankings also depend on content quality, links, competition, and many other factors.
+
+Paste the page URL into the tool above and run it. It checks the title, meta description, headings, canonical tag, indexing signals, schema, image alt text and links on that page, and shows what passes and what to fix first. It is free and needs no sign-up.
 
 No. The tool checks one page instantly. The free 40-point audit is a full review of your site, Google Business Profile, links and competitors by a strategist, sent within 48 hours.
 

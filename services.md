@@ -1,6 +1,6 @@
 ---
-title: "Professional SEO Services in the US | Best SEO Company"
-description: "SEO services in the US for local businesses and national brands: local, technical, ecommerce, links and AI search. Free audit, plans from $1,500/mo."
+title: "SEO Services in the USA: Custom SEO Plans | Best SEO Company"
+description: "Professional SEO services in the USA, custom to your site: local, technical, ecommerce, link building and AI search. Free audit, plans from $1,500 a month."
 url: https://www.bestseocompany.us/services
 ---
 
@@ -117,6 +117,8 @@ Yes. We work remotely with businesses in every US state, and we have location pa
 No. Most clients start with two or three, usually technical fixes, local SEO and content, and add link building or AI search work once the basics are in place. The free audit tells you where to start.
 
 Technical fixes and Google Business Profile changes can show movement within weeks. New pages usually take three to six months to build steady rankings, and competitive national keywords take longer.
+
+Yes. Every plan starts from an audit of your site and the competitors who outrank you, not a fixed list of tasks sold to everyone. You get a written 90-day plan that maps keywords to pages, and the monthly work follows that plan.
 
 ## Not sure which service you need?
 

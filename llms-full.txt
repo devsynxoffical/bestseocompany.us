@@ -3477,6 +3477,7 @@ If you plan to run the checks yourself, a site crawler does the whole-site part.
 **Does it audit my whole website?** No. It checks one URL per run, plus robots.txt and sitemap.xml at the site level. Run it on each key page to cover your main templates.
 **Why does my page fail even though it looks fine?** Many SEO issues live in the code. A missing canonical, a noindex tag, or empty alt text won't show up visually but still affects search.
 **Does a perfect score mean I'll rank?** No. These checks cover basics that help Google read your page. Rankings also depend on content quality, links, competition, and many other factors.
+**How do I check a page's on-page SEO for free?** Paste the page URL into the tool above and run it. It checks the title, meta description, headings, canonical tag, indexing signals, schema, image alt text and links on that page, and shows what passes and what to fix first. It is free and needs no sign-up.
 **Is the SEO audit tool the same as the free 40-point audit?** No. The tool checks one page instantly. The free 40-point audit is a full review of your site, Google Business Profile, links and competitors by a strategist, sent within 48 hours.
 
 ---
@@ -4478,6 +4479,21 @@ URL: https://www.bestseocompany.us/industries/med-spa-seo
 
 Med spa clients research treatments carefully before they book. They want to know what a procedure involves, who performs it and what it costs. Our med spa SEO helps you rank for those treatment searches and build pages that answer the questions that lead to a consultation.
 
+### What our med spa SEO services include
+Medical spa SEO works treatment by treatment. This is the order we work in.
+1. Audit your website, Google Business Profile and the med spas that outrank you for your top treatments.
+2. Build one page per treatment: how it works, who it suits, recovery, a starting price and the provider who performs it.
+3. Add provider bios with licenses and training, and name the medical director.
+4. Set treatment services, photos and a review routine on your Google Business Profile.
+5. Earn local links and mentions from relevant local sites and press.
+6. Report calls, consultation requests and bookings by treatment page every month.
+
+### How to choose a med spa SEO company
+Ask these questions of any medical spa SEO company, including us.
+
+### Med spa SEO pricing
+Med spa SEO runs on our standard plans. Starter is $1,500 a month and suits a single-location med spa. Growth is $3,500 a month for spas in several cities or busy markets, and adds more content and link building. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See SEO pricing (https://www.bestseocompany.us/pricing).
+
 Challenges:
 - Every treatment is its own market: Botox, lip filler, laser hair removal and microneedling each have their own searches and competitors. A single services page can't rank for all of them. Each treatment needs dedicated content.
 - Medical content needs credibility: Google treats aesthetic treatments as health topics. Pages need clear information about providers, credentials and medical oversight. Thin marketing copy tends to underperform.
@@ -4492,6 +4508,8 @@ Approach:
 
 Compliance note: Med spas that handle patient health information are generally covered by HIPAA, so reviews, testimonials and photos need care. Use written patient authorization before publishing before-and-after photos or identifiable stories, and never confirm someone is a patient when replying to reviews. State rules on medical advertising and supervision also vary, and brand names like Botox should follow the manufacturer's trademark guidance.
 
+**What does a med spa SEO company do?** A med spa SEO company helps your clinic show up when people search for treatments near them. That means a page for each treatment, provider credentials, Google Business Profile work, reviews and local links, plus a monthly report on calls and bookings.
+**How much does med spa SEO cost?** Our plans start at $1,500 a month for a single-location med spa. Growth is $3,500 a month for spas in several cities or busy markets. Every plan starts with a free 40-point audit and a 90-day term.
 **Can we post before-and-after photos on our website?** Yes, with signed patient consent that covers online use. Remove identifying details where you can and note that results vary. We recommend your compliance or legal advisor approve the consent form.
 **How should we respond to reviews without breaking HIPAA?** Keep replies general and never confirm the person was a patient or mention treatment details. Thank them and invite them to contact the office directly. This applies to positive reviews too.
 **Should we list prices on the website?** Starting prices or ranges help a lot. People search for treatment costs, and pages that answer that question tend to earn more clicks and better-qualified consultations. You can still note that final pricing depends on the consultation.
@@ -4657,6 +4675,21 @@ URL: https://www.bestseocompany.us/industries/real-estate-seo
 
 Zillow, Realtor.com and Redfin own most generic home searches, and agents can't outrank them on listings. Agents can win on local knowledge. We help agents, teams and brokerages rank for neighborhood, relocation and seller searches that portals don't answer well.
 
+### How to choose a real estate SEO company
+Searching for the best SEO company for real estate? Ask any company these questions, including us.
+
+### How real estate SEO works
+This is the order we work in for agents, teams and brokerages.
+1. Audit your site, Google Business Profile and portal profiles, and see which agents outrank you.
+2. Build a guide page for each neighborhood you serve.
+3. Add seller pages: home value, the selling process and monthly market notes.
+4. Strengthen your agent and team pages, reviews and name search.
+5. Earn local links from community groups, lenders and local news.
+6. Report calls, valuation requests and leads every month.
+
+### Real estate SEO pricing
+Real estate SEO runs on our standard plans. Starter is $1,500 a month and suits a single agent or a small team in one market. Growth is $3,500 a month for teams and brokerages in several cities. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See SEO pricing (https://www.bestseocompany.us/pricing).
+
 Challenges:
 - Portals own listing searches: Searches like "homes for sale in Tampa" are dominated by Zillow, Realtor.com and Redfin. Their scale is hard to match. Agents need to target searches where local expertise matters.
 - IDX content is duplicated: IDX listing feeds show the same data on thousands of agent sites. Google sees little unique value in them. Your own neighborhood and market content is what sets you apart.
@@ -4671,6 +4704,8 @@ Approach:
 
 Compliance note: Fair Housing Act rules apply to all real estate marketing, including website content. Describe properties and neighborhoods, not who should live there, and avoid wording tied to race, religion, sex, disability, familial status, national origin or color, plus any classes your state adds. Phrases like "great for young families" or "exclusive neighborhood" can create risk. State license law also requires showing your brokerage name in advertising.
 
+**What should the best SEO company for real estate do?** It should target the searches portals do not answer well: neighborhoods, relocation, seller questions and your name. It should publish its prices, give you a written monthly scope and report on calls and valuation requests, not only rankings.
+**How much does real estate SEO cost?** Our plans start at $1,500 a month for a single agent or small team. Growth is $3,500 a month for teams and brokerages in several cities. Every plan starts with a free 40-point audit and a 90-day term.
 **Can I outrank Zillow?** For broad listing searches, rarely. For neighborhood guides, relocation questions, seller topics and your own name, yes. Those searches are often where the best clients come from.
 **Is IDX bad for SEO?** IDX is useful for visitors, but it doesn't help much with rankings because the same listings appear everywhere. Pair it with your own content. Unique neighborhood pages are what Google rewards.
 **Should a team have one site or one per agent?** Usually one strong team site with a page for each agent works best. It concentrates authority in one place. Individual agents can still build their own Google and portal profiles.
