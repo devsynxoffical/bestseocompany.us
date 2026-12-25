@@ -1102,3 +1102,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /services, /industries/med-spa-seo, /industries/real-estate-seo, /tools/seo-audit-tool: new titles and descriptions from Search Console queries; med spa and real estate gained sections on services, choosing a company and published pricing, plus 2 FAQs each; audit tool gained an on-page SEO checker FAQ; /services gained a custom SEO FAQ. Med spa description no longer uses the word "compliant".
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check after auto deploy: all 4 pages OK (200, canonical, schema, 0 broken links, 390 and 1440 px). IndexNow submitted.
+- Owner requested indexing in Search Console (25 Dec) for /services, /industries/med-spa-seo, /industries/real-estate-seo and /tools/seo-audit-tool. Next run checks last crawl.
