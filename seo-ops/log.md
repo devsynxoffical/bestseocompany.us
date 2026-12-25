@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2026-12-25 owner | /guides/track-seo-rankings, /services/seo-packages, /industries/home-services-seo | Owner clicked Request indexing in Search Console. Before: last crawl 19 Dec, 17 Dec, 17 Dec |
 | 2026-12-25 morning | /services/seo-packages | Title "SEO Packages and Pricing: Monthly SEO Plans From $1,500", description, sections "SEO packages by business type" and "How to buy SEO services", 2 FAQs with schema. Live and checked, IndexNow submitted. Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
 | 2026-12-24 evening | /guides/track-seo-rankings | Title "How to Track SEO Rankings and Build an SEO Ranking Report", description, section "What an SEO ranking report should include" with template table, FAQs "What is an SEO ranking report?" and "How do I check my SEO ranking?" with schema, updated date. Live and checked, IndexNow submitted |
 | 2026-12-24 evening | 6 owner-requested pages | URL Inspection: recrawled 24 Dec 13:01 to 13:23 UTC: /, /guides/best-seo-tools, /guides/what-is-seo, /tools/seo-rank-checker, /guides/best-seo-strategy. /industries/home-services-seo not yet (17 Dec). Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
