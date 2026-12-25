@@ -4,9 +4,9 @@ export const services: ServicePage[] = [
   {
     slug: "seo-packages",
     name: "SEO Packages",
-    title: "Monthly SEO Packages: What Each Plan Includes",
+    title: "SEO Packages and Pricing: Monthly SEO Plans From $1,500",
     metaDescription:
-      "Compare our SEO packages: Starter at $1,500/mo, Growth at $3,500/mo, and custom Scale plans. See what each includes and how to spot a weak SEO package.",
+      "Compare our SEO packages: Starter at $1,500 a month, Growth at $3,500 and custom Scale plans for ecommerce and enterprise. See what each includes.",
     primaryKeyword: "seo packages",
     secondaryKeywords: [
       "monthly seo packages",
@@ -96,6 +96,14 @@ export const services: ServicePage[] = [
         a: "Put each quote's monthly deliverables side by side. Check who owns the content and accounts, how results are reported, and the exit terms. A lower price with an unclear scope is often the more expensive choice.",
       },
       {
+        q: "Do you offer ecommerce and enterprise SEO packages?",
+        a: "Yes. Online stores, SaaS products and multi-location or enterprise sites go on a custom Scale plan, priced to the size of the site. It adds a dedicated SEO team, unlimited technical work, AI search visibility tracking and quarterly roadmap reviews.",
+      },
+      {
+        q: "Can I buy SEO services online?",
+        a: "Yes. Request the free 40-point audit online, and we reply with the plan that fits and a written monthly scope. Once you approve it, work starts with a 90-day term, then runs month to month. You can also ask questions on WhatsApp or by email first.",
+      },
+      {
         q: "Which plan should I choose?",
         a: "A single-location local business usually starts with Starter. Companies serving several cities or needing content and links fit Growth. Stores, SaaS products, and large sites usually need a custom Scale plan.",
       },
@@ -126,6 +134,29 @@ export const services: ServicePage[] = [
             ["What about links?", "Hundreds of directory links", "A few real links from relevant sites"],
           ],
         },
+      },
+      {
+        heading: "SEO packages by business type.",
+        body: "Which SEO package fits depends on how many places you sell to and how big your site is. Ecommerce SEO packages and enterprise SEO packages are custom Scale plans, because a store with thousands of products needs different work from a single-location service business.",
+        table: {
+          head: ["Business type", "Package", "Price", "What it adds"],
+          rows: [
+            ["Local business, one location", "Starter", "$1,500 a month", "Google Business Profile management, technical fixes, 2 optimized pages a month"],
+            ["Company in several cities or a busy niche", "Growth", "$3,500 a month", "6 content pieces a month, digital PR and link building, bi-weekly calls"],
+            ["Ecommerce store", "Scale", "Custom", "Product and category page work, unlimited technical work. See [ecommerce SEO services](/services/ecommerce-seo)"],
+            ["Enterprise or multi-location brand", "Scale", "Custom", "Dedicated SEO team, AI search visibility tracking. See [enterprise SEO](/services/enterprise-seo)"],
+          ],
+        },
+      },
+      {
+        heading: "How to buy SEO services.",
+        body: "Buying SEO services should take days, not weeks. This is how it works with us.",
+        steps: [
+          "Request a [free SEO audit](/free-seo-audit) with your website and the area you serve.",
+          "Get the audit and a recommended package with a written monthly scope.",
+          "Approve the scope and start the 90-day term. We set up tracking first.",
+          "Get one plain-English report each month, then stay month to month or leave.",
+        ],
       },
       {
         heading: "SEO plans and pricing by business size.",
