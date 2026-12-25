@@ -102,9 +102,9 @@ export const tools: ToolPage[] = [
   {
     slug: "seo-audit-tool",
     name: "Free SEO Audit Tool",
-    title: "Free SEO Audit Tool: Check Any Page Instantly",
+    title: "Free SEO Audit Tool and On-Page SEO Checker",
     metaDescription:
-      "Free SEO audit tool that checks a page in seconds: status codes, HTTPS, titles, meta tags, headings, canonical, schema, alt text, robots.txt, and sitemap.",
+      "Free SEO audit tool and on-page SEO checker. Check any page in seconds: titles, meta tags, headings, canonical, schema, alt text and more. No sign-up.",
     primaryKeyword: "free seo audit tool",
     secondaryKeywords: [
       "seo audit tool",
@@ -198,6 +198,7 @@ export const tools: ToolPage[] = [
         q: "Does a perfect score mean I'll rank?",
         a: "No. These checks cover basics that help Google read your page. Rankings also depend on content quality, links, competition, and many other factors.",
       },
+      { q: "How do I check a page's on-page SEO for free?", a: "Paste the page URL into the tool above and run it. It checks the title, meta description, headings, canonical tag, indexing signals, schema, image alt text and links on that page, and shows what passes and what to fix first. It is free and needs no sign-up." },
       { q: "Is the SEO audit tool the same as the free 40-point audit?", a: "No. The tool checks one page instantly. The free 40-point audit is a full review of your site, Google Business Profile, links and competitors by a strategist, sent within 48 hours." },
     ],
     related: ["backlink-checker", "seo-rank-checker", "services/technical-seo"],

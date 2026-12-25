@@ -12,8 +12,8 @@ import { LeadBand } from "@/components/pages/LeadBand";
 import { Reveal } from "@/components/ui/Reveal";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Professional SEO Services in the US | Best SEO Company",
-  description: "SEO services in the US for local businesses and national brands: local, technical, ecommerce, links and AI search. Free audit, plans from $1,500/mo.",
+  title: "SEO Services in the USA: Custom SEO Plans | Best SEO Company",
+  description: "Professional SEO services in the USA, custom to your site: local, technical, ecommerce, link building and AI search. Free audit, plans from $1,500 a month.",
   path: "/services",
 });
 
@@ -86,6 +86,10 @@ const SERVICE_FAQS = [
   {
     q: "How long before SEO services show results?",
     a: "Technical fixes and Google Business Profile changes can show movement within weeks. New pages usually take three to six months to build steady rankings, and competitive national keywords take longer.",
+  },
+  {
+    q: "Do you offer custom SEO services?",
+    a: "Yes. Every plan starts from an audit of your site and the competitors who outrank you, not a fixed list of tasks sold to everyone. You get a written 90-day plan that maps keywords to pages, and the monthly work follows that plan.",
   },
 ];
 

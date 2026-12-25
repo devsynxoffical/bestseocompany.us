@@ -1097,3 +1097,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Live check after auto deploy: /services/seo-packages and / OK. IndexNow submitted.
 - 25 Dec recheck (Google Search Console, 24 Dec data): /guides/best-seo-tools 37 impressions at 23.6; "best seo tool" 28 impressions at position 8.8 (page 1), first day after the recrawl. 20 and 21 Dec: 1 impression a day at 94 and 86. Homepage 24 Dec 7 impressions at 6.7. /services 24 Dec at 67.6 (20 to 23 Dec 72 to 91). Clicks still 0. URL Inspection: /guides/track-seo-rankings last crawl 19 Dec, /services/seo-packages 17 Dec, /industries/home-services-seo 17 Dec.
 - Owner requested indexing in Search Console (25 Dec) for /guides/track-seo-rankings, /services/seo-packages and /industries/home-services-seo. Next run checks last crawl.
+
+## 25 Dec 2026: dropped pages (owner request)
+- /services, /industries/med-spa-seo, /industries/real-estate-seo, /tools/seo-audit-tool: new titles and descriptions from Search Console queries; med spa and real estate gained sections on services, choosing a company and published pricing, plus 2 FAQs each; audit tool gained an on-page SEO checker FAQ; /services gained a custom SEO FAQ. Med spa description no longer uses the word "compliant".
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

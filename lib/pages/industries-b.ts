@@ -404,9 +404,9 @@ export const industriesB: IndustryPage[] = [
     slug: "med-spa-seo",
     name: "Med Spas",
     audience: "med spas",
-    title: "Med Spa SEO: Book More Treatments | Best SEO Company",
+    title: "Med Spa SEO Company: SEO Services for Medical Spas",
     metaDescription:
-      "Med spa SEO for Botox, fillers, laser and skin treatments. Treatment pages, local Maps rankings and compliant before-and-after content. Free audit.",
+      "Med spa SEO services for Botox, filler, laser and skin clinics: treatment pages, Google Maps and reviews. Plans from $1,500 a month and a free audit.",
     primaryKeyword: "med spa seo",
     secondaryKeywords: [
       "medical spa seo",
@@ -473,7 +473,47 @@ export const industriesB: IndustryPage[] = [
     ],
     compliance:
       "Med spas that handle patient health information are generally covered by HIPAA, so reviews, testimonials and photos need care. Use written patient authorization before publishing before-and-after photos or identifiable stories, and never confirm someone is a patient when replying to reviews. State rules on medical advertising and supervision also vary, and brand names like Botox should follow the manufacturer's trademark guidance.",
+    updated: "2026-12-25",
+    extraSections: [
+      {
+        heading: "What our med spa SEO services include.",
+        body: "Medical spa SEO works treatment by treatment. This is the order we work in.",
+        steps: [
+          "Audit your website, Google Business Profile and the med spas that outrank you for your top treatments.",
+          "Build one page per treatment: how it works, who it suits, recovery, a starting price and the provider who performs it.",
+          "Add provider bios with licenses and training, and name the medical director.",
+          "Set treatment services, photos and a review routine on your Google Business Profile.",
+          "Earn local links and mentions from relevant local sites and press.",
+          "Report calls, consultation requests and bookings by treatment page every month.",
+        ],
+      },
+      {
+        heading: "How to choose a med spa SEO company.",
+        body: "Ask these questions of any medical spa SEO company, including us.",
+        table: {
+          head: ["Question", "Weak answer", "Strong answer"],
+          rows: [
+            ["How will you rank each treatment?", "One services page for everything", "A separate page per treatment, built on real searches"],
+            ["What does it cost?", "Price only after a sales call", "Published plans and a written monthly scope"],
+            ["How do you handle reviews and photos?", "Post anything that converts", "Patient consent first, and general replies to reviews"],
+            ["How is success measured?", "Rankings only", "Calls, consultation requests and bookings"],
+          ],
+        },
+      },
+      {
+        heading: "Med spa SEO pricing.",
+        body: "Med spa SEO runs on our standard plans. Starter is $1,500 a month and suits a single-location med spa. Growth is $3,500 a month for spas in several cities or busy markets, and adds more content and link building. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See [SEO pricing](/pricing).",
+      },
+    ],
     faqs: [
+      {
+        q: "What does a med spa SEO company do?",
+        a: "A med spa SEO company helps your clinic show up when people search for treatments near them. That means a page for each treatment, provider credentials, Google Business Profile work, reviews and local links, plus a monthly report on calls and bookings.",
+      },
+      {
+        q: "How much does med spa SEO cost?",
+        a: "Our plans start at $1,500 a month for a single-location med spa. Growth is $3,500 a month for spas in several cities or busy markets. Every plan starts with a free 40-point audit and a 90-day term.",
+      },
       {
         q: "Can we post before-and-after photos on our website?",
         a: "Yes, with signed patient consent that covers online use. Remove identifying details where you can and note that results vary. We recommend your compliance or legal advisor approve the consent form.",
@@ -1083,9 +1123,9 @@ export const industriesB: IndustryPage[] = [
     slug: "real-estate-seo",
     name: "Real Estate",
     audience: "real estate agents and brokerages",
-    title: "Real Estate SEO for Agents & Brokers | Best SEO Company",
+    title: "Real Estate SEO Company for Agents | Best SEO Company",
     metaDescription:
-      "Real estate SEO for agents, teams and brokerages. Rank for neighborhood and home value searches, build your local brand and earn seller leads. Free audit.",
+      "Real estate SEO services for agents, teams and brokerages: neighborhood pages, seller leads and Google Maps. How to choose a company, and plans from $1,500.",
     primaryKeyword: "real estate seo",
     secondaryKeywords: [
       "seo for realtors",
@@ -1152,7 +1192,48 @@ export const industriesB: IndustryPage[] = [
     ],
     compliance:
       "Fair Housing Act rules apply to all real estate marketing, including website content. Describe properties and neighborhoods, not who should live there, and avoid wording tied to race, religion, sex, disability, familial status, national origin or color, plus any classes your state adds. Phrases like \"great for young families\" or \"exclusive neighborhood\" can create risk. State license law also requires showing your brokerage name in advertising.",
+    updated: "2026-12-25",
+    extraSections: [
+      {
+        heading: "How to choose a real estate SEO company.",
+        body: "Searching for the best SEO company for real estate? Ask any company these questions, including us.",
+        table: {
+          head: ["Question", "Weak answer", "Strong answer"],
+          rows: [
+            ["Which searches will you target?", "Homes for sale in your city", "Neighborhood, relocation, seller and agent name searches"],
+            ["What about IDX pages?", "More listings pages", "Your own neighborhood and market content next to IDX"],
+            ["How do you get seller leads?", "Not covered", "Home value, selling and market update pages"],
+            ["What does it cost?", "Price only after a call", "Published plans and a written monthly scope"],
+            ["How is success measured?", "Rankings only", "Calls, valuation requests and signed clients"],
+          ],
+        },
+      },
+      {
+        heading: "How real estate SEO works.",
+        body: "This is the order we work in for agents, teams and brokerages.",
+        steps: [
+          "Audit your site, Google Business Profile and portal profiles, and see which agents outrank you.",
+          "Build a guide page for each neighborhood you serve.",
+          "Add seller pages: home value, the selling process and monthly market notes.",
+          "Strengthen your agent and team pages, reviews and name search.",
+          "Earn local links from community groups, lenders and local news.",
+          "Report calls, valuation requests and leads every month.",
+        ],
+      },
+      {
+        heading: "Real estate SEO pricing.",
+        body: "Real estate SEO runs on our standard plans. Starter is $1,500 a month and suits a single agent or a small team in one market. Growth is $3,500 a month for teams and brokerages in several cities. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See [SEO pricing](/pricing).",
+      },
+    ],
     faqs: [
+      {
+        q: "What should the best SEO company for real estate do?",
+        a: "It should target the searches portals do not answer well: neighborhoods, relocation, seller questions and your name. It should publish its prices, give you a written monthly scope and report on calls and valuation requests, not only rankings.",
+      },
+      {
+        q: "How much does real estate SEO cost?",
+        a: "Our plans start at $1,500 a month for a single agent or small team. Growth is $3,500 a month for teams and brokerages in several cities. Every plan starts with a free 40-point audit and a 90-day term.",
+      },
       {
         q: "Can I outrank Zillow?",
         a: "For broad listing searches, rarely. For neighborhood guides, relocation questions, seller topics and your own name, yes. Those searches are often where the best clients come from.",
