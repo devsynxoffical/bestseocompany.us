@@ -1111,3 +1111,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /services/seo-packages: ecommerce row now "Growth or Scale, $3,500 a month or custom", matching the ecommerce page.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Evening live check: all 4 changed pages and / OK. IndexNow submitted. Google Indexing API skipped: key missing.
+- 25 Dec late recheck (Google Search Console): site impressions 24 Dec 5,177 (avg position 66.5), 25 Dec 4,641 so far (avg position 35.1), up from about 3,900 a day at position 80. /guides/best-seo-tools: 22 Dec 0, 23 Dec 1, 24 Dec 1,232 at 22.2, 25 Dec 3,354 at 17.4; "best seo tool" 2,799 impressions at position 7.3 on 25 Dec. Clicks still 0. WhatsApp counter: 1 total (23 Dec).
