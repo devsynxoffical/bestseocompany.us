@@ -305,7 +305,7 @@ export const tools: ToolPage[] = [
   {
     slug: "website-traffic-checker",
     name: "Website Traffic Checker",
-    title: "Website Traffic Checker: Free SEO Traffic Report",
+    title: "Website Traffic Checker: Check Any Website's Traffic Free",
     metaDescription:
       "Free website traffic checker and SEO traffic checker. Get estimated organic traffic, top keywords and pages, and a competitor comparison sent by our team.",
     primaryKeyword: "website traffic checker",
@@ -379,6 +379,10 @@ export const tools: ToolPage[] = [
       },
     ],
     faqs: [
+      {
+        q: "Can I check traffic for several websites at once?",
+        a: "Yes. Add your own site plus up to a few competitors in one request. The report shows estimated organic traffic for each site side by side, with their top keywords and pages.",
+      },
       {
         q: "How accurate is a website traffic checker?",
         a: "It gives estimates based on rankings and search volumes. The numbers can differ a lot from real traffic. Use them for comparisons and trends, and rely on Search Console and GA4 for your own site.",

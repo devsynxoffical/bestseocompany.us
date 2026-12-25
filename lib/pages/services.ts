@@ -137,13 +137,13 @@ export const services: ServicePage[] = [
       },
       {
         heading: "SEO packages by business type.",
-        body: "Which SEO package fits depends on how many places you sell to and how big your site is. Ecommerce SEO packages and enterprise SEO packages are custom Scale plans, because a store with thousands of products needs different work from a single-location service business.",
+        body: "Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business.",
         table: {
           head: ["Business type", "Package", "Price", "What it adds"],
           rows: [
             ["Local business, one location", "Starter", "$1,500 a month", "Google Business Profile management, technical fixes, 2 optimized pages a month"],
             ["Company in several cities or a busy niche", "Growth", "$3,500 a month", "6 content pieces a month, digital PR and link building, bi-weekly calls"],
-            ["Ecommerce store", "Scale", "Custom", "Product and category page work, unlimited technical work. See [ecommerce SEO services](/services/ecommerce-seo)"],
+            ["Ecommerce store", "Growth or Scale", "$3,500 a month or custom", "Product and category page work, unlimited technical work. See [ecommerce SEO services](/services/ecommerce-seo)"],
             ["Enterprise or multi-location brand", "Scale", "Custom", "Dedicated SEO team, AI search visibility tracking. See [enterprise SEO](/services/enterprise-seo)"],
           ],
         },
@@ -430,9 +430,9 @@ export const services: ServicePage[] = [
   {
     slug: "ecommerce-seo",
     name: "E-commerce SEO",
-    title: "Ecommerce SEO Services for Online Stores | Best SEO Company",
+    title: "Ecommerce SEO Company: SEO Services for Online Stores",
     metaDescription:
-      "E-commerce SEO for online stores: category page optimization, faceted navigation control, product schema, and free Merchant Center listings on Google.",
+      "Ecommerce SEO services for online stores: category and product pages, faceted navigation, product schema and Merchant Center. Free audit, plans from $3,500.",
     primaryKeyword: "seo services for ecommerce",
     secondaryKeywords: [
       "ecommerce seo services",
@@ -507,6 +507,14 @@ export const services: ServicePage[] = [
     ],
     faqs: [
       {
+        q: "What does an ecommerce SEO company do?",
+        a: "An ecommerce SEO company helps your store's category and product pages rank in Google. That covers crawl and index control for filters, category and product page content, product schema, Merchant Center free listings, internal links and earning links, plus a monthly report on organic revenue.",
+      },
+      {
+        q: "How much do ecommerce SEO services cost?",
+        a: "Smaller stores with a short catalog usually fit our Growth plan at $3,500 a month. Larger catalogs, several storefronts or a replatform need a custom Scale plan. Every plan starts with a free audit and a 90-day term, then runs month to month.",
+      },
+      {
         q: "Should I focus on category pages or product pages?",
         a: "Usually category pages first. They target broader searches and collect links and internal authority. Product pages then capture specific, high-intent searches.",
       },
@@ -529,6 +537,20 @@ export const services: ServicePage[] = [
     ],
     related: ["shopify-seo", "technical-seo", "link-building", "enterprise-seo"],
     extraSections: [
+      {
+        heading: "How to choose an ecommerce SEO company.",
+        body: "Ask any ecommerce SEO company these questions, including us.",
+        table: {
+          head: ["Question", "Weak answer", "Strong answer"],
+          rows: [
+            ["Where do you start?", "Blog posts", "Category pages and crawl control for filters"],
+            ["How do you handle product pages?", "Copy the manufacturer text", "Unique copy, product schema and reviews on the pages that sell"],
+            ["What about Google Shopping?", "Not covered", "Merchant Center free listings set up and checked"],
+            ["What does it cost?", "Price only after a call", "Published plans and a written monthly scope"],
+            ["How is success measured?", "Rankings only", "Organic revenue, orders and category page clicks"],
+          ],
+        },
+      },
       {
         heading: "SEO services for ecommerce websites: what we fix first.",
         body: "Most stores we audit lose traffic to the same handful of problems. We fix them in this order because each one blocks the next. The free audit shows which apply to your store.",

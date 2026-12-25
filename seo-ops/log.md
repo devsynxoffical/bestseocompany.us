@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2026-12-25 evening | /services/ecommerce-seo, /industries/financial-services-seo, /tools/website-traffic-checker, /services/seo-packages | Ecommerce: title, description, "How to choose an ecommerce SEO company" table, 2 FAQs. Financial: title, description (no "compliant"), 3 sections, 2 FAQs. Traffic checker: title, FAQ on several sites at once. SEO packages: ecommerce row corrected to Growth or Scale to match the ecommerce page. URL Inspection: today's 7 requested pages not recrawled yet. Google Indexing API skipped: GOOGLE_INDEXER_KEY not set |
 | 2026-12-25 owner | /services, /industries/med-spa-seo, /industries/real-estate-seo, /tools/seo-audit-tool | Owner clicked Request indexing in Search Console. Evening run: check last crawl dates |
 | 2026-12-25 owner request (dropped pages) | /services, /industries/med-spa-seo, /industries/real-estate-seo, /tools/seo-audit-tool | Search Console 27 Nov to 10 Dec vs 11 to 24 Dec: /services 14,119 to 4,348 impressions; med spa 789 to 336; real estate position 67.9 to 81.7; audit tool 543 to 390. New titles and descriptions; med spa and real estate: 3 sections and 2 FAQs each (services, how to choose, published pricing); audit tool: on-page SEO checker FAQ; /services: custom SEO FAQ |
 | 2026-12-25 owner | /guides/track-seo-rankings, /services/seo-packages, /industries/home-services-seo | Owner clicked Request indexing in Search Console. Before: last crawl 19 Dec, 17 Dec, 17 Dec |

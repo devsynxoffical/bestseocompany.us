@@ -1103,3 +1103,10 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check after auto deploy: all 4 pages OK (200, canonical, schema, 0 broken links, 390 and 1440 px). IndexNow submitted.
 - Owner requested indexing in Search Console (25 Dec) for /services, /industries/med-spa-seo, /industries/real-estate-seo and /tools/seo-audit-tool. Next run checks last crawl.
+
+## 25 Dec 2026: evening SEO run
+- /services/ecommerce-seo: title "Ecommerce SEO Company: SEO Services for Online Stores", description, section "How to choose an ecommerce SEO company", FAQs on what an ecommerce SEO company does and cost ("ecommerce seo company" 176 impressions, "e-commerce seo" 249).
+- /industries/financial-services-seo: title "Financial Advisor SEO: SEO for Financial Services Firms", description without "compliant", sections on what it includes, choosing a finance SEO company and pricing, 2 FAQs ("financial advisor seo" 109, "finance seo company" 37).
+- /tools/website-traffic-checker: title "Website Traffic Checker: Check Any Website's Traffic Free", FAQ on checking several sites at once.
+- /services/seo-packages: ecommerce row now "Growth or Scale, $3,500 a month or custom", matching the ecommerce page.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
