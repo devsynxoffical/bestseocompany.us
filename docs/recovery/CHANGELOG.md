@@ -1094,3 +1094,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /services/seo-packages: title "SEO Packages and Pricing: Monthly SEO Plans From $1,500", description, sections "SEO packages by business type" (published prices, links to ecommerce and enterprise SEO) and "How to buy SEO services", FAQs "Do you offer ecommerce and enterprise SEO packages?" and "Can I buy SEO services online?". Search Console 25 Nov to 24 Dec: "ecommerce seo packages" 193 impressions, "buy seo services" 92, "enterprise seo packages" 41.
 - Early result: /guides/best-seo-tools at position 28.3 on 24 Dec (8 impressions), after the owner's indexing request; 86 to 94 on 20 and 21 Dec.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Live check after auto deploy: /services/seo-packages and / OK. IndexNow submitted.
