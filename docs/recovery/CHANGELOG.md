@@ -1110,3 +1110,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /tools/website-traffic-checker: title "Website Traffic Checker: Check Any Website's Traffic Free", FAQ on checking several sites at once.
 - /services/seo-packages: ecommerce row now "Growth or Scale, $3,500 a month or custom", matching the ecommerce page.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Evening live check: all 4 changed pages and / OK. IndexNow submitted. Google Indexing API skipped: key missing.
