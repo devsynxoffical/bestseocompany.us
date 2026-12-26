@@ -60,7 +60,7 @@ fee only financial advisor near me; financial planner for doctors; how much does
 
 ## What financial advisor SEO includes.
 
-This is the order we work in for advisors, planners and financial services firms.
+This is the order we work in for advisors, planners and financial services firms. For insurance agencies, see [insurance agency SEO](https://www.bestseocompany.us/industries/insurance-agency-seo).
 
 - Audit your website, Google Business Profile and the firms that outrank you for your services and city.
 - Build one page per service, such as retirement planning, wealth management or tax planning, with who it suits and how you work.

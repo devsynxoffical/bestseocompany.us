@@ -26,6 +26,7 @@ On this page
 - [Red flags in cheap SEO](#red-flags-in-cheap-seo)
 - [How to judge SEO ROI](#how-to-judge-seo-roi)
 - [Questions to ask before you sign](#questions-to-ask-before-you-sign)
+- [Next steps](#next-steps)
 - [How to set your SEO budget in 4 steps](#how-to-set-your-seo-budget-in-4-steps)
 - [Our published prices](#our-published-prices)
 - [SEO cost compared with paid ads](#seo-cost-compared-with-paid-ads)
@@ -136,6 +137,10 @@ Ask who will do the work and how they communicate. Ask how they build links and 
 - Which metrics will you report on, and how often?
 - Who owns the content, links and accounts if we part ways?
 - What does the contract require after the first term?
+
+## Next steps
+
+See what you would get for your budget with a [free SEO audit](https://www.bestseocompany.us/free-seo-audit), read real [client results](https://www.bestseocompany.us/results), or, if you have a team in house, hire an [SEO consultant](https://www.bestseocompany.us/services/seo-consultant) for strategy only.
 
 ## How to set your SEO budget in 4 steps
 

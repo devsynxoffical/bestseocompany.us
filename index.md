@@ -86,6 +86,8 @@ Not sure which service fits? Most owners start with [small business SEO](https:/
 
 Prefer to start on your own? Try our [free SEO tools](https://www.bestseocompany.us/tools/free-seo-tools), or see the [best SEO tools](https://www.bestseocompany.us/guides/best-seo-tools) we use, free and paid, compared by job and price.
 
+Not sure where to start? Get a [free SEO audit](https://www.bestseocompany.us/free-seo-audit), see our [client results](https://www.bestseocompany.us/results), or find your business in [SEO by industry](https://www.bestseocompany.us/industries). Larger sites can read about [enterprise SEO](https://www.bestseocompany.us/services/enterprise-seo).
+
 About us
 
 We don't sell rankings for vanity keywords. We find the searches that bring paying customers , fix what stops Google from trusting your site , and report on leads and revenue .

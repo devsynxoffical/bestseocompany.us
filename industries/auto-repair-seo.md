@@ -60,7 +60,7 @@ auto repair near me; brake repair cost; check engine light flashing; bmw mechani
 
 ## What auto repair shop SEO includes.
 
-This is the order we work in for independent repair and mechanic shops.
+This is the order we work in for independent repair and mechanic shops. Selling cars too? See [car dealer SEO](https://www.bestseocompany.us/industries/car-dealer-seo).
 
 - Audit your Google Business Profile, website and the shops that outrank you in Maps.
 - Set the right categories, services and hours on your profile, with real photos of your bays and team.

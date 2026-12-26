@@ -113,7 +113,7 @@ Send your website. A strategist will audit it and show you exactly where this se
 
 ## How to choose an ecommerce SEO company.
 
-Ask any ecommerce SEO company these questions, including us.
+Ask any ecommerce SEO company these questions, including us. On Shopify? See [Shopify SEO](https://www.bestseocompany.us/services/shopify-seo). Selling software instead? See [SaaS SEO](https://www.bestseocompany.us/industries/saas-seo).
 
 | Question | Weak answer | Strong answer |
 | --- | --- | --- |

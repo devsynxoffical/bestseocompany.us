@@ -62,7 +62,7 @@ botox near me; how much is lip filler; laser hair removal vs electrolysis; micro
 
 ## What our med spa SEO services include.
 
-Medical spa SEO works treatment by treatment. This is the order we work in.
+Medical spa SEO works treatment by treatment. This is the order we work in. For surgical or medical practices, see [plastic surgeon SEO](https://www.bestseocompany.us/industries/plastic-surgeon-seo) and [medical SEO](https://www.bestseocompany.us/industries/medical-seo).
 
 - Audit your website, Google Business Profile and the med spas that outrank you for your top treatments.
 - Build one page per treatment: how it works, who it suits, recovery, a starting price and the provider who performs it.

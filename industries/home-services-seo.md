@@ -62,7 +62,7 @@ plumber near me; pest control company in atlanta; cost to paint interior of hous
 
 ## Who this is for.
 
-Home service companies that send crews or technicians to customers: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, painting and similar trades. It suits owners who pay lead sites for jobs and want more calls coming straight from Google, and companies adding a new service or town.
+Home service companies that send crews or technicians to customers: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, painting and similar trades. It suits owners who pay lead sites for jobs and want more calls coming straight from Google, and companies adding a new service or town. See also [electrician SEO](https://www.bestseocompany.us/industries/electrician-seo) and [contractor SEO](https://www.bestseocompany.us/industries/contractor-seo).
 
 ## SEO guide for home services companies: how it works.
 

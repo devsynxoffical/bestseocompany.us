@@ -135,7 +135,7 @@ SEO package prices only mean something next to what they include. Ask these ques
 
 ## SEO packages by business type.
 
-Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business.
+Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business. Agencies can resell our work through [white label SEO](https://www.bestseocompany.us/services/white-label-seo), and teams with their own writers can hire us as an [SEO consultant](https://www.bestseocompany.us/services/seo-consultant).
 
 | Business type | Package | Price | What it adds |
 | --- | --- | --- | --- |

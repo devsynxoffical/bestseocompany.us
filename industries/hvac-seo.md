@@ -60,6 +60,10 @@ ac repair near me; furnace not turning on; cost to replace hvac system; heat pum
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for other trades.
+
+The same local playbook works for [electricians](https://www.bestseocompany.us/industries/electrician-seo), [general contractors](https://www.bestseocompany.us/industries/contractor-seo) and other [home service companies](https://www.bestseocompany.us/industries/home-services-seo).
+
 ## Why HVAC contractors find SEO hard.
 
 Every industry has its own search problems. These are the ones we solve first for HVAC contractors.

@@ -27,6 +27,7 @@ On this page
 - [How AI search changes SEO](#how-ai-search-changes-seo)
 - [How long SEO takes to work](#how-long-seo-takes-to-work)
 - [Where to start with your own site](#where-to-start-with-your-own-site)
+- [Keep learning](#keep-learning)
 - [How SEO works for a business in 5 steps](#how-seo-works-for-a-business-in-5-steps)
 - [SEO compared with paid search](#seo-compared-with-paid-search)
 - [What SEO results look like](#what-seo-results-look-like)
@@ -132,6 +133,10 @@ Start by finding out what is holding your site back. Connect Google Search Conso
 Next, list the searches your best customers make and match each one to a page. Improve the pages that already get impressions before writing new ones. Fix your Google Business Profile if you serve a local area. Then build a steady rhythm of useful content and genuine outreach.
 
 If you'd rather have help, Best SEO Company runs technical, content, local, link building and AI visibility work for US businesses. Plans start at $1,500 per month, move to month-to-month after a 90-day start term and come with plain reporting on what was done and what changed.
+
+## Keep learning
+
+Go deeper with our guides to [SEO keyword research](https://www.bestseocompany.us/guides/seo-keyword-research) and [AI SEO services](https://www.bestseocompany.us/guides/ai-seo-services), check any site with our free [backlink checker](https://www.bestseocompany.us/tools/backlink-checker), or browse [all SEO guides](https://www.bestseocompany.us/guides).
 
 ## How SEO works for a business in 5 steps
 

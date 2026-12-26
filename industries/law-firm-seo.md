@@ -60,6 +60,10 @@ lawyer near me; personal injury lawyer [city]; divorce attorney near me; crimina
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for other legal practices.
+
+Run an injury or accident practice? See [personal injury SEO](https://www.bestseocompany.us/industries/personal-injury-seo), [car accident lawyer SEO](https://www.bestseocompany.us/industries/car-accident-lawyer-seo) and [mass tort SEO](https://www.bestseocompany.us/industries/mass-tort-seo) for how we plan those cases.
+
 ## Why law firms and attorneys find SEO hard.
 
 Legal search is among the most competitive on Google. Large directories and big firms dominate many results, and Google holds legal content to a high standard for trust and expertise. Law firm SEO needs strong practice area pages, attorney credentials and local authority.

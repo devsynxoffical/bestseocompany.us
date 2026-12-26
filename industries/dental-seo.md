@@ -60,6 +60,10 @@ dentist near me accepting new patients; emergency dentist open now; dental impla
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for other healthcare practices.
+
+We also work with [medical practices](https://www.bestseocompany.us/industries/medical-seo), [plastic surgeons](https://www.bestseocompany.us/industries/plastic-surgeon-seo) and [med spas](https://www.bestseocompany.us/industries/med-spa-seo).
+
 ## Why dentists and dental practices find SEO hard.
 
 Every industry has its own search problems. These are the ones we solve first for dentists and dental practices.
