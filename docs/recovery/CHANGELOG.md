@@ -1137,3 +1137,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /industries/restaurant-seo: new section linking /industries/hotel-seo.
 - Enterprise SEO now "Discovered" by Google (was unknown) after this afternoon's links.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Evening live check: new-jersey, restaurant-seo and / OK. IndexNow submitted (3 URLs). Google Indexing API skipped: key missing.
