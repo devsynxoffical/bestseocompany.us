@@ -1116,3 +1116,10 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 ## 25 Dec 2026: best SEO tools title for clicks (owner request)
 - /guides/best-seo-tools: title "Best SEO Tool in 2026: 12 Tools Compared, 8 Free", description "The best free SEO tool is Google Search Console. Semrush is the best all-in-one suite and Ahrefs the best for backlinks. See all 12 picks, 8 of them free." Reason: "best seo tool" 2,799 impressions at position 7.3 on 25 Dec, 0 clicks. Title now matches the singular search and the description answers it, using the page's own picks.
 - Live and checked (200, canonical, schema, 0 broken links, 390 and 1440 px). IndexNow submitted.
+
+## 26 Dec 2026: morning SEO run
+- /industries/auto-repair-seo: title "Auto Repair Shop SEO: SEO for Auto Repair and Mechanic Shops", description, sections on what it includes, how to choose and pricing, 2 FAQs ("auto repair shop seo" 381 impressions, "auto repair seo" 134).
+- /industries/accountant-seo: title "Accountant SEO Services for Accounting and CPA Firms", description, same 3 sections, 2 FAQs ("accountant seo services" 37, "accounting firm seo" 25).
+- /locations/california: title "SEO Company in California: Local SEO Services From $1,500", description.
+- Results: 25 Dec 10,220 impressions at average position 30.2, 1 click.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

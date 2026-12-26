@@ -669,9 +669,9 @@ export const industriesC: IndustryPage[] = [
     slug: "auto-repair-seo",
     name: "Auto Repair",
     audience: "auto repair shops",
-    title: "Auto Repair SEO for Shops | Best SEO Company",
+    title: "Auto Repair Shop SEO: SEO for Auto Repair and Mechanic Shops",
     metaDescription:
-      "Auto repair SEO that fills your bays. Local rankings, service pages and review growth for independent repair shops competing with dealers and chains.",
+      "Auto repair shop SEO that fills your bays: Google Maps, service pages and reviews for independent repair and mechanic shops. Plans from $1,500, free audit.",
     primaryKeyword: "auto repair seo",
     secondaryKeywords: [
       "seo for auto repair shops",
@@ -736,7 +736,47 @@ export const industriesC: IndustryPage[] = [
       "List services like state inspections and fleet repair in your Google Business Profile.",
       "Add a simple online quote or appointment form to every service page.",
     ],
+    updated: "2026-12-26",
+    extraSections: [
+      {
+        heading: "What auto repair shop SEO includes.",
+        body: "This is the order we work in for independent repair and mechanic shops.",
+        steps: [
+          "Audit your Google Business Profile, website and the shops that outrank you in Maps.",
+          "Set the right categories, services and hours on your profile, with real photos of your bays and team.",
+          "Build one page per main service, such as brakes, diagnostics, transmissions and inspections.",
+          "Add pages for the symptoms drivers search, such as a grinding noise when braking.",
+          "Ask for a review after every repair and reply to each one.",
+          "Report calls, quote requests and booked jobs by page every month.",
+        ],
+      },
+      {
+        heading: "How to choose an auto repair SEO company.",
+        body: "Ask any auto shop SEO company these questions, including us.",
+        table: {
+          head: ["Question", "Weak answer", "Strong answer"],
+          rows: [
+            ["Where do you start?", "A new website", "Your Google Business Profile and Maps rankings"],
+            ["Which searches will you target?", "Generic car terms", "Your services, the symptoms drivers search and your town"],
+            ["What does it cost?", "Price only after a call", "Published plans and a written monthly scope"],
+            ["How is success measured?", "Rankings only", "Calls, quote requests and cars in the bays"],
+          ],
+        },
+      },
+      {
+        heading: "Auto repair SEO pricing.",
+        body: "Auto repair SEO runs on our standard plans. Starter is $1,500 a month and suits a single-location shop. Growth is $3,500 a month for shops with several locations or in busy markets. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See [SEO pricing](/pricing).",
+      },
+    ],
     faqs: [
+      {
+        q: "What does an auto repair SEO company do?",
+        a: "It helps your shop show up when drivers near you search for a repair or a mechanic. That means Google Business Profile work, a page for each service, symptom pages, reviews and local links, plus a monthly report on calls and booked jobs.",
+      },
+      {
+        q: "How much does auto repair shop SEO cost?",
+        a: "Our plans start at $1,500 a month for a single-location shop. Growth is $3,500 a month for shops with several locations or in busy markets. Every plan starts with a free 40-point audit and a 90-day term.",
+      },
       {
         q: "How can a small shop beat chain repair stores?",
         a: "Focus on what chains do poorly. Specific service and make pages, personal reviews and clear warranties all help. In the map pack, closeness and reviews often matter more than brand size.",

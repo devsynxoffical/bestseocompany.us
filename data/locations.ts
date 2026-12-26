@@ -127,8 +127,8 @@ const basePages: LocationPage[] = [
     state: "California",
     abbr: "CA",
     keyword: "seo company california",
-    title: "SEO Company in California | Best SEO Company",
-    metaDescription: "SEO company for California businesses: local SEO, technical SEO, content and AI search visibility. Plans from $1,500 a month. Start with a free SEO audit.",
+    title: "SEO Company in California: Local SEO Services From $1,500",
+    metaDescription: "SEO company and local SEO services for California small businesses. Published plans from $1,500 a month, month to month after 90 days. Free SEO audit.",
     h1: "SEO Company in California",
     answer:
       "Best SEO Company works with California law firms, accountants, architects, clinics and other businesses that need to stand out in some of the most crowded search results in the country. You get local SEO, technical fixes, content and AI search visibility in one plan. Pricing starts at $1,500 a month with no long contract after the first 90 days. Expect early movement in weeks and steady growth in three to six months, longer in the biggest metros.",

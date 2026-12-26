@@ -1410,9 +1410,9 @@ export const industriesA: IndustryPage[] = [
     slug: "accountant-seo",
     name: "Accountant",
     audience: "CPAs and accounting firms",
-    title: "SEO for Accountants and CPA Firms | Best SEO Company",
+    title: "Accountant SEO Services for Accounting and CPA Firms",
     metaDescription:
-      "SEO for accountants and CPA firms. Rank for tax and bookkeeping searches in your area, attract clients in your niche and keep work steady past tax season.",
+      "Accountant SEO services for accounting, bookkeeping and CPA firms: rank for tax and bookkeeping searches near you. Plans from $1,500 a month, free audit.",
     primaryKeyword: "seo for accountants",
     secondaryKeywords: [
       "cpa seo",
@@ -1479,7 +1479,47 @@ export const industriesA: IndustryPage[] = [
     ],
     compliance:
       "CPA advertising is governed by state boards of accountancy and the AICPA Code of Professional Conduct, which prohibit false or misleading claims. Only licensed CPAs or firms can use the CPA title. Tax content should be accurate and current, and we avoid promising specific refunds or savings.",
+    updated: "2026-12-26",
+    extraSections: [
+      {
+        heading: "What accountant SEO services include.",
+        body: "This is the order we work in for accounting, bookkeeping and CPA firms.",
+        steps: [
+          "Audit your website, Google Business Profile and the firms that outrank you for your services and city.",
+          "Build one page per service, such as tax preparation, bookkeeping, payroll and business advisory.",
+          "Add pages for the niches you serve, such as contractors, medical practices or small businesses.",
+          "Add CPA and staff bios with credentials and the firm's details.",
+          "Publish plain-language answers to the tax and bookkeeping questions clients ask all year.",
+          "Report calls, consultation requests and new clients by page every month.",
+        ],
+      },
+      {
+        heading: "How to choose an accounting firm SEO company.",
+        body: "Ask any accountant SEO company these questions, including us.",
+        table: {
+          head: ["Question", "Weak answer", "Strong answer"],
+          rows: [
+            ["Which searches will you target?", "Tax season terms only", "Your services, your niches and searches that run all year"],
+            ["Who writes the tax content?", "Generic articles", "Plain-language pages your firm reviews before they go live"],
+            ["What does it cost?", "Price only after a call", "Published plans and a written monthly scope"],
+            ["How is success measured?", "Rankings only", "Calls, consultation requests and new clients"],
+          ],
+        },
+      },
+      {
+        heading: "Accountant SEO pricing.",
+        body: "Accountant SEO runs on our standard plans. Starter is $1,500 a month and suits a single-office firm. Growth is $3,500 a month for firms with several offices or serving clients across the country. Every plan starts with a free 40-point audit and a 90-day term, then runs month to month. See [SEO pricing](/pricing).",
+      },
+    ],
     faqs: [
+      {
+        q: "What does an accountant SEO company do?",
+        a: "It helps your firm show up when people and businesses near you search for tax, bookkeeping or accounting help. That means service and niche pages, CPA bios, Google Business Profile work, helpful answers and a monthly report on calls and consultation requests.",
+      },
+      {
+        q: "How much do accountant SEO services cost?",
+        a: "Our plans start at $1,500 a month for a single-office firm. Growth is $3,500 a month for firms with several offices or serving clients across the country. Every plan starts with a free 40-point audit and a 90-day term.",
+      },
       {
         q: "Do accounting firms need SEO?",
         a: "Yes, especially to grow beyond referrals. Many people search for accountants online. SEO helps you reach the clients you want.",
