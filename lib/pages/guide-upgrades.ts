@@ -557,6 +557,10 @@ export const guideUpgrades: Record<string, Upgrade> = {
     ],
     after: [
       {
+        heading: "Keep learning",
+        paragraphs: ["Go deeper with our guides to [SEO keyword research](/guides/seo-keyword-research) and [AI SEO services](/guides/ai-seo-services), check any site with our free [backlink checker](/tools/backlink-checker), or browse [all SEO guides](/guides)."],
+      },
+      {
         heading: "How SEO works for a business in 5 steps",
         paragraphs: ["This is the order most SEO programs follow."],
         bullets: [
@@ -606,6 +610,10 @@ export const guideUpgrades: Record<string, Upgrade> = {
       },
     ],
     after: [
+      {
+        heading: "Next steps",
+        paragraphs: ["See what you would get for your budget with a [free SEO audit](/free-seo-audit), read real [client results](/results), or, if you have a team in house, hire an [SEO consultant](/services/seo-consultant) for strategy only."],
+      },
       {
         heading: "How to set your SEO budget in 4 steps",
         paragraphs: ["Work from the value of a customer, not from a number you heard."],

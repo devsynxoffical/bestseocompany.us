@@ -1124,3 +1124,9 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - Results: 25 Dec 10,220 impressions at average position 30.2, 1 click.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check: all 3 changed pages and / OK. IndexNow submitted. Google Indexing API skipped: key missing.
+
+## 26 Dec 2026: indexing fixes (owner approved, passed from another session)
+- Sitemap: lastmod now follows each page's own last content change (ledger seo-ops/lastmod.json, seeded from the git history of each page's own data block; a page's visible `updated` date wins when later). Before: 74 URLs shared one date and 15 guides another, from shared source files. Commit seo-ops/lastmod.json after every build.
+- Internal text links from indexed pages to pages Google has not read yet: law firm (personal injury, car accident lawyer, mass tort), dental (medical, plastic surgeon, med spa), HVAC and home services (electrician, contractor), auto repair (car dealer), med spa (plastic surgeon, medical), financial services (insurance agency), ecommerce (Shopify, SaaS), SEO packages (white label, consultant), SEO cost guide (free audit, results, consultant), what is SEO guide (keyword research, AI SEO services, backlink checker, guides hub), homepage (free audit, results, industries hub, enterprise SEO).
+- URL Inspection 26 Dec: seo-consultant, enterprise-seo, white-label-seo, personal-injury-seo, car-dealer-seo, free-seo-audit unknown to Google; shopify-seo, electrician-seo, contractor-seo, plastic-surgeon-seo discovered, not indexed.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

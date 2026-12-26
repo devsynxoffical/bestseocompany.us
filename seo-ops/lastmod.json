@@ -1,0 +1,414 @@
+{
+ "/guides/ai-seo-services": {
+  "date": "2026-11-23T07:00:40+00:00",
+  "hash": "17be7144e8c4760b6883f1ef993f8870377c3efe"
+ },
+ "/guides/best-seo-agency-usa": {
+  "date": "2026-12-21T08:51:37+00:00",
+  "hash": "4dc6ce7e1fa27fabd717367e8400193e847f834d"
+ },
+ "/guides/best-seo-strategy": {
+  "date": "2026-12-23T17:25:10+00:00",
+  "hash": "96d78ae87bb033c9ffa668ee5fd2a4eb7682fef5"
+ },
+ "/guides/best-seo-tools": {
+  "date": "2026-12-25T20:19:03+00:00",
+  "hash": "f44c024a629a94caa19d9d481bdeac4eaa5bb96f"
+ },
+ "/guides/choose-seo-agency-for-aeo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "bf03a91989427d3db498eda921fe377ce19559ac"
+ },
+ "/guides/how-to-improve-seo": {
+  "date": "2026-12-23T08:08:50+00:00",
+  "hash": "6a6cc2639ebd1adbe663793748cc305e2b489a73"
+ },
+ "/guides/in-house-seo-vs-agency": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "20ef5a5c76dc74c2a3860aa15291604f60eb6390"
+ },
+ "/guides/real-estate-schema": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "e7b4742ccdff22b801aa532ebc2756f209bc85fb"
+ },
+ "/guides/seo-cost": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "669f96deb0623bdb1ec32b3208a07409c788ad78"
+ },
+ "/guides/seo-keyword-research": {
+  "date": "2026-11-23T07:00:40+00:00",
+  "hash": "a69b5c3ca5985e831d3f941dfb918d3280ea162e"
+ },
+ "/guides/seo-tools-for-aeo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "b6bede9e83d98af81f1d89016c59822b63abdde9"
+ },
+ "/guides/seo-vs-ppc": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "9e04fd17ea7d7e6d8286acefd4daa46badc86389"
+ },
+ "/guides/track-seo-rankings": {
+  "date": "2026-12-24T17:22:22+00:00",
+  "hash": "4a570dfb7277fa510d0c78539af891c0dcfca936"
+ },
+ "/guides/what-is-link-building": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "d535e29e5bf196e6c94319c2f30ff968f1dcad24"
+ },
+ "/guides/what-is-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "9ddebf6709496d8260beea5240740b44bec37d74"
+ },
+ "/industries/accountant-seo": {
+  "date": "2026-12-26T05:22:50+00:00",
+  "hash": "f214a6e8f13f7d073a2277225b1ae82ef119d56a"
+ },
+ "/industries/architect-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "88b9dd88728cae1ef427e51c81b72bafc2386c00"
+ },
+ "/industries/auto-repair-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "f3d7d162f08ef13b7241f2360e2f5fdc54078659"
+ },
+ "/industries/cafe-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "b88cbb243fc68a56f7897b3f7a5f3d847576c923"
+ },
+ "/industries/car-accident-lawyer-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "dd9494f5f8210ecfa9f6821a247008ba8eaf5b0d"
+ },
+ "/industries/car-dealer-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "c55d91f97051f9ad1855aefbdcca5b8c25dfdadd"
+ },
+ "/industries/car-detailing-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "a802eb18341e5cf8866207dadcfd461f69062a27"
+ },
+ "/industries/car-rental-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "8d4e6eaa55c5d67ecd6fe97f35df6996328eac68"
+ },
+ "/industries/carpet-cleaning-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "0c1ce9f30fd4629a63d88619cb8e8074bd52869e"
+ },
+ "/industries/chiropractor-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "7f6e2ddd6efcc15991e479db5e902dd779265920"
+ },
+ "/industries/contractor-seo": {
+  "date": "2026-11-24T11:19:23+00:00",
+  "hash": "0278f1a84824cd08fa47cd5476a871f73b57c0bd"
+ },
+ "/industries/credit-repair-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "9475ea466ec5e4001e00c10f149e4a149b451087"
+ },
+ "/industries/daycare-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "61a79518deb6e8c34f0ba8de2faabe5eca348c96"
+ },
+ "/industries/dental-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "e7eb3c4510d65a08c775fab9e2b0000719c9fee9"
+ },
+ "/industries/electrician-seo": {
+  "date": "2026-11-23T07:19:07+00:00",
+  "hash": "e8c037fda9c2408f94e72745defc64f14539cd28"
+ },
+ "/industries/event-planner-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "6da8822e9a4e99aa1fc24774a2c5858d12da5ed1"
+ },
+ "/industries/fence-company-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "2576c750fda3e0b21e4b3914669037162890283a"
+ },
+ "/industries/final-expense-insurance-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "c9437d7428d633fe0313add30986e6d1e8d8c961"
+ },
+ "/industries/financial-services-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "4458612b4d64fe7027f3f19cce07f852865ffb0e"
+ },
+ "/industries/florist-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "9a089159108fb8a71a6eb51ca682892b2e610f58"
+ },
+ "/industries/gym-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "a49228a87517b043f7a829c58f996a8fe39aacea"
+ },
+ "/industries/hair-salon-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "03ddb66907034df094a0705ec3247a96b7f072b9"
+ },
+ "/industries/home-services-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "53481a1f0e2900ddba752084ae0ba9c87403e382"
+ },
+ "/industries/hotel-seo": {
+  "date": "2026-12-16T19:36:37+00:00",
+  "hash": "6c93845317efc185e07fc331991613e92e734c5d"
+ },
+ "/industries/hvac-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "4249c68da2e344c818cedb7b5a9a48bcd404e9ab"
+ },
+ "/industries/insurance-agency-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "fc61f57c4bbdfb0ea1a53ec666dcc5dc6b1dc9c8"
+ },
+ "/industries/landscaping-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "7e93a3269ed4625e061ee614a64b77f04db3fb4a"
+ },
+ "/industries/law-firm-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "0a133e195cff3234001c06def458266ffc910628"
+ },
+ "/industries/limousine-seo": {
+  "date": "2026-12-16T19:36:37+00:00",
+  "hash": "0c8baafa42bec817984625770962cb65bb0f13ca"
+ },
+ "/industries/locksmith-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "1c5527d21c9ff3a5d09cca72318abe32b69a17bf"
+ },
+ "/industries/mass-tort-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "324315bfc7276657d57f3cdd136fefb8c35acdc2"
+ },
+ "/industries/med-spa-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "ea754b559f500568e71618706379894f307938f8"
+ },
+ "/industries/medical-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "e88070faf2240ff966789db9c350237b6ad3e911"
+ },
+ "/industries/moving-company-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "26d99597a2ec5a9bc75783ee14268d8ead0af7e5"
+ },
+ "/industries/orthodontist-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "f7994455d8fb989ade09a243381de23342b13cdd"
+ },
+ "/industries/painting-contractor-seo": {
+  "date": "2026-11-23T07:00:40+00:00",
+  "hash": "cdf094a176f3af79d6b3fdea628243ac5e89c423"
+ },
+ "/industries/personal-injury-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "5059d77de4ef21108edcf614f2ff6ac66e34f5eb"
+ },
+ "/industries/pest-control-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "e50d9e85804195ccd0bf2cd3024d62bece16cb41"
+ },
+ "/industries/plastic-surgeon-seo": {
+  "date": "2026-12-16T19:36:37+00:00",
+  "hash": "7c54e6938f3b43f652b7fc022c609999be700009"
+ },
+ "/industries/plumber-seo": {
+  "date": "2026-11-24T11:19:23+00:00",
+  "hash": "97449ddebab61b6b62edfd9eb97d1533c6b6dc03"
+ },
+ "/industries/pool-company-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "e014df3839e2af3c4dde978997066ffd10c54d19"
+ },
+ "/industries/private-jet-charter-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "8f172d54328201ac95bd573e9d58dfff944fe96d"
+ },
+ "/industries/real-estate-seo": {
+  "date": "2026-12-25T08:57:53+00:00",
+  "hash": "fe556583dad272ac900b389f081025bf3ac75606"
+ },
+ "/industries/restaurant-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "6958b62090d560cd2ba1b1c83b10ef6ece5179ac"
+ },
+ "/industries/roofing-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "61ab903f80b4b33a83e2e93896b2643d034bf0e2"
+ },
+ "/industries/saas-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "2653007140538a02420e00131c59dddf5529139a"
+ },
+ "/industries/solar-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "5063a5ebf68d45a39c9b9d621528fac4456b5475"
+ },
+ "/industries/therapist-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "9e7844100e8f205dbf11641f6ab3a7d73ee43f6c"
+ },
+ "/industries/veterinary-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "bec46474c139469f3ca6b2930dce75f881eda751"
+ },
+ "/industries/wedding-photographer-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "ef6917340a3c85ddc04dedbd2b4badb98738f6da"
+ },
+ "/industries/yacht-charter-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "c58f4606db977bad993a28d07d4548245026a67d"
+ },
+ "/industries/yoga-studio-seo": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "65cdb5ae8a767c306f44e33041a90b87acc037a7"
+ },
+ "/results/b2b-saas-tool": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "4a50f27c07781d66a8977e7fb069fc662360f08a"
+ },
+ "/results/client-website-159k-impressions": {
+  "date": "2026-12-07T17:53:30+00:00",
+  "hash": "b44f4f792b1b3661de3feb3117d6b5130bfb7945"
+ },
+ "/results/client-website-189k-impressions-28-days": {
+  "date": "2026-12-07T17:56:52+00:00",
+  "hash": "5c072ad524f23023503dec57213a6a84cf134124"
+ },
+ "/results/client-website-28-days-15-percent-ctr": {
+  "date": "2026-12-07T17:53:30+00:00",
+  "hash": "2804fcc95d3027790adc4852b96306c5b9d0e191"
+ },
+ "/results/client-website-impressions-growth": {
+  "date": "2026-12-07T17:53:30+00:00",
+  "hash": "eb7db22207ab24488093aa4ae1478e2bec36e112"
+ },
+ "/results/digital-agency-france": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "32ab8b1b158d2b76f958b2020b1c68138098497b"
+ },
+ "/results/ecommerce-store": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "7cc5b34dba3c8eaf99c94fd9f15dafc503ba46f4"
+ },
+ "/results/education-platform-28-days": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "d91817cca0c32f0e14e18570d43d3b9babc0a0d8"
+ },
+ "/results/education-website-3-months": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "1b6ce5a5f0ec697d4158fc3d76bfe58c6d544016"
+ },
+ "/results/education-website-6-months": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "b0a11356e3d4bc964d92ea598743e86b97097f6d"
+ },
+ "/results/home-services-company": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "2748bdffdedf35d3c927a0283de30c12c86c89cf"
+ },
+ "/results/publisher-network": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "4744962f2b665c22e374c4a00b8c1c3dc384fb37"
+ },
+ "/results/saas-analytics-blog": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "21d7ec38774acf808f2a5026c46e19f98798ff38"
+ },
+ "/results/seo-consultant-site": {
+  "date": "2026-11-25T09:32:20+00:00",
+  "hash": "eec960288495af44f4efcdf727987f0f3cc78a83"
+ },
+ "/services/answer-engine-optimization": {
+  "date": "2026-11-29T17:10:30+00:00",
+  "hash": "81be1a91f2e65b776c93eb66646756a1a8f841a4"
+ },
+ "/services/ecommerce-seo": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "cea2833044ba48c01b06c6de7abcf788edc4380b"
+ },
+ "/services/enterprise-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "a7483b656aca0d302349a5cc7b8eb3e5c31b3053"
+ },
+ "/services/generative-engine-optimization": {
+  "date": "2026-11-29T17:10:30+00:00",
+  "hash": "c87611b0d111787cfa167a9c1674f3fa927d0f02"
+ },
+ "/services/google-business-profile-seo": {
+  "date": "2026-12-09T09:10:23+00:00",
+  "hash": "376f5d35bca70e9250fff0257e6aaaa51a3bb95f"
+ },
+ "/services/google-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "56598519f73e59b8e596696e4245d3462a7879c9"
+ },
+ "/services/link-building": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "46b8d9ddf5fdba4bc343b817ccd21bd3a5851119"
+ },
+ "/services/local-seo": {
+  "date": "2026-12-09T09:10:23+00:00",
+  "hash": "89c03989d675d8ab4ca0a5293823878804413c64"
+ },
+ "/services/multi-location-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "a6f68712942ba550a824abaa6388d563c423c542"
+ },
+ "/services/seo-consultant": {
+  "date": "2026-12-17T07:48:30+00:00",
+  "hash": "2a4f848b808202b9f3e784a2d2fd35ea0bbbb5b7"
+ },
+ "/services/seo-packages": {
+  "date": "2026-12-26T16:42:27+00:00",
+  "hash": "6edc6ce5bdfb590c17f401ef56a11f550fcc2f5a"
+ },
+ "/services/shopify-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "52a311fde3d6a1c2a6f53b86f08227f6ddcce1be"
+ },
+ "/services/small-business-seo": {
+  "date": "2026-12-09T09:10:23+00:00",
+  "hash": "7c49014465f9617f7777b7a675d64181d051eaf8"
+ },
+ "/services/technical-seo": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "9c41a904f79ae2aac1b02bb50052202b02d4e675"
+ },
+ "/services/white-label-seo": {
+  "date": "2026-11-23T06:42:27+00:00",
+  "hash": "134f4cbbc88f8f8294da4acdd6d6061e0660ffa2"
+ },
+ "/tools/backlink-checker": {
+  "date": "2026-11-26T08:35:41+00:00",
+  "hash": "955423b56fa43e6da4e8fc146399b8ce61d02e17"
+ },
+ "/tools/free-seo-tools": {
+  "date": "2026-12-15T10:43:30+00:00",
+  "hash": "d1f979a2a161361f2fae618779ef58c4ff1738aa"
+ },
+ "/tools/seo-audit-tool": {
+  "date": "2026-12-25T08:57:53+00:00",
+  "hash": "e870dfc07bfabaa77985f854d8f1abeec38dd207"
+ },
+ "/tools/seo-rank-checker": {
+  "date": "2026-12-20T06:57:57+00:00",
+  "hash": "438e2064889f45c6cfe4d48c41c62bfe7616cc0d"
+ },
+ "/tools/seo-roi-calculator": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "52df0fd11a64e6355a819b0fd95963d9cba3e163"
+ },
+ "/tools/serp-snippet-preview": {
+  "date": "2026-11-30T10:39:36+00:00",
+  "hash": "e4055c9fa44985b1946a0e6a7459d972c6d8d5b4"
+ },
+ "/tools/website-traffic-checker": {
+  "date": "2026-12-25T17:22:38+00:00",
+  "hash": "88a2fb66103516e0ab7324d4b21175ec5f80715e"
+ }
+}

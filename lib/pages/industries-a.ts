@@ -268,7 +268,7 @@ export const industriesA: IndustryPage[] = [
     extraSections: [
       {
         heading: "What financial advisor SEO includes.",
-        body: "This is the order we work in for advisors, planners and financial services firms.",
+        body: "This is the order we work in for advisors, planners and financial services firms. For insurance agencies, see [insurance agency SEO](/industries/insurance-agency-seo).",
         steps: [
           "Audit your website, Google Business Profile and the firms that outrank you for your services and city.",
           "Build one page per service, such as retirement planning, wealth management or tax planning, with who it suits and how you work.",
@@ -778,6 +778,12 @@ export const industriesA: IndustryPage[] = [
     ],
     compliance:
       "HVAC contractors typically need state or local licensing, and technicians handling refrigerants need EPA Section 608 certification. When mentioning rebates or tax credits, keep the details accurate and current. We display your license information and keep incentive claims tied to official sources.",
+    extraSections: [
+      {
+        heading: "SEO for other trades.",
+        body: "The same local playbook works for [electricians](/industries/electrician-seo), [general contractors](/industries/contractor-seo) and other [home service companies](/industries/home-services-seo).",
+      },
+    ],
     faqs: [
       {
         q: "How do HVAC companies get into the map pack?",
@@ -921,7 +927,7 @@ export const industriesA: IndustryPage[] = [
     extraSections: [
       {
         heading: "Who this is for.",
-        body: "Home service companies that send crews or technicians to customers: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, painting and similar trades. It suits owners who pay lead sites for jobs and want more calls coming straight from Google, and companies adding a new service or town.",
+        body: "Home service companies that send crews or technicians to customers: plumbing, HVAC, electrical, roofing, cleaning, pest control, landscaping, painting and similar trades. It suits owners who pay lead sites for jobs and want more calls coming straight from Google, and companies adding a new service or town. See also [electrician SEO](/industries/electrician-seo) and [contractor SEO](/industries/contractor-seo).",
       },
       {
         heading: "SEO guide for home services companies: how it works.",

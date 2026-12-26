@@ -137,7 +137,7 @@ export const services: ServicePage[] = [
       },
       {
         heading: "SEO packages by business type.",
-        body: "Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business.",
+        body: "Which SEO package fits depends on how many places you sell to and how big your site is. Enterprise SEO packages are custom Scale plans, and ecommerce SEO packages are Growth or Scale depending on catalog size, because a store with thousands of products needs different work from a single-location service business. Agencies can resell our work through [white label SEO](/services/white-label-seo), and teams with their own writers can hire us as an [SEO consultant](/services/seo-consultant).",
         table: {
           head: ["Business type", "Package", "Price", "What it adds"],
           rows: [
@@ -539,7 +539,7 @@ export const services: ServicePage[] = [
     extraSections: [
       {
         heading: "How to choose an ecommerce SEO company.",
-        body: "Ask any ecommerce SEO company these questions, including us.",
+        body: "Ask any ecommerce SEO company these questions, including us. On Shopify? See [Shopify SEO](/services/shopify-seo). Selling software instead? See [SaaS SEO](/industries/saas-seo).",
         table: {
           head: ["Question", "Weak answer", "Strong answer"],
           rows: [

@@ -267,6 +267,12 @@ export const industriesC: IndustryPage[] = [
     ],
     compliance:
       "Dental practices must follow HIPAA. Do not confirm someone is a patient or discuss treatment when replying to reviews. Get written patient consent before posting before-and-after photos, and follow your state dental board's rules on advertising and specialty claims.",
+    extraSections: [
+      {
+        heading: "SEO for other healthcare practices.",
+        body: "We also work with [medical practices](/industries/medical-seo), [plastic surgeons](/industries/plastic-surgeon-seo) and [med spas](/industries/med-spa-seo).",
+      },
+    ],
     faqs: [
       {
         q: "What's the difference between dental SEO and general SEO?",
@@ -740,7 +746,7 @@ export const industriesC: IndustryPage[] = [
     extraSections: [
       {
         heading: "What auto repair shop SEO includes.",
-        body: "This is the order we work in for independent repair and mechanic shops.",
+        body: "This is the order we work in for independent repair and mechanic shops. Selling cars too? See [car dealer SEO](/industries/car-dealer-seo).",
         steps: [
           "Audit your Google Business Profile, website and the shops that outrank you in Maps.",
           "Set the right categories, services and hours on your profile, with real photos of your bays and team.",

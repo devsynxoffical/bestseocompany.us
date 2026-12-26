@@ -54,3 +54,6 @@ The owner's Search Console report shows 39 "Crawled, currently not indexed" and 
 ## Waiting for owner approval
 - Any merge, 301, noindex or deletion listed above.
 - Directory profile text for Clutch, GoodFirms, SE Ranking and Semrush Agencies.
+
+## Sitemap dates (26 Dec)
+- seo-ops/lastmod.json holds each page's own last change date. The build updates it when a page's data changes; always commit it with the run.

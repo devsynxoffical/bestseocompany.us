@@ -363,6 +363,12 @@ export const industriesB: IndustryPage[] = [
     ],
     compliance:
       "Attorney advertising is governed by state bar rules, most of which follow ABA Model Rule 7.1, which bars false or misleading communications about a lawyer's services. Many states also restrict claims of specialization, past-result statements and testimonials, and some require disclaimers or filing of ads. We write conservatively and recommend your firm review content against your state's rules before publishing.",
+    extraSections: [
+      {
+        heading: "SEO for other legal practices.",
+        body: "Run an injury or accident practice? See [personal injury SEO](/industries/personal-injury-seo), [car accident lawyer SEO](/industries/car-accident-lawyer-seo) and [mass tort SEO](/industries/mass-tort-seo) for how we plan those cases.",
+      },
+    ],
     faqs: [
       {
         q: "What is law firm SEO?",
@@ -477,7 +483,7 @@ export const industriesB: IndustryPage[] = [
     extraSections: [
       {
         heading: "What our med spa SEO services include.",
-        body: "Medical spa SEO works treatment by treatment. This is the order we work in.",
+        body: "Medical spa SEO works treatment by treatment. This is the order we work in. For surgical or medical practices, see [plastic surgeon SEO](/industries/plastic-surgeon-seo) and [medical SEO](/industries/medical-seo).",
         steps: [
           "Audit your website, Google Business Profile and the med spas that outrank you for your top treatments.",
           "Build one page per treatment: how it works, who it suits, recovery, a starting price and the provider who performs it.",
