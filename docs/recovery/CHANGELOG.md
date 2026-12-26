@@ -1123,3 +1123,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /locations/california: title "SEO Company in California: Local SEO Services From $1,500", description.
 - Results: 25 Dec 10,220 impressions at average position 30.2, 1 click.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Live check: all 3 changed pages and / OK. IndexNow submitted. Google Indexing API skipped: key missing.
