@@ -1131,3 +1131,9 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - URL Inspection 26 Dec: seo-consultant, enterprise-seo, white-label-seo, personal-injury-seo, car-dealer-seo, free-seo-audit unknown to Google; shopify-seo, electrician-seo, contractor-seo, plastic-surgeon-seo discovered, not indexed.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Live check: /, law firm, dental, SEO cost and what is SEO OK; live sitemap shows per-page dates. IndexNow submitted for 17 URLs.
+
+## 26 Dec 2026: evening SEO run
+- /locations/new-jersey: title "SEO Company in New Jersey: Local SEO Services From $1,500", description.
+- /industries/restaurant-seo: new section linking /industries/hotel-seo.
+- Enterprise SEO now "Discovered" by Google (was unknown) after this afternoon's links.
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.

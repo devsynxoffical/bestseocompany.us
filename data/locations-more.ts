@@ -584,8 +584,8 @@ export const morePages: LocationPage[] = [
     state: "New Jersey",
     abbr: "NJ",
     keyword: "seo company new jersey",
-    title: "SEO Company New Jersey | Local SEO by Best SEO Company",
-    metaDescription: "SEO company for New Jersey businesses: Google Maps rankings town by town, Google Business Profile, service pages and technical SEO. From $1,500 a month.",
+    title: "SEO Company in New Jersey: Local SEO Services From $1,500",
+    metaDescription: "SEO company and local SEO services for New Jersey businesses: Google Maps rankings town by town, service pages and technical SEO. Plans from $1,500 a month.",
     h1: "SEO Company in New Jersey",
     answer:
       "We help New Jersey businesses win the searches that happen a few miles from their door. In a state where one county line can hold a dozen towns, each with its own map results, that means tracking your position town by town, keeping your Google Business Profile complete, publishing a real page for each service and the towns you cover, fixing technical problems and building reviews and earned links. Plans start at $1,500 a month with a 90-day first term, then month to month.",

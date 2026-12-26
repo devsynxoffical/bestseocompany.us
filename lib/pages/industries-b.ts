@@ -162,6 +162,12 @@ export const industriesB: IndustryPage[] = [
       "Reply to every review from the last 90 days, starting with the negative ones.",
       "Create a private events or catering page if you offer either service.",
     ],
+    extraSections: [
+      {
+        heading: "SEO for other hospitality businesses.",
+        body: "Run a hotel, inn or resort too? See [hotel SEO](/industries/hotel-seo) for how we win direct bookings from Google instead of paying booking sites for every guest.",
+      },
+    ],
     faqs: [
       {
         q: "Why does Yelp or DoorDash rank above my website?",
