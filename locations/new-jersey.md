@@ -1,6 +1,6 @@
 ---
-title: "SEO Company New Jersey | Local SEO by Best SEO Company"
-description: "SEO company for New Jersey businesses: Google Maps rankings town by town, Google Business Profile, service pages and technical SEO. From $1,500 a month."
+title: "SEO Company in New Jersey: Local SEO Services From $1,500"
+description: "SEO company and local SEO services for New Jersey businesses: Google Maps rankings town by town, service pages and technical SEO. Plans from $1,500 a month."
 url: https://www.bestseocompany.us/locations/new-jersey
 ---
 

@@ -4449,6 +4449,9 @@ URL: https://www.bestseocompany.us/industries/restaurant-seo
 
 Diners decide fast, usually from a phone and usually from the Google Maps results. Our SEO for restaurants helps you show up there with accurate menus, hours, photos and reviews that make the choice easy. Then we make sure your own website backs it up and captures direct orders and reservations.
 
+### SEO for other hospitality businesses
+Run a hotel, inn or resort too? See hotel SEO (https://www.bestseocompany.us/industries/hotel-seo) for how we win direct bookings from Google instead of paying booking sites for every guest.
+
 Challenges:
 - Third-party sites outrank your own: Yelp, DoorDash, Tripadvisor and OpenTable often rank above a restaurant's own website. Those platforms take a cut of every order. Getting your site and profile to the top keeps more of that revenue in house.
 - Menus are often PDFs or images: A menu uploaded as a scanned PDF or photo is hard for Google to read. That means you miss searches for specific dishes like "birria tacos" or "gluten free pizza." An HTML menu fixes this.

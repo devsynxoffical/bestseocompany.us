@@ -60,6 +60,10 @@ restaurants near me; best tacos near me; italian restaurant open now; restaurant
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for other hospitality businesses.
+
+Run a hotel, inn or resort too? See [hotel SEO](https://www.bestseocompany.us/industries/hotel-seo) for how we win direct bookings from Google instead of paying booking sites for every guest.
+
 ## Why restaurants find SEO hard.
 
 Every industry has its own search problems. These are the ones we solve first for restaurants.
