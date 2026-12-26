@@ -1,6 +1,6 @@
 ---
-title: "SEO Company in California | Best SEO Company"
-description: "SEO company for California businesses: local SEO, technical SEO, content and AI search visibility. Plans from $1,500 a month. Start with a free SEO audit."
+title: "SEO Company in California: Local SEO Services From $1,500"
+description: "SEO company and local SEO services for California small businesses. Published plans from $1,500 a month, month to month after 90 days. Free SEO audit."
 url: https://www.bestseocompany.us/locations/california
 ---
 
