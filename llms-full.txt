@@ -3799,6 +3799,7 @@ Deliverables:
 - Structured data: Schema plans and fixes for your page types, validated against Google's rich result requirements.
 - Log file analysis: Server logs show what Googlebot actually crawls, so we can cut waste and focus crawling on key pages.
 
+**What do technical SEO audit services deliver?** A technical SEO audit service gives you a prioritized list of issues found by crawling the site and comparing it with Search Console and server logs, plus developer-ready tickets for each fix. We then test the fixes in staging and production and watch indexing and traffic afterward.
 **What does a technical SEO audit include?** It covers crawling, indexing, site structure, redirects, canonical tags, speed, mobile usability, structured data, and rendering. You get a prioritized list of issues and recommended fixes.
 **Do you make the fixes yourselves?** We can make changes in common CMS platforms when given access. For custom code, we work with your developers by writing clear tickets and reviewing their changes.
 **How do you protect rankings during a site migration?** We map every important old URL to its new one, test redirects before launch, and keep the content and internal links that matter. After launch we watch crawl errors, indexing, and traffic closely.

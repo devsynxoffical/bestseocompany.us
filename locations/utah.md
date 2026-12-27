@@ -1,6 +1,6 @@
 ---
-title: "SEO Company Utah | Local SEO by Best SEO Company"
-description: "SEO company for Utah contractors, software firms, clinics and local services. Google Maps rankings from Salt Lake City to Provo and St. George."
+title: "SEO Company in Utah: Local SEO Services From $1,500"
+description: "SEO company and local SEO services for Utah businesses: Google Maps rankings from Ogden and Salt Lake City to Lehi, Provo and St. George. From $1,500 a month."
 url: https://www.bestseocompany.us/locations/utah
 ---
 
