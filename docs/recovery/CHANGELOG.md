@@ -1149,3 +1149,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /guides/what-is-link-building: title "What Is Link Building in SEO? How It Helps and How to Do It", FAQ "How does link building help SEO?".
 - /guides/seo-cost: title "How Much Does SEO Cost? Monthly SEO Prices and Budgets", FAQ "How much does SEO cost per month?" (published prices only).
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Evening live check: what-is-link-building, seo-cost and / OK. IndexNow submitted (2 URLs). Google Indexing API skipped: key missing.
