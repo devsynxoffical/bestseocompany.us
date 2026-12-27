@@ -716,8 +716,8 @@ export const morePages: LocationPage[] = [
     state: "Utah",
     abbr: "UT",
     keyword: "seo company utah",
-    title: "SEO Company Utah | Local SEO by Best SEO Company",
-    metaDescription: "SEO company for Utah contractors, software firms, clinics and local services. Google Maps rankings from Salt Lake City to Provo and St. George.",
+    title: "SEO Company in Utah: Local SEO Services From $1,500",
+    metaDescription: "SEO company and local SEO services for Utah businesses: Google Maps rankings from Ogden and Salt Lake City to Lehi, Provo and St. George. From $1,500 a month.",
     h1: "SEO Company in Utah",
     answer:
       "We help Utah businesses get found on Google and Google Maps along the Wasatch Front and beyond, from Ogden and Salt Lake City to Lehi, Provo and St. George. Clients here are mostly contractors, home service companies, clinics and software firms. The work: a complete Google Business Profile, map tracking in each town you serve, service and town pages, technical SEO, reviews and earned links. Plans start at $1,500 a month with a 90-day first term, then month to month.",
