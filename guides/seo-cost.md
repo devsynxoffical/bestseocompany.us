@@ -1,5 +1,5 @@
 ---
-title: "How Much Does SEO Cost? Pricing Models and Budgets"
+title: "How Much Does SEO Cost? Monthly SEO Prices and Budgets"
 description: "How much does SEO cost in the US? Retainer, project and hourly pricing, what drives price, what each budget buys and how to judge the return."
 url: https://www.bestseocompany.us/guides/seo-cost
 ---
@@ -8,7 +8,7 @@ url: https://www.bestseocompany.us/guides/seo-cost
 - [Guides](https://www.bestseocompany.us/guides)
 - How much does SEO cost?
 
-Pricing 8 min read Updated Nov 30, 2026
+Pricing 8 min read Updated Dec 27, 2026
 
 # How much does SEO cost?
 
@@ -182,6 +182,8 @@ Add Best SEO Company as a preferred source and Google will show you more of our 
 FAQ
 
 ## Follow-up questions.
+
+It depends on how much work your market needs. Our published plans are $1,500 a month for Starter, $3,500 a month for Growth and custom pricing for Scale, each with a 90-day first term and then month to month. Quotes from other providers vary because they include very different amounts of work.
 
 Some SEO work is one-time, such as an audit or a site migration. Most businesses still need ongoing work because competitors publish, search results change and new content takes time to earn rankings. That is why monthly retainers are the most common way to buy SEO.
 
