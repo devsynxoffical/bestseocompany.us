@@ -428,9 +428,9 @@ export const guideUpgrades: Record<string, Upgrade> = {
     related: ["/tools/seo-audit-tool", "/tools/free-seo-tools", "/guides/seo-tools-for-aeo", "/guides/track-seo-rankings"],
   },
   "what-is-link-building": {
-    title: "SEO Link Building: What It Is and Tactics That Work",
+    title: "What Is Link Building in SEO? How It Helps and How to Do It",
     metaDescription: "SEO link building explained: what makes a quality backlink, white-hat tactics that earn links and the practices that break Google's spam policies.",
-    updated: "2026-11-30",
+    updated: "2026-12-27",
     before: [
       {
         heading: "Who this guide is for",
@@ -469,6 +469,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       PRICING,
     ],
     faqs: [
+      { q: "How does link building help SEO?", a: "Links from other sites work like votes of trust. Google uses them to discover pages and to judge how authoritative a page is, so relevant links from trusted sites help the page they point to rank higher. Good links also send real visitors who can become customers." },
       { q: "How many backlinks do I need to rank?", a: "There is no fixed number. It depends on the keyword, the competition and the quality of your content. A few relevant links from trusted sites in your industry or area can matter more than many weak ones. Compare your links with the pages ranking above you to see the real gap." },
       { q: "Are nofollow links worthless?", a: "No. Google treats nofollow as a hint rather than a strict rule, and these links still bring referral traffic and brand exposure. A natural link profile includes a mix of followed and nofollow links. Do not turn down a relevant mention because the link is nofollow." },
       { q: "Is guest posting allowed?", a: "Writing useful articles for relevant sites is fine. Large-scale guest posting done mainly to place keyword-rich links is treated as a link scheme by Google. Write for the site's audience, link only where it helps the reader and avoid sites that publish anything for a fee." },
@@ -599,8 +600,9 @@ export const guideUpgrades: Record<string, Upgrade> = {
   },
 
   "seo-cost": {
+    title: "How Much Does SEO Cost? Monthly SEO Prices and Budgets",
     metaDescription: "How much does SEO cost in the US? Retainer, project and hourly pricing, what drives price, what each budget buys and how to judge the return.",
-    updated: "2026-11-30",
+    updated: "2026-12-27",
     before: [
       {
         heading: "Who this guide is for",
@@ -638,6 +640,7 @@ export const guideUpgrades: Record<string, Upgrade> = {
       },
     ],
     faqs: [
+      { q: "How much does SEO cost per month?", a: "It depends on how much work your market needs. Our published plans are $1,500 a month for Starter, $3,500 a month for Growth and custom pricing for Scale, each with a 90-day first term and then month to month. Quotes from other providers vary because they include very different amounts of work." },
       { q: "Is SEO a one-time cost?", a: "Some SEO work is one-time, such as an audit or a site migration. Most businesses still need ongoing work because competitors publish, search results change and new content takes time to earn rankings. That is why monthly retainers are the most common way to buy SEO." },
       { q: "How long before SEO pays off?", a: "It depends on competition and your starting point. Many businesses see early signs, such as more impressions and map pack calls, within a few months, with more meaningful lead growth after that. Judge the return over six to twelve months and be wary of anyone who promises a fixed timeline." },
       { q: "Can I do SEO myself to save money?", a: "Yes, many small businesses handle the basics themselves, such as their Google Business Profile, simple on-page fixes and review requests. Our free 40-point audit and free SEO audit tool show where to start. Paid help makes more sense once competition rises or the technical work gets complex." },

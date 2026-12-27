@@ -1144,3 +1144,8 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /locations/utah: title "SEO Company in Utah: Local SEO Services From $1,500", description.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Morning live check: technical-seo, utah and / OK. IndexNow submitted (2 URLs). Google Indexing API skipped: key missing.
+
+## 27 Dec 2026: evening SEO run
+- /guides/what-is-link-building: title "What Is Link Building in SEO? How It Helps and How to Do It", FAQ "How does link building help SEO?".
+- /guides/seo-cost: title "How Much Does SEO Cost? Monthly SEO Prices and Budgets", FAQ "How much does SEO cost per month?" (published prices only).
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
