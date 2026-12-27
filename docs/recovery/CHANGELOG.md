@@ -1143,3 +1143,4 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /services/technical-seo: title "Technical SEO Services and Technical SEO Audit Services", description, FAQ "What do technical SEO audit services deliver?".
 - /locations/utah: title "SEO Company in Utah: Local SEO Services From $1,500", description.
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
+- Morning live check: technical-seo, utah and / OK. IndexNow submitted (2 URLs). Google Indexing API skipped: key missing.
