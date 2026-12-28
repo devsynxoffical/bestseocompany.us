@@ -1150,3 +1150,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 - /guides/seo-cost: title "How Much Does SEO Cost? Monthly SEO Prices and Budgets", FAQ "How much does SEO cost per month?" (published prices only).
 - Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
 - Evening live check: what-is-link-building, seo-cost and / OK. IndexNow submitted (2 URLs). Google Indexing API skipped: key missing.
+
+## 28 Dec 2026: morning SEO run (data only)
+- No page changes. Best SEO Tools reached page 1 for "best seo tool" (position 9.3, 22,597 impressions on 27 Dec) after Google read the new title; left stable.
+- Personal injury SEO now indexed; free audit, SEO consultant and enterprise SEO now discovered.
