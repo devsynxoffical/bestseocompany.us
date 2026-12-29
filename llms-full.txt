@@ -3528,6 +3528,7 @@ For your own site, use Google Search Console and Google Analytics 4. Search Cons
 Use our traffic report to size up competitors and find keyword ideas. Use your own data to measure your results.
 For ongoing competitor traffic estimates, you need a paid platform such as Semrush or Ahrefs. We compare them in our guide to the best SEO tools (https://www.bestseocompany.us/guides/best-seo-tools).
 
+**What is in a website traffic report?** Your website traffic report shows the estimated monthly organic visits from Google with the trend over time, the top ranking keywords with positions and search volume, the pages that bring in the most visits, a side-by-side comparison with the competitors you list, keyword gaps and notes from our team on what the estimates suggest.
 **Can I check traffic for several websites at once?** Yes. Add your own site plus up to a few competitors in one request. The report shows estimated organic traffic for each site side by side, with their top keywords and pages.
 **How accurate is a website traffic checker?** It gives estimates based on rankings and search volumes. The numbers can differ a lot from real traffic. Use them for comparisons and trends, and rely on Search Console and GA4 for your own site.
 **Is an SEO traffic checker different from a website traffic checker?** People use both terms. Our report focuses on organic search traffic from Google, which is what most SEO traffic checkers measure.

@@ -1,6 +1,6 @@
 ---
 title: "Website Traffic Checker: Check Any Website's Traffic Free"
-description: "Free website traffic checker and SEO traffic checker. Get estimated organic traffic, top keywords and pages, and a competitor comparison sent by our team."
+description: "Free website traffic checker: get a website traffic report with estimated organic traffic, top keywords and pages, and a competitor comparison by our team."
 url: https://www.bestseocompany.us/tools/website-traffic-checker
 ---
 
@@ -75,6 +75,8 @@ For ongoing competitor traffic estimates, you need a paid platform such as Semru
 FAQ
 
 ## Website Traffic Checker questions.
+
+Your website traffic report shows the estimated monthly organic visits from Google with the trend over time, the top ranking keywords with positions and search volume, the pages that bring in the most visits, a side-by-side comparison with the competitors you list, keyword gaps and notes from our team on what the estimates suggest.
 
 Yes. Add your own site plus up to a few competitors in one request. The report shows estimated organic traffic for each site side by side, with their top keywords and pages.
 
