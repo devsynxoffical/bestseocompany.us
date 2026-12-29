@@ -1157,3 +1157,7 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 
 ## 28 Dec 2026: evening SEO run (data only)
 - No page changes. "best seo tool" ranking about position 3 in the US; most impression volume looks automated (desktop, NL/LV/TR, identical positions, 0 clicks).
+
+## 29 Dec 2026: morning SEO run
+- /tools/website-traffic-checker: description naming "website traffic report"; FAQ "What is in a website traffic report?".
+- Checks: tsc, build, crawl 206 of 206, tech clean, 390 px, 0 dashes.
