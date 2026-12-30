@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2026-12-30 evening | none changed | 29 Dec shows 214 impressions (best-seo-tools absent), 30 Dec 48: likely incomplete, recheck. best-seo-tools healthy: 200, indexable, recrawled 29 Dec 11:36; homepage recrawled 29 Dec 11:13. Buyer pages still waiting. Google Indexing API skipped: key missing |
 | 2026-12-30 morning | none changed | 28 Dec final 29,108 impressions at 20.3, 1 click; 29 Dec incomplete. Week: best-seo-tools 94,501 at 11.0, 1 click. Sitemap verified for seo-packages, ecommerce-seo, free-seo-audit, seo-consultant. seo-packages and ecommerce-seo still not recrawled; free-seo-audit and seo-consultant Discovered. Google Indexing API skipped: key missing |
 | 2026-12-29 evening | none changed | website-traffic-checker recrawled 29 Dec 11:48 (new FAQ now with Google). 28 Dec revised 29,108 impressions at 20.3, 1 click. seo-packages and ecommerce-seo still not recrawled; free-seo-audit and seo-consultant Discovered. No useful change tonight. Google Indexing API skipped: key missing |
 | 2026-12-29 morning | /tools/website-traffic-checker | Description now names "website traffic report"; FAQ "What is in a website traffic report?" from the page's What you get list ("website traffic report" 17 at 10.4, "traffic finder website" 14 at 6.9). GSC: 28 Dec 22,155 impressions at 16.4, 1 click. home-services-seo recrawled 29 Dec 02:07. seo-packages and ecommerce-seo still not recrawled. Google Indexing API skipped: key missing |
