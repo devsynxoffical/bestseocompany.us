@@ -1174,3 +1174,6 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 
 ## 31 Dec 2026: morning SEO run (data only)
 - No page changes. Investigated impression drop on 29 to 30 Dec; Googlebot fetch, robots and indexing checks all pass.
+
+## 31 Dec 2026: evening SEO run (data only)
+- No page changes. Owner confirmed no manual action. Monitoring the drop.
