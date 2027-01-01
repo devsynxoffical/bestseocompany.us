@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2027-01-01 morning | none changed | Stable at about 200 impressions a day since 29 Dec (31 Dec 145 partial). what-is-seo 535 at 64.0 over 29 to 31 Dec. No page at 4 to 30. Holding. Google Indexing API skipped: key missing |
 | 2026-12-31 evening | none changed | Owner confirmed no Manual actions or Security issues. 29 Dec 214, 30 Dec 219, 31 Dec 37 partial. Key pages still indexed. Holding edits during reassessment; directory profiles and industry merge await approval. Google Indexing API skipped: key missing |
 | 2026-12-31 morning | none changed | Site-wide impression drop: 29 Dec 214, 30 Dec 167 (baseline 16 to 22 Dec about 2,000 to 4,000 a day). best-seo-tools zero rows on 29 to 30 Dec after 16,688 US on 28 Dec. Googlebot fetch check passed for home, best-seo-tools, seo-rank-checker, sitemap, robots: 200, index/follow, no X-Robots-Tag. free-seo-audit now "URL is unknown to Google". Owner asked to check Manual actions, Security issues, Pages. Google Indexing API skipped: key missing |
 | 2026-12-30 evening | none changed | 29 Dec shows 214 impressions (best-seo-tools absent), 30 Dec 48: likely incomplete, recheck. best-seo-tools healthy: 200, indexable, recrawled 29 Dec 11:36; homepage recrawled 29 Dec 11:13. Buyer pages still waiting. Google Indexing API skipped: key missing |
