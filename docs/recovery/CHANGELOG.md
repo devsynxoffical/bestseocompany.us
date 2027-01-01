@@ -1183,3 +1183,6 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 
 ## 1 Jan 2027: GA4 lead events (owner request)
 - One site-wide listener sends whatsapp_click, email_click and phone_click. Newsletter sends sign_up; website-only audit requests send audit_start; other forms keep generate_lead. contact_click now only for the Send a message button. WhatsApp counter unchanged.
+
+## 1 Jan 2027: evening SEO run (data only)
+- No page changes. Merge list awaits owner confirmation.

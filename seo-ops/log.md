@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2027-01-01 evening | none changed | 29 Dec 214, 30 Dec 219, 31 Dec 227, 1 Jan 43 partial: stable, slight rise. what-is-seo 448 at 63.2. Merge list awaiting owner. Google Indexing API skipped: key missing |
 | 2027-01-01 afternoon | site-wide tracking (owner request) | GA4 events: whatsapp_click, email_click, phone_click from one site-wide listener; sign_up for newsletter; audit_start for website-only audit requests; generate_lead for other forms; contact_click kept only for the Send a message button. WhatsApp counter kept. Tested locally with links blocked: one event per click. |
 | 2027-01-01 morning | none changed | Stable at about 200 impressions a day since 29 Dec (31 Dec 145 partial). what-is-seo 535 at 64.0 over 29 to 31 Dec. No page at 4 to 30. Holding. Google Indexing API skipped: key missing |
 | 2026-12-31 evening | none changed | Owner confirmed no Manual actions or Security issues. 29 Dec 214, 30 Dec 219, 31 Dec 37 partial. Key pages still indexed. Holding edits during reassessment; directory profiles and industry merge await approval. Google Indexing API skipped: key missing |
