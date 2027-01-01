@@ -8,11 +8,11 @@ export function track(name: string, params: Record<string, unknown> = {}) {
 }
 
 /**
- * Counts one WhatsApp button click: a GA4 "contact_click" event plus a hit on the
- * site's own counter (/api/wa, totals at /api/wa-stats). Never blocks the link.
+ * Counts one WhatsApp button click on the site's own counter (/api/wa, totals at
+ * /api/wa-stats). The GA4 "whatsapp_click" event comes from LeadClicks, which
+ * listens for every wa.me link. Never blocks the link.
  */
-export function countWhatsApp(placement: string, extra: Record<string, unknown> = {}) {
-  track("contact_click", { method: "whatsapp", placement, ...extra });
+export function countWhatsApp(placement: string) {
   if (typeof window === "undefined") return;
   try {
     const body = JSON.stringify({ page: window.location.pathname, placement });

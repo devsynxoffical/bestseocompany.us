@@ -9,6 +9,7 @@ import { OrgSchema } from "@/components/StructuredData";
 import { industryPages } from "@/lib/pages";
 import { buildMenu } from "@/lib/pages/menu";
 import { Analytics } from "@/components/Analytics";
+import { LeadClicks } from "@/components/LeadClicks";
 import { StickyCta } from "@/components/layout/StickyCta";
 import { ContactDock } from "@/components/layout/ContactDock";
 import "./globals.css";
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <StickyCta />
         <ContactDock />
         <Analytics />
+        <LeadClicks />
       </body>
     </html>
   );

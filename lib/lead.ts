@@ -11,8 +11,11 @@ export async function submitLead(data: { type: LeadType; email?: string; website
       body: JSON.stringify({ ...data, page: typeof window !== "undefined" ? window.location.pathname : "" }),
     });
     if (res.ok) {
-      // GA4 recommended event; mark "generate_lead" as a key event in GA4 to count conversions.
-      track("generate_lead", { form_type: data.type });
+      // GA4 events: newsletter sign ups are "sign_up"; an audit request with only a
+      // website address (no email yet) is "audit_start"; every other form is "generate_lead".
+      if (data.type === "newsletter") track("sign_up", { method: "newsletter" });
+      else if (data.type === "audit" && !data.email) track("audit_start", { form_type: data.type });
+      else track("generate_lead", { form_type: data.type });
       return null;
     }
     const json = await res.json().catch(() => ({}));
