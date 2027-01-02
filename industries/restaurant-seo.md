@@ -60,6 +60,15 @@ restaurants near me; best tacos near me; italian restaurant open now; restaurant
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for cafes and coffee shops
+
+People look for coffee on their phones, often while walking or driving nearby, and decide in seconds. Chains take much of the map pack, so a cafe wins with a complete profile, accurate hours and fresh photos.
+
+- Complete your Google Business Profile and update hours and menu changes the day they happen.
+- Build a simple, searchable site with the menu as text, not only a photo.
+- Encourage reviews and customer photos.
+- Earn local mentions and links from neighborhood guides and events.
+
 ## SEO for other hospitality businesses.
 
 Run a hotel, inn or resort too? See [hotel SEO](https://www.bestseocompany.us/industries/hotel-seo) for how we win direct bookings from Google instead of paying booking sites for every guest.
@@ -169,7 +178,6 @@ Give each location its own page with address, hours, menu differences, parking a
 
 ## Related industries
 
-[Industry **Cafe SEO** People look for coffee on their phones, often while walking or driving nearby.](https://www.bestseocompany.us/industries/cafe-seo)
 [Industry **Hotels SEO** Most guests find a hotel through Google or an online travel agency.](https://www.bestseocompany.us/industries/hotel-seo)
 [Industry **Event Planners & Venues SEO** Clients compare planners and venues for weeks before they sign.](https://www.bestseocompany.us/industries/event-planner-seo)
 

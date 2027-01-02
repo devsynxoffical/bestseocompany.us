@@ -167,7 +167,7 @@ We look at qualified intakes and signed cases by tort, along with the rankings a
 
 ## Related industries
 
-[Industry **Car Accident Lawyer SEO** Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see.](https://www.bestseocompany.us/industries/car-accident-lawyer-seo)
+[Industry **Personal Injury SEO** Injured people search Google for a lawyer within days of an accident, often from a phone.](https://www.bestseocompany.us/industries/personal-injury-seo)
 [Industry **Law Firms SEO** People looking for a lawyer usually have an urgent problem and a short list of firms.](https://www.bestseocompany.us/industries/law-firm-seo)
 [Industry **Medical SEO** Patients search for care by condition, specialty and location, and they read closely before booking.](https://www.bestseocompany.us/industries/medical-seo)
 

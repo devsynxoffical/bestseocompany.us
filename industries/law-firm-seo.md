@@ -62,7 +62,7 @@ lawyer near me; personal injury lawyer [city]; divorce attorney near me; crimina
 
 ## SEO for other legal practices.
 
-Run an injury or accident practice? See [personal injury SEO](https://www.bestseocompany.us/industries/personal-injury-seo), [car accident lawyer SEO](https://www.bestseocompany.us/industries/car-accident-lawyer-seo) and [mass tort SEO](https://www.bestseocompany.us/industries/mass-tort-seo) for how we plan those cases.
+Run an injury or accident practice? See [personal injury and car accident lawyer SEO](https://www.bestseocompany.us/industries/personal-injury-seo) and [mass tort SEO](https://www.bestseocompany.us/industries/mass-tort-seo) for how we plan those cases.
 
 ## Why law firms and attorneys find SEO hard.
 
@@ -197,10 +197,9 @@ Trusted legal directories provide citations, links and referral traffic. They wo
 
 ## Related industries
 
-[Industry **Car Accident Lawyer SEO** Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see.](https://www.bestseocompany.us/industries/car-accident-lawyer-seo)
+[Industry **Personal Injury SEO** Injured people search Google for a lawyer within days of an accident, often from a phone.](https://www.bestseocompany.us/industries/personal-injury-seo)
 [Industry **Mass Tort SEO** Mass tort case acquisition is a race.](https://www.bestseocompany.us/industries/mass-tort-seo)
 [Industry **Accountant SEO** Business owners and individuals search for accountants by service, niche and location, especially as deadlines approach.](https://www.bestseocompany.us/industries/accountant-seo)
-[Industry **Personal Injury SEO** Injured people search Google for a lawyer within days of an accident, often from a phone.](https://www.bestseocompany.us/industries/personal-injury-seo)
 
 ## Find out where your law firms business ranks.
 

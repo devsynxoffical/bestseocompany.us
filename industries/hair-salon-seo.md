@@ -164,7 +164,7 @@ Yes. Each independent stylist can have their own Google Business Profile if they
 ## Related industries
 
 [Industry **Med Spas SEO** Med spa clients research treatments carefully before they book.](https://www.bestseocompany.us/industries/med-spa-seo)
-[Industry **Yoga Studios SEO** New students usually find a yoga studio by searching for a style or a beginner class nearby.](https://www.bestseocompany.us/industries/yoga-studio-seo)
+[Industry **Gyms & Fitness Studios SEO** Most people pick a gym within a few miles of home or work, and they start that search on Google Maps.](https://www.bestseocompany.us/industries/gym-seo)
 [Industry **Wedding Photographer SEO** Engaged couples search by city, venue and style, then fall in love with a portfolio.](https://www.bestseocompany.us/industries/wedding-photographer-seo)
 
 ## Find out where your hair salons business ranks.

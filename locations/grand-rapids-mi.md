@@ -74,7 +74,7 @@ Picked for Grand Rapids from the sectors with the most small businesses and empl
 
 [Industry **HVAC SEO** Michigan winters turn furnace repair into an emergency search. Kent County had 1,610 construction locations in 2023, and HVAC companies in the first three map spots take most of those calls. See hvac SEO](https://www.bestseocompany.us/industries/hvac-seo)
 [Industry **Therapists SEO** Health care and social assistance is Kent County's largest workforce, 54,458 people in 2023. Therapy and counseling practices win clients through clear specialty pages and a complete profile. See therapists SEO](https://www.bestseocompany.us/industries/therapist-seo)
-[Industry **Cafe SEO** Kent County had 1,374 restaurant, cafe and bar locations in 2023. Cafes compete in the map pack on photos, hours and reviews, frequently for searches made a few blocks away. See cafe SEO](https://www.bestseocompany.us/industries/cafe-seo)
+[Industry **Restaurants SEO** Kent County had 1,374 restaurant, cafe and bar locations in 2023. Cafes compete in the map pack on photos, hours and reviews, frequently for searches made a few blocks away. See restaurants SEO](https://www.bestseocompany.us/industries/restaurant-seo)
 
 ## How Grand Rapids customers search.
 

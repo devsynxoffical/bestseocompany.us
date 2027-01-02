@@ -58,6 +58,15 @@ personal injury lawyer near me; truck accident attorney; slip and fall lawyer fr
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for car accident lawyers
+
+Car accident cases are the largest share of injury searches, and someone hurt in a crash usually calls one of the first few firms they see, often straight from the map results. Car accident keywords are among the most expensive clicks in Google Ads, so every case you sign from organic search or the map pack is one you did not pay auction prices for.
+
+- Give each crash type you want its own page: rear-end collisions, rideshare crashes, uninsured motorist claims and commercial vehicle accidents.
+- Set the right Google Business Profile categories, list each practice area as a service and keep a steady process for asking satisfied clients for reviews.
+- Answer the questions injured people ask, such as what to do after a crash that was not their fault and how much a lawyer costs.
+- Win on specific crash types and cities first, where local firms beat billboard firms with bigger budgets.
+
 ## Why personal injury law firms find SEO hard.
 
 Every industry has its own search problems. These are the ones we solve first for personal injury law firms.
@@ -168,7 +177,6 @@ Many states allow it with conditions, such as disclaimers that past results don'
 ## Related industries
 
 [Industry **Law Firms SEO** People looking for a lawyer usually have an urgent problem and a short list of firms.](https://www.bestseocompany.us/industries/law-firm-seo)
-[Industry **Car Accident Lawyer SEO** Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see.](https://www.bestseocompany.us/industries/car-accident-lawyer-seo)
 [Industry **Mass Tort SEO** Mass tort case acquisition is a race.](https://www.bestseocompany.us/industries/mass-tort-seo)
 
 ## Find out where your personal injury business ranks.

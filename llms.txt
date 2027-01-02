@@ -52,12 +52,10 @@ Key facts:
 ## Industries
 - [Law Firms SEO](https://www.bestseocompany.us/industries/law-firm-seo): SEO for law firms and attorneys. People looking for a lawyer usually have an urgent problem and a short list of firms.
 - [Personal Injury SEO](https://www.bestseocompany.us/industries/personal-injury-seo): SEO for personal injury law firms. Injured people search Google for a lawyer within days of an accident, often from a phone.
-- [Car Accident Lawyer SEO](https://www.bestseocompany.us/industries/car-accident-lawyer-seo): SEO for car accident and MVA law firms. Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see.
 - [Mass Tort SEO](https://www.bestseocompany.us/industries/mass-tort-seo): SEO for mass tort law firms. Mass tort case acquisition is a race.
 - [Financial Services SEO](https://www.bestseocompany.us/industries/financial-services-seo): SEO for financial services firms and financial advisors. People choosing a financial advisor research carefully, compare several firms and look for signs of expertise before they reach out.
 - [Accountant SEO](https://www.bestseocompany.us/industries/accountant-seo): SEO for CPAs and accounting firms. Business owners and individuals search for accountants by service, niche and location, especially as deadlines approach.
 - [Insurance Agency SEO](https://www.bestseocompany.us/industries/insurance-agency-seo): SEO for insurance agencies and agents. When people shop for insurance, they search for a local agent who can compare options and answer questions.
-- [Final Expense Insurance SEO](https://www.bestseocompany.us/industries/final-expense-insurance-seo): SEO for final expense and burial insurance agencies. Seniors and their adult children search for final expense and burial insurance with real questions about cost, health and how fast coverage starts.
 - [Credit Repair SEO](https://www.bestseocompany.us/industries/credit-repair-seo): SEO for credit repair companies. People looking for credit repair are often stressed, skeptical and comparing several companies at once.
 - [Home Services SEO](https://www.bestseocompany.us/industries/home-services-seo): SEO for home service businesses. Plumbers, roofers, HVAC techs, painters, pest control companies and other home service pros all win jobs the same way.
 - [Contractor SEO](https://www.bestseocompany.us/industries/contractor-seo): SEO for general contractors and construction companies. Homeowners planning a remodel and developers vetting a builder both start with Google.
@@ -76,13 +74,11 @@ Key facts:
 - [Moving Companies SEO](https://www.bestseocompany.us/industries/moving-company-seo): SEO for moving companies. People choose movers fast and with little trust to go on, so they lean on Google reviews and the map pack.
 - [Medical SEO](https://www.bestseocompany.us/industries/medical-seo): SEO for medical practices and health professionals. Patients search for care by condition, specialty and location, and they read closely before booking.
 - [Dental SEO](https://www.bestseocompany.us/industries/dental-seo): SEO for dentists and dental practices. Patients choose a dentist by location, insurance and reviews, usually in a single search.
-- [Orthodontists SEO](https://www.bestseocompany.us/industries/orthodontist-seo): SEO for orthodontists. Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners.
 - [Chiropractors SEO](https://www.bestseocompany.us/industries/chiropractor-seo): SEO for chiropractors. Most new chiropractic patients start with a search for back pain or a chiropractor nearby.
 - [Plastic Surgeons SEO](https://www.bestseocompany.us/industries/plastic-surgeon-seo): SEO for plastic surgeons. Plastic surgery patients research for months before they book a consult.
 - [Med Spas SEO](https://www.bestseocompany.us/industries/med-spa-seo): SEO for med spas. Med spa clients research treatments carefully before they book.
 - [Veterinary SEO](https://www.bestseocompany.us/industries/veterinary-seo): SEO for veterinarians and animal hospitals. Pet owners look for a vet when they move, get a new pet or face an emergency.
 - [Gyms & Fitness Studios SEO](https://www.bestseocompany.us/industries/gym-seo): SEO for gyms and fitness studios. Most people pick a gym within a few miles of home or work, and they start that search on Google Maps.
-- [Yoga Studios SEO](https://www.bestseocompany.us/industries/yoga-studio-seo): SEO for yoga studios. New students usually find a yoga studio by searching for a style or a beginner class nearby.
 - [Hair Salons SEO](https://www.bestseocompany.us/industries/hair-salon-seo): SEO for hair salons. People choose a salon by looking at photos, reviews and whether someone nearby does the exact service they want.
 - [Therapists SEO](https://www.bestseocompany.us/industries/therapist-seo): SEO for therapists and counseling practices. Most people looking for a therapist start with a search: a specialty, an insurance plan or simply "therapist near me." We help private practices and group practices show up for those searches on their own website and Google Business Profile, so new clients find you directly instead of only through paid directories.
 - [Car Dealer SEO](https://www.bestseocompany.us/industries/car-dealer-seo): SEO for car dealerships. Car shoppers research online for weeks, then visit only a few dealers.
@@ -91,7 +87,6 @@ Key facts:
 - [Car Rental SEO](https://www.bestseocompany.us/industries/car-rental-seo): SEO for independent car rental companies. Travelers and locals compare rental options in a few quick searches.
 - [Hotels SEO](https://www.bestseocompany.us/industries/hotel-seo): SEO for independent hotels and small hotel groups. Most guests find a hotel through Google or an online travel agency.
 - [Restaurants SEO](https://www.bestseocompany.us/industries/restaurant-seo): SEO for restaurants. Diners decide fast, usually from a phone and usually from the Google Maps results.
-- [Cafe SEO](https://www.bestseocompany.us/industries/cafe-seo): SEO for cafes and coffee shops. People look for coffee on their phones, often while walking or driving nearby.
 - [Event Planners & Venues SEO](https://www.bestseocompany.us/industries/event-planner-seo): SEO for event planners and event venues. Clients compare planners and venues for weeks before they sign.
 - [Wedding Photographer SEO](https://www.bestseocompany.us/industries/wedding-photographer-seo): SEO for wedding photographers. Engaged couples search by city, venue and style, then fall in love with a portfolio.
 - [Florists SEO](https://www.bestseocompany.us/industries/florist-seo): SEO for florists. Most flower orders start with a search for delivery in a specific town.

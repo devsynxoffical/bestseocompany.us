@@ -23,6 +23,12 @@ RewriteRule ^ https://www.bestseocompany.us%{REQUEST_URI} [R=301,L]
 RewriteRule ^tools/?$ /tools/free-seo-tools [R=301,L]
 RewriteRule ^industries/healthcare-seo/?$ /industries/medical-seo [R=301,L]
 RewriteRule ^industries/car-dealership-seo/?$ /industries/car-dealer-seo [R=301,L]
+# Merged 2 Jan 2027 (owner approved): thin industry pages into their closest sibling
+RewriteRule ^industries/car-accident-lawyer-seo/?$ /industries/personal-injury-seo [R=301,L]
+RewriteRule ^industries/orthodontist-seo/?$ /industries/dental-seo [R=301,L]
+RewriteRule ^industries/cafe-seo/?$ /industries/restaurant-seo [R=301,L]
+RewriteRule ^industries/final-expense-insurance-seo/?$ /industries/insurance-agency-seo [R=301,L]
+RewriteRule ^industries/yoga-studio-seo/?$ /industries/gym-seo [R=301,L]
 
 # 3) API endpoints -> PHP (keeps the URLs the site's JavaScript calls)
 RewriteRule ^api/lead/?$ api/lead.php [L]

@@ -170,7 +170,6 @@ Reply briefly and professionally without confirming the reviewer was a patient. 
 [Industry **Med Spas SEO** Med spa clients research treatments carefully before they book.](https://www.bestseocompany.us/industries/med-spa-seo)
 [Industry **Dental SEO** Patients choose a dentist by location, insurance and reviews, usually in a single search.](https://www.bestseocompany.us/industries/dental-seo)
 [Industry **Medical SEO** Patients search for care by condition, specialty and location, and they read closely before booking.](https://www.bestseocompany.us/industries/medical-seo)
-[Industry **Orthodontists SEO** Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners.](https://www.bestseocompany.us/industries/orthodontist-seo)
 
 ## Find out where your plastic surgeons business ranks.
 

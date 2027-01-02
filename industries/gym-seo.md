@@ -58,6 +58,15 @@ gym near me; 24 hour gym near me; gym membership prices near me; best crossfit g
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for yoga studios
+
+New yoga students usually search for a style or a beginner class nearby, and they want to know what to expect, what to bring and what the first visit costs. Gyms and apps compete for the same students, so clear class pages win the first visit.
+
+- Build a page for each class style you teach.
+- Make a strong beginner page that answers first visit questions.
+- Keep the Google profile complete, with class times that are not hidden inside a booking app.
+- Promote workshops and teacher trainings as their own pages.
+
 ## Why gyms and fitness studios find SEO hard.
 
 Every industry has its own search problems. These are the ones we solve first for gyms and fitness studios.
@@ -163,7 +172,6 @@ Yes, if you have more than one. Each location needs its own page with address, h
 
 ## Related industries
 
-[Industry **Yoga Studios SEO** New students usually find a yoga studio by searching for a style or a beginner class nearby.](https://www.bestseocompany.us/industries/yoga-studio-seo)
 [Industry **Hair Salons SEO** People choose a salon by looking at photos, reviews and whether someone nearby does the exact service they want.](https://www.bestseocompany.us/industries/hair-salon-seo)
 [Industry **Med Spas SEO** Med spa clients research treatments carefully before they book.](https://www.bestseocompany.us/industries/med-spa-seo)
 

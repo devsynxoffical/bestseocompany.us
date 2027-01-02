@@ -168,7 +168,6 @@ Only with written parental consent. Many centers use photos of classrooms or chi
 ## Related industries
 
 [Industry **Medical SEO** Patients search for care by condition, specialty and location, and they read closely before booking.](https://www.bestseocompany.us/industries/medical-seo)
-[Industry **Yoga Studios SEO** New students usually find a yoga studio by searching for a style or a beginner class nearby.](https://www.bestseocompany.us/industries/yoga-studio-seo)
 [Industry **Gyms & Fitness Studios SEO** Most people pick a gym within a few miles of home or work, and they start that search on Google Maps.](https://www.bestseocompany.us/industries/gym-seo)
 
 ## Find out where your daycare business ranks.

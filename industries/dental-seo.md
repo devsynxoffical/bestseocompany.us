@@ -60,6 +60,15 @@ dentist near me accepting new patients; emergency dentist open now; dental impla
 
 [Real Search Console case studies](https://www.bestseocompany.us/results)
 
+## SEO for orthodontists
+
+Orthodontic patients are often chosen by parents, and adults now compare you with general dentists who offer aligners and with mail-order aligner brands. We help orthodontists rank for braces, Invisalign and free consult searches near each office.
+
+- Set up each office locally, with its own Google Business Profile and location page.
+- Write for both audiences: parents choosing for a child and adults choosing for themselves.
+- Cover cost, financing and comparisons such as braces against clear aligners.
+- Make booking a free consult easy from every page, since referrals do not show in search.
+
 ## SEO for other healthcare practices.
 
 We also work with [medical practices](https://www.bestseocompany.us/industries/medical-seo), [plastic surgeons](https://www.bestseocompany.us/industries/plastic-surgeon-seo) and [med spas](https://www.bestseocompany.us/industries/med-spa-seo).
@@ -195,7 +204,6 @@ Local SEO for dentists covers your Google Business Profile, a page for each trea
 
 ## Related industries
 
-[Industry **Orthodontists SEO** Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners.](https://www.bestseocompany.us/industries/orthodontist-seo)
 [Industry **Medical SEO** Patients search for care by condition, specialty and location, and they read closely before booking.](https://www.bestseocompany.us/industries/medical-seo)
 [Industry **Plastic Surgeons SEO** Plastic surgery patients research for months before they book a consult.](https://www.bestseocompany.us/industries/plastic-surgeon-seo)
 [Industry **Veterinary SEO** Pet owners look for a vet when they move, get a new pet or face an emergency.](https://www.bestseocompany.us/industries/veterinary-seo)

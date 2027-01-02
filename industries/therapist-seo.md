@@ -198,7 +198,7 @@ Yes. A page for online therapy that states where you are licensed, how sessions 
 
 [Industry **Medical SEO** Patients search for care by condition, specialty and location, and they read closely before booking.](https://www.bestseocompany.us/industries/medical-seo)
 [Industry **Chiropractors SEO** Most new chiropractic patients start with a search for back pain or a chiropractor nearby.](https://www.bestseocompany.us/industries/chiropractor-seo)
-[Industry **Yoga Studios SEO** New students usually find a yoga studio by searching for a style or a beginner class nearby.](https://www.bestseocompany.us/industries/yoga-studio-seo)
+[Industry **Gyms & Fitness Studios SEO** Most people pick a gym within a few miles of home or work, and they start that search on Google Maps.](https://www.bestseocompany.us/industries/gym-seo)
 
 ## Find out where your therapists business ranks.
 

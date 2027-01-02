@@ -58,7 +58,6 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 
 - [Law Firms SEO](https://www.bestseocompany.us/industries/law-firm-seo)
 - [Personal Injury SEO](https://www.bestseocompany.us/industries/personal-injury-seo)
-- [Car Accident Lawyer SEO](https://www.bestseocompany.us/industries/car-accident-lawyer-seo)
 - [Mass Tort SEO](https://www.bestseocompany.us/industries/mass-tort-seo)
 
 ## Industries: Finance & insurance
@@ -66,7 +65,6 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 - [Financial Services SEO](https://www.bestseocompany.us/industries/financial-services-seo)
 - [Accountant SEO](https://www.bestseocompany.us/industries/accountant-seo)
 - [Insurance Agency SEO](https://www.bestseocompany.us/industries/insurance-agency-seo)
-- [Final Expense Insurance SEO](https://www.bestseocompany.us/industries/final-expense-insurance-seo)
 - [Credit Repair SEO](https://www.bestseocompany.us/industries/credit-repair-seo)
 
 ## Industries: Home services
@@ -91,13 +89,11 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 
 - [Medical SEO](https://www.bestseocompany.us/industries/medical-seo)
 - [Dental SEO](https://www.bestseocompany.us/industries/dental-seo)
-- [Orthodontists SEO](https://www.bestseocompany.us/industries/orthodontist-seo)
 - [Chiropractors SEO](https://www.bestseocompany.us/industries/chiropractor-seo)
 - [Plastic Surgeons SEO](https://www.bestseocompany.us/industries/plastic-surgeon-seo)
 - [Med Spas SEO](https://www.bestseocompany.us/industries/med-spa-seo)
 - [Veterinary SEO](https://www.bestseocompany.us/industries/veterinary-seo)
 - [Gyms & Fitness Studios SEO](https://www.bestseocompany.us/industries/gym-seo)
-- [Yoga Studios SEO](https://www.bestseocompany.us/industries/yoga-studio-seo)
 - [Hair Salons SEO](https://www.bestseocompany.us/industries/hair-salon-seo)
 - [Therapists SEO](https://www.bestseocompany.us/industries/therapist-seo)
 
@@ -112,7 +108,6 @@ Every page on the site in one place. Search engines can use our XML sitemap at /
 
 - [Hotels SEO](https://www.bestseocompany.us/industries/hotel-seo)
 - [Restaurants SEO](https://www.bestseocompany.us/industries/restaurant-seo)
-- [Cafe SEO](https://www.bestseocompany.us/industries/cafe-seo)
 - [Event Planners & Venues SEO](https://www.bestseocompany.us/industries/event-planner-seo)
 - [Wedding Photographer SEO](https://www.bestseocompany.us/industries/wedding-photographer-seo)
 - [Florists SEO](https://www.bestseocompany.us/industries/florist-seo)

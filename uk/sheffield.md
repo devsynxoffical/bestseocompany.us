@@ -90,7 +90,7 @@ matched to Sheffield's largest business groups
 
 [Industry **Accountant SEO** Professional firms are Sheffield's largest group. Accountants and advisers compete for searches that name a service and a suburb, so a page per service and reviews from local clients carry weight. See accountant SEO](https://www.bestseocompany.us/industries/accountant-seo)
 [Industry **Contractor SEO** Construction is nearly as big as professional services in Sheffield and the biggest group across South Yorkshire. Builders in Crookes or Rotherham get calls from the map pack when profiles show real job photos. See contractor SEO](https://www.bestseocompany.us/industries/contractor-seo)
-[Industry **Cafe SEO** About 1,435 Sheffield enterprises run food, drink or rooms. Students and residents pick cafes on Maps, so hours, menus and fresh photos decide most visits. See cafe SEO](https://www.bestseocompany.us/industries/cafe-seo)
+[Industry **Restaurants SEO** About 1,435 Sheffield enterprises run food, drink or rooms. Students and residents pick cafes on Maps, so hours, menus and fresh photos decide most visits. See restaurants SEO](https://www.bestseocompany.us/industries/restaurant-seo)
 
 ## How customers in Sheffield search.
 

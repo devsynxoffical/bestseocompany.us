@@ -165,7 +165,7 @@ You can rank on many florist platforms if you customize them. Unique photos, des
 
 [Industry **Event Planners & Venues SEO** Clients compare planners and venues for weeks before they sign.](https://www.bestseocompany.us/industries/event-planner-seo)
 [Industry **Wedding Photographer SEO** Engaged couples search by city, venue and style, then fall in love with a portfolio.](https://www.bestseocompany.us/industries/wedding-photographer-seo)
-[Industry **Cafe SEO** People look for coffee on their phones, often while walking or driving nearby.](https://www.bestseocompany.us/industries/cafe-seo)
+[Industry **Restaurants SEO** Diners decide fast, usually from a phone and usually from the Google Maps results.](https://www.bestseocompany.us/industries/restaurant-seo)
 
 ## Find out where your florists business ranks.
 
