@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2027-01-02 afternoon (Day 0, prompt v2) | footer (all pages); /guides/best-seo-strategy; /guides/how-to-improve-seo | Footer Services column now links /services/seo-packages and /services/seo-consultant (prompt v2 7.5). best-seo-tools linked from best-seo-strategy ("best SEO tools" in the plan checklist) and how-to-improve-seo (related). Live and checked; IndexNow 5 URLs. Day 0 audit files: seo-ops/pages.csv, keywords.csv, plan.md Day 0 section, prompt-v2.md. |
 | 2027-01-02 midday | 5 industry merges (owner approved) | car-accident-lawyer-seo to personal-injury-seo, orthodontist-seo to dental-seo, cafe-seo to restaurant-seo, final-expense-insurance-seo to insurance-agency-seo, yoga-studio-seo to gym-seo. Each target got a new section from the old page plus the old keyword as secondary; 301s in .htaccess and next.config; menus, categories, related links and location cards repointed. 206 to 201 pages. Live: 5 redirects 301, 5 targets 200 with new section, sitemap updated. IndexNow 11 URLs. |
 | 2027-01-02 morning | none changed | Avg position improving daily (65.2, 64.7, 64.3, 63.1). what-is-seo 62.4, what-is-link-building 55.7. Merge list awaits owner. Google Indexing API skipped: key missing |
 | 2027-01-01 evening | none changed | 29 Dec 214, 30 Dec 219, 31 Dec 227, 1 Jan 43 partial: stable, slight rise. what-is-seo 448 at 63.2. Merge list awaiting owner. Google Indexing API skipped: key missing |
