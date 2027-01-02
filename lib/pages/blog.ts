@@ -396,7 +396,7 @@ export const allBlogPosts: BlogPost[] = [
       { q: "Should my menu be a PDF?", a: "Offer the PDF if you like, but also put the menu on your site as text. Text is easier for Google and for diners on phones." },
       { q: "Do restaurants need a blog?", a: "Not usually. Accurate profile details, photos, reviews and a fast menu page matter far more for most restaurants." },
     ],
-    related: ["/industries/restaurant-seo", "/industries/cafe-seo", "/blog/get-more-google-reviews"],
+    related: ["/industries/restaurant-seo", "/blog/get-more-google-reviews"],
   },
   {
     slug: "real-estate-seo-tips",

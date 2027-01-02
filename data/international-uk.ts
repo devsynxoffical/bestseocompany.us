@@ -308,7 +308,7 @@ export const ukCityPages: IntlPage[] = [
     industries: [
       { slug: "accountant-seo", why: "Professional firms are Sheffield's largest group. Accountants and advisers compete for searches that name a service and a suburb, so a page per service and reviews from local clients carry weight." },
       { slug: "contractor-seo", why: "Construction is nearly as big as professional services in Sheffield and the biggest group across South Yorkshire. Builders in Crookes or Rotherham get calls from the map pack when profiles show real job photos." },
-      { slug: "cafe-seo", why: "About 1,435 Sheffield enterprises run food, drink or rooms. Students and residents pick cafes on Maps, so hours, menus and fresh photos decide most visits." },
+      { slug: "restaurant-seo", why: "About 1,435 Sheffield enterprises run food, drink or rooms. Students and residents pick cafes on Maps, so hours, menus and fresh photos decide most visits." },
     ],
     searchNotes: [
       { title: "Search by suburb and drive time", body: "Sheffield is large and hilly, so customers rarely cross the whole city for a service. Map rankings differ between Hillsborough, Ecclesall Road and the east end, and we track each area you serve." },

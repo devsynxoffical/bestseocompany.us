@@ -499,7 +499,7 @@ export const morePages: LocationPage[] = [
     industries: [
       { slug: "hvac-seo", why: "Michigan winters turn furnace repair into an emergency search. Kent County had 1,610 construction locations in 2023, and HVAC companies in the first three map spots take most of those calls." },
       { slug: "therapist-seo", why: "Health care and social assistance is Kent County's largest workforce, 54,458 people in 2023. Therapy and counseling practices win clients through clear specialty pages and a complete profile." },
-      { slug: "cafe-seo", why: "Kent County had 1,374 restaurant, cafe and bar locations in 2023. Cafes compete in the map pack on photos, hours and reviews, frequently for searches made a few blocks away." },
+      { slug: "restaurant-seo", why: "Kent County had 1,374 restaurant, cafe and bar locations in 2023. Cafes compete in the map pack on photos, hours and reviews, frequently for searches made a few blocks away." },
     ],
     searchNotes: [
       { title: "Winter changes demand", body: "Furnace repair, snow removal and indoor activities dominate searches from November to March, while landscaping, roofing and patios take over in spring. We update pages and profile posts ahead of each season." },
@@ -548,7 +548,7 @@ export const morePages: LocationPage[] = [
       { stat: "77,698", text: "people worked at DuPage County health care and social assistance locations, the largest workforce of any sector we track here.", source: CBP_COUNTY },
     ],
     industries: [
-      { slug: "orthodontist-seo", why: "Health care is DuPage County's largest workforce. Families compare orthodontists on reviews, financing details and before and after photos, and they start in the map pack." },
+      { slug: "dental-seo", why: "Health care is DuPage County's largest workforce. Families compare orthodontists on reviews, financing details and before and after photos, and they start in the map pack." },
       { slug: "law-firm-seo", why: "Professional services is the county's largest sector by number of locations, 4,946 in 2023. Family, estate and business law firms compete for the same suburban searches." },
       { slug: "daycare-seo", why: "Child care is part of health care and social assistance, the county's biggest workforce. Parents shortlist daycares from Google Maps and read every review before they book a tour." },
     ],

@@ -10,6 +10,7 @@ export const industriesB: IndustryPage[] = [
       "SEO for gyms and fitness studios. Rank in Google Maps for \"gym near me,\" turn class pages into trial signups and stand out from big-box chains. Free audit.",
     primaryKeyword: "seo for gyms",
     secondaryKeywords: [
+      "yoga studio seo",
       "gym seo",
       "fitness studio seo",
       "gym marketing seo",
@@ -90,7 +91,14 @@ export const industriesB: IndustryPage[] = [
         a: "Yes, if you have more than one. Each location needs its own page with address, hours, staff and photos, plus its own Google Business Profile. That's how each one competes in its own neighborhood.",
       },
     ],
-    related: ["yoga-studio-seo", "hair-salon-seo", "med-spa-seo"],
+    extraSections: [
+      {
+        heading: "SEO for yoga studios",
+        body: "New yoga students usually search for a style or a beginner class nearby, and they want to know what to expect, what to bring and what the first visit costs. Gyms and apps compete for the same students, so clear class pages win the first visit.",
+        steps: ["Build a page for each class style you teach.", "Make a strong beginner page that answers first visit questions.", "Keep the Google profile complete, with class times that are not hidden inside a booking app.", "Promote workshops and teacher trainings as their own pages."],
+      },
+    ],
+    related: ["hair-salon-seo", "med-spa-seo"],
   },
   {
     slug: "restaurant-seo",
@@ -101,6 +109,7 @@ export const industriesB: IndustryPage[] = [
       "Restaurant SEO that gets you found on Google Maps, keeps menus and hours accurate, turns \"food near me\" searches into reservations and orders. Free audit.",
     primaryKeyword: "seo for restaurants",
     secondaryKeywords: [
+      "cafe seo",
       "restaurant seo",
       "restaurant local seo",
       "restaurant google maps ranking",
@@ -164,6 +173,11 @@ export const industriesB: IndustryPage[] = [
     ],
     extraSections: [
       {
+        heading: "SEO for cafes and coffee shops",
+        body: "People look for coffee on their phones, often while walking or driving nearby, and decide in seconds. Chains take much of the map pack, so a cafe wins with a complete profile, accurate hours and fresh photos.",
+        steps: ["Complete your Google Business Profile and update hours and menu changes the day they happen.", "Build a simple, searchable site with the menu as text, not only a photo.", "Encourage reviews and customer photos.", "Earn local mentions and links from neighborhood guides and events."],
+      },
+      {
         heading: "SEO for other hospitality businesses.",
         body: "Run a hotel, inn or resort too? See [hotel SEO](/industries/hotel-seo) for how we win direct bookings from Google instead of paying booking sites for every guest.",
       },
@@ -186,7 +200,7 @@ export const industriesB: IndustryPage[] = [
         a: "Give each location its own page with address, hours, menu differences, parking and a map. Each location also needs its own Google Business Profile. That lets each one rank in its own neighborhood.",
       },
     ],
-    related: ["cafe-seo", "hotel-seo", "event-planner-seo"],
+    related: ["hotel-seo", "event-planner-seo"],
   },
   {
     slug: "saas-seo",
@@ -372,7 +386,7 @@ export const industriesB: IndustryPage[] = [
     extraSections: [
       {
         heading: "SEO for other legal practices.",
-        body: "Run an injury or accident practice? See [personal injury SEO](/industries/personal-injury-seo), [car accident lawyer SEO](/industries/car-accident-lawyer-seo) and [mass tort SEO](/industries/mass-tort-seo) for how we plan those cases.",
+        body: "Run an injury or accident practice? See [personal injury and car accident lawyer SEO](/industries/personal-injury-seo) and [mass tort SEO](/industries/mass-tort-seo) for how we plan those cases.",
       },
     ],
     faqs: [
@@ -401,7 +415,7 @@ export const industriesB: IndustryPage[] = [
         a: "Trusted legal directories provide citations, links and referral traffic. They work best alongside a strong website and Google Business Profile."
       }
     ],
-    related: ["car-accident-lawyer-seo", "mass-tort-seo", "accountant-seo", "personal-injury-seo"],
+    related: ["personal-injury-seo", "mass-tort-seo", "accountant-seo"],
     localProof: [
       { title: "Consultations by practice area", body: "Calls and form submissions from search, split by practice area so you see which pages bring cases." },
       { title: "Map pack rank by city", body: "Where your firm shows for searches like \"car accident lawyer near me\" across the cities you serve." },
@@ -1266,96 +1280,6 @@ export const industriesB: IndustryPage[] = [
     related: ["insurance-agency-seo", "financial-services-seo", "home-services-seo", "moving-company-seo"],
   },
   {
-    slug: "yoga-studio-seo",
-    name: "Yoga Studios",
-    audience: "yoga studios",
-    title: "Yoga Studio SEO: Fill More Classes | Best SEO Company",
-    metaDescription:
-      "SEO for yoga studios. Rank for hot yoga, beginner and prenatal class searches near you, fill intro offers and keep classes full. Free 40-point SEO audit.",
-    primaryKeyword: "yoga studio seo",
-    secondaryKeywords: [
-      "seo for yoga studios",
-      "yoga studio marketing",
-      "yoga business seo",
-      "local seo for yoga studios",
-    ],
-    h1: "Yoga Studio SEO That Fills Your Mats",
-    intro:
-      "New students usually find a yoga studio by searching for a style or a beginner class nearby. They want to know what to expect, what to bring and how much the first visit costs. We help studios rank for those searches and make the first class an easy yes.",
-    color: "lav",
-    schemaType: "SportsActivityLocation",
-    challenges: [
-      {
-        title: "Searches split by style",
-        body: "Hot yoga, vinyasa, yin, prenatal and aerial each have their own searches. A homepage that just says \"yoga classes\" misses most of them. Each style you teach needs its own page.",
-      },
-      {
-        title: "Beginners feel intimidated",
-        body: "Many people want to try yoga but worry about flexibility or not knowing the poses. If your site doesn't address that, they don't book. Beginner-focused content wins those visitors.",
-      },
-      {
-        title: "Schedules hide in booking apps",
-        body: "Studios often link out to a booking platform for everything. That content doesn't count for your site. Google needs class descriptions and schedules on your own pages.",
-      },
-      {
-        title: "Gyms and apps compete for the same student",
-        body: "Gyms offer yoga classes, and apps offer it at home. A studio has to show what's different about practicing in your space with your teachers.",
-      },
-    ],
-    searches: [
-      { query: "yoga studio near me", intent: "Local" },
-      { query: "hot yoga near me", intent: "Local" },
-      { query: "beginner yoga classes", intent: "Commercial" },
-      { query: "yoga intro offer first week", intent: "Cost" },
-      { query: "vinyasa vs hatha yoga", intent: "Comparison" },
-      { query: "prenatal yoga classes near me", intent: "Local" },
-    ],
-    playbook: [
-      {
-        title: "Build a page for each class style",
-        body: "Each style gets a page explaining the pace, heat, who it suits and which teachers lead it. Pages link straight to the schedule and intro offer.",
-      },
-      {
-        title: "Make a strong beginner page",
-        body: "We create a first-visit guide covering what to wear, what to bring, arrival time and which classes suit new students. This answers the question that keeps people from booking.",
-      },
-      {
-        title: "Polish the Google profile",
-        body: "We set accurate categories, list class types, add photos of the studio and teachers and keep hours current. Then we build a habit of asking students for reviews.",
-      },
-      {
-        title: "Promote workshops and trainings",
-        body: "Teacher trainings, workshops and retreats get their own pages. These attract committed students and earn links from local event listings.",
-      },
-    ],
-    quickWins: [
-      "Create a \"new student\" page and link it from your main navigation.",
-      "Put your intro offer price on the homepage and in your Google Business Profile.",
-      "Add a page for each class style you teach with a short description and difficulty level.",
-      "Add teacher bios with their training and the styles they teach.",
-      "Upload photos of your actual studio space so first-timers know what to expect.",
-    ],
-    faqs: [
-      {
-        q: "Do we need a page for every class style?",
-        a: "For every style you teach regularly, yes. People search for the style they want, like hot yoga or yin. A dedicated page gives you a real chance to rank for each.",
-      },
-      {
-        q: "Should our teacher training have its own page?",
-        a: "Yes. Teacher training searches come from motivated people willing to travel or commit. A detailed page with schedule, curriculum and pricing can attract students from a wider area.",
-      },
-      {
-        q: "How do we compete with gyms that offer yoga?",
-        a: "Show what your studio offers that a gym class doesn't, like smaller classes, specialized styles and experienced teachers. Reviews that mention the community and teaching quality help a lot.",
-      },
-      {
-        q: "Does our booking app hurt SEO?",
-        a: "The app is fine for booking. The problem is when all your class information lives only there. Keep descriptions and schedules on your own site too.",
-      },
-    ],
-    related: ["gym-seo", "med-spa-seo", "chiropractor-seo", "therapist-seo"],
-  },
-  {
     slug: "hair-salon-seo",
     name: "Hair Salons",
     audience: "hair salons",
@@ -1444,7 +1368,7 @@ export const industriesB: IndustryPage[] = [
         a: "Yes. Each independent stylist can have their own Google Business Profile if they meet Google's guidelines. A simple site with service pages and photos helps them stand out within the suite building.",
       },
     ],
-    related: ["med-spa-seo", "yoga-studio-seo", "wedding-photographer-seo"],
+    related: ["med-spa-seo", "gym-seo", "wedding-photographer-seo"],
   },
   {
     slug: "private-jet-charter-seo",

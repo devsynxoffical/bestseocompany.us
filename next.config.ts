@@ -11,6 +11,12 @@ async function redirects() {
     // Renamed to match the Semrush keyword map (2026-11-20)
     { source: "/industries/healthcare-seo", destination: "/industries/medical-seo", permanent: true },
     { source: "/industries/car-dealership-seo", destination: "/industries/car-dealer-seo", permanent: true },
+    // Merged 2027-01-02 (owner approved)
+    { source: "/industries/car-accident-lawyer-seo", destination: "/industries/personal-injury-seo", permanent: true },
+    { source: "/industries/orthodontist-seo", destination: "/industries/dental-seo", permanent: true },
+    { source: "/industries/cafe-seo", destination: "/industries/restaurant-seo", permanent: true },
+    { source: "/industries/final-expense-insurance-seo", destination: "/industries/insurance-agency-seo", permanent: true },
+    { source: "/industries/yoga-studio-seo", destination: "/industries/gym-seo", permanent: true },
   ];
 }
 

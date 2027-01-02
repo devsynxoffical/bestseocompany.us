@@ -344,6 +344,7 @@ export const industriesD: IndustryPage[] = [
       "SEO for personal injury lawyers. Practice-area pages for car, truck, slip and fall and wrongful death cases, plus local SEO built to bar advertising rules.",
     primaryKeyword: "seo for personal injury lawyers",
     secondaryKeywords: [
+      "car accident lawyer seo",
       "personal injury seo",
       "personal injury lawyer seo",
       "personal injury law firm seo",
@@ -425,7 +426,14 @@ export const industriesD: IndustryPage[] = [
         a: "Many states allow it with conditions, such as disclaimers that past results don't guarantee future outcomes. We follow your state's rules and your firm's approval process on every results page.",
       },
     ],
-    related: ["law-firm-seo", "car-accident-lawyer-seo", "mass-tort-seo"],
+    extraSections: [
+      {
+        heading: "SEO for car accident lawyers",
+        body: "Car accident cases are the largest share of injury searches, and someone hurt in a crash usually calls one of the first few firms they see, often straight from the map results. Car accident keywords are among the most expensive clicks in Google Ads, so every case you sign from organic search or the map pack is one you did not pay auction prices for.",
+        steps: ["Give each crash type you want its own page: rear-end collisions, rideshare crashes, uninsured motorist claims and commercial vehicle accidents.", "Set the right Google Business Profile categories, list each practice area as a service and keep a steady process for asking satisfied clients for reviews.", "Answer the questions injured people ask, such as what to do after a crash that was not their fault and how much a lawyer costs.", "Win on specific crash types and cities first, where local firms beat billboard firms with bigger budgets."],
+      },
+    ],
+    related: ["law-firm-seo", "mass-tort-seo"],
   },
 
   // 5. Architect
@@ -607,7 +615,7 @@ export const industriesD: IndustryPage[] = [
       { q: "Should a therapist website list fees?", a: "If you can, yes. Fees, insurance and sliding scale details answer one of the first questions people have, and pages that answer cost questions often rank for searches like \"couples counseling cost.\" If fees vary, explain what affects them, such as session length or the type of therapy." },
       { q: "Does online therapy need separate pages?", a: "Yes. A page for online therapy that states where you are licensed, how sessions work and how to book helps you rank for telehealth searches in your state and sets clear expectations before the first contact. Link to it from your homepage and every specialty page." },
     ],
-    related: ["medical-seo", "chiropractor-seo", "yoga-studio-seo"],
+    related: ["medical-seo", "chiropractor-seo", "gym-seo"],
   },
   {
     slug: "moving-company-seo",

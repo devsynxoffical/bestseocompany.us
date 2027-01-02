@@ -203,6 +203,7 @@ export const industriesC: IndustryPage[] = [
       "Dental SEO for dentists who want more new patients. Local rankings, treatment pages and review growth built for general, cosmetic and implant practices.",
     primaryKeyword: "seo for dentists",
     secondaryKeywords: [
+      "orthodontist seo",
       "local seo for dentists",
       "dental seo",
       "seo for dentist",
@@ -269,6 +270,11 @@ export const industriesC: IndustryPage[] = [
       "Dental practices must follow HIPAA. Do not confirm someone is a patient or discuss treatment when replying to reviews. Get written patient consent before posting before-and-after photos, and follow your state dental board's rules on advertising and specialty claims.",
     extraSections: [
       {
+        heading: "SEO for orthodontists",
+        body: "Orthodontic patients are often chosen by parents, and adults now compare you with general dentists who offer aligners and with mail-order aligner brands. We help orthodontists rank for braces, Invisalign and free consult searches near each office.",
+        steps: ["Set up each office locally, with its own Google Business Profile and location page.", "Write for both audiences: parents choosing for a child and adults choosing for themselves.", "Cover cost, financing and comparisons such as braces against clear aligners.", "Make booking a free consult easy from every page, since referrals do not show in search."],
+      },
+      {
         heading: "SEO for other healthcare practices.",
         body: "We also work with [medical practices](/industries/medical-seo), [plastic surgeons](/industries/plastic-surgeon-seo) and [med spas](/industries/med-spa-seo).",
       },
@@ -295,7 +301,7 @@ export const industriesC: IndustryPage[] = [
         a: "Local SEO for dentists covers your Google Business Profile, a page for each treatment such as implants, Invisalign and emergency dentistry, location pages, citations in dental and health directories, review generation and appointment tracking, all kept within patient privacy rules.",
       },
     ],
-    related: ["orthodontist-seo", "medical-seo", "plastic-surgeon-seo", "veterinary-seo"],
+    related: ["medical-seo", "plastic-surgeon-seo", "veterinary-seo"],
     localProof: [
       { title: "New patient calls and bookings", body: "Calls and online bookings from Google, split by treatment so you see which services fill the chair." },
       { title: "Map pack rank on a geo-grid", body: "Where your practice shows for \"dentist near me\" and \"emergency dentist\" across the neighborhoods around you." },
@@ -393,99 +399,7 @@ export const industriesC: IndustryPage[] = [
         a: "Reply briefly and professionally without confirming the reviewer was a patient. Invite them to contact the office directly. Then focus on earning more reviews from satisfied patients over time.",
       },
     ],
-    related: ["med-spa-seo", "dental-seo", "medical-seo", "orthodontist-seo"],
-  },
-  {
-    slug: "orthodontist-seo",
-    name: "Orthodontists",
-    audience: "orthodontists",
-    title: "Orthodontist SEO for Practices | Best SEO Company",
-    metaDescription:
-      "Orthodontist SEO that brings in new braces and Invisalign starts. Local rankings, treatment pages and parent-friendly content for orthodontic practices.",
-    primaryKeyword: "orthodontist seo",
-    secondaryKeywords: [
-      "seo for orthodontists",
-      "orthodontic seo",
-      "orthodontic marketing",
-      "invisalign seo",
-    ],
-    h1: "Orthodontist SEO That Brings New Starts",
-    intro:
-      "Orthodontic patients are often chosen by parents, and adults now compare you with mail-order aligners. We help orthodontists rank for braces, Invisalign and free consult searches near their offices. The goal is more consults and more starts.",
-    color: "lav",
-    schemaType: "Dentist",
-    challenges: [
-      {
-        title: "Two different audiences",
-        body: "Parents researching braces for a child and adults looking at clear aligners search in different ways. One generic page won't speak to both. You need content for each.",
-      },
-      {
-        title: "General dentists offer aligners too",
-        body: "Many general dentists now advertise Invisalign. They often outrank orthodontists for aligner terms. Your pages need to explain the value of a specialist clearly.",
-      },
-      {
-        title: "Direct-to-consumer aligner brands",
-        body: "Mail-order aligner companies spend heavily on search. They show up for cost and comparison terms. Orthodontists need honest comparison content that ranks next to them.",
-      },
-      {
-        title: "Referrals don't show in search",
-        body: "Many practices rely on dentist referrals and word of mouth. Those patients still check your reviews and site before calling. A weak online presence quietly loses referrals you already earned.",
-      },
-    ],
-    searches: [
-      { query: "orthodontist near me", intent: "Local" },
-      { query: "how much do braces cost", intent: "Cost" },
-      { query: "invisalign vs braces for teens", intent: "Comparison" },
-      { query: "what age should a child see an orthodontist", intent: "Research" },
-      { query: "free orthodontic consultation", intent: "Booking" },
-      { query: "adult braces options", intent: "Research" },
-    ],
-    playbook: [
-      {
-        title: "Set up each office locally",
-        body: "Each office gets a complete Google Business Profile with the \"Orthodontist\" category, services and photos. We build a matching location page with directions and nearby schools or neighborhoods.",
-      },
-      {
-        title: "Write for parents and adults",
-        body: "We build pages for early treatment, teen braces, adult options and Invisalign. Each speaks to the right person in plain language.",
-      },
-      {
-        title: "Cover cost and comparisons",
-        body: "Pages on braces cost, payment plans, insurance coverage and aligners versus braces. These rank for high-intent searches and answer the questions that stall bookings.",
-      },
-      {
-        title: "Convert visits into consults",
-        body: "We make the free consult offer clear on every page and track form fills and calls. Reviews from parents and adult patients support each step.",
-      },
-    ],
-    quickWins: [
-      "Promote your free consultation in your Google Business Profile and site header.",
-      "Add a page explaining when kids should have their first orthodontic visit.",
-      "Publish monthly payment plan details and insurance info on one clear page.",
-      "Ask parents for reviews at debond appointments, when they're happiest.",
-      "Add the doctor's orthodontic residency and specialist credentials to the about page.",
-    ],
-    compliance:
-      "Orthodontic practices must follow HIPAA, so review replies should never confirm someone is a patient. Get written consent, from a parent for minors, before sharing smile photos. Follow your state dental board's rules on specialist claims.",
-    faqs: [
-      {
-        q: "How can I outrank general dentists for Invisalign?",
-        a: "Build a dedicated Invisalign page that explains what a specialist does differently. Add real case photos with consent and reviews that mention aligners. Strong local signals for your office help you hold the map pack.",
-      },
-      {
-        q: "Should I write about mail-order aligners?",
-        a: "Yes. Patients search for comparisons, and a fair, factual page gives them a reason to choose in-office care. Avoid attacking brands by name in ways that could create legal risk.",
-      },
-      {
-        q: "Do I need a page for each office?",
-        a: "Yes. Each office needs its own location page and Google Business Profile. This helps you rank in each area instead of only near your main office.",
-      },
-      {
-        q: "What should I track?",
-        a: "Consult requests, calls and new starts by source. Rankings matter, but bookings tell you if it's working. We report these monthly in plain English.",
-      },
-    ],
-    related: ["dental-seo", "medical-seo", "daycare-seo"],
+    related: ["med-spa-seo", "dental-seo", "medical-seo"],
   },
   {
     slug: "veterinary-seo",
@@ -981,7 +895,7 @@ export const industriesC: IndustryPage[] = [
         a: "You can rank on many florist platforms if you customize them. Unique photos, descriptions and local pages matter more than the platform. We work with what you have before suggesting a move.",
       },
     ],
-    related: ["event-planner-seo", "wedding-photographer-seo", "cafe-seo"],
+    related: ["event-planner-seo", "wedding-photographer-seo", "restaurant-seo"],
   },
   {
     slug: "yacht-charter-seo",

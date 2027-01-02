@@ -1189,3 +1189,6 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 
 ## 2 Jan 2027: morning SEO run (data only)
 - No page changes. Slow recovery under way.
+
+## 2 Jan 2027: industry merge (owner approved)
+- Car Accident Lawyer SEO into Personal Injury SEO, Orthodontist SEO into Dental SEO, Cafe SEO into Restaurant SEO, Final Expense Insurance SEO into Insurance Agency SEO, Yoga Studio SEO into Gym SEO. 301 redirects, new sections on each target, links repointed. Site now 201 pages.

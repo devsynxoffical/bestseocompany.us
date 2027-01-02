@@ -4,6 +4,7 @@ One line per page change, newest first. Check this and docs/recovery/CHANGELOG.m
 
 | Date | Page | Change |
 |---|---|---|
+| 2027-01-02 midday | 5 industry merges (owner approved) | car-accident-lawyer-seo to personal-injury-seo, orthodontist-seo to dental-seo, cafe-seo to restaurant-seo, final-expense-insurance-seo to insurance-agency-seo, yoga-studio-seo to gym-seo. Each target got a new section from the old page plus the old keyword as secondary; 301s in .htaccess and next.config; menus, categories, related links and location cards repointed. 206 to 201 pages. Live: 5 redirects 301, 5 targets 200 with new section, sitemap updated. IndexNow 11 URLs. |
 | 2027-01-02 morning | none changed | Avg position improving daily (65.2, 64.7, 64.3, 63.1). what-is-seo 62.4, what-is-link-building 55.7. Merge list awaits owner. Google Indexing API skipped: key missing |
 | 2027-01-01 evening | none changed | 29 Dec 214, 30 Dec 219, 31 Dec 227, 1 Jan 43 partial: stable, slight rise. what-is-seo 448 at 63.2. Merge list awaiting owner. Google Indexing API skipped: key missing |
 | 2027-01-01 afternoon | site-wide tracking (owner request) | GA4 events: whatsapp_click, email_click, phone_click from one site-wide listener; sign_up for newsletter; audit_start for website-only audit requests; generate_lead for other forms; contact_click kept only for the Send a message button. WhatsApp counter kept. Tested locally with links blocked: one event per click. |

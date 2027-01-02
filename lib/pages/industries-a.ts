@@ -1,100 +1,6 @@
 import type { IndustryPage } from "./types";
 
 export const industriesA: IndustryPage[] = [
-  // 1. Car accident / MVA lawyers
-  {
-    slug: "car-accident-lawyer-seo",
-    name: "Car Accident Lawyer",
-    audience: "car accident and MVA law firms",
-    title: "Car Accident Lawyer SEO: Sign More Cases | Best SEO Company",
-    metaDescription:
-      "SEO for car accident and MVA law firms. Rank in the map pack for injury searches in your city and sign more injury cases without paying per lead.",
-    primaryKeyword: "car accident lawyer seo",
-    secondaryKeywords: [
-      "mva lawyer seo",
-      "seo for car accident lawyers",
-      "motor vehicle accident attorney seo",
-      "auto accident lawyer seo",
-      "personal injury car accident seo",
-    ],
-    h1: "SEO That Signs More Car Accident Cases",
-    intro:
-      "Someone hurt in a crash usually searches from a phone within days of the accident, and they call one of the first few firms they see. Car accident lawyer SEO puts your firm in that short list for the cities and crash types you actually handle. We build the pages, profiles and reviews that turn MVA searches into consultations.",
-    color: "lav",
-    schemaType: "LegalService",
-    challenges: [
-      {
-        title: "Some of the most expensive clicks in search",
-        body: "Car accident lawyer keywords sit near the top of Google Ads pricing in most metro areas. Every case you win through organic search or the map pack is one you didn't pay auction prices for. That makes rankings worth defending month after month.",
-      },
-      {
-        title: "Directories and lead sellers crowd the page",
-        body: "Avvo, Justia, FindLaw, Super Lawyers and pay-per-lead networks take a large share of page one. Many of them resell the same inquiry to several firms. You need your own site and Google Business Profile to outrank them so callers reach you first.",
-      },
-      {
-        title: "The map pack decides who gets the call",
-        body: "A person searching \"car accident lawyer near me\" often calls straight from the map results. Proximity to the searcher matters, and so do your categories, reviews and office details. Firms with one office struggle to show up in neighboring cities without a deliberate plan.",
-      },
-      {
-        title: "Big national firms with huge budgets",
-        body: "Billboard firms run sites with hundreds of location pages and years of links. Competing with them head-on for the broadest terms is slow. Local firms usually win faster on specific crash types, specific cities and better reviews.",
-      },
-    ],
-    searches: [
-      { query: "car accident lawyer near me", intent: "Local" },
-      { query: "best car accident attorney in houston", intent: "Comparison" },
-      { query: "how much does a car accident lawyer cost", intent: "Cost" },
-      { query: "rear ended by uber driver who pays", intent: "Research" },
-      { query: "mva attorney free consultation", intent: "Commercial" },
-      { query: "what to do after a car accident that wasn't my fault", intent: "Research" },
-    ],
-    playbook: [
-      {
-        title: "Map the cases you want",
-        body: "We start with the case types that pay off for your firm, such as rear-end collisions, rideshare crashes, uninsured motorist claims and commercial vehicle accidents. Each one gets a dedicated page, and the strongest get city versions for the courts and counties you serve.",
-      },
-      {
-        title: "Make the Google Business Profile work",
-        body: "We set the right primary and secondary categories, list each practice area as a service, add real office photos and keep hours accurate. We also build a steady process for asking satisfied clients for reviews, since review count and recency both move map rankings.",
-      },
-      {
-        title: "Answer the questions injured people ask",
-        body: "We write clear guides on fault rules in your state, filing deadlines, dealing with adjusters and what an MVA claim is worth. Each piece is reviewed by an attorney, carries a byline and links to the matching practice page so readers can book a consultation.",
-      },
-      {
-        title: "Earn local legal links",
-        body: "We pursue links from bar associations, law school alumni pages, local news coverage of safety issues, community sponsorships and legal publications. These links build the authority your practice pages need to beat directories and national firms.",
-      },
-    ],
-    quickWins: [
-      "Set \"Personal injury attorney\" as your Google Business Profile primary category and add car accident services underneath it.",
-      "Add a click-to-call button and a short intake form above the fold on every MVA practice page.",
-      "Write a separate page for each crash type you take, such as truck, motorcycle, rideshare and pedestrian accidents.",
-      "Mark up attorney bios with Person schema that lists bar admissions and education.",
-      "Text a review request to clients the week their case settles, while the experience is fresh.",
-    ],
-    compliance:
-      "Lawyer advertising is regulated by each state bar, and most rules follow ABA Model Rule 7.1, which bars false or misleading statements about a lawyer's services. Some states restrict case result claims, testimonials and words like \"specialist,\" or require disclaimers. We write to your state's rules and have the responsible attorney approve copy before it goes live.",
-    faqs: [
-      {
-        q: "How long does SEO take for a car accident law firm?",
-        a: "Most firms see movement in map rankings and long-tail searches within the first few months. Broad terms like \"car accident lawyer\" in a large city take longer because competition is heavy. We report on calls and form fills each month so you can see progress beyond rankings.",
-      },
-      {
-        q: "Should we still pay for leads while SEO builds?",
-        a: "Often yes. Paid leads and ads can keep cases coming in while organic traffic grows. As your own rankings bring in more calls, you can scale back what you spend with lead sellers.",
-      },
-      {
-        q: "Do we need a page for every city?",
-        a: "Only for places where you can really take cases and have something specific to say. A thin page with a swapped city name tends to rank poorly. We build city pages around local courts, dangerous roads and the insurers common in that area.",
-      },
-      {
-        q: "Can SEO help us get more MVA cases instead of small claims?",
-        a: "Yes, through the pages you choose to build. Content aimed at serious injuries, commercial trucks and rideshare crashes attracts different callers than general \"fender bender\" content. We focus on the case types that fit your firm's intake criteria.",
-      },
-    ],
-    related: ["law-firm-seo", "mass-tort-seo", "auto-repair-seo", "personal-injury-seo"],
-  },
 
   // 2. Mass tort
   {
@@ -187,7 +93,7 @@ export const industriesA: IndustryPage[] = [
         a: "We look at qualified intakes and signed cases by tort, along with the rankings and traffic that drive them. Cost per signed case compared with paid channels is the most useful number for most firms.",
       },
     ],
-    related: ["car-accident-lawyer-seo", "law-firm-seo", "medical-seo"],
+    related: ["personal-injury-seo", "law-firm-seo", "medical-seo"],
   },
 
   // 3. Financial services
@@ -335,6 +241,7 @@ export const industriesA: IndustryPage[] = [
       "SEO for insurance agencies and agents. Rank for local quote searches, compete with carrier ads and comparison sites, and grow your book with organic leads.",
     primaryKeyword: "insurance agency seo",
     secondaryKeywords: [
+      "final expense insurance seo",
       "seo for insurance agents",
       "insurance agent seo",
       "insurance marketing seo",
@@ -417,103 +324,16 @@ export const industriesA: IndustryPage[] = [
         a: "If you write policies in nearby towns, a few well-written location pages can help. Each page should have real local detail. We won't create pages for areas you don't serve.",
       },
     ],
-    related: ["final-expense-insurance-seo", "financial-services-seo", "real-estate-seo"],
+    extraSections: [
+      {
+        heading: "SEO for final expense insurance agents",
+        body: "Seniors and their adult children search for final expense and burial insurance with real questions about cost, health and how fast coverage starts. Shared leads and TV ads crowd these searches, so an agency that answers clearly earns leads that come to it directly.",
+        steps: ["Cover both names for the product, final expense and burial insurance, and every common situation.", "Write plainly for seniors and for the family members who help them decide.", "Make calling easy from every page.", "Build trust signals and links, since senior insurance marketing faces strict scrutiny."],
+      },
+    ],
+    related: ["financial-services-seo", "real-estate-seo"],
   },
 
-  // 5. Final expense / burial insurance
-  {
-    slug: "final-expense-insurance-seo",
-    name: "Final Expense Insurance",
-    audience: "final expense and burial insurance agencies",
-    title: "Final Expense & Burial Insurance SEO | Best SEO Company",
-    metaDescription:
-      "SEO for final expense and burial insurance agencies. Reach seniors and families researching coverage and build a steady flow of exclusive organic leads.",
-    primaryKeyword: "final expense insurance seo",
-    secondaryKeywords: [
-      "burial insurance seo",
-      "final expense agency seo",
-      "seo for final expense agents",
-      "burial insurance agency seo",
-      "senior life insurance seo",
-    ],
-    h1: "Final Expense SEO for Exclusive Leads",
-    intro:
-      "Seniors and their adult children search for final expense and burial insurance with real questions about cost, health and how fast coverage starts. Final expense insurance SEO puts your agency in front of them with clear, honest answers. The result is exclusive leads that come to you directly.",
-    color: "lav",
-    schemaType: "InsuranceAgency",
-    challenges: [
-      {
-        title: "Shared leads and TV ads dominate",
-        body: "Many final expense agents rely on purchased leads that get sold to several agents at once. National carriers also run constant TV and online ads. Organic search gives you inquiries that no one else is calling.",
-      },
-      {
-        title: "Two names for the same product",
-        body: "Shoppers search for \"final expense,\" \"burial insurance,\" \"funeral insurance\" and \"senior life insurance\" interchangeably. If your site only uses agent jargon, you miss a large share of searches. Your content needs to speak the customer's language.",
-      },
-      {
-        title: "A sensitive, trust-heavy audience",
-        body: "Buyers are often older adults on fixed incomes or families thinking about a parent's funeral costs. Pushy or vague pages lose them quickly. Calm, plain content with clear pricing ranges builds the trust they need to call.",
-      },
-      {
-        title: "Strict scrutiny on senior marketing",
-        body: "Regulators watch marketing to seniors closely, and Google treats insurance pages as high-stakes content. Misleading claims like \"guaranteed for everyone\" or \"free\" can create legal and ranking problems.",
-      },
-    ],
-    searches: [
-      { query: "burial insurance for seniors over 80", intent: "Commercial" },
-      { query: "how much is final expense insurance a month", intent: "Cost" },
-      { query: "final expense insurance with no waiting period", intent: "Research" },
-      { query: "burial insurance vs life insurance", intent: "Comparison" },
-      { query: "final expense agent near me", intent: "Local" },
-      { query: "burial insurance for someone with diabetes", intent: "Research" },
-    ],
-    playbook: [
-      {
-        title: "Cover both phrasings and every situation",
-        body: "We build pages for final expense and burial insurance, then branch into age groups, health conditions and policy types like simplified issue and guaranteed issue. Each page answers the questions that situation raises.",
-      },
-      {
-        title: "Write for seniors and their families",
-        body: "Content uses large, readable layouts, plain language and honest cost ranges. We include pages for adult children planning ahead for a parent, since they search too and often help with the decision.",
-      },
-      {
-        title: "Make calling easy",
-        body: "Many final expense buyers prefer to talk to a person. We put a phone number and short callback form at the top of every page, set up call tracking and make sure the site works well on older phones and tablets.",
-      },
-      {
-        title: "Build trust signals and links",
-        body: "We add licensed agent bios with state license details, carrier information and reviews. Links come from senior resource sites, local community groups, funeral planning content and church or civic sponsorships.",
-      },
-    ],
-    quickWins: [
-      "Use both \"final expense\" and \"burial insurance\" in your page titles and headings where they fit naturally.",
-      "Add a plain-language page explaining waiting periods and graded benefits.",
-      "List the states you're licensed in on a dedicated page with your license numbers.",
-      "Put a large tap-to-call button at the top of every mobile page.",
-      "Create a page for common health conditions, such as COPD, diabetes and heart disease, and how they affect eligibility.",
-    ],
-    compliance:
-      "Final expense marketing is regulated by state insurance departments, and many states have specific rules for advertising to seniors, including NAIC model rules on deceptive practices. Avoid calling coverage \"free\" or implying government affiliation. Agents must be licensed in each state where they sell, and we display license details accordingly.",
-    faqs: [
-      {
-        q: "Can SEO replace buying final expense leads?",
-        a: "Over time it can reduce how many leads you need to buy. Organic leads are exclusive to you and often better informed when they call. Most agencies keep some paid lead flow while organic grows.",
-      },
-      {
-        q: "Should we target \"final expense\" or \"burial insurance\"?",
-        a: "Both. Customers use \"burial insurance\" often, while agents tend to say \"final expense.\" We build content that covers both so you don't miss either group of searchers.",
-      },
-      {
-        q: "Does a final expense agency need local SEO?",
-        a: "It depends on how you sell. Agents who meet clients in person benefit from a Google Business Profile and local pages. Phone-based agencies licensed in many states focus more on state-level pages and national content.",
-      },
-      {
-        q: "What content works best for final expense SEO?",
-        a: "Pages that answer specific eligibility and cost questions perform well, especially by age and health condition. Honest comparisons between policy types also earn trust. Plain language matters more than length.",
-      },
-    ],
-    related: ["insurance-agency-seo", "financial-services-seo", "medical-seo"],
-  },
 
   // 6. Credit repair
   {
@@ -1224,97 +1044,6 @@ export const industriesA: IndustryPage[] = [
     related: ["event-planner-seo", "florist-seo", "hotel-seo"],
   },
 
-  // 13. Cafe
-  {
-    slug: "cafe-seo",
-    name: "Cafe",
-    audience: "cafes and coffee shops",
-    title: "Cafe SEO for Coffee Shops | Best SEO Company",
-    metaDescription:
-      "SEO for cafes and coffee shops. Show up when people nearby search for coffee, breakfast or a place to work, and turn map views into regular customers.",
-    primaryKeyword: "cafe seo",
-    secondaryKeywords: [
-      "coffee shop seo",
-      "seo for coffee shops",
-      "cafe marketing",
-      "local seo for cafes",
-    ],
-    h1: "Cafe SEO That Fills Seats and Cups",
-    intro:
-      "People look for coffee on their phones, often while walking or driving nearby. Cafe SEO makes sure your shop appears in the map results with the right hours, photos and details. That turns quick searches into customers walking through the door.",
-    color: "lav",
-    schemaType: "CafeOrCoffeeShop",
-    challenges: [
-      {
-        title: "Chains dominate the map",
-        body: "Starbucks, Dunkin' and other chains appear in many coffee searches. Independent cafes win with better reviews, photos and specific attributes like local roasting or vegan options.",
-      },
-      {
-        title: "Decisions happen in seconds",
-        body: "Most coffee searches are \"near me\" and on mobile. People choose based on distance, rating, photos and whether you're open. Incomplete profiles lose customers fast.",
-      },
-      {
-        title: "Hours and menu changes",
-        body: "Seasonal menus, holiday hours and special events change often. Outdated information frustrates customers and can hurt rankings.",
-      },
-      {
-        title: "Little website content",
-        body: "Many cafes have a simple one-page site or only social media. Search engines need more information to rank you for specific searches like \"cafe with wifi\" or \"oat milk latte.\"",
-      },
-    ],
-    searches: [
-      { query: "coffee shop near me", intent: "Local" },
-      { query: "cafe open now", intent: "Local" },
-      { query: "best latte in portland", intent: "Comparison" },
-      { query: "coffee shop with wifi to work", intent: "Commercial" },
-      { query: "breakfast cafe near me", intent: "Local" },
-      { query: "local coffee roaster", intent: "Research" },
-    ],
-    playbook: [
-      {
-        title: "Complete your Google Business Profile",
-        body: "We set \"Coffee shop\" or \"Cafe\" as your category, add attributes like wifi, outdoor seating and dietary options, upload fresh photos and keep hours and menu links current.",
-      },
-      {
-        title: "Build a simple, searchable site",
-        body: "We create pages for your menu, story, catering and events. Each page uses words customers search, so you rank for specific drinks, food and features.",
-      },
-      {
-        title: "Encourage reviews and photos",
-        body: "We set up simple ways for customers to leave reviews, like table cards or receipt QR codes. Fresh reviews and photos help you stand out against chains.",
-      },
-      {
-        title: "Local mentions and links",
-        body: "We get you listed in local food guides, neighborhood blogs and event calendars, and pursue partnerships with nearby businesses and community groups.",
-      },
-    ],
-    quickWins: [
-      "Add attributes like \"free wifi\" and \"outdoor seating\" to your Google Business Profile.",
-      "Post photos of new seasonal drinks to your profile as soon as they launch.",
-      "Put your full menu on your website as readable text instead of an image or PDF.",
-      "Update holiday hours on Google and your site a week in advance.",
-      "Add a QR code on tables that links straight to your Google review form.",
-    ],
-    faqs: [
-      {
-        q: "Do cafes really need SEO?",
-        a: "Yes, mostly local SEO. Many new customers find coffee shops through Google Maps. A strong profile and simple website help you show up when people search nearby.",
-      },
-      {
-        q: "Can a small cafe compete with Starbucks in search?",
-        a: "Yes, especially in local results. Strong reviews, fresh photos and specific attributes help independent cafes win. Many searchers actively prefer local shops.",
-      },
-      {
-        q: "Should our menu be on our website?",
-        a: "Yes, as text on a page. Search engines can read it and match it to searches. Image or PDF menus are harder to index.",
-      },
-      {
-        q: "How do we get more Google reviews?",
-        a: "Make it easy with QR codes on tables, receipts or cups. Ask regulars directly, and reply to reviews to show you care. Steady reviews matter more than a burst.",
-      },
-    ],
-    related: ["restaurant-seo", "hotel-seo", "florist-seo"],
-  },
 
   // 14. Daycare
   {
@@ -1408,7 +1137,7 @@ export const industriesA: IndustryPage[] = [
         a: "Only with written parental consent. Many centers use photos of classrooms or children from behind. We help you choose safe images that still show your space.",
       },
     ],
-    related: ["medical-seo", "yoga-studio-seo", "gym-seo"],
+    related: ["medical-seo", "gym-seo"],
   },
 
   // 15. Accountants

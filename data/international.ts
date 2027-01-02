@@ -867,7 +867,7 @@ const basePages: IntlPage[] = [
     industries: [
       { slug: "med-spa-seo", why: "Aesthetic clinics and med spas in Salmiya and Kuwait City compete on treatment searches in Arabic and English. Treatment pages with clear aftercare details and reviews that mention results help the right patients choose you." },
       { slug: "car-dealer-seo", why: "Car buyers in Kuwait research models, prices and dealers online long before visiting a showroom. Model pages, stock that Google can index and a strong Maps profile for each showroom bring those buyers in." },
-      { slug: "cafe-seo", why: "Kuwait has a busy cafe culture and most new visits start with a phone search for a cafe nearby. Fresh photos, accurate hours and a menu Google can read keep a cafe in that shortlist." },
+      { slug: "restaurant-seo", why: "Kuwait has a busy cafe culture and most new visits start with a phone search for a cafe nearby. Fresh photos, accurate hours and a menu Google can read keep a cafe in that shortlist." },
     ],
     searchNotes: [
       { title: "Governorates behave like separate towns", body: "Results for the same search differ between Capital, Hawalli, Farwaniya, Ahmadi, Jahra and Mubarak Al Kabeer. We measure your map position in each governorate you serve and create area pages where demand justifies them." },
