@@ -155,6 +155,7 @@ An SEO strategy says what matters most. An SEO plan turns it into dated tasks. U
 - A content calendar for new and improved pages.
 - A plan for links and reviews from real customers and partners.
 - A monthly report that shows what changed, what it did and what comes next.
+- A short set of tools for tracking, audits and research. Compare the options in our guide to the [best SEO tools](https://www.bestseocompany.us/guides/best-seo-tools).
 
 ## How to turn the strategy into a plan in 5 steps
 
