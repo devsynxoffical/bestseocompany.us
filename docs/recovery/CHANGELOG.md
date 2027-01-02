@@ -1186,3 +1186,6 @@ Google US results for "best seo company in usa" (Semrush-style SERP check): posi
 
 ## 1 Jan 2027: evening SEO run (data only)
 - No page changes. Merge list awaits owner confirmation.
+
+## 2 Jan 2027: morning SEO run (data only)
+- No page changes. Slow recovery under way.
